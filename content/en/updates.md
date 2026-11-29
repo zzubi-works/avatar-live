@@ -2,6 +2,10 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/11/29 — v2.6.5
+
+- **Arcade stick lever and button fingers fixed (Pro):** Fixed the dust washer tilting along with the lever on the held arcade stick; only the shaft and ball now tilt while the washer stays flat on the panel. Also fixed finger alignment and pressing motion on flat button and key panels for arcade, leverless, and rhythm controllers so fingers spread across the columns and press down onto the active button.
+
 ## 2026/11/28 — v2.6.4
 
 - **Window while recording:** Fixed the window stuttering while recording at a high resolution: during such a recording the window now updates evenly at the recording's frame rate, and frames the recording does not use are no longer drawn at full resolution, easing the load on the graphics card.
