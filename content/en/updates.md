@@ -2,6 +2,14 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/11/29 — v2.6.6
+
+- **Full code review and stability fixes:** Reviewed the whole app and fixed bugs, races, and resource leaks across held controllers, motion and tracking, rendering and screen share, node graphs and scenes, streaming integrations, and settings storage.
+- **Held controllers (Pro):** Fixed left/right tilt inversion on arcade sticks, flight sticks, and throttles when using a mirrored avatar, and improved DirectInput/HID joystick axis/button parsing and posing cleanup.
+- **Motion import and tracking:** Fixed rotation math when importing BVH, VMD, and VRMA motion files, guarded webcam head calibration against invalid values, and fixed VRM SpringBone and gaze restoration.
+- **Rendering, lighting, and screen share:** Fixed split broadcast materials, multiview switcher cleanup, depth-of-field and photo blur scaling, lighting fixture pooling, and native screen share and FBX model reader stability.
+- **Graphs, scenes, streaming, and storage:** Added an unsaved-scene confirmation guard, fixed node graph cycle checking, sound fade-in/fade-out, and re-entrant flow execution, and hardened Twitch, SOOP, Discord, and Chzzk reconnection/sending as well as profile, preset, settings-folder move, and updater paths.
+
 ## 2026/11/29 — v2.6.5
 
 - **Arcade stick lever and button fingers fixed (Pro):** Fixed the dust washer tilting along with the lever on the held arcade stick; only the shaft and ball now tilt while the washer stays flat on the panel. Also fixed finger alignment and pressing motion on flat button and key panels for arcade, leverless, and rhythm controllers so fingers spread across the columns and press down onto the active button.
