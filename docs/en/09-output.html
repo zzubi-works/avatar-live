@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Output — AVATAR LIVE</title>
-<meta name="description" content="You can send the completed avatar screen to OBS, Discord, or Zoom, or save it as a photo or video.">
+<meta name="description" content="Send your avatar feed to OBS, Discord, Zoom, or VRChat, or set up Screen share.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/09-output.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/09-output.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/09-output.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/09-output.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/09-output.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AVATAR LIVE">
 <meta property="og:title" content="Output — AVATAR LIVE">
-<meta property="og:description" content="You can send the completed avatar screen to OBS, Discord, or Zoom, or save it as a photo or video.">
+<meta property="og:description" content="Send your avatar feed to OBS, Discord, Zoom, or VRChat, or set up Screen share.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/09-output.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=67f5ca41db">
+<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <script src="../assets/site.js?v=dd342080d5" defer></script>
 </head>
@@ -45,175 +45,214 @@
   <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Guide contents</button>
   <aside class="docs-side" id="docs-side"><nav aria-label="Guide contents"><p class="side-h">Guide</p><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="05-avatar-menu.html">Avatar Menu</a></li><li><a href="06-devices.html">Devices</a></li><li><a href="07-motion.html">Motion</a></li><li><a href="08-scene.html">Studio</a></li><li><a href="09-output.html" aria-current="page">Output</a></li><li><a href="09-broadcast.html">Broadcast</a></li><li><a href="10-settings.html">Settings</a></li></ul><p class="side-h">Help</p><ul><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul><p class="side-h">Legal</p><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul><p class="side-h">Updates</p><ul><li><a href="updates.html">Updates</a></li></ul></nav></aside>
   <main id="main" class="docs-main"><article class="prose"><h1 id="output">Output<a class="anchor" href="#output" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>You can send the completed avatar screen to OBS, Discord, or Zoom, or save it as a photo or video.</p>
-<h2 id="what-method-should-i-use">What method should I use?<a class="anchor" href="#what-method-should-i-use" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Send your avatar feed to OBS, Discord, Zoom, or VRChat, or set up Screen share.</p>
+<h2 id="which-method-should-you-use">Which Method Should You Use?<a class="anchor" href="#which-method-should-you-use" aria-hidden="true" tabindex="-1">#</a></h2>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Desired Feature</th>
-<th>Function to Use</th>
+<th>What you want to do</th>
+<th>Feature to use</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Putting a Transparent Avatar into OBS on This PC</td>
+<td>Add a transparent avatar to OBS on this PC</td>
 <td>Spout2</td>
 </tr>
 <tr>
-<td>Send video to another PC</td>
+<td>Send video to another PC over the network</td>
 <td>NDI®</td>
 </tr>
 <tr>
-<td>Show on the camera of the video call</td>
+<td>Use your avatar as a camera in video calls</td>
 <td>Virtual camera</td>
 </tr>
 <tr>
-<td>Share games and avatars together</td>
-<td>Screen sharing</td>
+<td>Send avatar arms and expressions to VRChat</td>
+<td>VRChat OSC</td>
 </tr>
 <tr>
-<td>Broadcasting with a friend's avatar</td>
+<td>Share a game and your avatar together</td>
+<td>Screen share</td>
+</tr>
+<tr>
+<td>Stream with a friend's avatar in one scene</td>
 <td><a href="09-broadcast.html#remote-collaboration">Remote Collaboration</a> (Broadcast → Connections)</td>
 </tr>
 <tr>
-<td>Create Photo/Video Files</td>
-<td>Photo &amp; Recording (Studio → Photo &amp; Recording)</td>
+<td>Save photos or MP4 recordings</td>
+<td><a href="08-scene.html#photo--recording">Photo &amp; Recording</a> (Studio → Photo &amp; Recording)</td>
 </tr>
 </tbody>
 </table></div>
-<p>NDI® is a registered trademark of Vizrt NDI AB. <a href="https://ndi.video/">Official NDI Information</a></p>
+<p>NDI® is a registered trademark of Vizrt NDI AB. <a href="https://ndi.video/">Official NDI website</a></p>
 <h2 id="stream">Stream<a class="anchor" href="#stream" aria-hidden="true" tabindex="-1">#</a></h2>
 <h3 id="output-image">Output Image<a class="anchor" href="#output-image" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-output-image.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-output-image.webp" width="550" height="507" style="--image-width:550px" alt="Output Size and Frame Settings" loading="lazy" decoding="async"></a><figcaption>Output Size and Frame Settings</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/en/guide-output-image.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-output-image.webp" width="499" height="507" style="--image-width:499px" alt="Output resolution and frame-rate settings" loading="lazy" decoding="async"></a><figcaption>Output resolution and frame-rate settings</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Item</th>
-<th>If changed</th>
+<th>Setting</th>
+<th>What it changes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Resolution</td>
-<td>Increasing it makes the image clearer but puts more load on the PC.</td>
+<td>Pick from 720p, 1080p, 1440p, 4K, vertical, 21:9, or a custom size. Higher resolutions look sharper but demand more GPU power.</td>
 </tr>
 <tr>
 <td>FPS</td>
-<td>Increasing it makes movement smoother but increases the load on the PC and network.</td>
+<td>Controls the app's rendering frame rate. Spout2 and NDI output at this FPS; Virtual camera is fixed at 30fps; Screen share sets its own FPS on the Screen share tab.</td>
 </tr>
 <tr>
-<td>Screen Ratio</td>
-<td>Changes the shape of the broadcast screen, such as width and height.</td>
-</tr>
-<tr>
-<td>Output Target</td>
-<td>Sends the footage from the working scene view or the selected studio camera.</td>
+<td>Output target</td>
+<td>Chooses whether to send your workspace Scene view or a specific studio camera.</td>
 </tr>
 </tbody>
 </table></div>
-<p>Basic supports up to 1080p with a watermark, while Pro supports up to 4K with output without a watermark.</p>
+<p>Basic outputs up to 1080p with a watermark; Pro outputs up to 4K with no watermark.</p>
 <h3 id="spout2">Spout2<a class="anchor" href="#spout2" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>The video from Avatar Live is sent to OBS on the same Windows PC.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-spout.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-spout.webp" width="550" height="270" style="--image-width:550px" alt="Spout2 Output Settings" loading="lazy" decoding="async"></a><figcaption>Spout2 Output Settings</figcaption></figure>
+<p>Sends video directly from Avatar Live to OBS on the same Windows PC.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-spout.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-spout.webp" width="499" height="310" style="--image-width:499px" alt="Spout2 Capture settings" loading="lazy" decoding="async"></a><figcaption>Spout2 Capture settings</figcaption></figure>
 <ol>
 <li>Close OBS and install the <a href="https://github.com/Off-World-Live/obs-spout2-plugin/releases">OBS Spout2 plugin</a>.</li>
-<li>Restart OBS.</li>
-<li>Turn on Avatar Live output → streaming → Spout2.</li>
-<li>In OBS, go to Sources → + → select Avatar Live from Spout2 Capture.</li>
-<li>To use a transparent background, go to Studio → Background → Transparent, and turn on Composite with alpha in OBS.</li>
-</ol>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>Item</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Spout2 Switch</td>
-<td>Sends or stops the video.</td>
-</tr>
-<tr>
-<td>Sender Name</td>
-<td>This is the name that appears in the OBS source list.</td>
-</tr>
-<tr>
-<td>Apply</td>
-<td>Confirm the changed transmission name. Select the new name again in OBS as well.</td>
-</tr>
-<tr>
-<td>Send alpha</td>
-<td>Sends the background transparency as well.</td>
-</tr>
-</tbody>
-</table></div>
-<p>The usage conditions for the Spout2 and OBS receiver plugin follow the <a href="13-license.html#spout2">Spout2 notice</a>.</p>
-<h3 id="ndi">NDI<a class="anchor" href="#ndi" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>It sends video to OBS and other PCs over the network. Both Basic and Pro are supported.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-ndi.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-ndi.webp" width="550" height="295" style="--image-width:550px" alt="NDI Transmission Settings" loading="lazy" decoding="async"></a><figcaption>NDI Transmission Settings</figcaption></figure>
-<ol>
-<li>Close OBS on the receiving PC.</li>
-<li>Install <a href="https://github.com/DistroAV/DistroAV/releases">DistroAV</a> and the NDI Runtime required for that version.</li>
-<li>In Avatar Live, turn on Output → Broadcast → NDI.</li>
-<li>In the receiving OBS, go to Source → + → NDI Source and select Avatar Live.</li>
-</ol>
-<p>To check without OBS, you can use <a href="https://ndi.video/tools/">NDI Tools' Studio Monitor</a>. The transmitting PC and receiving PC must be on a network that can communicate with each other.</p>
-<p>Check the usage conditions for NDI Runtime, NDI Tools, and DistroAV in <a href="13-license.html#ndi">NDI Notice</a>.</p>
-<h3 id="virtual-camera">Virtual Camera<a class="anchor" href="#virtual-camera" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>It is a method of choosing an avatar from the camera list of Discord, Zoom, etc.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-virtual-camera.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-virtual-camera.webp" width="550" height="365" style="--image-width:550px" alt="Virtual Camera Installation and Transmission Settings" loading="lazy" decoding="async"></a><figcaption>Virtual Camera Installation and Transmission Settings</figcaption></figure>
-<ol>
-<li>Register the device by installing a virtual camera. Windows administrator approval is required.</li>
-<li>Turn on the virtual camera switch.</li>
-<li>From the list of cameras in the app you will use, select Avatar Live Camera.</li>
-</ol>
-<p>It supports up to 1920×1080, 30fps, and does not transmit transparent backgrounds. If the new device is not on the list, restart the receiving app.</p>
-<h2 id="screen-share">Screen share<a class="anchor" href="#screen-share" aria-hidden="true" tabindex="-1">#</a></h2>
-<p>You overlay an avatar on top of a game or program and send it through Discord, etc.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-share.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-share.webp" width="550" height="983" style="--image-width:550px" alt="Screen sharing targets, audio, avatar layout" loading="lazy" decoding="async"></a><figcaption>Screen sharing targets, audio, avatar layout</figcaption></figure>
-<ol>
-<li>Output → Open screen sharing.</li>
-<li>Select a game or display and choose who to share it with.</li>
-<li>After adjusting the avatar's position and size, turn on screen sharing.</li>
-<li>In Discord screen sharing → select Avatar Live Share Output in the application.</li>
+<li>Reopen OBS.</li>
+<li>In Avatar Live, enable Output → Stream → Spout2 Capture.</li>
+<li>In OBS, open Sources → <code>+</code> → Spout2 Capture and pick Avatar Live.</li>
+<li>For a transparent background, set Studio → Background → Transparent, and enable Composite with alpha in OBS.</li>
 </ol>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
 <th>Control</th>
-<th>Things that change</th>
+<th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Avatar Position·Size</td>
-<td>Changes the position and size of the avatar placed on the game.</td>
+<td>Spout2 switch</td>
+<td>Starts or stops Spout2 output.</td>
 </tr>
 <tr>
-<td>Audio target</td>
-<td>Choose the sound to share from Game, Desktop, or the selected app.</td>
+<td>Sender name</td>
+<td>Sets the source name shown in OBS.</td>
 </tr>
 <tr>
-<td>App Volume</td>
-<td>Changes the sound volume on the receiving side. 0% is mute, 100% is the original volume.</td>
-</tr>
-<tr>
-<td>Additional Source (Pro)</td>
-<td>Overlaps with other windows or monitors. Sources higher on the list are displayed in front.</td>
+<td>Send transparency</td>
+<td>Includes background alpha transparency in the feed.</td>
 </tr>
 </tbody>
 </table></div>
-<h3 id="when-shared-sound-does-not-play">When shared sound does not play<a class="anchor" href="#when-shared-sound-does-not-play" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>If a message appears stating that there is no virtual audio device, you can use the virtual audio driver installation. This button is the path to install VB-Audio's VB-CABLE. After installation, check whether the Windows default playback device is the headphones or speakers you usually use.</p>
-<p>VB-CABLE is a donationware product from a separate developer. You can check the usage conditions, support, and license information at <a href="13-license.html#vb-cable">VB-CABLE Notice</a>.</p>
-<h2 id="if-there-are-problems">If There Are Problems<a class="anchor" href="#if-there-are-problems" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Licensing terms for Spout2 and the OBS plugin are listed in the <a href="13-license.html#spout2">Spout2 Notice</a>.</p>
+<h3 id="ndi">NDI<a class="anchor" href="#ndi" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Streams video over your network to OBS or another app on a second PC. Supported on both Basic and Pro.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-ndi.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-ndi.webp" width="499" height="300" style="--image-width:499px" alt="NDI output settings" loading="lazy" decoding="async"></a><figcaption>NDI output settings</figcaption></figure>
+<ol>
+<li>Close OBS on the receiving PC.</li>
+<li>Install <a href="https://github.com/DistroAV/DistroAV/releases">DistroAV</a> and the matching NDI Runtime version it requires.</li>
+<li>In Avatar Live, turn on Output → Stream → NDI®.</li>
+<li>On the receiving PC's OBS, open Sources → <code>+</code> → NDI Source and choose Avatar Live.</li>
+</ol>
+<p>To preview without OBS, use <a href="https://ndi.video/tools/">Studio Monitor from NDI Tools</a>. Both PCs must be able to reach each other on the network.</p>
+<p>Review license terms for NDI Runtime, NDI Tools, and DistroAV in the <a href="13-license.html#ndi">NDI Notice</a>.</p>
+<h3 id="virtual-camera">Virtual Camera<a class="anchor" href="#virtual-camera" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Exposes your avatar as a standard webcam inside apps such as Discord and Zoom.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-virtual-camera.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-virtual-camera.webp" width="499" height="370" style="--image-width:499px" alt="Virtual camera installation and output controls" loading="lazy" decoding="async"></a><figcaption>Virtual camera installation and output controls</figcaption></figure>
+<ol>
+<li>Click Install the virtual camera… to register the device (requires Windows administrator approval).</li>
+<li>Turn on the Virtual camera switch.</li>
+<li>Choose Avatar Live Camera from the camera list in your call app.</li>
+</ol>
+<p>Virtual camera outputs steadily at up to 1920×1080, 30fps, without background transparency. If you moved the app folder or your folder path contains non-ASCII characters and apps cannot open the camera, click Register again as 'Avatar Live Camera'… on the card once, then completely quit the receiving app from the system tray and reopen it.</p>
+<h3 id="vrchat-osc">VRChat OSC<a class="anchor" href="#vrchat-osc" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Send the selected avatar's arms, upper body, and facial expressions to VRChat from Output → Stream → External output. Supported on both Basic and Pro.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-vrchat-osc.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-vrchat-osc.webp" width="499" height="824" style="--image-width:499px" alt="VRChat OSC and VMC output settings in External output" loading="lazy" decoding="async"></a><figcaption>VRChat OSC and VMC output settings in External output</figcaption></figure>
+<ol>
+<li>Turn on the VRChat OSC switch under Output → Stream → External output.</li>
+<li>Confirm the address (<code>127.0.0.1</code>) and port (<code>9000</code>).</li>
+<li>Enable OSC inside VRChat to receive motion from Avatar Live.</li>
+</ol>
+<div class="table-wrap settings-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Use with VRChat Selfie Expression</td>
+<td>When on, reveals Upper body, head and pelvis so Avatar Live works alongside VRChat Selfie Expression. When off, choose Arms and wrists and Packed arms, head and fingers.</td>
+</tr>
+<tr>
+<td>Face expressions</td>
+<td>Sends your avatar's facial expression parameters.</td>
+</tr>
+<tr>
+<td>VRCFaceTracking (FT/v2)</td>
+<td>Sends face parameters in VRCFaceTracking (FT/v2) format.</td>
+</tr>
+<tr>
+<td>Fast updates (60 Hz)</td>
+<td>Sends updates at 60 Hz when on, or 30 Hz when off.</td>
+</tr>
+</tbody>
+</table></div>
+<p>VRChat listens on port 9000. If Avatar Live's OSC input or <a href="06-devices.html#vr-headset-face-tracking-vrcft">VRCFT face input</a> is using port 9000, turn it off or change its input port to 9002. In the same External output card, you can also enable VMC output (default port 39540) to send bones and blendshapes to other apps.</p>
+<h2 id="screen-share">Screen Share<a class="anchor" href="#screen-share" aria-hidden="true" tabindex="-1">#</a></h2>
+<p>Overlay your avatar, images, and text on top of a game or window to share in Discord and other apps. HDR displays are automatically tone-mapped to SDR brightness.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-share.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-share.webp" width="499" height="983" style="--image-width:499px" alt="Share status, sources, audio, and layout presets in Screen share" loading="lazy" decoding="async"></a><figcaption>Share status, sources, audio, and layout presets in Screen share</figcaption></figure>
+<ol>
+<li>Open Output → Screen share.</li>
+<li>Under Share status, pick your resolution, FPS (30 or 60), and the game or display to capture.</li>
+<li>Arrange your avatar and sources under Sources and layout, then turn on the share switch.</li>
+<li>In Discord's Screen Share → Applications tab, select Avatar Live Share Output.</li>
+</ol>
+<h3 id="layout-editor-workspace-and-presets">Layout Editor Workspace and Presets<a class="anchor" href="#layout-editor-workspace-and-presets" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Click the expand button at the top right of the Sources and layout preview (Edit the layout in a large view) to open the full Share layout workspace for sources, audio, precise placement, and layout presets.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-share-workspace.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-share-workspace.webp" srcset="../assets/shots/en/guide-share-workspace-960.webp 960w, ../assets/shots/en/guide-share-workspace.webp 1920w" sizes="(max-width: 900px) 100vw, 860px" width="1920" height="1080" style="--image-width:1920px" alt="Share layout editor workspace" loading="lazy" decoding="async"></a><figcaption>Share layout editor workspace</figcaption></figure>
+<div class="table-wrap settings-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sources · Add source (Pro)</td>
+<td>Drag the base screen, avatar, and extra sources (windows, displays, Image…, Text — up to 8 total) within one list to change layer order. Higher items appear in front.</td>
+</tr>
+<tr>
+<td>Lock / Unlock</td>
+<td>Click a row's lock icon or right-click and choose Lock so you do not accidentally drag or resize it in the preview. You can still adjust locked sources via numeric fields and alignment buttons.</td>
+</tr>
+<tr>
+<td>Precise placement</td>
+<td>In the large editor, set an Anchor point (3×3 grid) and enter exact <code>X</code>, <code>Y</code>, <code>W</code>, and <code>H</code> coordinates in output pixels.</td>
+</tr>
+<tr>
+<td>Layout presets</td>
+<td>Click <code>+ New preset</code> to save and recall avatar/source layouts and lock states in one click. Enable Include capture sources to save the source list as well.</td>
+</tr>
+<tr>
+<td>Audio · Avatar Live sound</td>
+<td>Mix game, desktop, or selected app audio together with Avatar Live sound (throws, liquid splashes, sound nodes, etc.) and adjust volume from 0% to 200%.</td>
+</tr>
+</tbody>
+</table></div>
+<p>To record the shared screen as an MP4 or capture it as a PNG, use Broadcast recording and Capture shared screen (Pro) under <a href="08-scene.html#photo--recording">Studio › Photo &amp; Recording</a>.</p>
+<h3 id="if-shared-audio-does-not-play">If Shared Audio Does Not Play<a class="anchor" href="#if-shared-audio-does-not-play" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Shared audio cannot reach Discord if a virtual audio device is set as Windows' default playback or default communication device. When this happens, Avatar Live alerts you upon starting Screen share and displays the conflicting device name along with an Open Sound settings… button at the top of Output → Screen share. In Windows Sound settings, right-click your everyday headphones or speakers and set them as both Default Device and Default Communication Device.</p>
+<p>If you see a prompt that no virtual audio device is installed, click Install virtual audio driver to install VB-Audio's VB-CABLE. VB-CABLE is third-party donationware; see the <a href="13-license.html#vb-cable">VB-CABLE Notice</a> for licensing terms.</p>
+<h2 id="troubleshooting">Troubleshooting<a class="anchor" href="#troubleshooting" aria-hidden="true" tabindex="-1">#</a></h2>
 <ul>
-<li><a href="12-troubleshooting.html#obs-and-video-output">No source in OBS or video appears black</a></li>
-<li><a href="12-troubleshooting.html#screen-sharing">Game sharing appears black or no sound</a></li>
-<li><a href="09-broadcast.html#troubleshooting-connections">Cannot connect to remote group session</a></li>
-</ul></article><nav class="pager" aria-label="Pager"><a class="prev" href="08-scene.html"><span>Previous</span>Studio</a><a class="next" href="09-broadcast.html"><span>Next</span>Broadcast</a></nav><p class="updated">Last updated: 2026-10-24</p></main>
-  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#what-method-should-i-use">What method should I use?</a></li><li><a href="#stream">Stream</a></li><li class="sub"><a href="#output-image">Output Image</a></li><li class="sub"><a href="#spout2">Spout2</a></li><li class="sub"><a href="#ndi">NDI</a></li><li class="sub"><a href="#virtual-camera">Virtual Camera</a></li><li><a href="#screen-share">Screen share</a></li><li class="sub"><a href="#when-shared-sound-does-not-play">When shared sound does not play</a></li><li><a href="#if-there-are-problems">If There Are Problems</a></li></ul></nav>
+<li><a href="12-troubleshooting.html#obs-and-video-output">Source missing in OBS or output looks black</a></li>
+<li><a href="12-troubleshooting.html#screen-share">Shared game screen is black or has no audio</a></li>
+<li><a href="09-broadcast.html#troubleshooting-connections">Cannot connect to a remote collaboration session</a></li>
+</ul></article><nav class="pager" aria-label="Pager"><a class="prev" href="08-scene.html"><span>Previous</span>Studio</a><a class="next" href="09-broadcast.html"><span>Next</span>Broadcast</a></nav><p class="updated">Last updated: 2026-11-30</p></main>
+  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#which-method-should-you-use">Which Method Should You Use?</a></li><li><a href="#stream">Stream</a></li><li class="sub"><a href="#output-image">Output Image</a></li><li class="sub"><a href="#spout2">Spout2</a></li><li class="sub"><a href="#ndi">NDI</a></li><li class="sub"><a href="#virtual-camera">Virtual Camera</a></li><li class="sub"><a href="#vrchat-osc">VRChat OSC</a></li><li><a href="#screen-share">Screen Share</a></li><li class="sub"><a href="#layout-editor-workspace-and-presets">Layout Editor Workspace and Presets</a></li><li class="sub"><a href="#if-shared-audio-does-not-play">If Shared Audio Does Not Play</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ul></nav>
 </div>
 <footer class="site-footer">
   <div class="wrap">

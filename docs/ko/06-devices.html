@@ -22,7 +22,7 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=67f5ca41db">
+<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <script src="../assets/site.js?v=dd342080d5" defer></script>
 </head>
@@ -47,7 +47,7 @@
   <main id="main" class="docs-main"><article class="prose"><h1 id="장치">장치<a class="anchor" href="#장치" aria-hidden="true" tabindex="-1">#</a></h1>
 <p>웹캠·마이크·트래커를 연결하고 얼굴·몸·손에 사용할 입력을 고릅니다.</p>
 <h2 id="카메라--마이크">카메라 · 마이크<a class="anchor" href="#카메라--마이크" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/ko/guide-devices.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-devices.webp" width="550" height="888" style="--image-width:550px" alt="웹캠과 마이크 설정" loading="lazy" decoding="async"></a><figcaption>웹캠과 마이크 설정</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ko/guide-devices.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-devices.webp" width="499" height="918" style="--image-width:499px" alt="웹캠과 마이크 설정" loading="lazy" decoding="async"></a><figcaption>웹캠과 마이크 설정</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -58,7 +58,7 @@
 <tbody>
 <tr>
 <td>웹캠 스위치</td>
-<td>선택한 카메라로 추적을 시작하거나 멈춥니다.</td>
+<td>선택한 카메라로 추적을 시작하거나 멈춥니다. 웹캠을 쓰는 부위가 없으면 잠시 뒤 대기 상태가 되어 카메라 자원을 아낍니다.</td>
 </tr>
 <tr>
 <td>카메라 목록</td>
@@ -69,8 +69,12 @@
 <td>지금 바라보는 방향을 아바타의 정면으로 맞춥니다.</td>
 </tr>
 <tr>
+<td>다른 앱에서도 웹캠 쓰기</td>
+<td>실험적 기능입니다. 웹캠 원본 영상을 가상 카메라 <code>Avatar Live Webcam</code>으로 함께 내보냅니다.</td>
+</tr>
+<tr>
 <td>트래킹 품질</td>
-<td>부드럽게는 움직임을 자주 계산합니다. 균형·절약은 PC 부담을 줄입니다.</td>
+<td>부드럽게는 움직임을 자주 계산하고, 균형·절약은 PC 부담을 줄입니다.</td>
 </tr>
 <tr>
 <td>마이크 스위치</td>
@@ -82,7 +86,7 @@
 </tr>
 <tr>
 <td>노이즈 게이트</td>
-<td>작은 소리에는 입이 열리지 않게 합니다.</td>
+<td>작은 잡음에는 입이 열리지 않게 합니다.</td>
 </tr>
 <tr>
 <td>배경 소음 측정</td>
@@ -91,9 +95,36 @@
 </tbody>
 </table></div>
 <p>노이즈 게이트 기준을 높이면 키보드 소리에 덜 반응하지만 작은 목소리도 무시할 수 있습니다. 입이 잘 안 움직이면 기준을 낮춰 보세요.</p>
+<h3 id="트래킹-품질-고급과-웹캠-공유">트래킹 품질 고급과 웹캠 공유<a class="anchor" href="#트래킹-품질-고급과-웹캠-공유" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/ko/guide-webcam-advanced.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-webcam-advanced.webp" width="499" height="983" style="--image-width:499px" alt="웹캠 트래킹 FPS와 고급 품질 설정" loading="lazy" decoding="async"></a><figcaption>웹캠 트래킹 FPS와 고급 품질 설정</figcaption></figure>
+<p>웹캠 카드의 트래킹 품질을 펼치면 트래킹 FPS에서 <code>기본</code>·<code>30</code>·<code>60</code>·<code>120</code>·<code>자동</code>을 고를 수 있습니다. 60fps 카메라에서 <code>60</code>을 고르면 얼굴을 초당 약 60회 분석해 반응 지연이 크게 줄고, <code>자동</code>은 카메라와 CPU 성능에 맞춰 60과 30 중 알맞은 값을 고릅니다. 아래 속도 줄에서 얼굴 분석·카메라·화면 FPS와 느린 구간을 확인할 수 있습니다.</p>
+<p>고급을 펼치면 세부 항목을 조절합니다.</p>
+<div class="table-wrap settings-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>바꾸면</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>카메라 해상도</td>
+<td><code>기본</code>·<code>640×480</code>·<code>1280×720</code>·<code>1920×1080</code> 중 고릅니다. 얼굴이 작게 잡힐 때 높이면 도움이 되며, 방송 출력 해상도와는 별개입니다.</td>
+</tr>
+<tr>
+<td>손 갱신 빈도 · 몸 갱신 빈도</td>
+<td><code>기본</code>·<code>얼굴과 같게</code>·<code>30</code>·<code>15</code> 중 초당 최대 갱신 횟수를 정합니다. 화면에 손이 없을 때는 초당 최대 20회만 탐색해 CPU를 아낍니다.</td>
+</tr>
+<tr>
+<td>얼굴 우선</td>
+<td>PC가 바쁠 때 얼굴 분석 빈도를 지키도록 손·몸 분석을 잠시 미룹니다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>다른 앱에서도 웹캠 쓰기 (실험적)를 켜면 미러·자르기가 없는 웹캠 원본 영상이 <code>Avatar Live Webcam</code> 가상 카메라로 나갑니다. Avatar Live가 트래킹하는 동안 VRChat 셀카 표현이나 통화 앱에서도 같은 웹캠을 함께 쓸 수 있습니다. 이 기능이 추가되기 전에 가상 카메라를 설치했다면 카드에 뜨는 가상 카메라 설치…를 한 번 더 실행해 주세요.</p>
 <h2 id="트래킹">트래킹<a class="anchor" href="#트래킹" aria-hidden="true" tabindex="-1">#</a></h2>
 <h3 id="트래킹-소스">트래킹 소스<a class="anchor" href="#트래킹-소스" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ko/guide-tracking-sources.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-tracking-sources.webp" width="550" height="772" style="--image-width:550px" alt="신체 부위마다 입력을 고르는 트래킹 소스" loading="lazy" decoding="async"></a><figcaption>신체 부위마다 입력을 고르는 트래킹 소스</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ko/guide-tracking-sources.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-tracking-sources.webp" width="499" height="758" style="--image-width:499px" alt="신체 부위마다 입력을 고르는 트래킹 소스" loading="lazy" decoding="async"></a><figcaption>신체 부위마다 입력을 고르는 트래킹 소스</figcaption></figure>
 <p>얼굴·입·머리·눈·팔·손·손가락·몸을 각각 무엇으로 움직일지 고릅니다.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
@@ -105,11 +136,15 @@
 <tbody>
 <tr>
 <td>웹캠</td>
-<td>카메라에 보이는 내 얼굴·몸·손을 따라 움직입니다.</td>
+<td>카메라에 보이는 얼굴·몸·손을 따라 움직입니다.</td>
 </tr>
 <tr>
 <td>iPhone</td>
 <td>iPhone 얼굴 앱으로 표정과 머리를 움직입니다.</td>
+</tr>
+<tr>
+<td>VRCFT</td>
+<td>실험적 기능입니다. VR 헤드셋의 얼굴 추적을 VRCFaceTracking으로 받습니다.</td>
 </tr>
 <tr>
 <td>VMC</td>
@@ -125,11 +160,11 @@
 </tr>
 <tr>
 <td>끔</td>
-<td>그 부위에 해당 추적 입력을 사용하지 않습니다.</td>
+<td>그 부위에 추적 입력을 사용하지 않습니다.</td>
 </tr>
 </tbody>
 </table></div>
-<p>예: 얼굴은 iPhone, 팔과 손은 웹캠으로 둘 수 있습니다. 장치가 연결되어 있어도 부위의 소스가 다른 입력을 가리키면 움직이지 않습니다.</p>
+<p>예: 얼굴은 iPhone, 팔과 손은 웹캠으로 섞어 쓸 수 있습니다. 장치가 연결되어 있어도 부위의 소스가 다른 입력을 가리키면 움직이지 않습니다.</p>
 <h4 id="입">입<a class="anchor" href="#입" aria-hidden="true" tabindex="-1">#</a></h4>
 <p>입은 이 표의 「입」 한 곳에서 무엇으로 움직일지 고릅니다. 동작 › 입 카드에는 지금 고른 소스만 보입니다.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
@@ -142,7 +177,7 @@
 <tbody>
 <tr>
 <td>얼굴</td>
-<td>웹캠이나 iPhone이 읽은 내 입 모양을 따릅니다.</td>
+<td>웹캠이나 iPhone이 읽은 입 모양을 따릅니다.</td>
 </tr>
 <tr>
 <td>얼굴 + 마이크</td>
@@ -165,7 +200,7 @@
 <li>최대값: 입 모양마다 얼굴과 목소리 중 더 크게 벌린 쪽을 씁니다. 말하는 중에도 크게 벌린 입은 벌어진 채로 남습니다.</li>
 </ul>
 <p>섞는 방법의 차이는 얼굴 추적이 입을 움직이는 아바타(얼굴 추적용 입 셰이프나 Perfect Sync 입 셰이프가 있는 아바타)에서만 보입니다. 일반 VRChat 비셈만 있는 아바타는 어느 쪽이든 목소리가 비셈을 움직여 똑같이 보입니다.</p>
-<p>iPhone은 입을 직접 재므로, 같은 자리의 「아이폰 입에 마이크 섞기」를 켰을 때만 목소리와 섞습니다. 기본은 꺼짐이고, 예전 버전에서 만든 아바타 설정은 켜져 있을 수 있습니다.</p>
+<p>iPhone은 입을 직접 측정하므로, 같은 자리의 「아이폰 입에 마이크 섞기」를 켰을 때만 목소리와 섞습니다. 기본은 꺼짐이며 예전 버전에서 만든 아바타 설정은 켜져 있을 수 있습니다.</p>
 <h4 id="웹캠-전신과-손가락">웹캠 전신과 손가락<a class="anchor" href="#웹캠-전신과-손가락" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
 <li>전신: 카메라에 보이는 몸통과 다리를 추적합니다. 책상에 가려진 다리는 실제로 보이는 것처럼 추적되지 않습니다.</li>
@@ -173,15 +208,16 @@
 <li>손 떨림 보정: 높이면 미세한 떨림이 줄고, 빠른 동작은 조금 늦게 따라옵니다.</li>
 </ul>
 <h3 id="steamvr-연결">SteamVR 연결<a class="anchor" href="#steamvr-연결" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ko/guide-steamvr.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-steamvr.webp" width="550" height="654" style="--image-width:550px" alt="SteamVR 장치 설정" loading="lazy" decoding="async"></a><figcaption>SteamVR 장치 설정</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ko/guide-steamvr.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-steamvr.webp" width="499" height="629" style="--image-width:499px" alt="SteamVR 장치 설정" loading="lazy" decoding="async"></a><figcaption>SteamVR 장치 설정</figcaption></figure>
 <ol>
 <li>SteamVR에서 HMD·컨트롤러·트래커가 인식되는지 확인합니다.</li>
 <li>장치 → SteamVR을 켭니다.</li>
 <li>장치를 머리·손·몸 등 해당 부위에 연결합니다.</li>
-<li>보정을 실행해 아바타와 내 장치 위치를 맞춥니다.</li>
+<li>보정을 실행해 아바타와 장치 위치를 맞춥니다.</li>
 </ol>
+<p>손가락 정밀 추적 (실험적): 장치 → SteamVR → 설정에서 손가락 정밀 추적 (실험적)을 켜고 SteamVR 스위치를 한 번 껐다 켜면 적용됩니다. Index 컨트롤러는 손가락 하나하나를, Quest Touch·Vive는 컨트롤러가 알려 주는 범위를, Steam Link·Virtual Desktop 손 추적은 손 전체를 아바타 손가락에 반영합니다. 기본은 꺼짐입니다.</p>
 <h3 id="iphone-연결">iPhone 연결<a class="anchor" href="#iphone-연결" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ko/guide-phone.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-phone.webp" width="550" height="772" style="--image-width:550px" alt="외부 얼굴 추적 연결 설정" loading="lazy" decoding="async"></a><figcaption>외부 얼굴 추적 연결 설정</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ko/guide-phone.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-phone.webp" width="499" height="758" style="--image-width:499px" alt="외부 얼굴 추적 연결 설정" loading="lazy" decoding="async"></a><figcaption>외부 얼굴 추적 연결 설정</figcaption></figure>
 <ol>
 <li>iPhone과 PC를 같은 Wi-Fi에 연결합니다.</li>
 <li>얼굴 엔진에서 iFacialMocap 또는 FaceMotion3D를 고릅니다.</li>
@@ -211,17 +247,63 @@
 </tr>
 </tbody>
 </table></div>
+<p>iPhone 앱에는 연결됨으로 뜨는데 데이터가 들어오지 않으면 Windows 방화벽이 막고 있을 수 있습니다. 이때 카드에 안내와 방화벽에서 허용 버튼이 나타나며, 버튼을 눌러 관리자 승인을 하면 현재 네트워크에서 이 Avatar Live만 허용합니다.</p>
+<h3 id="vr-헤드셋-얼굴-추적-vrcft">VR 헤드셋 얼굴 추적 (VRCFT)<a class="anchor" href="#vr-헤드셋-얼굴-추적-vrcft" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/ko/guide-vrcft.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-vrcft.webp" width="499" height="758" style="--image-width:499px" alt="VR 헤드셋 얼굴 추적 (VRCFT) 설정" loading="lazy" decoding="async"></a><figcaption>VR 헤드셋 얼굴 추적 (VRCFT) 설정</figcaption></figure>
+<p>실험적 기능입니다. 비트세이버 같은 VR 게임을 방송하는 동안에도 헤드셋의 얼굴 추적으로 방송 아바타의 표정을 움직일 수 있습니다.</p>
+<ol>
+<li>Steam판 최신 VRCFaceTracking을 헤드셋 모듈과 함께 실행합니다.</li>
+<li>장치 → 트래킹 소스 → 얼굴 엔진에서 VRCFT를 고릅니다.</li>
+<li>머리와 손은 SteamVR(헤드셋·컨트롤러)에서 받도록 설정합니다.</li>
+<li>필요하면 정면 보정과 끊기면 웹캠으로 대체를 사용합니다.</li>
+</ol>
+<p>VRChat과 동시에는 쓸 수 없습니다. VRChat이 켜져 있는 동안에는 VRChat이 얼굴을 받으며, VRChat을 끈 뒤에는 VRCFaceTracking을 한 번 다시 시작해 주세요. Avatar Live의 OSC 입력이나 <a href="09-output.html#vrchat-osc">VRChat OSC 출력</a>이 포트 9000을 쓰고 있다면 끄거나 포트를 바꿔야 합니다.</p>
 <h3 id="vmc-연결">VMC 연결<a class="anchor" href="#vmc-연결" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ko/guide-vmc.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-vmc.webp" width="550" height="983" style="--image-width:550px" alt="VMC 입력과 연결 상태" loading="lazy" decoding="async"></a><figcaption>VMC 입력과 연결 상태</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ko/guide-vmc.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-vmc.webp" width="499" height="983" style="--image-width:499px" alt="VMC 입력과 연결 상태" loading="lazy" decoding="async"></a><figcaption>VMC 입력과 연결 상태</figcaption></figure>
 <ol>
 <li>보내는 앱에서 VMC 송신을 켜고 이 PC의 수신 주소·포트로 보냅니다.</li>
 <li>트래킹 소스에서 받을 부위를 VMC로 고릅니다.</li>
 <li>VMC 설정에 받은 본 개수와 입력 상태가 나타나는지 확인합니다.</li>
 <li>몸 방향이나 팔이 어긋나면 T자세 또는 정렬로 맞춥니다.</li>
 </ol>
+<p>다른 기기에서 VMC를 받을 때 방화벽이 막고 있으면 카드에 방화벽에서 허용 버튼이 나타납니다.</p>
+<h4 id="다중-vmc-수신기">다중 VMC 수신기<a class="anchor" href="#다중-vmc-수신기" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>전신 트래커와 장갑처럼 서로 다른 포트의 입력을 동시에 받을 수 있습니다. 장치 → 외부 트래킹의 VMC 입력 아래 추가 VMC 수신기에서 수신기 추가를 눌러 3개 이상 등록합니다.</p>
+<figure><a class="zoomable" href="../assets/shots/ko/guide-vmc-receivers.webp" target="_blank" rel="noopener"><img src="../assets/shots/ko/guide-vmc-receivers.webp" width="499" height="983" style="--image-width:499px" alt="외부 트래킹의 다중 VMC 수신기 설정" loading="lazy" decoding="async"></a><figcaption>외부 트래킹의 다중 VMC 수신기 설정</figcaption></figure>
+<div class="table-wrap settings-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>항목</th>
+<th>정하는 내용</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>수신기 이름 · 포트</td>
+<td>수신기를 구분할 이름과 UDP 포트 번호입니다. 장치마다 서로 다른 포트를 쓰세요.</td>
+</tr>
+<tr>
+<td>적용 아바타</td>
+<td>현재 조작 아바타, 모든 아바타, 또는 특정 아바타 중 고릅니다.</td>
+</tr>
+<tr>
+<td>우선순위</td>
+<td>같은 본을 여러 수신기가 보낼 때 높은 우선순위를 적용합니다. 같으면 목록 순서를 따릅니다.</td>
+</tr>
+<tr>
+<td>채널</td>
+<td>몸통·다리, 머리, 팔, 손목 방향, 왼손·오른손 손가락, 눈 본, 얼굴 표정을 각각 켜고 끕니다.</td>
+</tr>
+<tr>
+<td>자세 송신기 · 표정 송신기</td>
+<td>같은 포트로 여러 앱이 보낼 때 각각 어느 송신기의 데이터를 받을지 고릅니다.</td>
+</tr>
+</tbody>
+</table></div>
+<p>한 수신기의 연결이 끊겨도 다른 수신기는 계속 유지됩니다.</p>
 <p>VMC 추적 테스트 완료 장치: ReboCap, HTC VIVE Tracker, Tundra Tracker.</p>
-<p>장치 연결은 정상인데 움직임이 이상하다면 <a href="07-motion.html">동작</a>에서 부드러움·보정·추적 복귀 설정을 확인하세요.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="05-avatar-menu.html"><span>이전</span>아바타 메뉴</a><a class="next" href="07-motion.html"><span>다음</span>동작</a></nav><p class="updated">최종 업데이트: 2026-10-24</p></main>
-  <nav class="toc" aria-label="이 페이지"><p class="toc-h">이 페이지</p><ul><li><a href="#카메라--마이크">카메라 · 마이크</a></li><li><a href="#트래킹">트래킹</a></li><li class="sub"><a href="#트래킹-소스">트래킹 소스</a></li><li class="sub"><a href="#steamvr-연결">SteamVR 연결</a></li><li class="sub"><a href="#iphone-연결">iPhone 연결</a></li><li class="sub"><a href="#vmc-연결">VMC 연결</a></li></ul></nav>
+<p>장치 연결은 정상인데 움직임이 어색하다면 <a href="07-motion.html">동작</a>에서 부드러움·보정·추적 복귀 설정을 확인하세요. 아바타의 팔과 표정을 VRChat으로 보내는 기능은 <a href="09-output.html#vrchat-osc">출력 › VRChat OSC</a>에 있습니다.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="05-avatar-menu.html"><span>이전</span>아바타 메뉴</a><a class="next" href="07-motion.html"><span>다음</span>동작</a></nav><p class="updated">최종 업데이트: 2026-11-30</p></main>
+  <nav class="toc" aria-label="이 페이지"><p class="toc-h">이 페이지</p><ul><li><a href="#카메라--마이크">카메라 · 마이크</a></li><li class="sub"><a href="#트래킹-품질-고급과-웹캠-공유">트래킹 품질 고급과 웹캠 공유</a></li><li><a href="#트래킹">트래킹</a></li><li class="sub"><a href="#트래킹-소스">트래킹 소스</a></li><li class="sub"><a href="#steamvr-연결">SteamVR 연결</a></li><li class="sub"><a href="#iphone-연결">iPhone 연결</a></li><li class="sub"><a href="#vr-헤드셋-얼굴-추적-vrcft">VR 헤드셋 얼굴 추적 (VRCFT)</a></li><li class="sub"><a href="#vmc-연결">VMC 연결</a></li></ul></nav>
 </div>
 <footer class="site-footer">
   <div class="wrap">

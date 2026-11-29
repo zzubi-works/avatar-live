@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Settings — AVATAR LIVE</title>
-<meta name="description" content="Set window, performance, language, shortcut keys, and program management.">
+<meta name="description" content="Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, licensing, and app updates.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/10-settings.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/10-settings.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/10-settings.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/10-settings.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/10-settings.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AVATAR LIVE">
 <meta property="og:title" content="Settings — AVATAR LIVE">
-<meta property="og:description" content="Set window, performance, language, shortcut keys, and program management.">
+<meta property="og:description" content="Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, licensing, and app updates.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/10-settings.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=67f5ca41db">
+<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <script src="../assets/site.js?v=dd342080d5" defer></script>
 </head>
@@ -45,106 +45,124 @@
   <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Guide contents</button>
   <aside class="docs-side" id="docs-side"><nav aria-label="Guide contents"><p class="side-h">Guide</p><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="05-avatar-menu.html">Avatar Menu</a></li><li><a href="06-devices.html">Devices</a></li><li><a href="07-motion.html">Motion</a></li><li><a href="08-scene.html">Studio</a></li><li><a href="09-output.html">Output</a></li><li><a href="09-broadcast.html">Broadcast</a></li><li><a href="10-settings.html" aria-current="page">Settings</a></li></ul><p class="side-h">Help</p><ul><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul><p class="side-h">Legal</p><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul><p class="side-h">Updates</p><ul><li><a href="updates.html">Updates</a></li></ul></nav></aside>
   <main id="main" class="docs-main"><article class="prose"><h1 id="settings">Settings<a class="anchor" href="#settings" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>Set window, performance, language, shortcut keys, and program management.</p>
+<p>Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, licensing, and app updates.</p>
 <h2 id="general">General<a class="anchor" href="#general" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="language-and-screen-size">Language and screen size<a class="anchor" href="#language-and-screen-size" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-ui.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-ui.webp" width="550" height="560" style="--image-width:550px" alt="Language and UI display settings" loading="lazy" decoding="async"></a><figcaption>Language and UI display settings</figcaption></figure>
-<p>Select Korean·English·日本語·简体中文 in Language. Change the theme, panel position, and font size in the UI. If the text is small, increase the UI scale.</p>
-<h3 id="shortcut-key">shortcut key<a class="anchor" href="#shortcut-key" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-hotkeys.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-hotkeys.webp" width="550" height="528" style="--image-width:550px" alt="Set shortcut keys to link actions and keys" loading="lazy" decoding="async"></a><figcaption>Set shortcut keys to link actions and keys</figcaption></figure>
+<h3 id="language-and-ui-scale">Language and UI Scale<a class="anchor" href="#language-and-ui-scale" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-settings-ui.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-ui.webp" width="499" height="753" style="--image-width:499px" alt="Language and UI appearance settings" loading="lazy" decoding="async"></a><figcaption>Language and UI appearance settings</figcaption></figure>
+<p>Choose 한국어, English, 日本語, or 简体中文 under Language. Customize the theme, panel position, and text size under UI — increase UI scale if text looks too small. Drag the outer edge of the settings drawer to resize its width, or double-click the edge to restore the default width.</p>
+<h3 id="hotkeys">Hotkeys<a class="anchor" href="#hotkeys" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-hotkeys.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-hotkeys.webp" width="499" height="528" style="--image-width:499px" alt="Hotkey settings linking actions to keyboard keys" loading="lazy" decoding="async"></a><figcaption>Hotkey settings linking actions to keyboard keys</figcaption></figure>
 <ol>
-<li>Tap Add Shortcut.</li>
-<li>Choose the action you want to perform.</li>
-<li>Specifies the key combination to use.</li>
-<li>Choose whether to apply the expression/toggle while pressing it or keep it until you press it again.</li>
+<li>Click + Add a hotkey.</li>
+<li>Choose the action to trigger.</li>
+<li>Assign a key combination.</li>
+<li>For expressions and toggles, choose whether the action applies only while held or toggles on and off with each press.</li>
 </ol>
-<p>Global shortcuts work even if the game is in front of you. Choose a key that does not overlap with keys frequently used in other apps.</p>
-<h3 id="settings-search">Settings Search<a class="anchor" href="#settings-search" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>In the magnifying glass at the top, enter the name of the setting you are looking for, such as AFK, Mirror, Spout2, or Language. Clicking on a result will take you to that menu and unfold the card.</p>
-<h2 id="window--performance">Window · performance<a class="anchor" href="#window--performance" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="window">window<a class="anchor" href="#window" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-window.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-window.webp" width="550" height="442" style="--image-width:550px" alt="Window size and close button behavior" loading="lazy" decoding="async"></a><figcaption>Window size and close button behavior</figcaption></figure>
+<p>Global hotkeys continue working even when a game is focused or the Avatar Live window is hidden to the system tray (including Capture broadcast screen and Capture shared screen on Pro). Pick combinations that do not conflict with keys you frequently use in other apps.</p>
+<h4 id="stream-deck">Stream Deck<a class="anchor" href="#stream-deck" aria-hidden="true" tabindex="-1">#</a></h4>
+<figure><a class="zoomable" href="../assets/shots/en/guide-streamdeck.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-streamdeck.webp" width="499" height="135" style="--image-width:499px" alt="Stream Deck connection settings inside the Hotkeys card" loading="lazy" decoding="async"></a><figcaption>Stream Deck connection settings inside the Hotkeys card</figcaption></figure>
+<p>Under Settings → Hotkeys → Stream Deck, click Install plugin to install the dedicated plugin and turn on Connect. You can then press a Stream Deck button directly when assigning a hotkey. Add without a key is also supported for Stream Deck-only bindings, available on both Basic and Pro.</p>
+<h3 id="find-settings">Find Settings<a class="anchor" href="#find-settings" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Type any setting name — such as AFK, Mirror, Spout2, Stream Deck, MCP, VRChat OSC, Room, or Donation display — into the top magnifying glass (or press <code>Ctrl+F</code>). Clicking a search result jumps straight to that menu and expands the card.</p>
+<h2 id="window-and-performance">Window and Performance<a class="anchor" href="#window-and-performance" aria-hidden="true" tabindex="-1">#</a></h2>
+<h3 id="window">Window<a class="anchor" href="#window" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-settings-window.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-window.webp" width="499" height="442" style="--image-width:499px" alt="Window size and close button settings" loading="lazy" decoding="async"></a><figcaption>Window size and close button settings</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>item</th>
-<th>What changes</th>
+<th>Setting</th>
+<th>What it changes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>window size</td>
-<td>This is the size the program takes up on my monitor.</td>
+<td>Window size</td>
+<td>Sets how much space the Avatar Live window occupies on your monitor.</td>
 </tr>
 <tr>
-<td>full screen</td>
-<td>The program fills the screen.</td>
+<td>Fullscreen</td>
+<td>Displays Avatar Live full screen.</td>
 </tr>
 <tr>
-<td>always on top</td>
-<td>It displays above other programs.</td>
+<td>Always on top</td>
+<td>Keeps the window floating above other applications.</td>
 </tr>
 <tr>
-<td>Close window</td>
-<td>Decide whether to quit or hide in the tray when you press X.</td>
+<td>Close button</td>
+<td>Chooses whether clicking <code>X</code> exits the app or hides it to the system tray.</td>
 </tr>
 </tbody>
 </table></div>
-<p>The output resolution is<a href="09-output.html#output-image">output image</a>It is determined separately.</p>
-<h3 id="performance">performance<a class="anchor" href="#performance" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-performance.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-performance.webp" width="550" height="677" style="--image-width:550px" alt="Frame rate and picture quality settings" loading="lazy" decoding="async"></a><figcaption>Frame rate and picture quality settings</figcaption></figure>
+<p>Your broadcast output resolution is configured separately under <a href="09-output.html#output-image">Output Image</a>.</p>
+<h3 id="performance">Performance<a class="anchor" href="#performance" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-settings-performance.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-performance.webp" width="499" height="677" style="--image-width:499px" alt="Frame rate and quality settings" loading="lazy" decoding="async"></a><figcaption>Frame rate and quality settings</figcaption></figure>
 <ul>
-<li>FPS Limit: Increasing it will increase the smoothness and strain on your PC. Lowering it reduces power usage.</li>
-<li>Image Quality: Higher increases the details and increases the strain on your graphics card.</li>
-<li>Shadows: If you turn it off, it becomes lighter, but shadows in the hair, under the chin, etc. are reduced.</li>
-<li>Post-processing: heavy effects<a href="08-scene.html#effects">Effects</a>Let's reduce them one by one.</li>
+<li>FPS limit: Higher limits look smoother at higher PC load; lower limits reduce power draw.</li>
+<li>Graphics quality: Higher presets sharpen detail at higher GPU load.</li>
+<li>Shadows: Turning shadows off lowers GPU load, while removing shading under hair and the chin.</li>
+<li>Priority, processors and GPU: On dual-CCD X3D CPUs, automatic core selection places Avatar Live on the opposite CCD from your game; raising Tracking FPS also lifts efficiency-mode throttling in Eco mode to keep tracking steady.</li>
+<li>Post-processing: Reduce demanding effects one by one under <a href="08-scene.html#effects">Effects</a>.</li>
 </ul>
-<h2 id="files--about">Files · about<a class="anchor" href="#files--about" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="licenses-and-diagnostics">Licenses and Diagnostics<a class="anchor" href="#licenses-and-diagnostics" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-diagnostics.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-diagnostics.webp" width="550" height="556" style="--image-width:550px" alt="License Management and Diagnosis" loading="lazy" decoding="async"></a><figcaption>License Management and Diagnosis</figcaption></figure>
+<h2 id="files-and-about">Files and About<a class="anchor" href="#files-and-about" aria-hidden="true" tabindex="-1">#</a></h2>
+<h3 id="mcp-connect-your-ai">MCP (Connect Your AI)<a class="anchor" href="#mcp-connect-your-ai" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Connect local AI apps installed on this PC (such as Claude Code, Codex CLI, Claude Desktop, and Cursor) over localhost (<code>127.0.0.1</code>) to direct Avatar Live together. Both Basic and Pro can enable MCP, while individual actions remain bound to your current edition's features.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-settings-mcp.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-mcp.webp" width="499" height="594" style="--image-width:499px" alt="Settings › MCP (connect your AI) card" loading="lazy" decoding="async"></a><figcaption>Settings › MCP (connect your AI) card</figcaption></figure>
+<ol>
+<li>Turn on Allow AI connections under Settings → MCP (connect your AI).</li>
+<li>For Claude Desktop, click Install extension to install directly. For Claude Code, Codex CLI, and Cursor, click Set the key and paste the snippet from Copy setup for your app.</li>
+<li>Your AI app can then read settings and diagnostics, and propose changes to lighting and presets, game lighting sync, rooms, Simple setup rules, output, screen-share layouts, and node graphs.</li>
+</ol>
 <ul>
-<li>Enter another code: Enter license codes, Pro upgrades and BOOTH order numbers for <a href="08-scene.html#dlc-room-packs">DLC room packs</a> here. A DLC order does not change your current license.</li>
-<li>Send an error report: Send a problem description and diagnostic data. The actual transfer takes place when the user chooses. While you use broadcast integration, the connection states and recent events go in too. For details, see <a href="12-troubleshooting.html#when-broadcast-integration-does-not-work">When broadcast integration does not work</a>.</li>
-<li>Send us improvements: Send us your desired features or complaints.</li>
-<li>Open log folder: Opens the folder containing diagnostic logs.</li>
+<li>Approval and undo: Every proposed change waits for your review in a popup or under Settings → MCP — click Apply to accept or Reject to decline, and use Undo the last AI change at any time to revert.</li>
+<li>Flash safety limits: AI apps cannot enable or modify rapid flashing effects, and any AI-driven light animations stay within safe flash limits.</li>
+<li>Other apps (JSON) stores the key in plaintext inside that app's configuration file. Click New key twice to issue a fresh key.</li>
+</ul>
+<h3 id="license-and-diagnostics">License and Diagnostics<a class="anchor" href="#license-and-diagnostics" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-settings-diagnostics.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-diagnostics.webp" width="499" height="603" style="--image-width:499px" alt="License management and diagnostics controls" loading="lazy" decoding="async"></a><figcaption>License management and diagnostics controls</figcaption></figure>
+<ul>
+<li>Enter another code: Enter license keys, Pro upgrade codes, and BOOTH order numbers for <a href="08-scene.html#dlc-room-packs">DLC Room Packs</a> here. Registering a DLC order never alters your existing license.</li>
+<li>Notices: View recent announcements.</li>
+<li>Send an error report: Submits a problem description along with diagnostic logs. When broadcast integration is active, connection states and recent events are included as well. See <a href="12-troubleshooting.html#when-broadcast-integration-does-not-work">When Broadcast Integration Does Not Work</a> for details.</li>
+<li>Send a suggestion: Share feature requests or feedback about rough edges.</li>
+<li>Open log folder: Opens the folder containing diagnostic log files.</li>
 </ul>
 <h3 id="about">About<a class="anchor" href="#about" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-about.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-about.webp" width="550" height="273" style="--image-width:550px" alt="App information and the Official Discord link" loading="lazy" decoding="async"></a><figcaption>App information and the Official Discord link</figcaption></figure>
-<p>In Settings → About, check the .vavatar format version and the developer links. Use the Official Discord link to get news and ask questions, and Send a suggestion to tell us which features you want.</p>
-<h3 id="update">update<a class="anchor" href="#update" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-updates.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-updates.webp" width="550" height="304" style="--image-width:550px" alt="Check for new version and install settings" loading="lazy" decoding="async"></a><figcaption>Check for new version and install settings</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/en/guide-settings-about.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-about.webp" width="499" height="273" style="--image-width:499px" alt="App information and Official Discord link" loading="lazy" decoding="async"></a><figcaption>App information and Official Discord link</figcaption></figure>
+<p>Check the <code>.vavatar</code> format version and developer links under Settings → About. Join the Official Discord link for news and support, or use Send a suggestion to propose features.</p>
+<h3 id="updates">Updates<a class="anchor" href="#updates" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-settings-updates.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-updates.webp" width="499" height="306" style="--image-width:499px" alt="Checking for new versions and installation options" loading="lazy" decoding="async"></a><figcaption>Checking for new versions and installation options</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Button/Item</th>
-<th>What to do</th>
+<th>Control</th>
+<th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>check now</td>
-<td>Check if there is a new version.</td>
+<td>Check now</td>
+<td>Checks whether a newer version is available.</td>
 </tr>
 <tr>
 <td>Download</td>
-<td>Receive the update file.</td>
+<td>Downloads the update package.</td>
 </tr>
 <tr>
-<td>automatic download</td>
-<td>When turned on, you'll receive new updates early.</td>
+<td>Auto-download updates</td>
+<td>Automatically downloads new updates in the background.</td>
 </tr>
 <tr>
-<td>Restart and install</td>
-<td>Restart the program to apply the update.</td>
+<td>Restart to install</td>
+<td>Restarts Avatar Live immediately to apply the update.</td>
 </tr>
 <tr>
-<td>Install on exit</td>
-<td>Apply updates received when you turn off the program.</td>
+<td>Install when quitting</td>
+<td>Applies the downloaded update the next time you exit the app.</td>
 </tr>
 </tbody>
 </table></div>
-<p>It checks once for new versions on startup. Even if you turn off automatic downloads, you may still see update notifications.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="09-broadcast.html"><span>Previous</span>Broadcast</a><a class="next" href="12-troubleshooting.html"><span>Next</span>Troubleshooting</a></nav><p class="updated">Last updated: 2026-10-24</p></main>
-  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#general">General</a></li><li class="sub"><a href="#language-and-screen-size">Language and screen size</a></li><li class="sub"><a href="#shortcut-key">shortcut key</a></li><li class="sub"><a href="#settings-search">Settings Search</a></li><li><a href="#window--performance">Window · performance</a></li><li class="sub"><a href="#window">window</a></li><li class="sub"><a href="#performance">performance</a></li><li><a href="#files--about">Files · about</a></li><li class="sub"><a href="#licenses-and-diagnostics">Licenses and Diagnostics</a></li><li class="sub"><a href="#about">About</a></li><li class="sub"><a href="#update">update</a></li></ul></nav>
+<p>Avatar Live checks once for updates on startup, and the update notice displays only what changed in the new release. Update notifications may still appear even with Auto-download updates turned off.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="09-broadcast.html"><span>Previous</span>Broadcast</a><a class="next" href="12-troubleshooting.html"><span>Next</span>Troubleshooting</a></nav><p class="updated">Last updated: 2026-11-30</p></main>
+  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#general">General</a></li><li class="sub"><a href="#language-and-ui-scale">Language and UI Scale</a></li><li class="sub"><a href="#hotkeys">Hotkeys</a></li><li class="sub"><a href="#find-settings">Find Settings</a></li><li><a href="#window-and-performance">Window and Performance</a></li><li class="sub"><a href="#window">Window</a></li><li class="sub"><a href="#performance">Performance</a></li><li><a href="#files-and-about">Files and About</a></li><li class="sub"><a href="#mcp-connect-your-ai">MCP (Connect Your AI)</a></li><li class="sub"><a href="#license-and-diagnostics">License and Diagnostics</a></li><li class="sub"><a href="#about">About</a></li><li class="sub"><a href="#updates">Updates</a></li></ul></nav>
 </div>
 <footer class="site-footer">
   <div class="wrap">

@@ -39,7 +39,7 @@ def main():
         expectations={
           'VRM FAQ':(vrm_answer, ('VRM', '0.x', '1.0', direct)),
           'Unity FAQ':(unity_answer, ('VRM', '.vavatar', 'Unity')),
-          'setup note':(note, ('VRM', '0.x', '1.0', '.vavatar', '.vrca', 'Unity')),
+          'setup note':(note, ('VRM', '0.x', '1.0', '.vavatar', 'Unity')),
         }
         for section,(text,required) in expectations.items():
             if not all(term in text for term in required):

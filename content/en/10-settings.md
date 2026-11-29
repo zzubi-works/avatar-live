@@ -1,81 +1,103 @@
 # Settings
 
-Set window, performance, language, shortcut keys, and program management.
+Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, licensing, and app updates.
 
 ## General
 
-### Language and screen size
+### Language and UI Scale
 
-![Language and UI display settings](img/guide-settings-ui.png)
+![Language and UI appearance settings](img/guide-settings-ui.png)
 
-Select Korean·English·日本語·简体中文 in Language. Change the theme, panel position, and font size in the UI. If the text is small, increase the UI scale.
+Choose 한국어, English, 日本語, or 简体中文 under Language. Customize the theme, panel position, and text size under UI — increase UI scale if text looks too small. Drag the outer edge of the settings drawer to resize its width, or double-click the edge to restore the default width.
 
-### shortcut key
+### Hotkeys
 
-![Set shortcut keys to link actions and keys](img/guide-hotkeys.png)
+![Hotkey settings linking actions to keyboard keys](img/guide-hotkeys.png)
 
-1. Tap Add Shortcut.
-2. Choose the action you want to perform.
-3. Specifies the key combination to use.
-4. Choose whether to apply the expression/toggle while pressing it or keep it until you press it again.
+1. Click + Add a hotkey.
+2. Choose the action to trigger.
+3. Assign a key combination.
+4. For expressions and toggles, choose whether the action applies only while held or toggles on and off with each press.
 
-Global shortcuts work even if the game is in front of you. Choose a key that does not overlap with keys frequently used in other apps.
+Global hotkeys continue working even when a game is focused or the Avatar Live window is hidden to the system tray (including Capture broadcast screen and Capture shared screen on Pro). Pick combinations that do not conflict with keys you frequently use in other apps.
 
-### Settings Search
+#### Stream Deck
 
-In the magnifying glass at the top, enter the name of the setting you are looking for, such as AFK, Mirror, Spout2, or Language. Clicking on a result will take you to that menu and unfold the card.
+![Stream Deck connection settings inside the Hotkeys card](img/guide-streamdeck.png)
 
-## Window · performance
+Under Settings → Hotkeys → Stream Deck, click Install plugin to install the dedicated plugin and turn on Connect. You can then press a Stream Deck button directly when assigning a hotkey. Add without a key is also supported for Stream Deck-only bindings, available on both Basic and Pro.
 
-### window
+### Find Settings
 
-![Window size and close button behavior](img/guide-settings-window.png)
+Type any setting name — such as AFK, Mirror, Spout2, Stream Deck, MCP, VRChat OSC, Room, or Donation display — into the top magnifying glass (or press `Ctrl+F`). Clicking a search result jumps straight to that menu and expands the card.
 
-|item|What changes|
+## Window and Performance
+
+### Window
+
+![Window size and close button settings](img/guide-settings-window.png)
+
+| Setting | What it changes |
 |---|---|
-|window size|This is the size the program takes up on my monitor.|
-|full screen|The program fills the screen.|
-|always on top|It displays above other programs.|
-|Close window|Decide whether to quit or hide in the tray when you press X.|
+| Window size | Sets how much space the Avatar Live window occupies on your monitor. |
+| Fullscreen | Displays Avatar Live full screen. |
+| Always on top | Keeps the window floating above other applications. |
+| Close button | Chooses whether clicking `X` exits the app or hides it to the system tray. |
 
-The output resolution is[output image](09-output.md#output-image)It is determined separately.
+Your broadcast output resolution is configured separately under [Output Image](09-output.md#output-image).
 
-### performance
+### Performance
 
-![Frame rate and picture quality settings](img/guide-settings-performance.png)
+![Frame rate and quality settings](img/guide-settings-performance.png)
 
-- FPS Limit: Increasing it will increase the smoothness and strain on your PC. Lowering it reduces power usage.
-- Image Quality: Higher increases the details and increases the strain on your graphics card.
-- Shadows: If you turn it off, it becomes lighter, but shadows in the hair, under the chin, etc. are reduced.
-- Post-processing: heavy effects[Effects](08-scene.md#effects)Let's reduce them one by one.
+- FPS limit: Higher limits look smoother at higher PC load; lower limits reduce power draw.
+- Graphics quality: Higher presets sharpen detail at higher GPU load.
+- Shadows: Turning shadows off lowers GPU load, while removing shading under hair and the chin.
+- Priority, processors and GPU: On dual-CCD X3D CPUs, automatic core selection places Avatar Live on the opposite CCD from your game; raising Tracking FPS also lifts efficiency-mode throttling in Eco mode to keep tracking steady.
+- Post-processing: Reduce demanding effects one by one under [Effects](08-scene.md#effects).
 
-## Files · about
+## Files and About
 
-### Licenses and Diagnostics
+### MCP (Connect Your AI)
 
-![License Management and Diagnosis](img/guide-settings-diagnostics.png)
+Connect local AI apps installed on this PC (such as Claude Code, Codex CLI, Claude Desktop, and Cursor) over localhost (`127.0.0.1`) to direct Avatar Live together. Both Basic and Pro can enable MCP, while individual actions remain bound to your current edition's features.
 
-- Enter another code: Enter license codes, Pro upgrades and BOOTH order numbers for [DLC room packs](08-scene.md#dlc-room-packs) here. A DLC order does not change your current license.
-- Send an error report: Send a problem description and diagnostic data. The actual transfer takes place when the user chooses. While you use broadcast integration, the connection states and recent events go in too. For details, see [When broadcast integration does not work](12-troubleshooting.md#when-broadcast-integration-does-not-work).
-- Send us improvements: Send us your desired features or complaints.
-- Open log folder: Opens the folder containing diagnostic logs.
+![Settings › MCP (connect your AI) card](img/guide-settings-mcp.png)
+
+1. Turn on Allow AI connections under Settings → MCP (connect your AI).
+2. For Claude Desktop, click Install extension to install directly. For Claude Code, Codex CLI, and Cursor, click Set the key and paste the snippet from Copy setup for your app.
+3. Your AI app can then read settings and diagnostics, and propose changes to lighting and presets, game lighting sync, rooms, Simple setup rules, output, screen-share layouts, and node graphs.
+
+- Approval and undo: Every proposed change waits for your review in a popup or under Settings → MCP — click Apply to accept or Reject to decline, and use Undo the last AI change at any time to revert.
+- Flash safety limits: AI apps cannot enable or modify rapid flashing effects, and any AI-driven light animations stay within safe flash limits.
+- Other apps (JSON) stores the key in plaintext inside that app's configuration file. Click New key twice to issue a fresh key.
+
+### License and Diagnostics
+
+![License management and diagnostics controls](img/guide-settings-diagnostics.png)
+
+- Enter another code: Enter license keys, Pro upgrade codes, and BOOTH order numbers for [DLC Room Packs](08-scene.md#dlc-room-packs) here. Registering a DLC order never alters your existing license.
+- Notices: View recent announcements.
+- Send an error report: Submits a problem description along with diagnostic logs. When broadcast integration is active, connection states and recent events are included as well. See [When Broadcast Integration Does Not Work](12-troubleshooting.md#when-broadcast-integration-does-not-work) for details.
+- Send a suggestion: Share feature requests or feedback about rough edges.
+- Open log folder: Opens the folder containing diagnostic log files.
 
 ### About
 
-![App information and the Official Discord link](img/guide-settings-about.png)
+![App information and Official Discord link](img/guide-settings-about.png)
 
-In Settings → About, check the .vavatar format version and the developer links. Use the **Official Discord** link to get news and ask questions, and **Send a suggestion** to tell us which features you want.
+Check the `.vavatar` format version and developer links under Settings → About. Join the Official Discord link for news and support, or use Send a suggestion to propose features.
 
-### update
+### Updates
 
-![Check for new version and install settings](img/guide-settings-updates.png)
+![Checking for new versions and installation options](img/guide-settings-updates.png)
 
-|Button/Item|What to do|
+| Control | What it does |
 |---|---|
-|check now|Check if there is a new version.|
-|Download|Receive the update file.|
-|automatic download|When turned on, you'll receive new updates early.|
-|Restart and install|Restart the program to apply the update.|
-|Install on exit|Apply updates received when you turn off the program.|
+| Check now | Checks whether a newer version is available. |
+| Download | Downloads the update package. |
+| Auto-download updates | Automatically downloads new updates in the background. |
+| Restart to install | Restarts Avatar Live immediately to apply the update. |
+| Install when quitting | Applies the downloaded update the next time you exit the app. |
 
-It checks once for new versions on startup. Even if you turn off automatic downloads, you may still see update notifications.
+Avatar Live checks once for updates on startup, and the update notice displays only what changed in the new release. Update notifications may still appear even with Auto-download updates turned off.

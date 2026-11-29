@@ -1,99 +1,99 @@
 # Troubleshooting
 
-Check the items that match your symptoms first. If it's hard to find a setting, you can search by name using the magnifying glass at the top.
+Start with the section matching your issue. If you are not sure where a setting lives, search for its name with the top magnifying glass (`Ctrl+F`).
 
-## Startup and Avatar
+## Startup and Avatars
 
-| Symptom | First Things to Try |
+| Symptom | What to try first |
 |---|---|
-| Startup does not work well | Hold Shift while running to use Safe Start without webcam or microphone. |
-| It says the file has changed | Extract the original ZIP received from the seller into a new folder and run it. |
-| Avatar is not visible | Re-adjust for face, upper body, or full body layout. |
-| Some parts are pink | Check the materials and shaders in the original Unity project, then re-export. |
-| Hair is tangled | Click the top Reset button. |
+| Startup fails or freezes | Hold Shift while launching to open Safe Start with the webcam and microphone disabled. |
+| App reports modified files | Extract the original ZIP downloaded from your store into a clean folder and run it from there. |
+| Avatar is not visible | Reset framing using Face, Upper Body, or Full Body on the bottom camera toolbar. |
+| Some parts look pink | Check the materials and shaders in the original Unity project, then re-export. |
+| Hair or clothes look tangled | Click the top Reset button. |
 
 ## Face and Hands
 
-| Symptom | First Things to Try |
+| Symptom | What to try first |
 |---|---|
-| Webcam does not turn on | Check if another app is using the camera. |
-| Avatar does not move | In Device → Tracking Source, check whether each part is using the device you actually connected. |
-| Face direction is off | Look straight ahead and click Front Calibration. |
-| Wink does not work | Change the blinking method separately. |
-| Expression is too big or too small | Use Auto Face Setting or adjust the sensitivity in Face Adjustment. |
-| Fingers are shaking | Increase Hand Shake Correction slightly. |
-| If you reach out, your arm twists | Turn off experimental hand depth estimation and compare with the previous arm method. |
-| Does not switch to idle pose | Specify the idle pose and check the waiting time for default/AFK pose in the menu. |
-| No response after connecting iPhone | Make sure the phone app is sending to the PC address and wait for front-facing calibration to start. |
-| VMC pose is misaligned | Check input status and adjust to T-pose/alignment. |
+| Webcam will not turn on | Check whether another app is already using the camera. To share it with other apps, enable Use the webcam in other apps too under Devices › Webcam. |
+| Avatar Live Webcam does not appear in other apps | Run Install the virtual camera… again under Output › Stream › Virtual camera, then completely restart the receiving app. |
+| Avatar does not move | Under Devices → Tracking sources, confirm each body part is assigned to the device you actually connected. |
+| Face points the wrong way | Look straight ahead and click Recenter. |
+| Winking does not work | Switch blinking to Separate blinking. |
+| Expressions look too strong or too weak | Run Automatic face setup or fine-tune sensitivity under Face adjustment. |
+| Fingers jitter | Increase Steadiness slightly. |
+| Arms twist when reaching forward | Turn off experimental Estimate depth and compare with Legacy arm mode. |
+| Avatar does not enter AFK pose | Assign an AFK pose and check the Wait duration under Avatar Menu → Default & AFK pose. |
+| iPhone or VMC shows connected, but no data arrives | Click Allow in firewall if shown on the card. If "Block all incoming connections" is enabled, turn it off in Windows Security. |
+| VR headset face tracking (VRCFT) does not work | Make sure VRChat is closed, then restart VRCFaceTracking once. Also check for port 9000 conflicts with OSC input or VRChat OSC output. |
+| VMC pose looks misaligned | Verify input status and recalibrate with T-pose or Align. |
 
 ## OBS and Video Output
 
 | Symptom | What to try first |
 |---|---|
-| Spout2 Capture is missing | Install the Spout2 plugin for OBS and then restart OBS. |
-| NDI Source is missing | Install DistroAV and the NDI Runtime required for that version. |
-| Background appears black | Set Avatar Live background to transparent and adjust OBS source for alpha compositing. |
-| Does not appear after changing transmission name | Re-select the new name in OBS source. |
-| Virtual camera does not appear in the list | Register the device and completely restart the receiving app. |
-| My screen and broadcast composition are different | Check whether the streaming target is the scene view or the studio camera. |
+| Spout2 Capture is missing | Install the OBS Spout2 plugin and restart OBS. |
+| NDI Source is missing | Install DistroAV and the NDI Runtime version it requires. |
+| Background looks black instead of transparent | Set Studio → Background to Transparent and enable Composite with alpha in OBS. |
+| Feed disappears after changing Sender name | Re-select the new sender name in your OBS source properties. |
+| Virtual camera is missing or will not open | Click Install or Register again under Output › Stream › Virtual camera, then fully quit the receiving app from the system tray and reopen it. |
+| My work view and broadcast framing differ | Check whether Output target is set to Scene view or a Studio camera. |
 
-For detailed installation steps, see [Output](09-output.md).
+See [Output](09-output.md) for complete installation steps.
 
-## Screen Sharing
+## Screen Share
 
-- Not in Discord list: Turn on screen sharing and look for Avatar Live Share Output in the application tab.
-- The game screen is black: Try changing the game to borderless window mode.
-- No sound is shared: Check the audio target and app volume. If there is guidance on virtual audio devices, see [VB-CABLE guide](13-license.md#vb-cable).
-- Call sound heard again: Check if Discord is included in the app you want to share.
+- Missing in Discord: Turn on Screen share, then look for Avatar Live Share Output in Discord's Applications tab.
+- Game screen looks black: Switch the game to borderless windowed mode.
+- No shared audio: If a virtual audio device is set as Windows' Default Device or Default Communication Device, Output → Screen share shows a notice with an Open Sound settings… button. Set your everyday headphones or speakers as both Default Device and Default Communication Device. If prompted about a missing virtual audio driver, see the [VB-CABLE guide](13-license.md#vb-cable).
+- Call audio echoes back: Check whether Discord itself is included among the shared audio apps.
 
 ## Remote Collaboration
 
-The collaboration session is at the bottom of Broadcast → Connections. First, check whether the host has started the server and whether the participant address, port, and password are correct. If an external friend cannot connect, open the port forwarding and firewall guide in [When connection does not work](09-broadcast.md#troubleshooting-connections).
+Collaboration sessions live at the bottom of Broadcast → Connections. First verify that the host's server is turned on and that the address, port, and password match. If a friend on another network cannot connect, expand the port-forwarding and firewall sections under [Troubleshooting Connections](09-broadcast.md#troubleshooting-connections).
 
-If the other party appears as a substitute avatar, check the avatar view and data transfer consent. Use a substitute avatar for models that do not allow transfer.
+If another participant shows as a substitute avatar, check avatar viewing and data-sharing consent. Keep a substitute avatar selected for models that do not permit transfer.
 
-## When broadcast integration does not work
+## When Broadcast Integration Does Not Work
 
-Broadcast integration is in beta. If events arrive but the avatar does not react, check these in order.
+Broadcast integration is currently in beta. If live events arrive but your avatar does not respond, check each item in order:
 
-1. In Broadcast → Connections, check that the platform's card shows Connected. If the login has expired, turn the switch off and on again to log in again.
-2. In Broadcast → Interactions, check that the item's switch is on and that the trigger's minimum amount or reward title is right.
-3. Press the item's ▶ test and see whether the reaction plays. If the test does not work either, check the action settings (whether the objects or pictures are empty).
-4. The same event does not run again while it is inside the cooldown.
-5. For Discord, the app must be running and the channel must be in Linked channels. If friends see "it is off", the app or the Discord switch is off.
+1. Under Broadcast → Connections, confirm the platform card shows Connected. If your login expired, toggle the switch off and back on to sign in again.
+2. Under Broadcast → Interactions, confirm the rule's switch is on and that trigger thresholds (such as minimum amount or reward title) match.
+3. Click `▶` on the rule to run a test. If even the test does not fire, check the action fields (for example, make sure objects or images are not empty).
+4. Identical events do not re-trigger while inside the rule's cooldown window.
+5. For Discord, Avatar Live must be running and the channel must appear in Linked channels. If friends see a message that it is off, either Avatar Live or the Discord switch is off.
 
-If it still does not work, report it right after the problem with Settings → Diagnostics → Send an error report. The report includes the following, so the cause can be traced.
+If it still does not work, send a report right after the issue happens via Settings → Diagnostics → Send an error report. The report includes diagnostic details that help trace the cause:
 
-- A state history for each platform and Discord connection (why it dropped, and the code), login permissions, subscription responses and failed requests
-- The 16 most recent events, and what each Simple setup item and graph did with each event, or why it did nothing
+- Per-platform and Discord connection history (disconnect reasons and codes), login scopes, subscription responses, and failed requests
+- The 16 most recent events, along with what each Simple setup rule or node graph did for each event (or why it skipped it)
 
-> 🔒 Tokens, auth headers, cookies, codes, session keys, order numbers, email addresses and file paths are masked in the diagnostic data. The report is sent only when you choose to send it.
+> 🔒 Tokens, auth headers, cookies, codes, session keys, order numbers, email addresses, and file paths are masked in diagnostic data. Reports are sent only when you choose to submit them.
 
-## When the screen is slow or blurry
+## When Performance Is Slow or the Image Is Blurry
 
-1. Try lowering the output resolution and FPS.
-2. Reduce the refresh rate and the number of grids in the multi-view.
-3. Turn off the Spout2 output for cameras that are not in use.
-4. Try turning off effects one by one, such as environmental light occlusion, depth of field, and volumetric lighting.
-5. If the whole image is hazy, check the bloom intensity, threshold, and blur.
+1. Lower your output resolution and FPS.
+2. Reduce the Multiview refresh rate and grid count.
+3. Turn off per-camera Spout2 outputs you are not using.
+4. Disable demanding effects one by one, such as Ambient occlusion, Depth of field, and volumetric lighting.
+5. If the whole image looks hazy, check Bloom intensity, Bloom threshold, and Blur.
 
-## If not resolved
+## If the Problem Persists
 
-In Settings → Diagnostics → Send Error Report, write down the following:
+Open Settings → Diagnostics → Send an error report and describe:
 
-- Which button you pressed or settings you changed
-- What looked strange
-- The device and type of avatar you are using
-- The sequence of steps that reproduce the same problem
-
-The actual transmission is performed when the user chooses to send it.
+- Which buttons you clicked or settings you changed
+- What looked wrong or unexpected
+- Your tracking devices and avatar file type
+- The steps to reproduce the issue
 
 ## Supported Scope
 
-- `.vavatar` and VRM 0.x·1.0 avatars
-- Supported features such as the avatar's expression menu, animator, PhysBone, etc.
-- Facial tracking settings and expressions included in the avatar
-- Webcam, microphone, iPhone, VMC inputs
+- `.vavatar` and VRM 0.x / 1.0 avatars
+- Supported avatar features including Expressions menus, Animators, and PhysBones
+- Face-tracking setups and expressions included in the avatar
+- Webcams (60/120fps), microphones, iPhone, VMC, SteamVR, Ultraleap, controllers (Pro), and VR headset face tracking (VRCFT, experimental)
 
-Some special shaders in VRM 0.x may not be supported. Features shown experimentally in the app may produce different results depending on the device and environment.
+Some VRM 0.x models with specialized shaders may not be supported. Features labeled experimental in the app may behave differently depending on your hardware and environment.

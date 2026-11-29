@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AVATAR LIVE — Your VRChat avatar, straight to your stream",
-    "description": "A Windows app that lets you use your VRChat avatar as it is for streaming, screen sharing and video creation, without VRM conversion. Your original shaders, PhysBones, Expressions menu and face tracking, just as they are."
+    "description": "A Windows app that brings your VRChat avatar straight to streams, screen shares, and videos with no VRM conversion — complete with original shaders, PhysBones, Expressions menus, face-to-full-body tracking, and 9 held controller poses."
   },
   "nav": {
     "overview": "Overview",
@@ -20,12 +20,12 @@
       "Your VRChat avatar,",
       "straight to your stream."
     ],
-    "sub": "No VRM conversion, no complicated setup all over again.\nBring the avatar you know to your streams and screen shares.",
+    "sub": "No VRM conversion, no complicated setup all over again.\nBring the avatar you already love straight to your streams and screen shares.",
     "primary": "Get started with AVATAR LIVE",
-    "secondary": "Explore the features",
+    "secondary": "Explore features",
     "meta": "Windows 10 / 11 · Basic from ¥1,990",
     "caption": "Actual AVATAR LIVE screen recording",
-    "visual": "The fox avatar standing in the night alley DLC room"
+    "visual": "Fox avatar standing in the night alley DLC room"
   },
   "works": {
     "label": "Works right away with",
@@ -33,44 +33,45 @@
       "OBS Studio",
       "Discord",
       "Zoom",
-      "Microsoft Teams"
+      "Microsoft Teams",
+      "Stream Deck"
     ]
   },
   "features": {
     "kicker": "Features",
     "title": "The avatar you know from VRChat, just as it is.",
-    "sub": "No need to rebuild anything. Everything built into your avatar moves just as it is.",
+    "sub": "No need to rebuild anything. Your expressions, outfits, and physics come alive exactly as configured.",
     "items": [
       {
         "title": "No VRM conversion",
-        "body": "Export once from your avatar project and you're done. If you change the avatar, just export it again.",
+        "body": "Export once from your avatar project and you're done. Update your outfit or hair anytime and simply export again.",
         "media": "img:guide-launcher",
         "size": "wide"
       },
       {
         "title": "Your original shaders",
-        "body": "Shows the shaders on your avatar, such as Poiyomi and lilToon, just as they are.",
+        "body": "Renders the shaders already on your avatar — including Poiyomi and lilToon — without stripping them down.",
         "media": "common:shader-side",
         "size": "tall"
       },
       {
-        "title": "PhysBones and menus as they are",
-        "body": "Swaying hair, outfit toggles, even expression buttons move with the same settings as in VRChat.",
+        "title": "PhysBones and menus intact",
+        "body": "Swaying hair, outfit toggles, and expression buttons work just like in VRChat — plus wind and gravity controls for photos and video.",
         "media": "video:physbone"
       },
       {
         "title": "From face to full body",
-        "body": "Expressions, gaze, finger joints and even full body with a single webcam. Mix in an iPhone and VMC (full-body trackers · gloves) part by part.",
+        "body": "Track expressions, gaze, fingers, and full body from a single 60/120fps webcam, or mix in iPhone, SteamVR, and multiple VMC receivers (trackers and gloves) part by part.",
         "media": "video:face"
       },
       {
-        "title": "Keyboard · mouse hand motion",
-        "body": "Even when your hands are out of view, the avatar's hands move with your typing and mouse. The characters you type are not recorded.",
+        "title": "Keyboard, mouse, and 9 controllers",
+        "body": "Even when your hands leave the camera frame, they animate along with your typing and mouse. Pro adds 9 held controller poses — including gamepads, racing wheels, arcade sticks, and pen tablets — driven live by your input.",
         "media": "video:home-typing"
       },
       {
         "title": "Streaming and screen sharing",
-        "body": "Send a transparent background to OBS, and the game and your avatar on one screen to Discord.",
+        "body": "Send a transparent feed to OBS, or share an HDR-corrected game screen layered with your avatar, images, and text straight to Discord.",
         "media": "video:share",
         "size": "wide"
       }
@@ -78,7 +79,7 @@
   },
   "how": {
     "kicker": "How it works",
-    "title": "Three steps for VRChat avatars. Direct import for VRM.",
+    "title": "Three steps for VRChat avatars. Instant load for VRM.",
     "steps": [
       {
         "title": "Open your Unity project",
@@ -90,10 +91,10 @@
       },
       {
         "title": "Start in AVATAR LIVE",
-        "body": "Open the file and turn on your webcam, and your avatar moves right away. From then on, you don't need Unity."
+        "body": "Open the file and turn on your webcam to start moving right away. From then on, Unity is no longer needed."
       }
     ],
-    "note": "VRM 0.x and 1.0 files can be opened directly without Unity. A Unity project is needed to export a VRChat avatar as .vavatar, but .vrca files cannot be opened directly.",
+    "note": "You can load VRM 0.x and 1.0 files directly without Unity, or export VRChat avatars from their Unity project as .vavatar files.",
     "link": "See the export guide",
     "page": "01-getting-started#export-avatar"
   },
@@ -104,88 +105,88 @@
     "rows": [
       {
         "title": "Pick an avatar and start",
-        "body": "Choose a recently used avatar, or drag and drop a file. Lighting and camera are remembered for each avatar.",
+        "body": "Choose a recent avatar or drag and drop a file to jump right in. Lighting and camera framing are remembered for each avatar.",
         "points": [
-          "Recent avatars",
-          "Open by drag and drop",
+          "Recent avatars · library switching",
+          "Drag-and-drop loading",
           "Settings saved per avatar"
         ],
-        "media": "img:avatar-pop",
+        "media": "img:guide-avatar-library",
         "page": "01-getting-started#avatar-library"
       },
       {
-        "title": "Your Expressions menu as it is",
-        "body": "Press the same menu you used in VRChat. Items you use often can become buttons or hotkeys.",
+        "title": "Your Expressions menu, untouched",
+        "body": "Click the same menus you use in VRChat. Bind frequent items to Quick Actions, hotkeys, or Stream Deck buttons.",
         "points": [
-          "Toggle · Button · Radial · Puppet",
-          "Hotkeys and Quick Actions",
-          "Favorites"
+          "Toggle · Button · Radial · 2D Puppet",
+          "Hotkeys · Quick Actions · Stream Deck",
+          "Favorites · Search meshes"
         ],
         "media": "video:menu",
         "page": "05-avatar-menu"
       },
       {
-        "title": "Tracking that fits your face",
-        "body": "Make the expressions as guided, and the tracking automatically adjusts to fit your face.",
+        "title": "Tracking tuned to your face",
+        "body": "Follow guided expressions to calibrate tracking to your face automatically. Supports 60fps webcams, iPhone, and VR headsets (VRCFT).",
         "points": [
-          "Automatic face setup",
-          "Blinking · gaze",
-          "Mic lip sync"
+          "Automatic face setup · 60fps webcam",
+          "Blinking · gaze · motion response",
+          "Mic lip sync · 9 controller poses (Pro)"
         ],
         "media": "video:home-face-close",
         "page": "07-motion"
       },
       {
-        "title": "Pull it, pose it",
-        "body": "Grab hair or a tail with the mouse and pull, then pose it in exactly the shape you like.",
+        "title": "Grab, pin, and add wind",
+        "body": "Pull hair or a tail with your mouse and pin it in place, or add Wind and gravity (PhysBones) to give photos and videos natural movement.",
         "points": [
-          "Grab with the mouse",
-          "Pose it in place",
+          "Grab with the mouse · pin in place",
+          "PhysBone wind, gravity, and per-part selection",
           "Marshmallow PB support"
         ],
         "media": "video:physbone",
-        "page": "01-getting-started#main-screen"
+        "page": "01-getting-started#wind-and-gravity-physbones"
       },
       {
-        "title": "To OBS and call apps",
-        "body": "Send a transparent background over Spout2, and appear on Discord · Zoom through the virtual camera.",
+        "title": "To OBS, call apps, and VRChat",
+        "body": "Output to OBS over Spout2 or NDI, join Discord and Zoom with Virtual camera, and send arms and expressions to VRChat via OSC.",
         "points": [
-          "Spout2 transparent background",
-          "Virtual camera",
-          "Save photos as PNG"
+          "Spout2 transparent feed · NDI",
+          "Virtual camera · VRChat OSC",
+          "Up to 8K photos (Pro) · Capture broadcast"
         ],
         "media": "video:background",
         "page": "09-output#stream"
       },
       {
         "title": "Game + avatar to Discord",
-        "body": "Share the game screen with your avatar on top, without OBS. Your friends see the game and your avatar, and you see only the game.",
+        "body": "Layer your avatar, images, and text over your game without OBS — complete with automatic HDR correction, pixel-exact placement, and layout presets.",
         "points": [
-          "No OBS needed",
-          "Send only the game audio",
-          "Position · size as you like"
+          "No OBS required · automatic HDR correction",
+          "Share game and app audio together",
+          "Layout presets · source lock · Capture shared screen"
         ],
         "media": "video:home-cyberpunk",
         "page": "09-output#screen-share"
       },
       {
-        "title": "Lighting and camera",
-        "body": "Change the mood with a single preset, and adjust each light's color · angle · range right in the view.",
+        "title": "Lighting, cameras, and Motion Sequencer",
+        "body": "Fine-tune lighting and cameras right in the viewport, or build timeline animations in Motion Sequencer (Pro) and export to .anim or .vmd.",
         "points": [
-          "Lighting presets · color editing",
-          "Angle · range in the view",
-          "Backgrounds · chroma key · effects"
+          "Lighting presets · effects · Ctrl+Z undo",
+          "Motion Sequencer & Motion Player (Pro)",
+          "Direct scenes with AI via MCP"
         ],
         "media": "video:home-light-side",
         "page": "08-scene"
       },
       {
-        "title": "DLC room packs",
-        "body": "Buy extra rooms on BOOTH, and one order number adds them to your room list. Each room brings its own lighting and mood.",
+        "title": "DLC room packs and My rooms (FBX)",
+        "body": "Buy extra rooms on BOOTH and unlock them with one order number, or import your own FBX rooms directly in Pro.",
         "points": [
-          "13 rooms, such as a Japanese alley, classrooms and a pool",
-          "Room lamp lights switch · brightness",
-          "Hide the walls that block the camera"
+          "Japanese alley, classrooms, pool, and more DLC packs",
+          "Lamp lights (Lights the avatar too) · Room sky",
+          "My rooms (FBX) · auto-hide blocking walls"
         ],
         "media": "video:rooms|common:keyvisual",
         "page": "08-scene#dlc-room-packs"
@@ -195,36 +196,36 @@
   "broadcast": {
     "kicker": "Broadcast integration · Beta",
     "title": "Viewers and friends move your avatar.",
-    "sub": "Throw objects, pour water and change the lights in response to Twitch, CHZZK and SOOP events and to reactions from Discord friends. It is a Pro feature, currently in beta.",
+    "sub": "Throw props, pour liquid, and shift lighting in response to Twitch, CHZZK, and SOOP events or reactions from Discord friends. Pro feature, currently in beta.",
     "items": [
       {
         "title": "Simple setup",
-        "body": "Pick an event and a reaction from lists to make one line, such as a throw for a follow or a splash of water for a donation of 10,000 won or more.",
+        "body": "Wire an event to a reaction in a single row — like throwing an object on a follow or pouring water on a 10,000-won+ donation — and toggle each rule on or off anytime.",
         "media": "video:broadcast|img:guide-interactions",
         "size": "wide",
         "page": "09-broadcast#simple-setup"
       },
       {
         "title": "Throw · Liquid · Falling",
-        "body": "Objects fly in and hit, liquid runs down the body, and a hard hit knocks the avatar down before it gets up again.",
+        "body": "Props fly in and strike the avatar, liquid streams down the body, and heavy hits knock the avatar down before it gets back up.",
         "media": "video:reactions|img:guide-interaction-test",
         "page": "09-broadcast#throw"
       },
       {
         "title": "Reactions from Discord friends",
-        "body": "Friends who are not watching the stream can move your avatar too, with buttons and the /react command in a Discord channel.",
+        "body": "Even friends who aren't watching your stream can move your avatar from Discord using buttons, the /react command, and mini-games.",
         "media": "img:guide-discord",
-        "page": "09-broadcast"
+        "page": "09-broadcast#connecting-discord"
       },
       {
         "title": "Node editor",
-        "body": "Connect event, condition and action nodes with lines to build reactions more complex than Simple setup allows.",
+        "body": "Connect event, condition, action, variable, and sound-playback nodes to craft complex interactions. Pop it out into a separate window to edit live without interrupting active rules.",
         "media": "video:nodes|img:guide-node-editor",
         "size": "wide",
         "page": "09-broadcast#node-editor"
       }
     ],
-    "discord": "Add the Avatar Live app to your Discord server or group DM. The app asks only for command permissions, and a connect code links it to your channel.",
+    "discord": "Add the Avatar Live app to your Discord server or group DM. It requests only command permissions and links to your channel with a connect code.",
     "discordButton": "Add the Discord app",
     "discordGuide": "How to connect",
     "discordAnchor": "connecting-discord"
@@ -233,7 +234,7 @@
     "kicker": "Comparison",
     "title": "No conversion, so it stays just as it is.",
     "left": "VRM conversion workflow",
-    "leftNote": "Typical case",
+    "leftNote": "Typical workflow",
     "right": "AVATAR LIVE",
     "rows": [
       {
@@ -244,42 +245,42 @@
       {
         "label": "Shaders",
         "left": "Often rebuilt for VRM",
-        "right": "Your original shaders as they are"
+        "right": "Original shaders intact"
       },
       {
         "label": "PhysBones",
-        "left": "Set up again as SpringBones",
-        "right": "Work as they are"
+        "left": "Rebuilt as SpringBones",
+        "right": "Work as configured"
       },
       {
         "label": "Expressions menu",
-        "left": "Has to be rebuilt",
-        "right": "Used as it is"
+        "left": "Has to be recreated",
+        "right": "Works as configured"
       },
       {
-        "label": "After changing the avatar",
-        "left": "Convert again from the start",
+        "label": "After editing your avatar",
+        "left": "Convert again from scratch",
         "right": "Just export again"
       }
     ],
-    "foot": "Supported features may vary from program to program."
+    "foot": "Supported features may vary by application."
   },
   "editions": {
     "kicker": "Editions",
     "title": "Choose what you need.",
-    "sub": "Basic and Pro are the same program. Your edition is set by the license you enter.",
+    "sub": "Basic and Pro are the same program. Your edition is unlocked by the license code you enter.",
     "plans": [
       {
         "name": "Basic",
         "price": "¥1,990",
         "for": "Personal use",
         "features": [
-          "Avatar · tracking · menu · lighting · effects",
-          "Spout2 · virtual camera · screen share",
-          "My expressions · automatic expressions · shape keys · photos",
-          "DLC room packs (sold separately)",
+          "Avatars · tracking (60fps webcam · iPhone · VMC · SteamVR)",
+          "Spout2 · NDI · Virtual camera · VRChat OSC · Screen share",
+          "My expressions · Automatic expressions · shape keys · 1080p photos · Stream Deck · MCP",
           "Private Discord sharing with friends",
-          "Up to 1080p · watermark shown"
+          "DLC room packs (sold separately)",
+          "Up to 1080p output · watermark shown"
         ],
         "cta": "Buy Basic"
       },
@@ -290,17 +291,17 @@
         "badge": "Recommended",
         "features": [
           "Everything in Basic",
-          "Up to 4K · no watermark",
-          "Broadcast integration · node editor (beta)",
-          "Posing · pose library",
-          "Objects (text · images · 3D models)",
-          "More screen share sources"
+          "Up to 4K output · 8K photos · no watermark",
+          "Broadcast integration · Node editor (beta)",
+          "Held controller poses (9 controller types)",
+          "Posing · Motion Sequencer · Motion Player · Pose library",
+          "Objects · My rooms (FBX) · extra screen-share sources · MP4 recording"
         ],
         "cta": "Buy Pro"
       }
     ],
-    "upgrade": "Already using Basic? The Upgrade (¥1,990) on BOOTH turns it into Pro.",
-    "note": "Prices are as shown on BOOTH. As this is a digital product, refunds are generally difficult after purchase, so please check the requirements before you buy.",
+    "upgrade": "Already using Basic? Buy the Upgrade (¥1,990) on BOOTH to unlock Pro.",
+    "note": "Prices reflect BOOTH listings. Because this is a digital product, refunds are generally not available after purchase — please review the requirements before buying.",
     "noteLink": "Refund Policy"
   },
   "faq": {
@@ -309,49 +310,57 @@
     "items": [
       {
         "q": "Can I use my VRChat avatar as it is?",
-        "a": "Yes. Export it with the Exporter from the Unity project you upload to VRChat, and the Expressions menu works just as in VRChat — right down to your outfit and accessory toggles. Shaders and PhysBones come along as they are."
+        "a": "Yes. Export it with Avatar Exporter from the Unity project you upload to VRChat, and your Expressions menu works just like in VRChat — right down to outfit and accessory toggles, with your shaders and PhysBones intact."
       },
       {
         "q": "Do I need a Unity project?",
-        "a": "You can load VRM 0.x and 1.0 files directly without Unity. To export a VRChat avatar as .vavatar, you need its Unity project (2022.3.22f1), but you won't need Unity to use the exported file."
+        "a": "You can load VRM 0.x and 1.0 files directly without Unity. Exporting a VRChat avatar as a .vavatar file requires its Unity project (2022.3.22f1), but once exported you no longer need Unity."
       },
       {
         "q": "Can I use just a VRM file?",
-        "a": "Yes. Avatar Live directly imports VRM 0.x and 1.0 files. Some VRM 0.x models that use unsupported shaders may not load."
+        "a": "Yes. Avatar Live opens VRM 0.x and 1.0 files directly. Some VRM 0.x models with specialized shaders may not load due to shader compatibility."
       },
       {
         "q": "Which shaders are supported?",
-        "a": "Your avatar's own shaders are shown as they are. We have tested more than 200 shaders, including Poiyomi and lilToon."
+        "a": "Your avatar's original shaders are rendered as they are. We have tested more than 200 shaders, including Poiyomi and lilToon."
       },
       {
         "q": "Can I screen share on Discord without OBS?",
-        "a": "Yes. Turn on screen share and choose 'Avatar Live Share Output' in Discord, and the game and your avatar are shared together."
+        "a": "Yes. Turn on Screen share and pick 'Avatar Live Share Output' in Discord to share your game together with your avatar, images, and text layers."
+      },
+      {
+        "q": "Can my avatar hold a gamepad or racing wheel?",
+        "a": "Yes. Pro supports 9 held controller poses — game controllers (Xbox and PlayStation styles), racing wheels (270°/540°/900°), arcade controllers (lever and leverless), flight sticks with optional throttles, pen tablets, and rhythm controllers — animating fingers and parts live from controllers connected to your PC."
       },
       {
         "q": "What's the difference between Basic and Pro?",
-        "a": "Basic is the edition for personal use (including private Discord sharing with friends), and Pro is for streaming, publishing videos and commercial use. Pro offers 4K output, no watermark, posing, the pose library, objects, broadcast integration and the node editor."
+        "a": "Basic is for personal use (including private Discord sharing with friends), while Pro is for streaming, publishing videos, and commercial use. Pro adds 4K output, 8K photos, no watermark, 9 held controller poses, posing and Motion Sequencer, objects and My rooms (FBX), MP4 recording, broadcast integration, and the Node editor."
       },
       {
         "q": "Can my avatar react to viewer events?",
-        "a": "Yes. Connect Twitch, CHZZK or SOOP in Pro, and events such as follows, donations and channel points can throw objects, pour liquid, change the lights and more. Broadcast integration is in beta, so if something goes wrong, let us know with the app's error report."
+        "a": "Yes. Connect Twitch, CHZZK, or SOOP in Pro to throw objects, pour liquid, change lights, and more in response to follows, donations, and channel points. Broadcast integration is in beta, so if anything goes wrong, let us know via the app's error report."
       },
       {
         "q": "Can my Discord friends move my avatar too?",
-        "a": "Yes. Add the Avatar Live app to your Discord server or group DM and link the channel with a connect code, and your friends can send reactions with buttons or the /react command. It works only while your Avatar Live is running."
+        "a": "Yes. Add the Avatar Live app to your Discord server or group DM and link the channel with a connect code so friends can send reactions via buttons or the /react command. It works whenever your Avatar Live app is running."
+      },
+      {
+        "q": "Can I control lighting or node graphs with an AI app (MCP)?",
+        "a": "Yes. Enable Allow AI connections under Settings → MCP (connect your AI) so local apps such as Claude Code, Claude Desktop, Codex CLI, and Cursor can read your settings and propose changes to lighting, rooms, screen-share layouts, and node graphs. Every change requires your approval and can be undone."
       },
       {
         "q": "Can I use DLC rooms with Basic?",
-        "a": "Yes. DLC rooms bought on BOOTH work with Basic too. Enter the order number in Settings → License → Enter another code, and they appear in the room list. The built-in rooms and room piece editing are Pro features."
+        "a": "Yes. DLC rooms bought on BOOTH work on Basic as well. Enter your order number under Settings → License → Enter another code to unlock them in the room list. Built-in rooms, My rooms (FBX), and room editing are Pro features."
       },
       {
-        "q": "Does it support operating systems other than Windows?",
+        "q": "Are operating systems other than Windows supported?",
         "a": "Only Windows 10 / 11 (64-bit) is supported."
       }
     ]
   },
   "cta": {
     "title": "Your avatar. Your world. Your stream.",
-    "sub": "Start right now with the VRChat avatar you know.",
+    "sub": "Start right now with the VRChat avatar you already love.",
     "primary": "Buy AVATAR LIVE",
     "secondary": "Read the guide"
   },

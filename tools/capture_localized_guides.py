@@ -11,7 +11,9 @@ from pathlib import Path
 import re
 import shutil
 import socket
+import subprocess
 import sys
+import threading
 import time
 
 from PIL import Image, ImageFilter
@@ -45,18 +47,41 @@ class Window:
         self.user32 = ctypes.WinDLL("user32", use_last_error=True)
         self.user32.SetProcessDpiAwarenessContext(ctypes.c_void_p(-4))
         self.user32.PostMessageW.argtypes = [wintypes.HWND, wintypes.UINT, wintypes.WPARAM, wintypes.LPARAM]
+        self.user32.PostMessageW.restype = wintypes.BOOL
+        self.user32.GetWindowPlacement.argtypes = [wintypes.HWND, ctypes.POINTER(self.Placement)]
+        self.user32.GetWindowPlacement.restype = wintypes.BOOL
+        self.user32.SetWindowPlacement.argtypes = [wintypes.HWND, ctypes.POINTER(self.Placement)]
+        self.user32.SetWindowPlacement.restype = wintypes.BOOL
+        self.user32.ShowWindowAsync.argtypes = [wintypes.HWND, ctypes.c_int]
+        self.user32.ShowWindowAsync.restype = wintypes.BOOL
+        self.user32.SetWindowPos.argtypes = [wintypes.HWND, wintypes.HWND, ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_int, ctypes.c_uint]
+        self.user32.SetWindowPos.restype = wintypes.BOOL
+        self.user32.GetClientRect.argtypes = [wintypes.HWND, ctypes.POINTER(wintypes.RECT)]
+        self.user32.GetClientRect.restype = wintypes.BOOL
+        self.user32.IsIconic.argtypes = [wintypes.HWND]
+        self.user32.IsIconic.restype = wintypes.BOOL
+        self.user32.GetClassNameW.argtypes = [wintypes.HWND, wintypes.LPWSTR, ctypes.c_int]
+        self.user32.GetClassNameW.restype = ctypes.c_int
+        self.user32.IsWindowVisible.argtypes = [wintypes.HWND]
+        self.user32.IsWindowVisible.restype = wintypes.BOOL
+        self.user32.GetWindowThreadProcessId.argtypes = [wintypes.HWND, ctypes.POINTER(wintypes.DWORD)]
+        self.user32.GetWindowThreadProcessId.restype = wintypes.DWORD
         self.cmd = cmd
         found = []
         def each(hwnd, _):
             owner = wintypes.DWORD()
             self.user32.GetWindowThreadProcessId(hwnd, ctypes.byref(owner))
             if owner.value == pid and self.user32.IsWindowVisible(hwnd):
-                found.append(hwnd)
+                buf = ctypes.create_unicode_buffer(64)
+                self.user32.GetClassNameW(hwnd, buf, 64)
+                found.append((hwnd, buf.value))
             return True
         self.user32.EnumWindows(ctypes.WINFUNCTYPE(wintypes.BOOL, wintypes.HWND, wintypes.LPARAM)(each), 0)
         if not found:
             raise RuntimeError("No window of the capture player")
-        self.hwnd = found[0]
+        unity = [h for h, cls in found if cls == "UnityWndClass"]
+        self.hwnd = unity[0] if unity else found[0][0]
+        print("Window picked", hex(self.hwnd), found, flush=True)
 
     def show_offscreen(self):
         """Restored from minimized without activation, far left of every monitor: the player draws and takes posted input."""
@@ -64,27 +89,38 @@ class Window:
         placement.length = ctypes.sizeof(placement)
         self.user32.GetWindowPlacement(self.hwnd, ctypes.byref(placement))
         rect = placement.normal
-        width, height = rect.right - rect.left, rect.bottom - rect.top
+        width, height = max(1920, rect.right - rect.left), max(1080, rect.bottom - rect.top)
         rect.left, rect.top, rect.right, rect.bottom = -6000, 100, -6000 + width, 100 + height
         placement.showCmd = 4  # SW_SHOWNOACTIVATE
         self.user32.SetWindowPlacement(self.hwnd, ctypes.byref(placement))
-        time.sleep(1.0)
+        self.user32.ShowWindowAsync(self.hwnd, 4)  # SW_SHOWNOACTIVATE
+        time.sleep(0.5)
+        self.user32.SetWindowPos(self.hwnd, wintypes.HWND(1), -6000, 100, 0, 0, 0x0001 | 0x0010 | 0x0200 | 0x4000)
+        time.sleep(0.8)
+        cr = wintypes.RECT()
+        self.user32.GetClientRect(self.hwnd, ctypes.byref(cr))
+        print("Window offscreen iconic=", bool(self.user32.IsIconic(self.hwnd)), "client=", (cr.right, cr.bottom), flush=True)
 
     def post(self, message, keys, x, y):
         self.user32.PostMessageW(self.hwnd, message, keys, (int(y) << 16) | (int(x) & 0xFFFF))
 
     def click(self, x, y):
-        self.cmd("input on")
-        self.post(0x200, 0, x, y)
-        time.sleep(0.08)
-        self.post(0x201, 1, x, y)
-        time.sleep(0.08)
-        self.post(0x202, 0, x, y)
-        time.sleep(0.25)
-        # Off every control: no hover tip stays in the photograph.
-        self.post(0x200, 0, 1300, 1070)
-        time.sleep(0.1)
-        self.cmd("input off")
+        try:
+            self.cmd("input posted")
+        except RuntimeError:
+            self.cmd("input on")
+        try:
+            self.post(0x200, 0, x, y)
+            time.sleep(0.18)
+            self.post(0x201, 1, x, y)
+            time.sleep(0.18)
+            self.post(0x202, 0, x, y)
+            time.sleep(0.35)
+            # Off every control: no hover tip stays in the photograph.
+            self.post(0x200, 0, 1300, 1070)
+            time.sleep(0.18)
+        finally:
+            self.cmd("input off")
 
 
 def read(path):
@@ -98,9 +134,9 @@ def write(path, value):
 # Profile parts a capture never takes from the user's settings: logins, tokens, channels, linked Discord
 # channels, the user's own graphs and rules. The capture starts from the app's defaults for them.
 PRIVATE_SETTINGS = ("Twitch", "Chzzk", "Soop", "Discord", "Graphs", "Broadcast", "DonationBox", "Share")  # Share: the PC's game and window list
-# The user's current studio ("Main 3": grey background, screen light off) and one more scene for the scene list. Copies only;
+# The user's studio ("Main 3" copy from studio-cfc8104191d5: grey background, screen light off) and one more scene for the scene list. Copies only;
 # the capture studio leaves out its room and background picture; its exposure stays the user's.
-CAPTURE_STUDIO = "studio-fb96c3efe0d9"
+CAPTURE_STUDIO = "studio-cfc8104191d5"
 SCENES = (CAPTURE_STUDIO, "studio-c03f89839740")
 # The only avatars a capture may show (the user's list): Main, Loop Neko, 아이리 Straight Flush, Kaguya_Mayo_뉴.
 ALLOWED_AVATARS = ("av-2f53db2d8cbf6641", "av-aa2e9b1d963cf11a", "av-86cf4df20bbafb84", "av-3c8c42cfb1b66883")
@@ -117,6 +153,65 @@ SAMPLE_GRAPH = {"ko": "후원 1만 원 이상이면 물 뿌리기", "en": "Splas
 SAMPLE_LIGHT = "d2cb09e0c559"  # Spot Light in Main's own lighting preset (user:7fee108b6ee9)
 TRIGGERS = ("OnRedeem", "OnChat", "OnFollow", "OnSubscribe", "OnBits", "OnChzzkChat", "OnChzzkDonation", "OnChzzkSubscribe",
             "OnSoopChat", "OnSoopBalloon", "OnSoopSubscribe", "OnDiscordReaction", "OnDiscordGame")
+DEFAULT_RULE_TEMPLATE = {
+    "Id": "",
+    "Enabled": True,
+    "Name": "",
+    "ActionKind": 2,
+    "Cooldown": 3.0,
+    "Duration": 3.0,
+    "Throw": {
+        "Props": {"Collections": [], "Items": []},
+        "ImpactParticle": {"Collections": ["*"]},
+    },
+    "Liquid": {
+        "AutoStop": True,
+        "StopWaitTime": 3.0,
+        "ColorR": 221.0 / 255.0,
+        "ColorG": 250.0 / 255.0,
+        "ColorB": 246.0 / 255.0,
+    },
+    "Lighting": {
+        "Kind": 0,
+        "Light": "",
+        "Switch": 1,
+        "SetColor": True,
+        "ColorR": 1.0,
+        "ColorG": 0.99,
+        "ColorB": 0.98,
+        "SetIntensity": True,
+        "Intensity": 1.0,
+        "Effect": "pulse",
+        "Numbers": [],
+        "Preset": "",
+        "Seconds": 5.0,
+        "Transition": 0.0,
+    },
+}
+
+
+def launch_nofocus(argv, nofocus_dir, log):
+    """Start the capture player without activating it or stealing desktop focus."""
+    try:
+        from nofocus import launch
+        return launch(argv, log=log)
+    except ImportError:
+        pass
+    si = subprocess.STARTUPINFO()
+    si.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    si.wShowWindow = 4  # SW_SHOWNOACTIVATE
+    proc = subprocess.Popen(argv, startupinfo=si)
+    try:
+        import focusguard
+        before = focusguard.foreground()
+        threading.Thread(
+            target=focusguard.watch,
+            args=(lambda: proc.poll() is None, focusguard.tree(proc.pid), before, "site-capture"),
+            daemon=True,
+        ).start()
+    except ImportError:
+        pass
+    return proc
 
 
 def sample_rules(template, lang):
@@ -175,42 +270,73 @@ def prepare(source, target, lang):
         shutil.copy2(source / "avatars" / (avatar + ".json"), target / "avatars")
     (target / "studios").mkdir()
     for scene in SCENES:
-        studio = read(source / "studios" / (scene + ".studio.json"))
+        studio_src = source / "studios" / (scene + ".studio.json")
+        if not studio_src.exists():
+            studio_src = source / "studios" / (scene + ".studio.json.bak")
+        studio = read(studio_src)
         studio["Background"]["ImagePath"] = ""
         for slot in studio["Slots"]:
-            if slot.get("DefaultAvatarId") not in ALLOWED_AVATARS:
+            if scene == CAPTURE_STUDIO or slot.get("DefaultAvatarId") not in ALLOWED_AVATARS:
                 slot.update(DefaultAvatarId=ALLOWED_AVATARS[0], DefaultAvatarName="Main", DefaultAvatarFile="")
         if scene == CAPTURE_STUDIO:
+            studio["Name"] = "Main 3"
             studio["Room"].update(Pack="", Id="", Pieces=[], HiddenParts=[])
             studio["Background"]["Mode"] = 0
             studio["ScreenLight"]["Enabled"] = False
-        else:
-            # Its picture shows the Main avatar in this studio; the capture studio's own picture showed another avatar.
-            shutil.copy2(source / "studios" / (scene + ".thumb.jpg"), target / "studios")
         write(target / "studios" / (scene + ".studio.json"), studio)
     # The signed room-pack list and its pictures: the DLC rooms show as they do on this PC.
     if (source / "cache/room-packs").is_dir():
         shutil.copytree(source / "cache/room-packs", target / "cache/room-packs", ignore=shutil.ignore_patterns("downloads"))
     settings = read(source / "settings.json")
-    template = next(iter(settings.get("Twitch", {}).get("Rules", [])), None)
+    template = next(iter(settings.get("Twitch", {}).get("Rules", [])), None) or DEFAULT_RULE_TEMPLATE
     for key in PRIVATE_SETTINGS:
         settings.pop(key, None)
-    if template is None:
-        raise RuntimeError("The profile has no 간편 설정 item to model the examples on")
     settings["Twitch"] = {"Enabled": False, "Rules": sample_rules(template, lang)}
     settings["Graphs"] = [sample_graph(lang)]
     settings.update(Language=lang, UiScale=1.25, LastAvatarId=ALLOWED_AVATARS[0])
-    recent, seen = [], set()
+    recent_by_id = {}
     for item in settings["Launcher"]["Recent"]:
-        if item["Id"] in ALLOWED_AVATARS and item["Id"] not in seen:
-            seen.add(item["Id"])
-            recent.append(item)
+        if item["Id"] in ALLOWED_AVATARS and item["Id"] not in recent_by_id:
+            recent_by_id[item["Id"]] = item
+    # Leave Main (ALLOWED_AVATARS[0]) to be registered once by -adrAvatarBundle so it never duplicates in Recent.
+    recent = []
+    for aid in ALLOWED_AVATARS[1:]:
+        if aid in recent_by_id:
+            recent.append(recent_by_id[aid])
+        else:
+            meta = read(source / "avatars" / (aid + ".json"))
+            bundle = source / "AvatarLibrary" / aid / "avatar.bundle"
+            thumb = source / "AvatarLibrary" / aid / "thumbnail.png"
+            recent.append({
+                "Id": aid,
+                "Name": meta.get("DisplayName") or aid,
+                "Path": str(bundle),
+                "Thumbnail": str(thumb) if thumb.exists() else "",
+                "LastOpenedUtc": meta.get("LastUsedUtc") or "2026-10-16T00:00:00Z",
+                "VerifiedSize": bundle.stat().st_size if bundle.exists() else 0,
+                "VerifiedTimeUtc": meta.get("LastUsedUtc") or "2026-10-16T00:00:00Z",
+            })
     settings["Launcher"]["Recent"] = recent
     # No camera picture or voice of the user in a capture: the avatar stands in its idle pose.
     settings["General"].update(StartWebcam=False, StartMicrophone=False)
     # A capture must never replace the executable when its player quits.
     settings["Updates"].update(AutoUpdate=False, InstallOnQuit=False)
     settings["Output"].update(Spout=False, Ndi=False, VirtualCamera=False)
+    settings.setdefault("Connect", {}).update(
+        OscInput=False, VmcInput=False, FaceInput="MediaPipe", FaceInputOn=False,
+        VmcReceivers=[{
+            "Id": "sample-vmc-2",
+            "Name": "VMC 2",
+            "Enabled": False,
+            "Port": 39540,
+            "Network": False,
+            "Channels": 48,
+            "AvatarId": "",
+            "Priority": 1,
+        }],
+    )
+    settings.setdefault("Mcp", {})["Enabled"] = False
+    settings.setdefault("PhysBoneWind", {})["Enabled"] = False
     settings["Session"].update(Address="203.0.113.10:47700", Name="Guest", Port=47700,
                                JoinSecret="", HostSecret="", SendAvatar=False,
                                SendAvatarConsent=False)
@@ -277,16 +403,15 @@ def take_language(args, lang):
     sys.path.insert(0, str(Path(args.worktree).resolve() / "tools"))
     sys.path.insert(0, str(Path(args.nofocus).resolve()))
     from osf_synth import Control
-    from nofocus import launch
 
     # Shown without activation; if the player still takes the foreground, the user's window gets it back.
-    player = launch([
+    player = launch_nofocus([
         str(Path(args.player).resolve()), "-adrAvatarBundle", args.bundle,
         "-adrControlPort", str(port), "-adrSettings", str(target / "settings.json"),
         "-adrFeatures", "all", "-screen-fullscreen", "0", "-screen-width", "1920",
         "-screen-height", "1080", "-adrUiMonitorHeight", "1080", "-adrNoRelaunch",
         "-logFile", str(target / "capture-player.log"),
-    ], log=lambda text: print(lang, text, flush=True))
+    ], args.nofocus, log=lambda text: print(lang, text, flush=True))
     print(lang, "capture PID", player.pid, flush=True)
     records, missed = [], []
 
@@ -325,6 +450,8 @@ def take_language(args, lang):
     try:
         Control(port).wait_ready(timeout=75)
         cmd("window minimize")
+        cmd("view Upper body")
+        time.sleep(0.5)
         open_page("Settings")
         title = panel_state(port)["pageTitle"]
         if title != WORDS[lang][0]:
@@ -354,34 +481,88 @@ def take_language(args, lang):
             records.extend(read(out / "capture-manifest.json"))
         # Shots with the avatar keep the studio's own post-processing (the look the user sees).
         cmd("studio post " + json.dumps(own_post))
+        cmd("view Upper body")
+        time.sleep(0.6)
         open_page("AvatarMenu")
         time.sleep(0.8)
-        card = panel_state(port)["sectionCards"]["menu.tiles"]
-        snap("guide-avatar-menu", [98, 65, 648, round(card[1] + card[3] + 10)])
+        state = panel_state(port)
+        dx, _, dw, _ = state["drawerRect"]
+        card = state["sectionCards"]["menu.tiles"]
+        snap("guide-avatar-menu", [round(dx), 65, round(dx + dw), round(card[1] + card[3] + 10)])
         cmd("panel unfold menu.poses")
         cmd("panel unfold menu.myexpr")
         snap("guide-main", [0, 0, 1420, 1080])
         focus("menu.poses")
         state = panel_state(port)
         a, b = state["sectionCards"]["menu.poses"], state["sectionCards"]["menu.myexpr"]
-        snap("guide-menu-poses", [98, round(a[1]-8), 648, round(min(1045, b[1]+b[3]+8))])
+        snap("guide-menu-poses", [round(dx), round(a[1]-8), round(dx + dw), round(min(1045, b[1]+b[3]+8))])
         cmd("panel scroll 0")
         cmd("panel tilemenu 1")
-        snap("guide-menu-context", [0, 0, 650, 520])
+        snap("guide-menu-context", [0, 0, 620, 520])
         cmd("panel menu close")
         cmd("panel popover avatar")
-        snap("guide-avatar-library", [85, 0, 980, 800], blur=(155, 138, 565, 170))
+        snap("guide-avatar-library", [85, 0, 980, 800], blur=(145, 176, 575, 210))
         cmd("panel popover none")
         cmd("panel popover camera")
         time.sleep(0.8)
         x, y, w, h = panel_state(port)["popoverRect"]
         snap("guide-camera-toolbar", [round(x-10), round(y-10), round(x+w+10), round(min(1080, y+h+10))])
+        if want("guide-pb-wind"):
+            cmd("panel fold camera.mouse")
+            cmd('settings {"PhysBoneWind":{"Enabled":true}}')
+            cmd("panel unfold camera.pbwind")
+            time.sleep(0.8)
+            x, y, w, h = panel_state(port)["popoverRect"]
+            snap("guide-pb-wind", [round(x-10), round(y-10), round(x+w+10), round(min(1080, y+h+10))])
+            cmd("panel fold camera.pbwind")
+            cmd('settings {"PhysBoneWind":{"Enabled":false}}')
+        cmd("panel popover none")
+
+        if want("guide-held-pose"):
+            open_page("Hands")
+            cmd('hands {"Fallback":"Gamepad"}')
+            cmd("hands-preview on")
+            cmd("panel unfold hands.desk")
+            cmd("panel unfold hands.lost")
+            focus("hands.desk")
+            time.sleep(1.0)
+            snap("guide-held-pose", [round(dx), 62, 1460, 1045])
+            cmd("hands-preview off")
+            cmd('hands {"Fallback":"Desk"}')
+
+        if want("guide-motion-sequencer"):
+            cmd("panel menu close")
+            cmd("panel popover none")
+            cmd("sequencer enter")
+            time.sleep(1.5)
+            snap("guide-motion-sequencer", None)
+            cmd("sequencer exit")
+            time.sleep(0.8)
+
+        if want("guide-share-workspace"):
+            open_page("Share")
+            cmd("panel shareeditor on")
+            time.sleep(1.2)
+            snap("guide-share-workspace", None)
+            cmd("panel shareeditor off")
+            time.sleep(0.6)
+
+        if want("guide-settings-mcp"):
+            open_page("Settings")
+            cmd("mcp on")
+            cmd("panel unfold settings.mcp")
+            time.sleep(0.8)
+            focus("settings.mcp")
+            state = panel_state(port)
+            card = state["sectionCards"]["settings.mcp"]
+            snap("guide-settings-mcp", [round(dx), round(max(140, card[1] - 10)), round(dx + dw), round(min(1045, card[1] + card[3] + 12))])
+            cmd("mcp off")
 
         open_page("Scene")
         cmd("panel unfold scene.posing")
         cmd("panel unfold pose.tracking.builtin-sit")
         focus("scene.posing")
-        snap("guide-pose-tracking", [98, 140, 648, 750])
+        snap("guide-pose-tracking", [round(dx), 140, round(dx + dw), 750])
         cmd("panel fold pose.tracking.builtin-sit")
         cmd("panel pose library folder " + str(poses))
         cmd("panel pose library search")
@@ -391,7 +572,7 @@ def take_language(args, lang):
         state = panel_state(port)
         row = state["foldArrows"]["pose.library"]["row"]
         box = state["foldBoxes"]["pose.library"]
-        snap("guide-pose-library", [115, round(max(138, row[1]-8)), 615,
+        snap("guide-pose-library", [round(dx + 12), round(max(138, row[1]-8)), round(dx + dw - 12),
                                     round(min(1045, box[1]+box[3]+10))])
 
         open_page("Motion")
@@ -423,7 +604,7 @@ def take_language(args, lang):
             else:
                 top = state["foldArrows"][rule(index) + "." + where]["row"][1] - 420
             cmd("panel scroll %d" % (state["scroll"] + top))
-            snap(name, [90, 140, 640, 1045])
+            snap(name, [round(dx), 140, round(dx + dw), 1045])
         rule_shot("guide-rule-trigger", 3, "top")
         rule_shot("guide-rule-throw", 0, "throw.props")
         rule_shot("guide-rule-liquid", 1, "bottom")
@@ -437,7 +618,7 @@ def take_language(args, lang):
             time.sleep(0.8)
             state = panel_state(port)
             x, y, w, h = state["sectionCards"]["bc.nodes"]
-            window.click(470, y + h / 2)
+            window.click(x + w - 70, y + h / 2)
             time.sleep(2.5)
             # The graph list and the node list closed: the example graph alone on the canvas.
             window.click(58, 104)
@@ -453,16 +634,16 @@ def take_language(args, lang):
             time.sleep(0.8)
             chip = panel_state(port)["linkChips"]["bc.rules.chip"]["rect"]
             window.click(chip[0] + chip[2] / 2, chip[1] + chip[3] / 2)
-            time.sleep(1.0)
+            time.sleep(1.2)
             state = panel_state(port)
             card, below = state["sectionCards"]["bc.rules"], state["switchRows"][rule(0)]["row"]
-            snap("guide-simple-setup", [90, round(card[1] - 10), 640, round(below[1] - 6)])
+            snap("guide-simple-setup", [round(dx), round(card[1] - 10), round(dx + dw), round(below[1] - 6)])
             # 다음: the second step asks for the chosen platform's login (nothing is sent until its button is pressed).
-            window.click(520, below[1] - 34)
-            time.sleep(1.0)
+            window.click(card[0] + card[2] - 75, below[1] - 34)
+            time.sleep(1.2)
             state = panel_state(port)
             card, below = state["sectionCards"]["bc.rules"], state["switchRows"][rule(0)]["row"]
-            snap("guide-simple-setup-connect", [90, round(card[1] - 10), 640, round(below[1] - 6)])
+            snap("guide-simple-setup-connect", [round(dx), round(card[1] - 10), round(dx + dw), round(below[1] - 6)])
             cmd("window minimize")
 
         if want("guide-launcher") or want("guide-launcher-start"):
@@ -472,7 +653,7 @@ def take_language(args, lang):
             cmd("launcher mic off")
             time.sleep(2)
             snap("guide-launcher", None)
-            snap("guide-launcher-start", [1135, 100, 1870, 1070])
+            snap("guide-launcher-start", [960, 80, 1875, 1070])
         manifest = out / "localized-capture-manifest.json"
         if (only or args.resume) and manifest.exists():
             previous = {item["name"]: item for item in read(manifest)}

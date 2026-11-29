@@ -4,34 +4,34 @@
     "anchors": {
       "安装-exporter": "01-getting-started#安装-exporter",
       "创建角色文件": "01-getting-started#创建角色文件",
-      "修改角色时": "01-getting-started#修改角色时",
-      "导出失败时": "01-getting-started#导出失败时"
+      "修改角色时": "01-getting-started#修改角色后",
+      "导出失败时": "01-getting-started#无法导出时"
     }
   },
   "03-launcher-and-library": {
     "to": "01-getting-started#角色库",
     "anchors": {
-      "开始屏幕": "01-getting-started#开始屏幕",
-      "选择要开始的设备": "01-getting-started#选择要开始的设备",
-      "用于下一次运行的角色": "01-getting-started#用于下一次运行的角色",
-      "运行中更换": "01-getting-started#运行中更换",
-      "启动不顺时": "01-getting-started#启动不顺时"
+      "开始屏幕": "01-getting-started#启动画面",
+      "选择要开始的设备": "01-getting-started#选择启动时使用的设备",
+      "用于下一次运行的角色": "01-getting-started#下次启动时使用的角色",
+      "运行中更换": "01-getting-started#运行中更换角色",
+      "启动不顺时": "01-getting-started#无法顺利启动时"
     }
   },
   "04-main-window": {
-    "to": "01-getting-started#主屏幕",
+    "to": "01-getting-started#主界面",
     "anchors": {
       "左侧菜单": "01-getting-started#左侧菜单",
       "使用设置面板": "01-getting-started#使用设置面板",
-      "摄像机工具栏": "01-getting-started#摄像机工具栏",
-      "工作屏幕与直播屏幕": "01-getting-started#工作屏幕与直播屏幕",
+      "摄像机工具栏": "01-getting-started#相机工具栏",
+      "工作屏幕与直播屏幕": "01-getting-started#工作画面与推流画面",
       "常用操作": "01-getting-started#常用操作"
     }
   },
   "08-camera-effects": {
     "to": "08-scene#效果",
     "anchors": {
-      "基础后处理": "08-scene#基础后处理",
+      "基础后处理": "08-scene#后期处理",
       "抗锯齿": "08-scene#抗锯齿",
       "辉光": "08-scene#辉光",
       "色彩校正": "08-scene#色彩校正",
@@ -40,9 +40,9 @@
       "色差": "08-scene#色差",
       "景深": "08-scene#景深",
       "动态模糊": "08-scene#动态模糊",
-      "高级后处理效果-pro": "08-scene#高级后处理效果-pro",
-      "颜色和色调": "08-scene#颜色和色调",
-      "锐化和抖动": "08-scene#锐化和抖动",
+      "高级后处理效果-pro": "08-scene#后期效果-pro",
+      "颜色和色调": "08-scene#颜色与色调",
+      "锐化和抖动": "08-scene#锐化与抖动",
       "辉光-1": "08-scene#辉光-1",
       "变形镜头光斑": "08-scene#变形镜头光斑",
       "景深-1": "08-scene#景深-1",
@@ -86,7 +86,7 @@
       "节点与连线": "09-broadcast#节点与连线",
       "示例1-万韩元以上的打赏时泼水": "09-broadcast#示例1-万韩元以上的打赏时泼水",
       "在节点编辑器中修改简易设置条目后": "09-broadcast#在节点编辑器中修改简易设置条目后",
-      "分享图": "09-broadcast#分享图"
+      "分享图": "09-broadcast#分享节点图"
     }
   },
   "09-reactions": {
@@ -113,13 +113,13 @@
     }
   },
   "11-pro-features": {
-    "to": "08-scene#姿势-pro",
+    "to": "08-scene#摆姿势-pro",
     "anchors": {
-      "姿势": "08-scene#姿势-pro",
-      "按姿势跟踪": "05-avatar-menu#按姿势跟踪",
-      "基本姿势和待机姿势": "05-avatar-menu#基本姿势和待机姿势",
+      "姿势": "08-scene#摆姿势-pro",
+      "按姿势跟踪": "05-avatar-menu#按姿势设置追踪",
+      "基本姿势和待机姿势": "05-avatar-menu#默认姿势与待机姿势",
       "姿势库": "08-scene#姿势库-pro",
-      "对象": "08-scene#对象-pro",
+      "对象": "08-scene#物体-pro",
       "我的表情": "05-avatar-menu#我的表情",
       "自动表情": "07-motion#自动表情"
     }

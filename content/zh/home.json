@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "AVATAR LIVE — 你的 VRChat 角色，原样带进直播",
-    "description": "无需转换为 VRM，即可将 VRChat 角色直接用于直播、屏幕共享和视频制作的 Windows 应用。原有的着色器、PhysBone、Expression 菜单和面部追踪，全部照常使用。"
+    "description": "无需转换为 VRM，直接将 VRChat 角色用于直播、屏幕共享和视频制作的 Windows 应用。原有着色器、PhysBone、Expression 菜单、面部与全身追踪，以及 9 种手持控制器姿势全面支持。"
   },
   "nav": {
     "overview": "概览",
@@ -15,12 +15,12 @@
     "language": "语言"
   },
   "hero": {
-    "eyebrow": "为 VRChat 角色打造的 Windows VTuber 应用",
+    "eyebrow": "专为 VRChat 角色打造的 Windows VTuber 应用",
     "title": [
       "你的 VRChat 角色，",
       "原样带进直播。"
     ],
-    "sub": "无需转换 VRM，也无需繁琐的重新设置。\n把熟悉的角色用在直播和屏幕共享中吧。",
+    "sub": "无需转换 VRM，也无需繁琐重设。\n把熟悉的角色直接带进直播与屏幕共享。",
     "primary": "开始使用 AVATAR LIVE",
     "secondary": "了解功能",
     "meta": "Windows 10 / 11 · Basic 1,990 日元起",
@@ -33,44 +33,45 @@
       "OBS Studio",
       "Discord",
       "Zoom",
-      "Microsoft Teams"
+      "Microsoft Teams",
+      "Stream Deck"
     ]
   },
   "features": {
     "kicker": "功能",
     "title": "VRChat 里的那个角色，原样呈现。",
-    "sub": "无需重新制作。角色里的一切都会照原样运作。",
+    "sub": "无需重新制作。角色的表情、服装与物理效果全都自然鲜活地运作。",
     "items": [
       {
         "title": "无需 VRM 转换",
-        "body": "在角色项目中导出一次即可。修改角色后，也只需重新导出。",
+        "body": "在角色项目中导出一次即可使用。修改服装或发型后，也只需重新导出一次。",
         "media": "img:guide-launcher",
         "size": "wide"
       },
       {
         "title": "原有着色器，原样呈现",
-        "body": "直接呈现角色所用的 Poiyomi、lilToon 等着色器。",
+        "body": "原封不动地呈现角色使用的 Poiyomi、lilToon 等着色器质感。",
         "media": "common:shader-side",
         "size": "tall"
       },
       {
         "title": "PhysBone 与菜单原样运作",
-        "body": "从头发的摆动、服装开关到表情按钮，都以与 VRChat 相同的设置运作。",
+        "body": "发丝摆动、服装开关到表情按钮，全部沿用与 VRChat 一致的设定，还可叠加拍摄用风与重力效果。",
         "media": "video:physbone"
       },
       {
         "title": "从面部到全身",
-        "body": "只需一个摄像头，即可追踪表情、视线、手指关节乃至全身。iPhone 和 VMC（全身追踪器 · 手套）也能按部位混合使用。",
+        "body": "一台最高 60/120fps 的摄像头即可追踪表情、视线、手指与全身；iPhone、SteamVR 及多路 VMC（追踪器与手套）也能按部位自由混用。",
         "media": "video:face"
       },
       {
-        "title": "键盘 · 鼠标手部动作",
-        "body": "即使手不在画面中，角色的手也会配合打字和鼠标操作而动。不会记录输入的文字。",
+        "title": "键盘 · 鼠标 · 9 种控制器",
+        "body": "双手离开镜头时，角色也会随打字与鼠标操作自然摆动。Pro 更支持手持游戏手柄、赛车方向盘、街机摇杆、数位板等 9 种控制器姿势。",
         "media": "video:home-typing"
       },
       {
         "title": "直播与屏幕共享",
-        "body": "向 OBS 发送透明背景画面，向 Discord 发送游戏与角色合一的画面。",
+        "body": "向 OBS 输出透明背景画面，向 Discord 一同共享经 HDR 自动校正的游戏画面与角色、图片、文字图层。",
         "media": "video:share",
         "size": "wide"
       }
@@ -82,18 +83,18 @@
     "steps": [
       {
         "title": "打开 Unity 项目",
-        "body": "打开平时上传到 VRChat 的角色的 Unity 项目（2022.3.22f1）。"
+        "body": "打开平时上传至 VRChat 的角色 Unity 项目（2022.3.22f1）。"
       },
       {
         "title": "用 Exporter 导出",
         "body": "在 Curious Bobby - Avatar Exporter 中一键生成 .vavatar 文件。"
       },
       {
-        "title": "在 AVATAR LIVE 中开始",
-        "body": "打开文件并开启摄像头，角色就会立刻动起来。之后不再需要 Unity。"
+        "title": "在 AVATAR LIVE 中启动",
+        "body": "打开文件并开启摄像头即可立即动起来，此后不再需要 Unity。"
       }
     ],
-    "note": "VRM 0.x 和 1.0 文件无需 Unity，可直接导入 Avatar Live。只有将 VRChat 角色导出为 .vavatar 时才需要 Unity 项目；.vrca 文件无法直接打开。",
+    "note": "VRM 0.x 与 1.0 文件无需 Unity 即可直接导入，VRChat 角色则在 Unity 项目中导出为 .vavatar 后使用。",
     "link": "查看导出指南",
     "page": "01-getting-started#导出角色"
   },
@@ -104,88 +105,88 @@
     "rows": [
       {
         "title": "选好角色，立即开始",
-        "body": "选择最近使用的角色，或直接拖放文件即可。灯光和相机会按角色分别记住。",
+        "body": "点选最近使用的角色，或直接拖放文件即可开播。灯光与相机设置均会按角色独立记忆。",
         "points": [
-          "最近的角色",
-          "拖放即可打开",
-          "按角色保存设置"
+          "最近角色 · 角色库快捷切换",
+          "拖放文件直接打开",
+          "按角色独立保存配置"
         ],
-        "media": "img:avatar-pop",
+        "media": "img:guide-avatar-library",
         "page": "01-getting-started#角色库"
       },
       {
         "title": "Expression 菜单原样可用",
-        "body": "直接点按在 VRChat 中用过的菜单。常用项目可以做成按钮或快捷键。",
+        "body": "直接操作在 VRChat 中用惯的菜单，常用项还能绑定到快捷操作、键盘快捷键或 Stream Deck 按钮。",
         "points": [
-          "开关 · 按钮 · Radial · Puppet",
-          "快捷键与快捷操作",
-          "收藏"
+          "开关 · 按住 · 圆形滑块 · 方向盘",
+          "快捷键 · 快捷操作 · Stream Deck",
+          "收藏 · 搜索网格"
         ],
         "media": "video:menu",
         "page": "05-avatar-menu"
       },
       {
         "title": "贴合你面部的追踪",
-        "body": "按照引导做出表情，就会自动调整为贴合你的面部。",
+        "body": "跟着引导做出表情，即可自动校准贴合你的面部特征。支持 60fps 摄像头、iPhone 与 VR 头显（VRCFT）。",
         "points": [
-          "自动面部设置",
-          "眨眼 · 视线",
-          "麦克风口型同步"
+          "自动面部设置 · 60fps 摄像头",
+          "眨眼 · 视线 · 动作响应微调",
+          "麦克风口型同步 · 9 种控制器姿势 (Pro)"
         ],
         "media": "video:home-face-close",
         "page": "07-motion"
       },
       {
-        "title": "抓住拉拽，原样固定",
-        "body": "用鼠标抓住头发或尾巴拉拽，还能按想要的形状固定下来。",
+        "title": "抓拽、固定，再加一阵微风",
+        "body": "用鼠标抓拽头发或尾巴并就地固定，还能用风与重力（PhysBone）为拍照和视频增添灵动气息。",
         "points": [
-          "用鼠标抓取",
-          "就地固定姿势",
+          "鼠标抓取 · 就地固定形状",
+          "PhysBone 风与重力及部位点选",
           "支持 MarshmallowPB"
         ],
         "media": "video:physbone",
-        "page": "01-getting-started#主屏幕"
+        "page": "01-getting-started#风与重力physbone"
       },
       {
-        "title": "发送到 OBS 和通话应用",
-        "body": "通过 Spout2 发送透明背景，通过虚拟摄像头出现在 Discord · Zoom 中。",
+        "title": "直连 OBS、通话应用与 VRChat",
+        "body": "通过 Spout2 和 NDI 推送直播画面，通过虚拟摄像头接入 Discord 与 Zoom，并支持通过 VRChat OSC 发送手臂与表情。",
         "points": [
-          "Spout2 透明背景",
-          "虚拟摄像头",
-          "保存 PNG 照片"
+          "Spout2 透明背景 · NDI",
+          "虚拟摄像头 · VRChat OSC",
+          "最高 8K 照片 (Pro) · 截取直播画面"
         ],
         "media": "video:background",
         "page": "09-output#推流输出"
       },
       {
-        "title": "游戏 + 角色，一起发到 Discord",
-        "body": "无需 OBS，即可把角色叠加在游戏画面上共享。好友看到的是游戏和角色，你自己只看到游戏。",
+        "title": "游戏 + 角色，一键共享至 Discord",
+        "body": "无需 OBS，直接把角色、图片和文字图层叠在游戏画面上共享，支持 HDR 自动校正、像素级精确布局与布局预设。",
         "points": [
-          "无需 OBS",
-          "只发送游戏声音",
-          "自由调整位置 · 大小"
+          "无需 OBS · HDR 自动校正",
+          "同步共享游戏与应用声音",
+          "布局预设 · 来源锁定 · 截取共享画面"
         ],
         "media": "video:home-cyberpunk",
         "page": "09-output#屏幕共享"
       },
       {
-        "title": "灯光与相机",
-        "body": "一个预设即可改变氛围，灯光的颜色 · 角度 · 范围可直接在视图中调整。",
+        "title": "灯光 · 相机 · 动作序列器",
+        "body": "通过预设与视图操作轻松调好灯光和机位，在 Pro 中还能使用动作序列器编辑时间轴动作并导出 .anim 与 .vmd。",
         "points": [
-          "灯光预设 · 颜色编辑",
-          "在视图中调整角度 · 范围",
-          "背景 · 色度键 · 效果"
+          "灯光预设 · 画面效果 · Ctrl+Z 撤销",
+          "动作序列器与动作播放器 (Pro)",
+          "通过 MCP 与 AI 协同编排"
         ],
         "media": "video:home-light-side",
         "page": "08-scene"
       },
       {
-        "title": "DLC 房间包",
-        "body": "在 BOOTH 购买额外房间后，只需一个订单号，房间列表中就会增加房间。房间的灯光和氛围也会一起带来。",
+        "title": "DLC 房间包与我的房间（FBX）",
+        "body": "在 BOOTH 购买追加房间后，输入订单号即可扩充房间列表；Pro 还支持导入 FBX 文件创建专属我的房间。",
         "points": [
-          "日本小巷 · 教室 · 游泳池等 13 个房间",
-          "房间灯光开关 · 亮度",
-          "隐藏挡住相机的墙"
+          "日本小巷 · 教室 · 泳池等 DLC 房间包",
+          "房间灯光（同步照亮角色） · 房间天空",
+          "导入我的房间（FBX） · 自动隐藏遮挡墙体"
         ],
         "media": "video:rooms|common:keyvisual",
         "page": "08-scene#dlc-房间包"
@@ -194,46 +195,46 @@
   },
   "broadcast": {
     "kicker": "直播联动 · 测试版 (Beta)",
-    "title": "观众和朋友让你的角色动起来。",
-    "sub": "配合 Twitch·CHZZK·SOOP 的事件和 Discord 朋友的反应，投掷物体、泼水、切换灯光。这是 Pro 功能，目前为测试版 (Beta)。",
+    "title": "观众和好友让你的角色动起来。",
+    "sub": "响应 Twitch、CHZZK、SOOP 的直播事件以及 Discord 好友指令，实时投掷道具、泼洒液体或切换灯光。该功能属于 Pro，目前为测试版 (Beta)。",
     "items": [
       {
         "title": "简易设置",
-        "body": "像“有人关注就投掷”“1 万韩元以上的打赏就泼水”这样，从列表中选择事件和反应，用一行做好。",
+        "body": "像“有人关注就投掷”“收到 1 万韩元以上打赏就泼水”一样用一行建好规则，并可通过规则开关随时一键启停。",
         "media": "video:broadcast|img:guide-interactions",
         "size": "wide",
         "page": "09-broadcast#简易设置"
       },
       {
         "title": "投掷 · 液体 · 倒下",
-        "body": "物体飞来击中角色，液体顺着身体流下，被重重击中时会倒下再起身。",
+        "body": "物体迎面飞来击中角色，液体顺着身体流淌，受到重击还会倒地再缓缓起身。",
         "media": "video:reactions|img:guide-interaction-test",
         "page": "09-broadcast#投掷"
       },
       {
-        "title": "Discord 朋友的反应",
-        "body": "不看直播的朋友，也可以用 Discord 频道里的按钮和 /反应 命令让角色动起来。",
+        "title": "Discord 好友互动",
+        "body": "即使不看直播的好友，也能在 Discord 频道里通过按钮、/反应 命令与小游戏驱动你的角色。",
         "media": "img:guide-discord",
-        "page": "09-broadcast"
+        "page": "09-broadcast#连接-discord"
       },
       {
         "title": "节点编辑器",
-        "body": "用连线连接事件·条件·动作节点，亲手搭建比简易设置更复杂的反应。",
+        "body": "用连线串起事件、条件、动作、变量与声音播放节点打造复杂演出，还可分离为独立窗口，在运行中无缝实时编辑。",
         "media": "video:nodes|img:guide-node-editor",
         "size": "wide",
         "page": "09-broadcast#节点编辑器"
       }
     ],
-    "discord": "把 Avatar Live 应用添加到 Discord 服务器或群组私信。应用只请求命令权限，并通过连接码与你的频道相连。",
+    "discord": "将 Avatar Live 应用添加到 Discord 服务器或群组私信。应用仅请求斜杠命令权限，通过连接码与你的频道配对。",
     "discordButton": "添加 Discord 应用",
     "discordGuide": "查看连接方法",
     "discordAnchor": "连接-discord"
   },
   "compare": {
     "kicker": "对比",
-    "title": "不做转换，一切保持原样。",
+    "title": "不必转换，原汁原味。",
     "left": "VRM 转换方式",
-    "leftNote": "一般情况",
+    "leftNote": "常见情况",
     "right": "AVATAR LIVE",
     "rows": [
       {
@@ -243,12 +244,12 @@
       },
       {
         "label": "着色器",
-        "left": "多需为 VRM 重新配置",
-        "right": "原有着色器原样使用"
+        "left": "往往需要为 VRM 重新配置",
+        "right": "原有着色器原样呈现"
       },
       {
         "label": "PhysBone",
-        "left": "需用 SpringBone 重新设置",
+        "left": "需改用 SpringBone 重设",
         "right": "照常运作"
       },
       {
@@ -258,26 +259,26 @@
       },
       {
         "label": "修改角色后",
-        "left": "从转换开始重来",
+        "left": "需从转换步骤重做",
         "right": "只需重新导出"
       }
     ],
-    "foot": "支持范围可能因软件而异。"
+    "foot": "不同软件的实际支持范围可能有所差异。"
   },
   "editions": {
     "kicker": "版本",
     "title": "按需选择。",
-    "sub": "Basic 和 Pro 是同一个程序，版本由输入的许可证决定。",
+    "sub": "Basic 与 Pro 为同一程序，具体版本由激活的许可证决定。",
     "plans": [
       {
         "name": "Basic",
         "price": "1,990 日元",
         "for": "个人使用",
         "features": [
-          "角色 · 追踪 · 菜单 · 灯光 · 效果",
-          "Spout2 · 虚拟摄像头 · 屏幕共享",
-          "我的表情 · 自动表情 · 形态键 · 照片",
-          "与朋友之间的非公开 Discord 共享",
+          "角色 · 追踪（60fps 摄像头 · iPhone · VMC · SteamVR）",
+          "Spout2 · NDI · 虚拟摄像头 · VRChat OSC · 屏幕共享",
+          "我的表情 · 自动表情 · 形态键 · 1080p 照片 · Stream Deck · MCP",
+          "与好友的非公开 Discord 画面共享",
           "DLC 房间包（另行购买）",
           "最高 1080p · 显示水印"
         ],
@@ -289,18 +290,18 @@
         "for": "直播 · 公开发布视频 · 商业用途",
         "badge": "推荐",
         "features": [
-          "Basic 的全部功能",
-          "最高 4K · 无水印",
-          "直播联动 · 节点编辑器 测试版 (Beta)",
-          "摆姿势 · 姿势库",
-          "物体（文字 · 图片 · 3D 模型）",
-          "屏幕共享更多来源"
+          "包含 Basic 全部功能",
+          "最高 4K 推流 · 8K 照片 · 无水印",
+          "直播联动 · 节点编辑器 · 测试版 (Beta)",
+          "手持姿势（9 种控制器）",
+          "摆姿势 · 动作序列器 · 动作播放器 · 姿势库",
+          "物体 · 我的房间（FBX）· 额外屏幕共享来源 · MP4 录制"
         ],
         "cta": "购买 Pro"
       }
     ],
-    "upgrade": "如果已经在使用 Basic，通过 BOOTH 的升级（1,990 日元）即可成为 Pro。",
-    "note": "价格以 BOOTH 上的标示为准。由于数字商品的特性，购买后原则上难以退款，请在购买前确认准备事项。",
+    "upgrade": "如果已拥有 Basic，在 BOOTH 购买升级包（1,990 日元）即可升级至 Pro。",
+    "note": "价格以 BOOTH 页面标示为准。鉴于数字商品性质，购买后原则上不予退款，请在购买前确认运行条件。",
     "noteLink": "退款政策"
   },
   "faq": {
@@ -309,49 +310,57 @@
     "items": [
       {
         "q": "可以直接使用 VRChat 角色吗？",
-        "a": "可以。从上传到 VRChat 的角色 Unity 项目中用 Exporter 导出后，Expression 菜单会和在 VRChat 中一样工作，连服装和配饰的开关也原样保留。着色器和 PhysBone 也保持不变。"
+        "a": "可以。在平时上传至 VRChat 的角色 Unity 项目中用 Exporter 导出后，从服装、配饰开关到表情按钮，整套 Expression 菜单都会与 VRChat 中完全一致地工作，着色器与 PhysBone 也原样保留。"
       },
       {
         "q": "需要 Unity 项目吗？",
-        "a": "直接导入 VRM 0.x 和 1.0 文件不需要 Unity。只有将 VRChat 角色导出为 .vavatar 时，才需要 Unity 项目（2022.3.22f1）；导出后使用 Avatar Live 不再需要 Unity。"
+        "a": "VRM 0.x 与 1.0 文件无需 Unity 即可直接加载。只有将 VRChat 角色导出为 .vavatar 时需要 Unity 项目（2022.3.22f1），导出完成后日常使用不再需要 Unity。"
       },
       {
-        "q": "只有 VRM 文件可以使用吗？",
-        "a": "可以。Avatar Live 已支持直接导入 VRM 0.x 和 1.0 文件。少数 VRM 0.x 模型可能因使用不受支持的特殊着色器而无法加载。"
+        "q": "只用 VRM 文件可以运行吗？",
+        "a": "可以。Avatar Live 支持直接加载 VRM 0.x 与 1.0 文件。少数 VRM 0.x 模型可能因特殊着色器兼容性问题而无法加载。"
       },
       {
         "q": "支持哪些着色器？",
-        "a": "角色使用的着色器会原样显示。我们已在 Poiyomi、lilToon 等 200 多种着色器上进行了测试。"
+        "a": "角色原本使用的着色器会直接呈现。我们已在 Poiyomi、lilToon 等 200 余种着色器上完成测试。"
       },
       {
         "q": "不用 OBS 也能进行 Discord 屏幕共享吗？",
-        "a": "可以。开启屏幕共享，然后在 Discord 中选择“Avatar Live Share Output”，游戏和角色就会一起共享。"
+        "a": "可以。开启屏幕共享后，在 Discord 中选择“Avatar Live Share Output”，即可将游戏画面、角色以及图片和文字图层一并共享。"
+      },
+      {
+        "q": "支持手持游戏手柄或赛车方向盘的姿势吗？",
+        "a": "支持。Pro 提供游戏手柄（Xbox · PlayStation）、赛车方向盘（270/540/900°）、街机摇杆（摇杆 · 无摇杆）、飞行摇杆与油门杆、数位板、音游控制器等 9 种手持控制器姿势，并随本机控制器输入实时驱动手指与部件动作。"
       },
       {
         "q": "Basic 和 Pro 有什么区别？",
-        "a": "Basic 是用于个人使用（包括与朋友之间的非公开 Discord 共享）的版本，Pro 是用于直播 · 公开发布视频 · 商业用途的版本。Pro 支持 4K 输出、无水印、摆姿势、姿势库、物体，以及直播联动和节点编辑器。"
+        "a": "Basic 面向个人使用（含与好友的非公开 Discord 共享），Pro 面向直播、公开发布视频与商业用途。Pro 额外支持 4K 输出、8K 照片、无水印、9 种控制器手持姿势、摆姿势与动作序列器、物体与我的房间（FBX）、MP4 录制，以及直播联动与节点编辑器。"
       },
       {
-        "q": "可以让角色对观众事件做出反应吗？",
-        "a": "可以。在 Pro 中连接 Twitch · CHZZK · SOOP 后，会配合关注 · 打赏 · 频道积分等事件，执行投掷物体、泼洒液体、切换灯光等动作。直播联动目前为测试版 (Beta)，遇到问题时请通过应用内的错误报告告诉我们。"
+        "q": "可以让角色响应观众的直播事件吗？",
+        "a": "可以。在 Pro 中连接 Twitch、CHZZK、SOOP 后，可配合关注、打赏、频道积分等事件自动触发投掷物体、泼洒液体、切换灯光等演出。直播联动目前为测试版 (Beta)，如遇问题欢迎通过应用内的错误报告反馈。"
       },
       {
-        "q": "Discord 的朋友也能让角色动起来吗？",
-        "a": "可以。把 Avatar Live 应用添加到 Discord 服务器或群组私信，并用连接码连接频道后，朋友就可以用按钮或 /反应 命令发送反应。仅在你的 Avatar Live 运行时有效。"
+        "q": "Discord 的好友也能和我的角色互动吗？",
+        "a": "可以。将 Avatar Live 应用添加到 Discord 服务器或群组私信并用连接码绑定频道后，好友即可通过按钮或 /反应 命令触发互动。仅在你的 Avatar Live 运行时生效。"
       },
       {
-        "q": "Basic 也能使用 DLC 房间吗？",
-        "a": "可以。在 BOOTH 购买的 DLC 房间在 Basic 中也能使用。在设置 → 许可证 → 输入其他代码中输入订单号后，房间就会出现在房间列表中。内置房间和房间部件编辑是 Pro 功能。"
+        "q": "可以用 AI 应用（MCP）来协助调整灯光或节点图吗？",
+        "a": "可以。在设置 → MCP（连接你的 AI）中开启允许 AI 连接后，本机的 Claude Code、Claude Desktop、Codex CLI、Cursor 等应用即可读取当前设置，并提出灯光、房间、屏幕共享与节点图修改方案。所有更改都需经你批准才会应用，且可随时撤销。"
+      },
+      {
+        "q": "Basic 版本也可以使用 DLC 房间吗？",
+        "a": "可以。在 BOOTH 购买的 DLC 房间在 Basic 下同样可用，只需在设置 → 许可证 → 输入其他代码中填入订单号即可显示在房间列表中。内置房间、我的房间（FBX）与房间编辑为 Pro 功能。"
       },
       {
         "q": "支持 Windows 以外的操作系统吗？",
-        "a": "仅支持 Windows 10 / 11（64 位）。"
+        "a": "目前仅支持 Windows 10 / 11（64 位）。"
       }
     ]
   },
   "cta": {
     "title": "你的角色，你的世界，你的直播。",
-    "sub": "用熟悉的 VRChat 角色，现在就开始吧。",
+    "sub": "带上熟悉的 VRChat 角色，现在就开播吧。",
     "primary": "购买 AVATAR LIVE",
     "secondary": "阅读指南"
   },

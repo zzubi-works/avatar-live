@@ -1,103 +1,104 @@
 # Editions and Licenses
 
-The usage rights of Avatar Live, external programs, and avatars/props are all different.
+Usage rights for Avatar Live itself, third-party tools, and your avatars or props are governed separately.
 
 ## Editions
 
-| Item | Basic | Pro |
+| Feature | Basic | Pro |
 |---|---|---|
-| Usage scope | Personal/private use | Broadcast/video public/commercial use |
-| Price | 1,990 yen | 3,980 yen |
-| Tracking/Avatar menu | Supported | Supported |
-| OBS/Camera output | Supported | Supported |
+| Usage scope | Personal and private use | Streaming, publishing videos, and commercial use |
+| Price | ¥1,990 | ¥3,980 |
+| Tracking, Avatar Menu, Wind and gravity (PhysBones) | Supported | Supported |
+| OBS, Virtual camera, VRChat OSC, Stream Deck, MCP | Supported | Supported |
 | Basic screen effects | Supported | Supported |
-| Photo saving | Supported | Supported |
+| Photo saving · Capture broadcast | Up to 1080p | Up to 8K |
 | Maximum output | 1080p | 4K |
-| Watermark | Yes | None |
-| Posing/Poses | — | Supported |
-| Props/Additional shared sources | — | Supported |
-| Multiple avatars/cameras | — | Supported |
-| Remote session/MP4 recording | — | Supported |
+| Watermark | Shown | None |
+| Held controller poses (9 controller types) | — | Supported |
+| Posing, Pose library, Motion Sequencer, Motion Player | — | Supported |
+| Objects and extra screen-share sources (including images and text) | — | Supported |
+| Multiple avatars and Studio cameras | — | Supported |
+| Remote sessions, MP4 recording, Capture shared screen | — | Supported |
 | Additional screen effects | — | Supported |
-| Broadcast integration / Simple setup (beta) | — | Supported |
+| Broadcast integration and Simple setup (beta) | — | Supported |
 | Node editor (beta) | View only | Supported |
-| Built-in rooms / room piece editing | — | Supported |
+| Built-in rooms, My rooms (FBX), and room editing | — | Supported |
 | DLC room packs | Sold separately | Sold separately |
 
-The price and sales conditions follow what is displayed on the BOOTH product page.
+Prices and sales terms follow the BOOTH product page.
 
-OBS and camera output include Spout2, NDI, and virtual camera. Basic screen effects refer to post-processing, and additional screen effects refer to post-processing effects and ambient occlusion.
+OBS and camera output include Spout2, NDI, and Virtual camera. Basic screen effects refer to Post-processing; additional screen effects refer to Post effect and Ambient occlusion. MCP can be connected on Basic as well, though Pro-only capabilities (such as editing node graphs or Pro lighting) require Pro.
 
-## Activation and Upgrade
+## Activation and Upgrades
 
-- One license is used by one person on one PC.
-- Internet connection is required for activation and license verification.
-- Direct transfer to another PC is possible once. Further transfers are reviewed upon inquiry.
-- Basic → Pro: After purchasing the upgrade, enter it in Settings → License → Enter another code.
-- Purchase during trial: Enter the license in Settings → License → Enter another code.
-- DLC room packs: Enter the BOOTH order number in the same Enter another code. Your license stays as it is, and that PC can now download the room pack. Direct transfer to another PC is possible once.
+- Each license is for one user on one PC.
+- An internet connection is required for activation and license verification.
+- Self-service transfer to another PC is available once; additional transfers are reviewed upon request.
+- Basic → Pro: After buying the upgrade, enter the code under Settings → License → Enter another code.
+- Buying during a trial: Enter your license code under Settings → License → Enter another code.
+- DLC room packs: Enter your BOOTH order number in the same Enter another code field. Your license stays unchanged and that PC gains download access to the room pack. Transfer to another PC is available once.
 
-Redistribution, rental, sharing, modification, or circumvention of protection measures of the program or license code is not allowed. For more details, please refer to the [Terms of Use](legal-terms.md).
+Redistributing, renting, sharing, modifying, or circumventing protection on the software or license codes is prohibited. See the [Terms of Use](legal-terms.md) for full details.
 
 ## NDI
 
-NDI® is a registered trademark of Vizrt NDI AB. [NDI Official Website](https://ndi.video/)
+NDI® is a registered trademark of Vizrt NDI AB. [Official NDI website](https://ndi.video/)
 
-It is an external technology used for delivering network video.
+An external technology used to transmit video over a network.
 
-- The NDI Runtime included in Avatar Live follows the NDI SDK license.
-- The full license text is located in the program's `AvatarLive_Data/Plugins/x86_64/Processing.NDI.Lib.Licenses.txt`.
-- [NDI Tools](https://ndi.video/tools/) is a program that must be downloaded separately. It is not included with Avatar Live.
-- [DistroAV](https://github.com/DistroAV/DistroAV) received from OBS is a separate project and follows the license of that project.
+- The NDI Runtime bundled with Avatar Live is governed by the NDI SDK license.
+- The full license text is available inside the app folder at `AvatarLive_Data/Plugins/x86_64/Processing.NDI.Lib.Licenses.txt`.
+- [NDI Tools](https://ndi.video/tools/) is downloaded separately and is not bundled with Avatar Live.
+- [DistroAV](https://github.com/DistroAV/DistroAV) for OBS is an independent project governed by its own license.
 
-[NDI SDK Usage Conditions](https://docs.ndi.video/all/developing-with-ndi/sdk/licensing) · [How to Connect NDI](09-output.md#ndi)
+[NDI SDK licensing terms](https://docs.ndi.video/all/developing-with-ndi/sdk/licensing) · [How to connect NDI](09-output.md#ndi)
 
 ## Spout2
 
-An external technology for transferring video between programs on the same Windows PC.
+An external technology for sharing video frames between applications on the same Windows PC.
 
-- [KlakSpout](https://github.com/keijiro/KlakSpout), used for Avatar Live's Spout2 integration, follows the Unlicense. The full text can be found in the third-party notices of the distributed package.
-- The [OBS Spout2 Capture Plugin](https://github.com/Off-World-Live/obs-spout2-plugin) is a separate installer and follows the GPL v2 terms of the project.
-- Purchasing Avatar Live does not transfer any copyrights or separate rights of the OBS plugin.
+- [KlakSpout](https://github.com/keijiro/KlakSpout), used for Avatar Live's Spout2 integration, is released under the Unlicense. See the third-party notices bundled with the app for the full text.
+- The [OBS Spout2 Capture plugin](https://github.com/Off-World-Live/obs-spout2-plugin) is installed separately and is governed by the GPL v2 license.
+- Purchasing Avatar Live does not transfer copyrights or separate rights to the OBS plugin.
 
-[How to Connect Spout2](09-output.md#spout2)
+[How to connect Spout2](09-output.md#spout2)
 
 ## VB-CABLE
 
-A separate virtual audio driver created by [VB-Audio Software](https://vb-audio.com/Cable/).
+A separate virtual audio driver developed by [VB-Audio Software](https://vb-audio.com/Cable/).
 
-- VB-CABLE is donationware, and the usage, distribution, and licensing conditions are determined by VB-Audio.
-- The install button is the path to install the original driver from VB-Audio. It is not a driver developed by Avatar Live.
-- For the required licenses and sponsorships, please check [VB-Audio official license guide](https://vb-audio.com/Services/licensing.htm).
-- Purchasing or upgrading to Avatar Live Pro does not grant a separate license for VB-CABLE.
+- VB-CABLE is donationware; usage, distribution, and licensing terms are set by VB-Audio.
+- The in-app install button runs VB-Audio's original driver installer — it is not a driver developed by Avatar Live.
+- Check the [VB-Audio official licensing page](https://vb-audio.com/Services/licensing.htm) for licensing and donation terms.
+- Purchasing Avatar Live or upgrading to Pro does not include a separate license for VB-CABLE.
 
 ## Avatars and Props
 
-The rights to content such as avatars, costumes, textures, shaders, poses, and 3D props belong to each original creator.
+Rights to avatars, outfits, textures, shaders, poses, and 3D props belong to their respective original creators.
 
-When using it for broadcasting, please check the following points and the usage regulations of each original creator before use.
+Before using any asset in a broadcast or video, verify each creator's terms on the following points:
 
-| Considerations | Protocols to Check |
+| Consideration | What to check in the creator's terms |
 |---|---|
-| Broadcasting·Video Release | Check whether the original creator allows broadcasting or commercial use. |
-| File Modification·Conversion | Check the original creator's modification·conversion conditions. |
-| Remote Session Transfer | Check whether data transfer and temporary storage are allowed on another PC. |
-| Provided to others | Check permission for redistribution or provision to third parties. |
+| Streaming and publishing videos | Whether broadcasting and commercial use are permitted. |
+| Modifying or converting files | Rules governing edits and format conversions. |
+| Remote session transmission | Whether sending data to another PC and temporary caching are allowed. |
+| Providing to others | Whether redistribution or sharing with third parties is permitted. |
 
-Before using avatars and props, check the rights and usage rules of each original creator. It is the user's responsibility to obtain the necessary permissions and follow the rules.
+Always check each original creator's rights and license terms before using avatars or props. You are responsible for obtaining any required permissions and complying with those terms.
 
-Purchasing or using features of Avatar Live does not grant permission to use the content. Avatar Live and its developers are not responsible for any rights violations or disputes arising from the user's use, modification, transmission, or distribution of content.
+Purchasing or using Avatar Live does not substitute for permission to use third-party content. Avatar Live and its developers accept no liability for copyright infringement or disputes arising from your use, modification, transmission, or distribution of content.
 
 ## Open Source and Independence
 
-The included open-source components are subject to their respective licenses. Please check the notices provided with the program and Exporter.
+Included open-source components remain subject to their respective licenses; refer to the notices bundled with Avatar Live and Avatar Exporter.
 
-Avatar Live and Avatar Exporter are independent products of Curious Bobby Co. They do not distribute VRChat SDK, NDMF, Modular Avatar, or VRCFury, and are not official or approved products of those developers. They do not access VRChat accounts or servers.
+Avatar Live and Avatar Exporter are independent products of Curious Bobby Co. They do not distribute VRChat SDK, NDMF, Modular Avatar, or VRCFury, are not official or endorsed products of those developers, and do not connect to VRChat accounts or servers.
 
 ## Experimental Features
 
-Features shown as experimental in the app may behave differently depending on the device and environment. Check the required device and [support scope](12-troubleshooting.md#supported-scope) before purchasing.
+Features marked experimental in the app may behave differently depending on your hardware and environment. Review hardware requirements and [Supported Scope](12-troubleshooting.md#supported-scope) before purchasing.
 
 ## Related Documents
 
-[Terms of Service](legal-terms.md) · [Privacy Policy](legal-privacy.md) · [Refund Policy](legal-refund.md) · [Seller Information](legal-seller.md)
+[Terms of Use](legal-terms.md) · [Privacy Policy](legal-privacy.md) · [Refund Policy](legal-refund.md) · [Seller Information](legal-seller.md)

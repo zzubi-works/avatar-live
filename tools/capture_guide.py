@@ -125,6 +125,8 @@ def take_shot(port, shot, out):
             image = source.copy()
         image.paste(image.crop(area).filter(ImageFilter.GaussianBlur(9)), area[:2])
         image.save(path)
+    for text in shot.get("cleanup", []):
+        command(port, text)
     print("saved", shot["name"], size, flush=True)
     return {**shot, "size": size, "crop": crop, "pageDrawn": state["pageTitle"]}
 

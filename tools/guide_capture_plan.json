@@ -33,13 +33,37 @@
     ]
   },
   {
+    "name": "guide-mesh-search",
+    "page": "AvatarMenu",
+    "open": [
+      "menu.meshes"
+    ],
+    "focus": "menu.meshes",
+    "commands": [
+      "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
+    ]
+  },
+  {
     "name": "guide-devices",
     "page": "Input",
     "open": [
       "tracking.quality"
     ],
     "panel": true,
-    "bottom": 950,
+    "bottom": 980,
+    "commands": [
+      "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
+    ]
+  },
+  {
+    "name": "guide-webcam-advanced",
+    "page": "Input",
+    "open": [
+      "tracking.quality",
+      "tracking.quality.advanced"
+    ],
+    "focus": "tracking.quality",
+    "panel": true,
     "commands": [
       "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
     ]
@@ -67,6 +91,21 @@
     ]
   },
   {
+    "name": "guide-vrcft",
+    "page": "Input",
+    "commands": [
+      "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}",
+      "connect set {\"FaceInput\":\"VRCFT\",\"FaceInputOn\":false}"
+    ],
+    "open": [
+      "tracking.sources"
+    ],
+    "focus": "tracking.sources",
+    "cleanup": [
+      "connect set {\"FaceInput\":\"MediaPipe\",\"FaceInputOn\":false}"
+    ]
+  },
+  {
     "name": "guide-phone",
     "page": "Input",
     "commands": [
@@ -76,7 +115,10 @@
     "open": [
       "tracking.sources"
     ],
-    "focus": "tracking.sources"
+    "focus": "tracking.sources",
+    "cleanup": [
+      "connect set {\"FaceInput\":\"MediaPipe\",\"FaceInputOn\":false}"
+    ]
   },
   {
     "name": "guide-vmc",
@@ -90,6 +132,22 @@
       "vmc.settings"
     ],
     "focus": "vmc.settings",
+    "panel": true,
+    "cleanup": [
+      "source Body Webcam"
+    ]
+  },
+  {
+    "name": "guide-vmc-receivers",
+    "page": "Input",
+    "commands": [
+      "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
+    ],
+    "open": [
+      "tracking.external",
+      "vmc.receiver.sample-vmc-2"
+    ],
+    "focus": "vmc.receiver.sample-vmc-2",
     "panel": true
   },
   {
@@ -152,7 +210,7 @@
       "motion.sway",
       "motion.breathing"
     ],
-    "scroll": 550,
+    "focus": "motion.head",
     "panel": true,
     "commands": [
       "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
@@ -178,7 +236,7 @@
       "desk.keyboard",
       "desk.mouse"
     ],
-    "scroll": 1000,
+    "focus": "hands.desk",
     "panel": true,
     "commands": [
       "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
@@ -294,9 +352,9 @@
     ],
     "crop": [
       98,
-      205,
-      648,
-      475
+      200,
+      597,
+      510
     ],
     "commands": [
       "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
@@ -311,8 +369,8 @@
     "crop": [
       98,
       300,
-      648,
-      665
+      597,
+      670
     ],
     "commands": [
       "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
@@ -330,13 +388,40 @@
     ]
   },
   {
+    "name": "guide-broadcast-record",
+    "page": "photo",
+    "open": [
+      "rec.video",
+      "rec.broadcast"
+    ],
+    "focus": "rec.video",
+    "panel": true,
+    "commands": [
+      "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
+    ]
+  },
+  {
+    "name": "guide-vrchat-osc",
+    "page": "Stream",
+    "open": [
+      "out.external",
+      "cn.vrchat",
+      "cn.vmcout"
+    ],
+    "focus": "out.external",
+    "commands": [
+      "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
+    ]
+  },
+  {
     "name": "guide-share",
     "page": "Share",
     "open": [
       "share.state",
-      "share.target",
-      "share.audio",
-      "share.overlay"
+      "share.overlay",
+      "share.ws.sources",
+      "share.ws.audio",
+      "share.ws.presets"
     ],
     "panel": true,
     "commands": [
@@ -411,6 +496,18 @@
       "settings.hotkeys.global"
     ],
     "focus": "settings.hotkeys",
+    "commands": [
+      "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
+    ]
+  },
+  {
+    "name": "guide-streamdeck",
+    "page": "Settings",
+    "open": [
+      "settings.hotkeys",
+      "settings.streamdeck"
+    ],
+    "focus": "settings.streamdeck",
     "commands": [
       "studio post {\"Enabled\": true, \"Bloom\": false, \"ColorGrading\": false, \"Vignette\": false, \"Grain\": false, \"ChromaticAberration\": false, \"DepthOfField\": false, \"MotionBlur\": false, \"Beautify\": {\"Enabled\": false}, \"Hbao\": {\"Enabled\": false}}"
     ]
@@ -777,8 +874,8 @@
     "open": [],
     "crop": [
       98,
-      220,
-      648,
+      215,
+      597,
       515
     ],
     "commands": [

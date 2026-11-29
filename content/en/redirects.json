@@ -2,20 +2,20 @@
   "02-avatar-exporter": {
     "to": "01-getting-started#export-avatar",
     "anchors": {
-      "install-exporter": "01-getting-started#install-exporter",
+      "install-exporter": "01-getting-started#install-the-exporter",
       "create-an-avatar-file": "01-getting-started#create-an-avatar-file",
-      "when-modifying-the-avatar": "01-getting-started#when-modifying-the-avatar",
-      "when-export-does-not-work": "01-getting-started#when-export-does-not-work"
+      "when-modifying-the-avatar": "01-getting-started#updating-your-avatar",
+      "when-export-does-not-work": "01-getting-started#if-exporting-fails"
     }
   },
   "03-launcher-and-library": {
     "to": "01-getting-started#avatar-library",
     "anchors": {
-      "splash-screen": "01-getting-started#splash-screen",
-      "choose-a-device-to-start-with": "01-getting-started#choose-a-device-to-start-with",
-      "avatar-to-use-for-next-launch": "01-getting-started#avatar-to-use-for-next-launch",
-      "change-while-running": "01-getting-started#change-while-running",
-      "when-things-dont-start-well": "01-getting-started#when-things-dont-start-well"
+      "splash-screen": "01-getting-started#start-screen",
+      "choose-a-device-to-start-with": "01-getting-started#choose-startup-devices",
+      "avatar-to-use-for-next-launch": "01-getting-started#avatar-for-next-launch",
+      "change-while-running": "01-getting-started#switching-avatars-while-running",
+      "when-things-dont-start-well": "01-getting-started#if-startup-fails"
     }
   },
   "04-main-window": {
@@ -24,8 +24,8 @@
       "left-menu": "01-getting-started#left-menu",
       "using-the-settings-panel": "01-getting-started#using-the-settings-panel",
       "camera-toolbar": "01-getting-started#camera-toolbar",
-      "work-screen-and-transmission-screen": "01-getting-started#work-screen-and-transmission-screen",
-      "frequently-used-operations": "01-getting-started#frequently-used-operations"
+      "work-screen-and-transmission-screen": "01-getting-started#work-view-and-output-view",
+      "frequently-used-operations": "01-getting-started#common-controls"
     }
   },
   "08-camera-effects": {
@@ -40,7 +40,7 @@
       "chromatic-aberration": "08-scene#chromatic-aberration",
       "depth-of-field": "08-scene#depth-of-field",
       "motion-blur": "08-scene#motion-blur",
-      "advanced-post-effects-pro": "08-scene#advanced-post-effects-pro",
+      "advanced-post-effects-pro": "08-scene#post-effects-pro",
       "color-and-tone": "08-scene#color-and-tone",
       "sharpening-and-dithering": "08-scene#sharpening-and-dithering",
       "bloom-1": "08-scene#bloom-1",
@@ -53,29 +53,29 @@
       "blur": "08-scene#blur",
       "pixelation": "08-scene#pixelation",
       "ambient-occlusion-pro": "08-scene#ambient-occlusion-pro",
-      "compare-before-and-after": "08-scene#compare-before-and-after"
+      "compare-before-and-after": "08-scene#before-and-after-comparison"
     }
   },
   "08-rooms": {
     "to": "08-scene#dlc-room-packs",
     "anchors": {
-      "buy-and-register-in-the-app": "08-scene#buy-and-register-in-the-app",
-      "download-rooms": "08-scene#download-rooms",
+      "buy-and-register-in-the-app": "08-scene#buying-and-registering-in-the-app",
+      "download-rooms": "08-scene#downloading-rooms",
       "what-changes-when-you-choose-a-room": "08-scene#what-changes-when-you-choose-a-room",
-      "walls-that-block-the-camera": "08-scene#walls-that-block-the-camera",
+      "walls-that-block-the-camera": "08-scene#walls-blocking-the-camera",
       "tips": "08-scene#tips"
     }
   },
   "09-interactions": {
     "to": "09-broadcast#simple-setup",
     "anchors": {
-      "making-a-new-item": "09-broadcast#making-a-new-item",
+      "making-a-new-item": "09-broadcast#creating-a-new-rule",
       "examples": "09-broadcast#examples",
-      "expanding-an-item": "09-broadcast#expanding-an-item",
+      "expanding-an-item": "09-broadcast#expanding-a-rule",
       "triggers": "09-broadcast#triggers",
       "actions": "09-broadcast#actions",
-      "cooldown-and-per-viewer-limit": "09-broadcast#cooldown-and-per-viewer-limit",
-      "testing-and-checking-problems": "09-broadcast#testing-and-checking-problems"
+      "cooldown-and-per-viewer-limit": "09-broadcast#cooldown-and-per-viewer-limits",
+      "testing-and-checking-problems": "09-broadcast#testing-and-troubleshooting"
     }
   },
   "09-node-editor": {
@@ -85,7 +85,7 @@
       "opening-the-editor": "09-broadcast#opening-the-editor",
       "nodes-and-links": "09-broadcast#nodes-and-links",
       "example-pour-water-for-a-donation-of-10000-won-or-more": "09-broadcast#example-pour-water-for-a-donation-of-10000-won-or-more",
-      "when-you-edit-a-simple-setup-item-in-the-node-editor": "09-broadcast#when-you-edit-a-simple-setup-item-in-the-node-editor",
+      "when-you-edit-a-simple-setup-item-in-the-node-editor": "09-broadcast#editing-a-simple-setup-rule-in-the-node-editor",
       "sharing-graphs": "09-broadcast#sharing-graphs"
     }
   },
@@ -104,8 +104,8 @@
   "09-session": {
     "to": "09-broadcast#remote-collaboration",
     "anchors": {
-      "host-open-a-room": "09-broadcast#host-open-a-room",
-      "participant-join-a-room": "09-broadcast#participant-join-a-room",
+      "host-open-a-room": "09-broadcast#host-opening-a-room",
+      "participant-join-a-room": "09-broadcast#participant-joining-a-room",
       "avatar-display-and-placement": "09-broadcast#avatar-display-and-placement",
       "before-sending-your-avatar": "09-broadcast#before-sending-your-avatar",
       "troubleshooting-connections": "09-broadcast#troubleshooting-connections",
@@ -116,12 +116,12 @@
     "to": "08-scene#posing-pro",
     "anchors": {
       "posing": "08-scene#posing-pro",
-      "tracking-by-posture": "05-avatar-menu#tracking-by-posture",
-      "basic-stance-and-ready-position": "05-avatar-menu#basic-stance-and-ready-position",
+      "tracking-by-posture": "05-avatar-menu#per-pose-tracking",
+      "basic-stance-and-ready-position": "05-avatar-menu#default-and-afk-poses",
       "pose-library": "08-scene#pose-library-pro",
-      "object": "08-scene#object-pro",
-      "my-expressions": "05-avatar-menu#my-expression",
-      "auto-expressions": "07-motion#auto-expressions"
+      "object": "08-scene#objects-pro",
+      "my-expressions": "05-avatar-menu#my-expressions",
+      "auto-expressions": "07-motion#automatic-expressions"
     }
   }
 }

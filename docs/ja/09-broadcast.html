@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>配信 — AVATAR LIVE</title>
-<meta name="description" content="2.2.0 で追加された機能です。2.1.2 以前にはありません。">
+<meta name="description" content="Twitch・CHZZK・SOOP の視聴者イベントや Discord のフレンドのリアクションを受け取り、アバターを反応させます。配信連携は Pro 機能で、現在はベータ版です。実際の配信で問題が起きた場合は エラーレポート からお知らせください。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/09-broadcast.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/09-broadcast.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/09-broadcast.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/09-broadcast.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/09-broadcast.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AVATAR LIVE">
 <meta property="og:title" content="配信 — AVATAR LIVE">
-<meta property="og:description" content="2.2.0 で追加された機能です。2.1.2 以前にはありません。">
+<meta property="og:description" content="Twitch・CHZZK・SOOP の視聴者イベントや Discord のフレンドのリアクションを受け取り、アバターを反応させます。配信連携は Pro 機能で、現在はベータ版です。実際の配信で問題が起きた場合は エラーレポート からお知らせください。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ja/09-broadcast.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ja.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=67f5ca41db">
+<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <script src="../assets/site.js?v=dd342080d5" defer></script>
 </head>
@@ -45,9 +45,7 @@
   <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>ガイド目次</button>
   <aside class="docs-side" id="docs-side"><nav aria-label="ガイド目次"><p class="side-h">ガイド</p><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="05-avatar-menu.html">アバターメニュー</a></li><li><a href="06-devices.html">デバイス</a></li><li><a href="07-motion.html">動き</a></li><li><a href="08-scene.html">スタジオ</a></li><li><a href="09-output.html">出力</a></li><li><a href="09-broadcast.html" aria-current="page">配信</a></li><li><a href="10-settings.html">設定</a></li></ul><p class="side-h">ヘルプ</p><ul><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul><p class="side-h">規約・ポリシー</p><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul><p class="side-h">更新履歴</p><ul><li><a href="updates.html">更新履歴</a></li></ul></nav></aside>
   <main id="main" class="docs-main"><article class="prose"><h1 id="配信">配信<a class="anchor" href="#配信" aria-hidden="true" tabindex="-1">#</a></h1>
-<blockquote class="callout tip"><p>2.2.0 で追加された機能です。2.1.2 以前にはありません。</p>
-</blockquote>
-<p>Twitch・CHZZK・SOOPの視聴者イベントや、Discordの友達のリアクションを受け取って、アバターが反応するようにします。配信連携はPro機能で、現在はベータです。実際の配信で問題が起きたら、<a href="12-troubleshooting.html#配信連携がうまくいかないとき">エラーレポート</a>でお知らせください。</p>
+<p>Twitch・CHZZK・SOOP の視聴者イベントや Discord のフレンドのリアクションを受け取り、アバターを反応させます。配信連携は Pro 機能で、現在はベータ版です。実際の配信で問題が起きた場合は <a href="12-troubleshooting.html#配信連携がうまくいかないとき">エラーレポート</a> からお知らせください。</p>
 <p>配信ページには2つのタブがあります。</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
@@ -59,24 +57,24 @@
 <tbody>
 <tr>
 <td>インタラクション</td>
-<td>イベントが届いたときに何をするかを決めます。<a href="#かんたん設定">かんたん設定</a>、<a href="#ノードエディター">ノードエディター</a>、<a href="#倒れる起き上がる">倒れる・寄付表示・テスト</a>があります。</td>
+<td>イベントが届いたときの反応を設定します。<a href="#かんたん設定">かんたん設定</a>、<a href="#ノードエディター">ノードエディター</a>、<a href="#倒れる起き上がる">倒れる・寄付表示・テスト</a> があります。</td>
 </tr>
 <tr>
 <td>接続</td>
-<td>プラットフォームのアカウントとDiscordのチャンネルを接続し、WebSocketと<a href="#リモートコラボ配信">リモート合同配信</a>のセッションを開きます。</td>
+<td>プラットフォームアカウントや Discord チャンネルを接続し、WebSocket や <a href="#リモートコラボ配信">リモートコラボ配信</a> のセッションを開きます。</td>
 </tr>
 </tbody>
 </table></div>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-broadcast-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-broadcast-connect.webp" width="550" height="578" style="--image-width:550px" alt="配信 › 接続タブのプラットフォーム一覧" loading="lazy" decoding="async"></a><figcaption>配信 › 接続タブのプラットフォーム一覧</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-broadcast-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-broadcast-connect.webp" width="499" height="578" style="--image-width:499px" alt="配信 › 接続タブのプラットフォーム一覧" loading="lazy" decoding="async"></a><figcaption>配信 › 接続タブのプラットフォーム一覧</figcaption></figure>
 <h2 id="接続">接続<a class="anchor" href="#接続" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="twitchchzzksoopの接続">Twitch・CHZZK・SOOPの接続<a class="anchor" href="#twitchchzzksoopの接続" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="twitchchzzksoop-の接続">Twitch・CHZZK・SOOP の接続<a class="anchor" href="#twitchchzzksoop-の接続" aria-hidden="true" tabindex="-1">#</a></h3>
 <ol>
 <li>配信 → 接続を開きます。</li>
-<li>接続するプラットフォームのスイッチをオンにします。</li>
-<li>ブラウザーに開いたプラットフォームのログイン画面で、自分の配信アカウントにログインし、権限を許可します。</li>
-<li>カードに接続済みと表示されれば、イベントを受け取る準備は完了です。</li>
+<li>接続したいプラットフォームのスイッチをオンにします。</li>
+<li>ブラウザーに開いたログイン画面で配信用アカウントにログインし、権限を許可します。</li>
+<li>カードに接続済みと表示されればイベント受信の準備は完了です。</li>
 </ol>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-twitch.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-twitch.webp" width="550" height="227" style="--image-width:550px" alt="Twitchカードのウィスパー・デバッグログ設定" loading="lazy" decoding="async"></a><figcaption>Twitchカードのウィスパー・デバッグログ設定</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-twitch.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-twitch.webp" width="499" height="227" style="--image-width:499px" alt="Twitch カードのウィスパー・デバッグログ設定" loading="lazy" decoding="async"></a><figcaption>Twitch カードのウィスパー・デバッグログ設定</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -87,7 +85,7 @@
 <tbody>
 <tr>
 <td>Twitch</td>
-<td>チャンネルポイント使用、チャット、フォロー、サブスク（ギフト・サブスクメッセージを含む）、ビッツ、レイド、ハイプトレイン、ウィスパー</td>
+<td>チャンネルポイント交換、チャット、フォロー、サブスク（ギフト・サブスクメッセージ含む）、ビッツ、レイド、ハイプトレイン、ウィスパー</td>
 </tr>
 <tr>
 <td>CHZZK</td>
@@ -99,49 +97,49 @@
 </tr>
 </tbody>
 </table></div>
-<p>スイッチをオフにすると、それ以上イベントを受け取りません。保存されたログインとルールは削除されません。デバッグログをオンにすると、受け取ったイベントが診断ログに詳しく残ります。</p>
-<blockquote class="callout privacy"><p>Twitch・CHZZK・SOOPのログインは、Avatar Liveのサーバーを経由して接続します。ログイン情報はご自身のPCにだけ保存され、サーバーには残りません。</p>
+<p>スイッチをオフにするとイベント受信を停止します。保存済みのログイン情報やルールは消えません。デバッグログをオンにすると、受信したイベントが診断ログに詳しく記録されます。</p>
+<blockquote class="callout privacy"><p>Twitch・CHZZK・SOOP のログインは Avatar Live サーバーを経由して接続されます。ログイン情報はご自身の PC にのみ保存され、サーバー側には残りません。</p>
 </blockquote>
-<h3 id="discordの接続">Discordの接続<a class="anchor" href="#discordの接続" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>配信を見ていない友達も、Discordのチャンネルでボタンや<code>/リアクション</code>コマンドを使ってアバターを動かせます。Avatar Liveのアプリが起動しているときだけ動作します。</p>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-discord.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-discord.webp" width="550" height="861" style="--image-width:550px" alt="Discordカードのリアクション一覧" loading="lazy" decoding="async"></a><figcaption>Discordカードのリアクション一覧</figcaption></figure>
-<h4 id="1-discordアプリを追加する">1. Discordアプリを追加する<a class="anchor" href="#1-discordアプリを追加する" aria-hidden="true" tabindex="-1">#</a></h4>
-<p><a href="https://discord.com/oauth2/authorize?client_id=1563157504995754014">Avatar Live Discordアプリを追加する</a>を開き、追加先を選びます。アプリが求めるのはコマンド（<code>applications.commands</code>）の権限だけです。メッセージを読んだり、サーバーを管理したりはしません。</p>
+<h3 id="discord-接続">Discord 接続<a class="anchor" href="#discord-接続" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>配信を見ていないフレンドでも、Discord チャンネル上のボタンや <code>/リアクション</code> コマンドからアバターを動かせます。Avatar Live アプリが起動している間のみ動作します。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-discord.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-discord.webp" width="499" height="852" style="--image-width:499px" alt="Discord カードのリアクション一覧" loading="lazy" decoding="async"></a><figcaption>Discord カードのリアクション一覧</figcaption></figure>
+<h4 id="1-discord-アプリを追加する">1. Discord アプリを追加する<a class="anchor" href="#1-discord-アプリを追加する" aria-hidden="true" tabindex="-1">#</a></h4>
+<p><a href="https://discord.com/oauth2/authorize?client_id=1563157504995754014">Avatar Live Discord アプリを追加する</a> を開き、追加先を選びます。アプリが要求するのはコマンド（<code>applications.commands</code>）の権限のみで、メッセージの読み取りやサーバー管理は行いません。</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
 <th>追加先</th>
-<th>使う場合</th>
+<th>使うケース</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>サーバーに追加</td>
-<td>自分のDiscordサーバーのチャンネルで使います。サーバーの管理権限が必要です。友達は何もインストールしません。</td>
+<td>自分の Discord サーバーのチャンネルで使う場合です。サーバー管理権限が必要で、フレンド側は何も導入する必要がありません。</td>
 </tr>
 <tr>
 <td>自分のアカウントに追加</td>
-<td>サーバーがない場合や、グループDMで使います。グループDMでコマンドを直接入力するには、その友達もアプリを自分のアカウントに追加する必要があります。インストールしていない友達は、自分が投稿したボタンを押します。</td>
+<td>サーバーがない場合やグループ DM で使う場合です。グループ DM でコマンドを直接入力するにはそのフレンドもアカウントにアプリを追加する必要があり、未導入のフレンドは投稿されたボタンから反応できます。</td>
 </tr>
 </tbody>
 </table></div>
 <h4 id="2-チャンネルを接続する">2. チャンネルを接続する<a class="anchor" href="#2-チャンネルを接続する" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
-<li>アプリで配信 → 接続 → Discordのスイッチをオンにします。</li>
-<li>接続コードを作るを押します。8桁のコードが10分間表示されます。</li>
-<li>接続するDiscordのチャンネルで<code>/接続</code>コマンドを選び、コード欄にそのコードを入力して送信します。</li>
-<li>アプリに「接続しますか？」というウィンドウが表示されたら、サーバーとチャンネルの名前を確認して接続を押します。</li>
-<li>接続済みチャンネルの一覧に、そのチャンネルが表示されます。</li>
+<li>アプリで配信 → 接続 → Discord のスイッチをオンにします。</li>
+<li>接続コードを作るを押します。8 桁のコードが 10 分間表示されます。</li>
+<li>接続したい Discord チャンネルで <code>/接続</code> コマンドを選び、コード欄にそのコードを入力して送信します。</li>
+<li>アプリに「チャンネルを接続しますか？」と表示されたら、サーバー名とチャンネル名を確認して接続を押します。</li>
+<li>接続済みチャンネル一覧にそのチャンネルが表示されます。</li>
 </ol>
-<p>コードは1回だけ使えます。他の人がすでに接続したチャンネルは接続できません。</p>
+<p>コードは1回限り有効です。すでに別の人が接続しているチャンネルには重複接続できません。</p>
 <h4 id="3-リアクションボタンを投稿する">3. リアクションボタンを投稿する<a class="anchor" href="#3-リアクションボタンを投稿する" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
-<li>接続したチャンネルで<code>/パネル</code>を送信します。リアクション一覧のリアクションがボタンとして投稿されます。</li>
-<li>友達がボタンを押すか、<code>/リアクション</code>でリアクションを選ぶと、そのリアクションを処理するルールが実行されます。</li>
-<li>Discordのメッセージに、誰が何をしたかが表示されます。</li>
+<li>接続したチャンネルで <code>/パネル</code> を送信します。リアクション一覧の項目がボタンとして投稿されます。</li>
+<li>フレンドがボタンを押すか <code>/リアクション</code> で選ぶと、対応するルールが実行されます。</li>
+<li>Discord のメッセージ上に、誰が何を実行したかが表示されます。</li>
 </ol>
-<p>リアクション一覧では、ボタンごとに名前・絵文字・値・ルールを決めます。値は、ルールの最小・最大個数の条件が見る数です。ルールを押すとルールが順に切り替わり、選んだルールのDiscordリアクショントリガーがオンになります。</p>
-<h4 id="discordのコマンド">Discordのコマンド<a class="anchor" href="#discordのコマンド" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>リアクション一覧ではボタンごとに名前・絵文字・値（最大 1,000,000）・処理ルールを設定します。値はルールの最小・最大個数条件で参照される数値です。処理ルールをクリックするとルールが順に切り替わり、選んだルールの Discord リアクショントリガーがオンになります。</p>
+<h4 id="discord-のコマンド">Discord のコマンド<a class="anchor" href="#discord-のコマンド" aria-hidden="true" tabindex="-1">#</a></h4>
 <div class="table-wrap" tabindex="0"><table>
 <thead>
 <tr>
@@ -154,7 +152,7 @@
 <tr>
 <td><code>/接続 コード:</code></td>
 <td>自分</td>
-<td>このチャンネルを自分のAvatar Liveに接続します。</td>
+<td>このチャンネルを自分の Avatar Live に接続します。</td>
 </tr>
 <tr>
 <td><code>/接続解除</code></td>
@@ -164,58 +162,58 @@
 <tr>
 <td><code>/パネル</code></td>
 <td>自分・サーバー管理者</td>
-<td>リアクションボタンを投稿します。グループDMでも使えます。</td>
+<td>リアクションボタンを投稿します。グループ DM でも使えます。</td>
 </tr>
 <tr>
 <td><code>/リアクション</code></td>
-<td>友達</td>
-<td>リアクションを1つ選びます。選ばなければ最初のリアクションです。</td>
+<td>フレンド</td>
+<td>リアクションを1つ選びます。指定しない場合は先頭のリアクションが実行されます。</td>
 </tr>
 <tr>
 <td><code>/ポイント</code> <code>/出席</code> <code>/ギフト</code> <code>/ランキング</code></td>
-<td>友達</td>
-<td>ポイントゲームのポイントを確認し、貯め、分け合います。</td>
+<td>フレンド</td>
+<td>ポイントゲームのポイント確認・獲得・譲渡を行います。</td>
 </tr>
 <tr>
 <td><code>/ルーレット</code> <code>/スロット</code> <code>/ハイアンドロー</code> <code>/ブラックジャック</code> <code>/対決</code> <code>/予想</code> <code>/宝くじ</code> <code>/レース</code> <code>/クイズ</code> <code>/ボス戦</code></td>
-<td>友達</td>
+<td>フレンド</td>
 <td>ポイントゲームのミニゲームです。</td>
 </tr>
 </tbody>
 </table></div>
-<p>Discordの言語が英語の場合、コマンドも<code>/link</code>、<code>/unlink</code>、<code>/panel</code>、<code>/react</code>のように英語の名前で表示されます。</p>
-<p>ポイントゲームのルールとポイントの値は、Discordカードのポイントゲームで決めます。ポイントはこのPCにチャンネルごとに保存されます。</p>
-<blockquote class="callout privacy"><p>Discordとアプリの間は、開発者のサーバーが中継します。友達のDiscordの名前とプロフィール画像が自分のアプリに届き、表示とステッカーに使われます。アプリがDiscordに自分から投稿することはなく、友達のコマンドにだけ応答します。</p>
+<p>Discord の表示言語が英語の場合、コマンドも <code>/link</code>、<code>/unlink</code>、<code>/panel</code>、<code>/react</code> のような英語名で表示されます。</p>
+<p>ポイントゲームのルールや付与ポイントは Discord カードのポイントゲームから設定します。ポイントはチャンネルごとにこの PC へ保存されます。</p>
+<blockquote class="callout privacy"><p>Discord とアプリの間は開発者サーバーが中継します。フレンドの Discord 名とプロフィール画像がアプリへ届き、表示やステッカーに使われます。アプリから Discord へ勝手に投稿することはなく、フレンドのコマンドにのみ応答します。</p>
 </blockquote>
 <h3 id="websocket">WebSocket<a class="anchor" href="#websocket" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-websocket.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-websocket.webp" width="550" height="172" style="--image-width:550px" alt="WebSocketカードのポート設定" loading="lazy" decoding="async"></a><figcaption>WebSocketカードのポート設定</figcaption></figure>
-<p>他のプログラムが、このPCの中でAvatar Liveとイベントをやり取りできるようにします。初期設定はオフで、ポートは19190です。同じPCのプログラムだけが<code>ws://127.0.0.1:ポート</code>で接続できます。やり取りする内容は、<a href="#ノードエディター">ノードエディター</a>のWebSocketノードで扱います。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-websocket.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-websocket.webp" width="499" height="172" style="--image-width:499px" alt="WebSocket カードのポート設定" loading="lazy" decoding="async"></a><figcaption>WebSocket カードのポート設定</figcaption></figure>
+<p>同じ PC 内の別プログラムと Avatar Live の間でイベントを送受信します。初期設定はオフで、ポートは 19190 です。同一 PC 上のプログラムだけが <code>ws://127.0.0.1:ポート</code> へ接続でき、送受信内容は <a href="#ノードエディター">ノードエディター</a> の WebSocket ノードで扱います。</p>
 <h3 id="リモートコラボ配信">リモートコラボ配信<a class="anchor" href="#リモートコラボ配信" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>異なる PC で動くアバターを一つのスタジオに集めて配信できます。参加者全員が Pro と、リモートセッションに対応する同じバージョンを使用してください。</p>
-<p>配信 → 接続のいちばん下にあるセッションカードを開きます。ホストがサーバーを開き、ほかの人は案内されたアドレスに参加します。</p>
+<p>別々の PC で動かしているアバターを1つのシーンに集めます。参加者全員が Pro エディションかつ同じバージョンである必要があります。</p>
+<p>配信 → 接続の一番下にあるセッションカードを開きます。ホスト1人がサーバーを立て、ほかの参加者は案内されたアドレスで参加します。ホストが用意した部屋や小道具も一緒に共有されます（ただし、ホストがファイルから直接追加した自分の部屋は送信されません）。</p>
 <h4 id="ホスト部屋を開く">ホスト：部屋を開く<a class="anchor" href="#ホスト部屋を開く" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-session.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-session.webp" width="550" height="833" style="--image-width:550px" alt="接続アドレスの例を設定したセッション画面" loading="lazy" decoding="async"></a><figcaption>接続アドレスの例を設定したセッション画面</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-session.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-session.webp" width="499" height="818" style="--image-width:499px" alt="接続アドレスの例を入力したセッション設定" loading="lazy" decoding="async"></a><figcaption>接続アドレスの例を入力したセッション設定</figcaption></figure>
 <ol>
 <li>サーバーを開くを展開します。</li>
-<li>自分の名前、パスワード、最大人数を設定します。</li>
+<li>自分の名前・パスワード・最大人数を設定します。</li>
 <li>サーバースイッチをオンにします。</li>
-<li>接続先のアドレスとパスワードを参加者に伝えます。</li>
+<li>参加者へ接続先アドレスとパスワードを伝えます。</li>
 </ol>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>設定</th>
-<th>内容</th>
+<th>項目</th>
+<th>設定する内容</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>ポート</td>
-<td>接続に使用する番号。初期値は 47700 です。</td>
+<td>接続に使うポート番号です。既定は 47700 です。</td>
 </tr>
 <tr>
 <td>最大人数</td>
-<td>ホストを含む人数の上限です。</td>
+<td>ホストを含めた最大参加人数です。</td>
 </tr>
 <tr>
 <td>パスワード</td>
@@ -223,83 +221,83 @@
 </tr>
 <tr>
 <td>サーバースイッチ</td>
-<td>部屋を開閉します。閉じると参加者も切断されます。</td>
+<td>部屋を開閉します。閉じると参加者との接続も終了します。</td>
 </tr>
 <tr>
 <td>自分のアドレス</td>
-<td>ホスト PC のローカルアドレスです。別の家から参加する人にはグローバル IP とポートを伝えます。</td>
+<td>ホスト PC のローカルアドレスです。別の回線から参加するフレンドにはグローバル IP とポートを伝えてください。</td>
 </tr>
 </tbody>
 </table></div>
-<p>接続できない場合は<a href="#接続できない場合">接続の問題</a>を確認してください。</p>
+<p>フレンドが参加できない場合は、下の <a href="#接続できない場合">接続できない場合</a> を確認してください。</p>
 <h4 id="参加者部屋に入る">参加者：部屋に入る<a class="anchor" href="#参加者部屋に入る" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
 <li>参加を展開します。</li>
-<li>ホストから受け取ったアドレス:ポートを入力します。</li>
+<li>アドレス欄にホストから案内された <code>アドレス:ポート</code> を入力します。</li>
 <li>自分の名前とパスワードを入力します。</li>
-<li>接続スイッチをオンにします。最初に入るときに表示される入室のご案内を読み、一度だけ同意します。</li>
+<li>接続スイッチをオンにします。初回参加時に表示される案内を読み、1回だけ同意します。</li>
 <li>参加者一覧にお互いの名前が表示されるか確認します。</li>
 </ol>
-<p>退出するときは接続をオフにします。</p>
+<p>退出するときは接続スイッチをオフにします。</p>
 <h4 id="アバターの表示と配置">アバターの表示と配置<a class="anchor" href="#アバターの表示と配置" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-session-options.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-session-options.webp" width="550" height="558" style="--image-width:550px" alt="参加者表示・アバター共有・配置の設定" loading="lazy" decoding="async"></a><figcaption>参加者表示・アバター共有・配置の設定</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-session-options.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-session-options.webp" width="499" height="570" style="--image-width:499px" alt="参加者表示・アバター共有・配置設定" loading="lazy" decoding="async"></a><figcaption>参加者表示・アバター共有・配置設定</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>設定</th>
-<th>変更すると</th>
+<th>項目</th>
+<th>オンにする・変えると</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>セッションでデータを共有</td>
-<td>アバターのデータをセッションの参加者とやり取りする、ひとつのスイッチです。初期状態はオフです。</td>
+<td>参加者とアバターデータをやり取りするための統合スイッチです。初期設定はオフです。</td>
 </tr>
 <tr>
 <td>個別設定</td>
-<td>開くと、相手のアバターを表示・自分のアバターを送るを個別に設定できます。</td>
+<td>展開すると、相手のアバターを表示・自分のアバターを送るを別々に切り替えられます。</td>
 </tr>
 <tr>
 <td>代替アバター</td>
-<td>相手のモデルを利用できない場合に表示するローカルモデルを選びます。</td>
+<td>相手のモデルを使えないときに代わりに表示するローカルモデルを選びます。</td>
 </tr>
 <tr>
-<td>配置同期</td>
-<td>ホストの配置と参加者ごとの位置調整を反映します。</td>
+<td>配置の同期</td>
+<td>ホストが決めた配置と個別調整を反映します。</td>
 </tr>
 <tr>
 <td>配置ロック</td>
-<td>ホストが参加者による位置・回転・大きさの変更を制限します。</td>
+<td>ホストが参加者側の位置・回転・サイズ変更を制限します。</td>
 </tr>
 <tr>
-<td>位置・回転・大きさ</td>
-<td>選択中の参加者の配置を変更します。</td>
+<td>位置・回転・サイズ</td>
+<td>選択中の参加者の配置を調整します。</td>
 </tr>
 <tr>
 <td>再検索</td>
-<td>すでに所有している同一の VRM をローカルフォルダーから探し直します。</td>
+<td>すでに手元にある同一の VRM をローカルフォルダーから探し直します。</td>
 </tr>
 </tbody>
 </table></div>
-<p>相手の位置を自分で調整しても、変更が自分の画面だけに反映される場合があります。全員で同じ配置を使うには配置同期を利用してください。</p>
+<p>手動で変えた相手の位置は自分の画面だけに反映されることがあります。全員で同じ配置を共有したい場合は配置の同期を併用してください。</p>
 <h4 id="アバターを送信する前に">アバターを送信する前に<a class="anchor" href="#アバターを送信する前に" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>アバター・衣装・小物の送信が認められるかは、それぞれの原作者の利用規約によります。Pro の購入やデータの暗号化は、共有の許可にはなりません。再配布が禁止されている VRM は送信しません。</p>
-<p>転送が認められない場合は送信スイッチをオフにし、代替アバターを使ってください。<a href="13-license.html">コンテンツの利用条件</a>も参照してください。</p>
+<p>アバター・衣装・小道具の送信が許可されているかは、各制作者の利用規約に従います。Pro の購入や通信の暗号化は共有許諾の代わりにはなりません。再配布が禁止されている VRM は送信しないでください。</p>
+<p>送信できない場合はモデル送信スイッチをオフにし、代替アバターを使ってください。責任と権限については <a href="13-license.html#アバターと小道具">アバターと小道具</a> を確認してください。</p>
 <h4 id="接続できない場合">接続できない場合<a class="anchor" href="#接続できない場合" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>まず、ホストのサーバーがオンか、アドレス・ポート・パスワードが正しいか、参加者全員のバージョンが同じか確認します。</p>
+<p>まず、ホストのサーバーが起動しているか、アドレス・ポート・パスワードが正しいか、参加者のバージョンが一致しているかを確認してください。</p>
 <details>
-<summary>別の家の友達が接続できない — ポート転送</summary>
-<p>ホストのルーターで、外部からの接続をホスト PC に転送します。</p>
+<summary>別の家のフレンドが接続できない — ポート開放</summary>
+<p>ホスト側のルーターで、外部からの接続をホスト PC へ転送するように設定します。</p>
 <ol>
 <li>ホスト PC の IPv4 アドレスを確認します。</li>
-<li>ルーター管理画面でポート転送／ポートマッピングを開きます。</li>
-<li>以下の規則を追加します。</li>
+<li>ルーターの管理画面からポート転送・ポートマッピングを開きます。</li>
+<li>次のルールを作成します。</li>
 </ol>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
 <th>設定</th>
-<th>値</th>
+<th>入力する値</th>
 </tr>
 </thead>
 <tbody>
@@ -321,78 +319,77 @@
 </tr>
 </tbody>
 </table></div>
-<p>アプリ側でポートを変更した場合は外部・内部も同じ番号に合わせます。外部の参加者は、ホストのルーターのグローバル IP とポートで接続します。192.168 で始まるローカルアドレスには別の家から直接接続できません。</p>
+<p>アプリ側でポート番号を変更した場合は、外部・内部ポートも同じ番号に揃えます。参加者はホスト側ルーターのグローバル IP とポートで接続します。<code>192.168</code> から始まるローカルアドレスには別の家から直接接続できません。</p>
 </details>
 <details>
-<summary>アドレスとポートは正しいのに応答がない — ファイアウォール</summary>
-<p>ホスト PC の Windows ファイアウォールで Avatar Live の通信を許可します。手動で規則を作る場合、セッション用ポートのTCP・UDP 受信通信を許可してください。ファイアウォール全体を無効にする必要はありません。</p>
-<p>PC の内部 IP が変わったら転送先も変更します。ルーターのDHCP アドレス予約を使うと IP が変わりにくくなります。</p>
+<summary>アドレスとポートは合っているのに応答がない — ファイアウォール</summary>
+<p>ホスト PC の Windows ファイアウォールで Avatar Live の通信が許可されているか確認します。手動でルールを作る場合は、セッション用ポートの TCP・UDP 受信を許可してください。ファイアウォール全体をオフにする必要はありません。</p>
+<p>PC の内部 IP が変わった場合は、ルーターのポート転送先も更新してください。ルーターで DHCP の固定割り当てを設定しておくと、同じ PC の IP が変わりにくくなります。</p>
 </details>
 <details>
-<summary>ポート転送とファイアウォールを設定してもつながらない — ルーター・回線</summary>
-<p>ルーターの WAN アドレスがプライベート IP の場合や、通信事業者が CGNAT を使用している場合、手元のルーターだけの設定では外部から接続できないことがあります。上流のルーターか、プロバイダーのグローバル IP 提供を確認してください。</p>
-<p>同じ Wi-Fi からグローバル IP を試すと、ルーターの NAT ループバック非対応で失敗することがあります。別のネットワークから試してください。</p>
+<summary>ポート開放とファイアウォールを設定してもつながらない — ルーター・回線</summary>
+<p>ルーターの WAN 側アドレスがプライベート IP になっている場合や、プロバイダーが CGNAT を使用している場合は、手元のルーター設定だけでは外部接続を受けられないことがあります。上位ルーターの設定や、プロバイダーのグローバル IP 提供状況を確認してください。</p>
+<p>同じ Wi-Fi 内からグローバル IP へ接続テストすると、ルーターの NAT ループバック非対応により失敗することがあります。別ネットワークの参加者と接続テストしてください。</p>
 </details>
 <h4 id="セッションデータについて">セッションデータについて<a class="anchor" href="#セッションデータについて" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>参加者の一人の PC がホストサーバーになります。Avatar Live の中央サーバーにアバターを保存する仕組みではありません。</li>
-<li>同意のもと送信されるアバターデータは AES-256-GCM で暗号化され、ホストと受信 PC にセッション専用の一時キャッシュとして保存されます。</li>
-<li>セッション終了・退出時には一時キャッシュを削除し、復号鍵を破棄します。</li>
-<li>暗号化キャッシュだけから元のアバターファイルを抽出・復元することはできません。</li>
-<li>リアルタイムの姿勢・表情・制御メッセージはアバターファイルとは別に送られ、同じ終端間暗号化は適用されません。</li>
-<li>ファイル転送の暗号化によってアバター・衣装・小物の再配布権が生じるわけではありません。</li>
+<li>参加者のうち1人の PC がホストサーバーになります。Avatar Live の運営サーバーにアバターを保存することはありません。</li>
+<li>同意のうえ送信されたアバターデータは AES-256-GCM で暗号化され、ホストと受信側 PC にセッション用の一時キャッシュとして保存されます。</li>
+<li>セッション終了または退出時に一時キャッシュは削除され、復号鍵も破棄されます。</li>
+<li>リアルタイムの姿勢・表情・制御メッセージはアバターファイル転送とは別経路であり、同じエンドツーエンド暗号化は適用されません。</li>
+<li>ファイル転送の暗号化によって、アバター・衣装・小道具の再配布権が発生するわけではありません。</li>
 </ul>
 <h2 id="インタラクション">インタラクション<a class="anchor" href="#インタラクション" aria-hidden="true" tabindex="-1">#</a></h2>
 <h3 id="かんたん設定">かんたん設定<a class="anchor" href="#かんたん設定" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>かんたん設定は、「イベントが届いたらこう反応する」を1行で作るリストです。たとえば、フォローされたら物を投げ、1万ウォン以上のドネーションが届いたらアバターに水をかけます。配信連携の機能なのでProが必要で、現在はベータです。</p>
-<p>配信 → インタラクションのかんたん設定カードで作ります。</p>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-interactions.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-interactions.webp" width="550" height="818" style="--image-width:550px" alt="かんたん設定のリストとインタラクションタブ" loading="lazy" decoding="async"></a><figcaption>かんたん設定のリストとインタラクションタブ</figcaption></figure>
+<p>かんたん設定は「このイベントが来たらこう反応する」を1行で作れる一覧です。たとえばフォローが来たら物を投げ、1 万ウォン以上のドネーションが来たらアバターに水をかける、といった設定ができます。配信連携機能のため Pro が必要で、現在はベータ版です。</p>
+<p>配信 → インタラクションのかんたん設定カードで作成します。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-interactions.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-interactions.webp" width="499" height="818" style="--image-width:499px" alt="かんたん設定一覧とインタラクションタブ" loading="lazy" decoding="async"></a><figcaption>かんたん設定一覧とインタラクションタブ</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>行に表示されるもの</th>
+<th>行に表示される項目</th>
 <th>意味</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>プラットフォームのアイコン</td>
-<td>この項目が受け取るプラットフォームです。</td>
+<td>プラットフォームアイコン</td>
+<td>このルールが受け取るプラットフォームです。</td>
 </tr>
 <tr>
 <td>名前</td>
-<td>項目の名前です。最初は「ルール 1」のように付きます。</td>
+<td>ルール名です。最初は「ルール 1」のように付きます。</td>
 </tr>
 <tr>
 <td>トリガー → アクション</td>
-<td>どのイベントで何をするかの要約です。</td>
+<td>どのイベントで何を実行するかの要約です。</td>
 </tr>
 <tr>
 <td>▶</td>
-<td>偽のイベントを1回送って、すぐに試します。</td>
+<td>テストイベントを1回送ってすぐ動作確認します。</td>
 </tr>
 <tr>
 <td>⋯</td>
-<td>名前を変更・複製・オン/オフ・削除のメニューです。行を右クリックしても開きます。</td>
+<td>名前の変更・複製・オン/オフ・削除のメニューです。行を右クリックしても開けます。</td>
 </tr>
 <tr>
 <td>スイッチ</td>
-<td>項目をオン・オフします。</td>
+<td>ルールごとにすぐオン・オフできます。ノードエディターで編集したルール（編集済み）も、このスイッチでそのままオン・オフできます。</td>
 </tr>
 </tbody>
 </table></div>
 <h4 id="新しい項目を作る">新しい項目を作る<a class="anchor" href="#新しい項目を作る" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
-<li>かんたん設定カードの + を押します。</li>
-<li>プラットフォームのステップで、イベントを受け取るプラットフォームをオンにします。複数を同時にオンにできます。</li>
+<li>かんたん設定カードの <code>+</code> を押します。</li>
+<li>プラットフォームのステップでイベントを受け取るプラットフォームをオンにします。複数を同時に選べます。</li>
 <li>次へを押します。</li>
-<li>接続のステップで、そのプラットフォームにログインしているか確認します。ログインしていなければ、ログインボタンで接続します。</li>
-<li>投げる・ステッカー・液体のステップで、それぞれどのイベントで実行するかを選びます。イベントを選ばなかったステップは作りません。</li>
-<li>作成を押すと、リストに項目が追加されます。</li>
+<li>接続のステップで各プラットフォームにログイン済みか確認します。未ログインの場合はログインボタンから接続します。</li>
+<li>投げる・ステッカー・液体のステップで、それぞれどのイベントに反応させるかを選びます。イベントを選ばないステップは作成されません。</li>
+<li>作成を押すと一覧にルールが追加されます。</li>
 </ol>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-simple-setup.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-simple-setup.webp" width="550" height="469" style="--image-width:550px" alt="かんたん設定のプラットフォームのステップ" loading="lazy" decoding="async"></a><figcaption>かんたん設定のプラットフォームのステップ</figcaption></figure>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-simple-setup-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-simple-setup-connect.webp" width="550" height="324" style="--image-width:550px" alt="接続のステップのログイン案内" loading="lazy" decoding="async"></a><figcaption>接続のステップのログイン案内</figcaption></figure>
-<p>空欄にした項目は、標準の物・音・エフェクト・ステッカーのフォルダーで埋められ、すぐに動作します。細かい値は、作成後に項目を開いて変更します。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-simple-setup.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-simple-setup.webp" width="499" height="469" style="--image-width:499px" alt="かんたん設定のプラットフォーム選択ステップ" loading="lazy" decoding="async"></a><figcaption>かんたん設定のプラットフォーム選択ステップ</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-simple-setup-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-simple-setup-connect.webp" width="499" height="327" style="--image-width:499px" alt="接続ステップのログイン案内" loading="lazy" decoding="async"></a><figcaption>接続ステップのログイン案内</figcaption></figure>
+<p>空欄のままにした項目は標準の小道具・音・エフェクト・ステッカーフォルダーが自動設定され、そのまま動きます。細かい設定は作成後にルールを展開して調整します。</p>
 <h4 id="例">例<a class="anchor" href="#例" aria-hidden="true" tabindex="-1">#</a></h4>
 <div class="table-wrap" tabindex="0"><table>
 <thead>
@@ -405,37 +402,37 @@
 <tbody>
 <tr>
 <td>フォローされたら物を投げる</td>
-<td>Twitchのフォロー</td>
+<td>Twitch フォロー</td>
 <td>投げる</td>
 </tr>
 <tr>
-<td>1万ウォン以上のドネーションで水をかける</td>
-<td>CHZZK ドネーション、最小金額10000</td>
+<td>1 万ウォン以上のドネーションで水をかける</td>
+<td>CHZZK ドネーション、最小金額 10000</td>
 <td>液体</td>
 </tr>
 <tr>
-<td>スターバルーン100個以上で水をかける</td>
-<td>SOOP スターバルーン、最小個数100</td>
+<td>スターバルーン 100 個以上で水をかける</td>
+<td>SOOP スターバルーン、最小個数 100</td>
 <td>液体</td>
 </tr>
 <tr>
-<td>Discordの友達のリアクションで投げる</td>
+<td>Discord のフレンドのリアクションで投げる</td>
 <td>Discord リアクション</td>
 <td>投げる</td>
 </tr>
 <tr>
-<td>チャンネルポイントで照明を変える</td>
-<td>Twitchの報酬、報酬のタイトル</td>
+<td>チャンネルポイントでライティングを変える</td>
+<td>Twitch 報酬、報酬タイトル</td>
 <td>照明</td>
 </tr>
 </tbody>
 </table></div>
-<p>例の項目のアクション設定は、<a href="#投げる">投げる</a>で詳しく説明します。</p>
+<p>例にあるアクションの細かな設定は <a href="#投げる">投げる</a> 以降で説明しています。</p>
 <h4 id="項目を開く">項目を開く<a class="anchor" href="#項目を開く" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>行の右の矢印を押すと、項目が開きます。</p>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-trigger.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-trigger.webp" width="550" height="905" style="--image-width:550px" alt="チャンネルポイントの報酬トリガーを開いた項目" loading="lazy" decoding="async"></a><figcaption>チャンネルポイントの報酬トリガーを開いた項目</figcaption></figure>
+<p>行の右端にある矢印を押すとルールが展開されます。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-trigger.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-trigger.webp" width="499" height="905" style="--image-width:499px" alt="チャンネルポイント報酬トリガーを開いた項目" loading="lazy" decoding="async"></a><figcaption>チャンネルポイント報酬トリガーを開いた項目</figcaption></figure>
 <h5 id="トリガー">トリガー<a class="anchor" href="#トリガー" aria-hidden="true" tabindex="-1">#</a></h5>
-<p>トリガーはプラットフォームごとにまとまっています。プラットフォームの横の + でトリガーを追加でき、1つの項目に複数のプラットフォームのトリガーを一緒に置けます。</p>
+<p>トリガーはプラットフォームごとにまとまっています。プラットフォーム横の <code>+</code> でトリガーを追加でき、1つのルールに複数プラットフォームのトリガーを混在させられます。</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -446,33 +443,33 @@
 <tbody>
 <tr>
 <td>報酬（Twitch）</td>
-<td>報酬のタイトルが同じチャンネルポイントの報酬</td>
+<td>タイトルが一致するチャンネルポイント報酬</td>
 </tr>
 <tr>
 <td>チャット</td>
-<td>メッセージに含まれている必要がある文字</td>
+<td>メッセージに含める文字</td>
 </tr>
 <tr>
 <td>ビッツ・ドネーション・スターバルーン</td>
-<td>最小の金額・個数、最大の金額・個数</td>
+<td>最小・最大の金額や個数（1,000,000 まで入力可能）</td>
 </tr>
 <tr>
 <td>サブスク</td>
-<td>新規・継続・ギフトのサブスク</td>
+<td>新規・継続・ギフトサブスク</td>
 </tr>
 <tr>
 <td>Discord リアクション</td>
-<td>処理するリアクション、最小・最大個数</td>
+<td>対象のリアクション、最小・最大個数</td>
 </tr>
 <tr>
 <td>Discord ミニゲームの結果</td>
-<td>ゲーム、ジャックポットのときだけ、最低限戻ったポイント</td>
+<td>ゲーム種類、ジャックポット時のみ、最小獲得ポイント</td>
 </tr>
 </tbody>
 </table></div>
-<p>テスト値を開くと、▶テストで送るニックネーム・金額・メッセージを決められます。</p>
+<p>テスト値を展開すると、<code>▶</code> テストで送るニックネーム・金額・メッセージを指定できます。</p>
 <h5 id="アクション">アクション<a class="anchor" href="#アクション" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-throw.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-throw.webp" width="550" height="905" style="--image-width:550px" alt="投げるアクションの物・出発・到着の設定" loading="lazy" decoding="async"></a><figcaption>投げるアクションの物・出発・到着の設定</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-throw.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-throw.webp" width="499" height="905" style="--image-width:499px" alt="投げるアクションの物・出発・到着設定" loading="lazy" decoding="async"></a><figcaption>投げるアクションの物・出発・到着設定</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -491,7 +488,7 @@
 </tr>
 <tr>
 <td>投げる</td>
-<td>小道具をアバターに投げます。ドネーションの金額に応じて個数を増やせます。</td>
+<td>小道具をアバターへ投げます。ドネーション金額に応じて個数を増やせます。</td>
 </tr>
 <tr>
 <td>液体</td>
@@ -499,21 +496,21 @@
 </tr>
 <tr>
 <td>ステッカー</td>
-<td>画像をアバターに貼ります。視聴者のプロフィール画像も使えます。</td>
+<td>画像をアバターに貼り付けます。視聴者のプロフィール画像も使えます。</td>
 </tr>
 <tr>
 <td>照明</td>
-<td>ライトを一時的にオン・オフしたり、色・明るさ・エフェクト・プリセットを変えたりして、決めた時間のあとに元に戻ります。</td>
+<td>ライトを一時的にオン・オフしたり、色・明るさ・エフェクト・プリセットを変えたりし、設定時間後に元へ戻します。</td>
 </tr>
 <tr>
 <td>アバター</td>
-<td>トラッキングをオフ、ダンスをループ、ポーズをしばらく適用します。</td>
+<td>トラッキングを一時オフ、ダンスをループ、ポーズを一時適用します。</td>
 </tr>
 </tbody>
 </table></div>
-<p><a href="#かんたん設定">かんたん設定</a>の項目と<a href="#ノードエディター">ノードエディター</a>が実行する、アバターの反応です。どのアバター・カメラでも使えます。配信連携の機能なのでProが必要で、現在はベータです。</p>
+<p><a href="#かんたん設定">かんたん設定</a> と <a href="#ノードエディター">ノードエディター</a> で動かすリアクションは、どのアバター・カメラでも利用できます。</p>
 <h5 id="投げる">投げる<a class="anchor" href="#投げる" aria-hidden="true" tabindex="-1">#</a></h5>
-<p>小道具ライブラリの物をアバターに投げます。当たると、アバターは立ったまま押されてから元に戻ります。</p>
+<p>小道具ライブラリの物をアバターへ投げます。当たるとアバターが立ったまま少し押されて元に戻ります。</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -524,45 +521,45 @@
 <tbody>
 <tr>
 <td>物</td>
-<td>投げる物をサムネイル・分類・検索で選びます。複数選ぶと、毎回その中から1つをランダムに投げます。</td>
+<td>投げる小道具をサムネイル・分類・検索から選びます。複数選ぶと毎回ランダムに1つ投げます。</td>
 </tr>
 <tr>
 <td>出発</td>
-<td>画面外・端・頭上・顔の前のどこから飛んでくるかを決めます。</td>
+<td>画面外・画面端・頭上・顔の前など、どこから飛んでくるか決めます。</td>
 </tr>
 <tr>
 <td>到着</td>
-<td>体のどこか、または頭・胸・手などの部位を狙います。</td>
+<td>体のどこか、または頭・胸・手などの狙う部位を決めます。</td>
 </tr>
 <tr>
 <td>速さ・重さ・サイズ</td>
-<td>どれだけ速く強く当たるか、物の大きさを決めます。</td>
+<td>飛ぶ速さや衝撃の強さ、小道具の大きさを調整します。</td>
 </tr>
 <tr>
 <td>個数</td>
-<td>一度に投げる個数と間隔です。金額に応じてをオンにすると、ドネーションの金額ごとに個数が増えます。</td>
+<td>1回に投げる個数と間隔です。金額に応じてをオンにすると金額に合わせて個数が増えます。</td>
 </tr>
 <tr>
 <td>音</td>
-<td>投げた時・当たった時の音です。自分の音声ファイルも追加できます。</td>
+<td>投げたとき・当たったときの効果音です。自分の音声ファイルも指定できます。</td>
 </tr>
 <tr>
 <td>エフェクト</td>
-<td>当たったときにインパクト・キラキラ・星・ほこり・ハート・しずく・紙吹雪のエフェクトを出します。</td>
+<td>当たったときに衝撃・キラキラ・星・ほこり・ハート・しずく・紙吹雪のエフェクトを出します。</td>
 </tr>
 <tr>
 <td>当たったときの表情</td>
-<td>当たっている間の表情を選びます。</td>
+<td>当たっている間に見せる表情を選びます。</td>
 </tr>
 <tr>
 <td>詳細</td>
-<td>重力・回転・残る時間・当たったら消える・当たったらくっつくを決めます。</td>
+<td>重力・回転・残る時間・当たったら消える・当たったらくっつくと、軌跡の量・軌跡の大きさ（0.25〜3 倍）を調整します。</td>
 </tr>
 </tbody>
 </table></div>
 <h5 id="液体">液体<a class="anchor" href="#液体" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-liquid.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-liquid.webp" width="550" height="905" style="--image-width:550px" alt="液体アクションの速さ・量・停止の設定" loading="lazy" decoding="async"></a><figcaption>液体アクションの速さ・量・停止の設定</figcaption></figure>
-<p>水・ジュース・ミルク・はちみつ・スライム・インク・金から液体の種類を選んで、アバターにかけます。液体は当たった場所から体に沿って流れ落ち、アバターはしばらく濡れて見えたあと乾きます。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-liquid.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-liquid.webp" width="499" height="905" style="--image-width:499px" alt="液体アクションの速さ・量・停止設定" loading="lazy" decoding="async"></a><figcaption>液体アクションの速さ・量・停止設定</figcaption></figure>
+<p>水・ジュース・ミルク・はちみつ・スライム・インク・金から液体の種類を選び、アバターへかけます。液体は当たった位置から体に沿って流れ落ち、アバターはしばらく濡れた見た目になったあと乾きます。</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -573,39 +570,39 @@
 <tbody>
 <tr>
 <td>出発・到着</td>
-<td>液体が出る場所と狙う場所です。顔の前からかけることもできます。</td>
+<td>液体が出る位置と狙う場所です。顔の前からかけることもできます。</td>
 </tr>
 <tr>
 <td>速さ・量</td>
-<td>どれだけ強く、どれだけ多くかけるかを決めます。</td>
+<td>かける勢いと量を調整します。</td>
 </tr>
 <tr>
 <td>自動で止める・止めるまで</td>
-<td>決めた時間が過ぎると止まります。オフにすると、ルールか接続をオフにするまで出続けます。</td>
+<td>指定時間が経つと止まります。オフにするとルールか接続をオフにするまで出続けます。</td>
 </tr>
 <tr>
 <td>粘り</td>
-<td>0なら水のように、1ならシロップのように流れます。</td>
+<td>0 にすると水のように、1 にするとシロップのように流れます。</td>
 </tr>
 <tr>
 <td>音</td>
-<td>既定の「ベチャッ」は、最初に当たった時のしぶきの音と、かけて流れる音を鳴らします。ほかの音を選ぶと注いでいる間その音が繰り返され、何も選ばなければ無音です。既定の「ベチャッ · ランダム」がオンのままほかの音を足すとどちらかがランダムに鳴るので、自分の音だけにするには既定をオフにしてください。</td>
+<td>既定の「ベチャッ」は最初に当たるしぶき音と注いで流れる音を鳴らします。ほかの音を選ぶと注いでいる間その音が繰り返され、未選択なら無音になります。既定の「ベチャッ · ランダム」がオンのまま別の音を追加するとランダム再生されるため、自分の音だけ使いたい場合は既定をオフにしてください。</td>
 </tr>
 <tr>
 <td>見た目と流れ</td>
-<td>色・発光・反射・表面張力などの見た目の値です。流体を動かせないPCでは、簡単なしずくで描きます。</td>
+<td>色・発光・反射・表面張力などの外観を調整します。流体計算に非対応の PC では簡易なしずくで描画されます。</td>
 </tr>
 <tr>
 <td>濡れた見た目</td>
-<td>液体が触れた場所の濡れた見た目と、乾くまでの時間です。すべての液体に同じように適用され、初期設定では30秒後に乾きます。</td>
+<td>液体が触れた部分の濡れ表現と乾くまでの時間です。すべての液体に共通で、既定は 30 秒で乾きます。</td>
 </tr>
 </tbody>
 </table></div>
 <h5 id="ステッカー">ステッカー<a class="anchor" href="#ステッカー" aria-hidden="true" tabindex="-1">#</a></h5>
-<p>自分の画像ファイルやフォルダー（その中からランダム）、オンラインの画像、動くGIF・APNG・WebPをアバターに貼ります。視聴者のプロフィール画像を選ぶと、イベントを送った視聴者の画像を受け取って貼ります。</p>
+<p>自分の画像ファイルやフォルダー（ランダム選択）、オンライン画像、アニメーション GIF・APNG・WebP をアバターに貼ります。視聴者のプロフィール画像を選ぶと、イベントを送った視聴者のアイコンを取得して貼ります。詳細から軌跡の量と軌跡の大きさ（0.25〜3 倍）も調整できます。</p>
 <h5 id="照明">照明<a class="anchor" href="#照明" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-light.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-light.webp" width="550" height="905" style="--image-width:550px" alt="照明アクションのオン・オフと継続時間" loading="lazy" decoding="async"></a><figcaption>照明アクションのオン・オフと継続時間</figcaption></figure>
-<p>ライトを1つオン・オフ・反転したり、色・明るさ、エフェクト、プリセットを一時的に適用したりします。継続時間が過ぎると、自分のライティングに戻ります。継続時間は最短1秒です。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-light.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-light.webp" width="499" height="905" style="--image-width:499px" alt="照明アクションのオン・オフと継続時間" loading="lazy" decoding="async"></a><figcaption>照明アクションのオン・オフと継続時間</figcaption></figure>
+<p>ライト1灯のオン・オフ・反転や、色・明るさ・エフェクト・プリセットの一時適用を行います。継続時間が過ぎると元のライティングに戻ります（最短 1 秒）。</p>
 <h5 id="クールダウンと視聴者ごとの制限">クールダウンと視聴者ごとの制限<a class="anchor" href="#クールダウンと視聴者ごとの制限" aria-hidden="true" tabindex="-1">#</a></h5>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
@@ -616,32 +613,32 @@
 </thead>
 <tbody>
 <tr>
-<td>クールダウン(秒)</td>
-<td>1回実行してから次に実行できるまで待つ時間です。</td>
+<td>クールダウン（秒）</td>
+<td>1回実行してから次に実行できるようになるまでの待ち時間です。</td>
 </tr>
 <tr>
 <td>視聴者ごと</td>
-<td>同じ視聴者のイベントにだけ、別にクールダウンをかけます。</td>
+<td>同じ視聴者からのイベントにだけ個別のクールダウンをかけます。</td>
 </tr>
 <tr>
 <td>このルールを削除</td>
-<td>項目を削除します。</td>
+<td>ルールを削除します。</td>
 </tr>
 <tr>
 <td>ノードエディターで開く…</td>
-<td>この項目が作ったグラフを<a href="#ノードエディター">ノードエディター</a>で開きます。</td>
+<td>このルールが生成したグラフを <a href="#ノードエディター">ノードエディター</a> で開きます。</td>
 </tr>
 </tbody>
 </table></div>
 <h4 id="テストと問題の確認">テストと問題の確認<a class="anchor" href="#テストと問題の確認" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>▶を押して、配信なしで項目を試します。</li>
-<li>実際のイベントに反応しない場合は、プラットフォームの接続、項目のスイッチ、クールダウン、最小金額を順に確認します。</li>
-<li>それでも解決しない場合は、<a href="12-troubleshooting.html#配信連携がうまくいかないとき">配信連携がうまくいかないとき</a>を確認し、エラーレポートを送ってください。</li>
+<li><code>▶</code> を押すと配信せずにルールをテストできます。</li>
+<li>実際のイベントに反応しないときは、プラットフォーム接続、ルールのスイッチ、クールダウン、最小金額を順に確認してください。</li>
+<li>それでも直らない場合は <a href="12-troubleshooting.html#配信連携がうまくいかないとき">配信連携がうまくいかないとき</a> を確認し、エラーレポートを送ってください。</li>
 </ul>
 <h3 id="倒れる起き上がる">倒れる・起き上がる<a class="anchor" href="#倒れる起き上がる" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-fall.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-fall.webp" width="550" height="282" style="--image-width:550px" alt="倒れる・起き上がるの設定" loading="lazy" decoding="async"></a><figcaption>倒れる・起き上がるの設定</figcaption></figure>
-<p>強く当たったり倒すアクションが届いたりすると、アバターは床に倒れてから、ゆっくり起き上がります。配信 → インタラクション → 倒れる・起き上がるで設定します。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-fall.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-fall.webp" width="499" height="392" style="--image-width:499px" alt="倒れる・起き上がる設定" loading="lazy" decoding="async"></a><figcaption>倒れる・起き上がる設定</figcaption></figure>
+<p>強い衝撃を受けたり倒すアクションが実行されたりすると、アバターが床に倒れてからゆっくり起き上がります。配信 → インタラクション → 倒れる・起き上がるで調整します。</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -652,22 +649,22 @@
 <tbody>
 <tr>
 <td>倒れる強さ</td>
-<td>倒れるときに後ろへ押される強さです。0ならその場でそのまま崩れ落ちます。</td>
+<td>倒れるときに後ろへ押し出される強さです。0 にするとその場に崩れ落ちます。</td>
 </tr>
 <tr>
 <td>倒れている時間</td>
-<td>起き上がるまで横になっている時間です。ノードで倒すときは、ノードの待ち時間を使います。</td>
+<td>起き上がり始めるまで横になっている時間です。ノードで倒す場合はノード側の待ち時間が使われます。</td>
 </tr>
 <tr>
 <td>起き上がる時間</td>
-<td>床から元の姿勢に起き上がるまでにかかる時間です。0ならすぐに起き上がります。</td>
+<td>床から元の姿勢に戻るまでの時間です。0 にするとすぐ起き上がります。</td>
 </tr>
 </tbody>
 </table></div>
-<p>倒れられないアバターでは、テストで「このアバターは倒れられません」と表示されます。</p>
+<p>倒れる機能に対応していないアバターでは、テスト時に「このアバターは倒れられません」と表示されます。</p>
 <h3 id="寄付表示">寄付表示<a class="anchor" href="#寄付表示" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-donation.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-donation.webp" width="550" height="668" style="--image-width:550px" alt="寄付表示ボックスの設定" loading="lazy" decoding="async"></a><figcaption>寄付表示ボックスの設定</figcaption></figure>
-<p>寄付した人の名前とメッセージを、シーン内のボックスにカードで表示します。初期設定はオフです。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-donation.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-donation.webp" width="499" height="869" style="--image-width:499px" alt="寄付表示ボックスの設定" loading="lazy" decoding="async"></a><figcaption>寄付表示ボックスの設定</figcaption></figure>
+<p>寄付者の名前とメッセージを、シーン内のボックスにカード形式で表示します。初期設定はオフです。</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -677,33 +674,35 @@
 </thead>
 <tbody>
 <tr>
-<td>配置</td>
-<td>ボックスをシーンのオブジェクトのように動かし、サイズを変えます。</td>
+<td>サイズと文字</td>
+<td>ボックスの幅・最大高さ・文字サイズ・スクロールや、既定サイズ・既定位置へのリセットを調整します。</td>
 </tr>
 <tr>
 <td>カード</td>
-<td>バッジ・ニックネーム・メッセージ・金額のうち、表示するものを選びます。</td>
+<td>バッジ・ニックネーム・メッセージ・金額の中から表示する項目を選びます。</td>
 </tr>
 <tr>
 <td>イベント</td>
-<td>CHZZKの寄付・Twitchビッツ・サブスク・チャンネルポイントのうち、表示するイベントです。</td>
+<td>CHZZK ドネーション・Twitch ビッツ・サブスク・チャンネルポイントの中から表示するイベントを選びます。</td>
 </tr>
 <tr>
 <td>積み方</td>
-<td>カード数・表示時間・メッセージの長さ・最小金額です。</td>
+<td>表示カード数・表示時間・メッセージ文字数・最小金額を調整します。</td>
 </tr>
 <tr>
 <td>金額ごとの色</td>
-<td>金額の範囲ごとにカードの色を変えます。</td>
+<td>金額帯ごとにカードの色を変えます。</td>
 </tr>
 <tr>
 <td>テストカード</td>
-<td>ニックネーム・メッセージ・金額を入れて、カードを1枚追加してみます。</td>
+<td>ニックネーム・メッセージ・金額を入力してテスト表示します。</td>
 </tr>
 </tbody>
 </table></div>
 <h3 id="ノードエディター">ノードエディター<a class="anchor" href="#ノードエディター" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>ノードを線でつないで、「どのイベントが届いたら、どんな条件のときに、何をするか」を自分で作ります。<a href="#かんたん設定">かんたん設定</a>では足りないときに使います。編集と実行はProででき、Basicでは表示・移動・拡大・縮小だけができます。配信連携の機能なので、現在はベータです。</p>
+<p>ノードを線でつなぎ、「どのイベントが届いたときに、どんな条件なら何をするか」を自由に組み立てます。<a href="#かんたん設定">かんたん設定</a> では表現しきれない演出に使います。編集と実行は Pro で利用でき、Basic では閲覧・移動・拡大縮小のみ行えます。</p>
+<blockquote class="callout tip"><p>AI アプリと一緒にノードグラフやライティング・ルールを作りたい場合は <a href="10-settings.html#mcp自分の-ai-を接続">設定 › MCP（自分の AI を接続）</a> を参考にしてください。</p>
+</blockquote>
 <h4 id="かんたん設定と何が違いますか">かんたん設定と何が違いますか？<a class="anchor" href="#かんたん設定と何が違いますか" aria-hidden="true" tabindex="-1">#</a></h4>
 <div class="table-wrap" tabindex="0"><table>
 <thead>
@@ -716,29 +715,29 @@
 <tbody>
 <tr>
 <td>作り方</td>
-<td>リストからトリガーとアクションを選びます。</td>
-<td>ノードをドラッグして置き、線でつなぎます。</td>
+<td>一覧からトリガーとアクションを選びます。</td>
+<td>ノードを並べて線でつなぎます。</td>
 </tr>
 <tr>
 <td>できること</td>
-<td>投げる・液体・ステッカー・照明・アバターのアクションなど、決まった反応</td>
-<td>計算・変数・分岐・繰り返し、カメラ・ライト・表情・ブレンドシェイプ・ボーン・キーボード・マウス・WebSocketなど、約400種類の基本ノード</td>
+<td>投げる・液体・ステッカー・照明・アバター動作など定番の反応</td>
+<td>計算・変数・分岐・ループ、音を再生、カメラ・ライト・表情・ブレンドシェイプ・ボーン・アバターの表示/非表示・配信画面をキャプチャ・WebSocket など約 400 種類</td>
 </tr>
 <tr>
-<td>向いている場合</td>
-<td>1つのイベントに1つの反応</td>
-<td>複数の条件を組み合わせたり、反応を順につなげたりしたいとき</td>
+<td>向いているケース</td>
+<td>1つのイベントに対して1つの反応</td>
+<td>複数条件を組み合わせたり、演出を順番に連動させたりしたいとき</td>
 </tr>
 </tbody>
 </table></div>
-<p>かんたん設定の項目も、内部ではグラフとして動作しています。項目を開いて ノードエディターで開く… を押すと、その項目が作ったグラフを見られます。</p>
+<p>かんたん設定のルールも内部ではグラフとして動いています。ルールを展開してノードエディターで開く…を押すと、そのルールから作られたグラフを確認できます。</p>
 <h4 id="エディターを開く">エディターを開く<a class="anchor" href="#エディターを開く" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
 <li>配信 → インタラクションを開きます。</li>
-<li>ノードエディターカードの ノードエディターを開く… を押します。</li>
-<li>アプリ内にエディターのウィンドウが開きます。タイトルをドラッグして移動し、端をドラッグしてサイズを変えます。右上のボタンで大きく表示したり閉じたりします。</li>
+<li>ノードエディターカードのノードエディターを開く…を押します。</li>
+<li>アプリ内にエディターが開きます。上部の別ウィンドウで開くを押すと、独立した Windows ウィンドウとして切り離し、移動・リサイズ・最大化しながら編集できます。</li>
 </ol>
-<p>閉じてもグラフはそのまま残り、動作し続けます。</p>
+<p>メインウィンドウと別ウィンドウはリアルタイムに同期され、実行中のグラフを編集しても進行中の待機・クールダウン・ポーズや変数の値がそのまま引き継がれます。両方のウィンドウで同じグラフを同時に編集した場合は、上書きせず案内を出して保留中の編集を守ります。ウィンドウを閉じてもグラフはバックグラウンドで動き続けます。</p>
 <figure><a class="zoomable" href="../assets/shots/ja/guide-node-editor-lists.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-node-editor-lists.webp" srcset="../assets/shots/ja/guide-node-editor-lists-960.webp 960w, ../assets/shots/ja/guide-node-editor-lists.webp 1860w" sizes="(max-width: 900px) 100vw, 860px" width="1860" height="1020" style="--image-width:1860px" alt="グラフ一覧とノード一覧を開いたノードエディター" loading="lazy" decoding="async"></a><figcaption>グラフ一覧とノード一覧を開いたノードエディター</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
@@ -749,69 +748,69 @@
 </thead>
 <tbody>
 <tr>
-<td>左上の本のアイコン</td>
-<td>グラフ一覧を表示・非表示にします。</td>
+<td>左上の本アイコン</td>
+<td>グラフ一覧の表示・非表示を切り替えます。</td>
 </tr>
 <tr>
-<td>グラフの選択</td>
+<td>グラフ選択</td>
 <td>編集するグラフを選びます。目のアイコンでグラフをオン・オフします。</td>
 </tr>
 <tr>
-<td>右上のグリッドアイコン</td>
-<td>ノード一覧を表示・非表示にします。</td>
+<td>右パネル（ノード・変数）</td>
+<td>分類別のノード一覧（<code>Ctrl+K</code> 検索、星印でお気に入り）と変数タブ（変数の追加・管理）を開きます。</td>
 </tr>
 <tr>
-<td>グラフ一覧の下のボタン</td>
-<td>グラフの追加・削除・複製・名前を変更・グループを作る、⋯メニュー（自動整列、読み込み・書き出し）です。</td>
+<td>グラフ一覧下のボタン</td>
+<td>グラフの追加・削除・複製・名前変更・グループ作成、<code>⋯</code> メニュー（自動整列、読み込み・書き出し）です。</td>
 </tr>
 <tr>
-<td>ノード一覧</td>
-<td>分類ごとのノードです。Ctrl+Kで検索し、星印でお気に入りに入れます。</td>
+<td>別ウィンドウで開く</td>
+<td>エディターを独立した Windows ウィンドウとして開きます。</td>
 </tr>
 <tr>
 <td>ミニマップ</td>
-<td>右下でグラフ全体を見て、クリックするとその場所に移動します。</td>
+<td>右下でグラフ全体を確認し、クリックで移動できます。</td>
 </tr>
 <tr>
 <td>元に戻す・やり直す</td>
-<td>Ctrl+Z、Ctrl+Y</td>
+<td><code>Ctrl+Z</code>、<code>Ctrl+Y</code></td>
 </tr>
 </tbody>
 </table></div>
-<p>新しいグラフはオフの状態で作られます。作り終えたら、目のアイコンでオンにすると実行されます。</p>
+<p>新しく作成したグラフはオフの状態で追加されます。組み終えたら目のアイコンでオンにすると実行されます。</p>
 <h4 id="ノードと接続">ノードと接続<a class="anchor" href="#ノードと接続" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>ノード一覧からノードをキャンバスにドラッグして追加します。</li>
-<li>ノードの右の点（出力）を、別のノードの左の点（入力）へドラッグしてつなぎます。</li>
-<li>フローの接続（緑の線）は実行の順番です。EXITからENTERへつながります。</li>
-<li>値の接続（灰色の線）は、金額や名前などの値を渡します。</li>
-<li>フローと値はつなげません。つなげない場所に置くと、理由が表示されます。</li>
-<li>ノードを右クリックすると、削除・複製・接続をすべて解除のメニューが出ます。</li>
-<li>つないでいない入力は、ノード内の欄に値を直接入力します。</li>
+<li>ノード一覧からノードをキャンバスへドラッグ＆ドロップして配置します。</li>
+<li>ノードの右側の丸（出力）を、別のノードの左側の丸（入力）へドラッグしてつなぎます。</li>
+<li>フロー接続（緑の線）は実行順です。EXIT から ENTER へつなぎます。</li>
+<li>値の接続（灰色の線）は金額や名前などのデータを受け渡します。</li>
+<li>フローと値は直接つなげられず、つなげない箇所へドロップすると理由が表示されます。</li>
+<li>入力欄の右クリックから値をコピー・値を貼り付けができ、数値ラベルを左右にドラッグして素早く調整できます（<code>Shift</code> で 10 倍、<code>Alt</code> で 0.1 倍）。一覧の項目は左側のハンドルでドラッグで並べ替えができます。</li>
+<li>主なノード：音を再生（区間再生・フェードイン/アウト・音声フォルダーを開く）、変数の読み書き、カメラのディレクターを切り替える、シーンのオブジェクトの値を設定（シーン画面エフェクトのオン・オフ含む）、アバターの表示・非表示 / アバターが表示されているか（非表示のアバターは描画と物理計算を止めて PC 負荷を軽減）、配信画面をキャプチャ・共有画面をキャプチャ、アニメーションを再生（モーションシーケンサーの <code>.anim</code> と表情シェイプキーに対応）。</li>
 </ul>
 <h4 id="例1万ウォン以上のドネーションで水をかける">例：1万ウォン以上のドネーションで水をかける<a class="anchor" href="#例1万ウォン以上のドネーションで水をかける" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-node-editor.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-node-editor.webp" srcset="../assets/shots/ja/guide-node-editor-960.webp 960w, ../assets/shots/ja/guide-node-editor.webp 1860w" sizes="(max-width: 900px) 100vw, 860px" width="1860" height="1020" style="--image-width:1860px" alt="CHZZK 投げ銭 → 整数の比較 → 条件分岐 → 液体を浴びせるのグラフ" loading="lazy" decoding="async"></a><figcaption>CHZZK 投げ銭 → 整数の比較 → 条件分岐 → 液体を浴びせるのグラフ</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-node-editor.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-node-editor.webp" srcset="../assets/shots/ja/guide-node-editor-960.webp 960w, ../assets/shots/ja/guide-node-editor.webp 1860w" sizes="(max-width: 900px) 100vw, 860px" width="1860" height="1020" style="--image-width:1860px" alt="CHZZK ドネーション → 整数比較 → 条件分岐 → 液体をかけるグラフ" loading="lazy" decoding="async"></a><figcaption>CHZZK ドネーション → 整数比較 → 条件分岐 → 液体をかけるグラフ</figcaption></figure>
 <ol>
-<li>グラフ一覧の + で新しいグラフを作ります。</li>
-<li>ノード一覧のCHZZK分類から CHZZK 投げ銭 をドラッグして置きます。ドネーションが届くとEXITからフローが出て、金額（ウォン）を値として出力します。</li>
-<li>演算・文字列分類から 整数: A ≥ B を置き、投げ銭ノードの金額（ウォン）をAにつなぎます。Bに10000を入力します。</li>
-<li>フロー制御分類から 条件分岐 を置きます。投げ銭ノードのEXITをENTERに、比較ノードの結果を条件につなぎます。</li>
-<li>インタラクション分類から 液体を浴びせる を置き、条件分岐の真のときをENTERにつなぎます。</li>
+<li>グラフ一覧の <code>+</code> で新しいグラフを作成します。</li>
+<li>ノード一覧の CHZZK 分類から CHZZK ドネーションをドラッグして配置します。ドネーションが届くと EXIT からフローが流れ、金額（ウォン）が出力されます。</li>
+<li>演算・文字列分類から整数: A ≥ B を置き、ドネーションノードの金額（ウォン）を A につなぎます。B に 10000 を入力します。</li>
+<li>フロー制御分類から条件分岐を置きます。ドネーションノードの EXIT を ENTER に、比較ノードの結果を条件につなぎます。</li>
+<li>インタラクション分類から液体をかけるを置き、条件分岐の真のときを ENTER につなぎます。</li>
 <li>目のアイコンでグラフをオンにします。</li>
-<li>投げ銭ノードのテストの金額に15000を入力し、テストを押して水がかかるか確認します。5000に変えてテストすると、かからないはずです。</li>
+<li>ドネーションノードのテスト金額に 15000 を入れてテストを押し、水がかかるか確認します。5000 に変えてテストしたときはかからないことを確認します。</li>
 </ol>
-<p>イベントノードにはすべてテスト欄とテストボタンがあり、配信なしで試せます。グラフがオフのときは、テストも実行されません。</p>
+<p>イベントノードにはすべてテスト入力欄とテストボタンがあり、配信せずに試せます。グラフがオフの状態ではテストも実行されません。</p>
 <h4 id="かんたん設定の項目をノードエディターで変更すると">かんたん設定の項目をノードエディターで変更すると<a class="anchor" href="#かんたん設定の項目をノードエディターで変更すると" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>その項目には「ノードエディターで変更済み」と表示され、それ以上グラフを作り直しません。それ以降は、グラフが動作を決めます。</li>
-<li>項目メニューの かんたん設定に戻す を押すと、項目の設定からグラフを作り直します。ノードエディターで変更した内容は失われます。</li>
-<li>自動で作られたグラフのノードが重なって見える場合は、⋯メニューの 自動整列 を押してください。</li>
+<li>そのルールには編集済みと表示され、以降はかんたん設定側からグラフが自動再生成されなくなります。動作はグラフ側の内容で決まり、かんたん設定一覧のオン・オフスイッチはそのまま使えます。</li>
+<li>ルールメニューのかんたん設定に戻すを押すと、かんたん設定の内容からグラフを作り直します。ノードエディターで加えた編集内容は破棄されます。</li>
+<li>自動生成されたグラフでノードが重なって見える場合は、<code>⋯</code> メニューの自動整列を押してください。</li>
 </ul>
 <h4 id="グラフを共有する">グラフを共有する<a class="anchor" href="#グラフを共有する" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>⋯メニューの クリップボードに書き出し でグラフをテキストとしてコピーし、クリップボードから読み込み・ファイルから読み込み… で読み込みます。読み込んだグラフはオフの状態で入ります。他の人からもらったグラフは、内容を確認してからオンにしてください。</p>
+<p><code>⋯</code> メニューのクリップボードに書き出しでグラフをテキストとしてコピーし、クリップボードから読み込み・ファイルから読み込み…で取り込めます。読み込んだグラフはオフの状態で追加されるため、ほかの人からもらったグラフは内容を確認してからオンにしてください。</p>
 <h3 id="テスト">テスト<a class="anchor" href="#テスト" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-interaction-test.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-interaction-test.webp" width="550" height="859" style="--image-width:550px" alt="インタラクションのテストカード" loading="lazy" decoding="async"></a><figcaption>インタラクションのテストカード</figcaption></figure>
-<p>配信 → インタラクションのいちばん下にあるテストカードで、ルールやイベントなしで反応をすぐに試します。ボタン1つで1回実行します。</p>
+<figure><a class="zoomable" href="../assets/shots/ja/guide-interaction-test.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-interaction-test.webp" width="499" height="818" style="--image-width:499px" alt="インタラクションのテストカード" loading="lazy" decoding="async"></a><figcaption>インタラクションのテストカード</figcaption></figure>
+<p>配信 → インタラクションの一番下にあるテストカードで、ルールやイベントなしでリアクションをすぐ試せます。ボタン1回で1回実行されます。</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -822,7 +821,7 @@
 <tbody>
 <tr>
 <td>投げる</td>
-<td>狙う場所・強さ・個数を決めて物を投げます。物を選ばないと、ライブラリからランダムに選びます。</td>
+<td>狙う場所・強さ・個数を指定して物を投げます。小道具を指定しない場合はライブラリからランダムに選ばれます。</td>
 </tr>
 <tr>
 <td>倒す</td>
@@ -830,11 +829,11 @@
 </tr>
 <tr>
 <td>当てる</td>
-<td>選んだ部位に当たったときの反応を1回見せます。小さな物を投げるをオンにすると、物も飛んできます。</td>
+<td>選んだ部位に当たったときのリアクションを1回確認します。小さな物を投げるをオンにすると小道具も飛んできます。</td>
 </tr>
 <tr>
 <td>液体をかける</td>
-<td>量と方向（正面の顔へ・上から・左から・右から）を決めてかけます。</td>
+<td>量と方向（正面の顔へ・上から・左から・右から）を指定してかけます。</td>
 </tr>
 <tr>
 <td>ステッカー</td>
@@ -846,7 +845,7 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="basicとpro">BasicとPro<a class="anchor" href="#basicとpro" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="basic-と-pro">Basic と Pro<a class="anchor" href="#basic-と-pro" aria-hidden="true" tabindex="-1">#</a></h2>
 <div class="table-wrap edition-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -858,28 +857,28 @@
 <tbody>
 <tr>
 <td>配信ページの表示</td>
-<td>可能</td>
-<td>可能</td>
+<td>利用可</td>
+<td>利用可</td>
 </tr>
 <tr>
-<td>プラットフォーム・Discord・WebSocketの接続</td>
+<td>プラットフォーム・Discord・WebSocket 接続</td>
 <td>ロック</td>
-<td>可能</td>
+<td>利用可</td>
 </tr>
 <tr>
 <td>かんたん設定・寄付表示・テスト</td>
 <td>ロック</td>
-<td>可能</td>
+<td>利用可</td>
 </tr>
 <tr>
 <td>ノードエディター</td>
-<td>表示・移動・拡大のみ</td>
+<td>閲覧・移動・拡大縮小のみ</td>
 <td>編集・実行</td>
 </tr>
 </tbody>
 </table></div>
-<p>Basicでも、保存されたログイン・ルール・グラフは削除されず、ロックされたまま残ります。</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="09-output.html"><span>前へ</span>出力</a><a class="next" href="10-settings.html"><span>次へ</span>設定</a></nav><p class="updated">最終更新: 2026-10-24</p></main>
-  <nav class="toc" aria-label="このページ"><p class="toc-h">このページ</p><ul><li><a href="#接続">接続</a></li><li class="sub"><a href="#twitchchzzksoopの接続">Twitch・CHZZK・SOOPの接続</a></li><li class="sub"><a href="#discordの接続">Discordの接続</a></li><li class="sub"><a href="#websocket">WebSocket</a></li><li class="sub"><a href="#リモートコラボ配信">リモートコラボ配信</a></li><li><a href="#インタラクション">インタラクション</a></li><li class="sub"><a href="#かんたん設定">かんたん設定</a></li><li class="sub"><a href="#倒れる起き上がる">倒れる・起き上がる</a></li><li class="sub"><a href="#寄付表示">寄付表示</a></li><li class="sub"><a href="#ノードエディター">ノードエディター</a></li><li class="sub"><a href="#テスト">テスト</a></li><li><a href="#basicとpro">BasicとPro</a></li></ul></nav>
+<p>Basic でも保存済みのログイン情報・ルール・グラフは消えず、ロックされた状態で保持されます。</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="09-output.html"><span>前へ</span>出力</a><a class="next" href="10-settings.html"><span>次へ</span>設定</a></nav><p class="updated">最終更新: 2026-11-30</p></main>
+  <nav class="toc" aria-label="このページ"><p class="toc-h">このページ</p><ul><li><a href="#接続">接続</a></li><li class="sub"><a href="#twitchchzzksoop-の接続">Twitch・CHZZK・SOOP の接続</a></li><li class="sub"><a href="#discord-接続">Discord 接続</a></li><li class="sub"><a href="#websocket">WebSocket</a></li><li class="sub"><a href="#リモートコラボ配信">リモートコラボ配信</a></li><li><a href="#インタラクション">インタラクション</a></li><li class="sub"><a href="#かんたん設定">かんたん設定</a></li><li class="sub"><a href="#倒れる起き上がる">倒れる・起き上がる</a></li><li class="sub"><a href="#寄付表示">寄付表示</a></li><li class="sub"><a href="#ノードエディター">ノードエディター</a></li><li class="sub"><a href="#テスト">テスト</a></li><li><a href="#basic-と-pro">Basic と Pro</a></li></ul></nav>
 </div>
 <footer class="site-footer">
   <div class="wrap">

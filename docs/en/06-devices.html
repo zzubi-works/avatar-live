@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Devices — AVATAR LIVE</title>
-<meta name="description" content="Connect your webcam, microphone, and trackers, and choose the input to use for your face, body, and hands.">
+<meta name="description" content="Connect your webcam, microphone, and trackers, and choose which input drives each part of your avatar.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/06-devices.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/06-devices.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/06-devices.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/06-devices.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/06-devices.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AVATAR LIVE">
 <meta property="og:title" content="Devices — AVATAR LIVE">
-<meta property="og:description" content="Connect your webcam, microphone, and trackers, and choose the input to use for your face, body, and hands.">
+<meta property="og:description" content="Connect your webcam, microphone, and trackers, and choose which input drives each part of your avatar.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/06-devices.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=67f5ca41db">
+<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <script src="../assets/site.js?v=dd342080d5" defer></script>
 </head>
@@ -45,183 +45,265 @@
   <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Guide contents</button>
   <aside class="docs-side" id="docs-side"><nav aria-label="Guide contents"><p class="side-h">Guide</p><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="05-avatar-menu.html">Avatar Menu</a></li><li><a href="06-devices.html" aria-current="page">Devices</a></li><li><a href="07-motion.html">Motion</a></li><li><a href="08-scene.html">Studio</a></li><li><a href="09-output.html">Output</a></li><li><a href="09-broadcast.html">Broadcast</a></li><li><a href="10-settings.html">Settings</a></li></ul><p class="side-h">Help</p><ul><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul><p class="side-h">Legal</p><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul><p class="side-h">Updates</p><ul><li><a href="updates.html">Updates</a></li></ul></nav></aside>
   <main id="main" class="docs-main"><article class="prose"><h1 id="devices">Devices<a class="anchor" href="#devices" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>Connect your webcam, microphone, and trackers, and choose the input to use for your face, body, and hands.</p>
-<h2 id="camera--microphone">Camera · microphone<a class="anchor" href="#camera--microphone" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/en/guide-devices.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-devices.webp" width="550" height="888" style="--image-width:550px" alt="Webcam and Microphone Settings" loading="lazy" decoding="async"></a><figcaption>Webcam and Microphone Settings</figcaption></figure>
+<p>Connect your webcam, microphone, and trackers, and choose which input drives each part of your avatar.</p>
+<h2 id="camera-and-microphone">Camera and Microphone<a class="anchor" href="#camera-and-microphone" aria-hidden="true" tabindex="-1">#</a></h2>
+<figure><a class="zoomable" href="../assets/shots/en/guide-devices.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-devices.webp" width="499" height="918" style="--image-width:499px" alt="Webcam and microphone controls in Devices" loading="lazy" decoding="async"></a><figcaption>Webcam and microphone controls in Devices</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Button/Item</th>
-<th>Function</th>
+<th>Control</th>
+<th>How it works</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Webcam Switch</td>
-<td>Start or stop tracking with the selected camera.</td>
+<td>Webcam switch</td>
+<td>Starts or stops tracking with the selected camera. If no body part uses the webcam, it enters standby after a short time to save camera resources.</td>
 </tr>
 <tr>
-<td>Camera List</td>
-<td>Choose the webcam to use.</td>
+<td>Camera list</td>
+<td>Selects which webcam to use.</td>
 </tr>
 <tr>
-<td>Frontal Calibration</td>
-<td>Align the direction you are currently facing with the front of the avatar.</td>
+<td>Recenter</td>
+<td>Sets the direction you are currently looking as the avatar's forward direction.</td>
 </tr>
 <tr>
-<td>Tracking Quality</td>
-<td>'Smooth' calculates movements more frequently. 'Balanced' and 'Economy' reduce the load on the PC.</td>
+<td>Use the webcam in other apps too</td>
+<td>Experimental. Outputs the raw webcam feed to the <code>Avatar Live Webcam</code> virtual camera so other apps can use it at the same time.</td>
 </tr>
 <tr>
-<td>Microphone Switch</td>
-<td>Start or stop mouth movement tracking with the selected microphone.</td>
+<td>Tracking quality</td>
+<td>Smooth updates tracking more frequently; Balanced and Eco reduce CPU load.</td>
 </tr>
 <tr>
-<td>Input Bar</td>
-<td>Shows the volume of incoming voice. Check if it moves when you speak.</td>
+<td>Microphone switch</td>
+<td>Starts or stops voice-driven lip sync with the selected microphone.</td>
 </tr>
 <tr>
-<td>Noise Gate</td>
-<td>Prevents the mouth from opening for small sounds.</td>
+<td>Input meter</td>
+<td>Displays incoming voice level. Check that it reacts when you speak.</td>
 </tr>
 <tr>
-<td>Measure Background Noise</td>
-<td>Measures sound when you are not speaking to set the noise threshold.</td>
+<td>Noise gate</td>
+<td>Keeps quiet background sounds from opening the avatar's mouth.</td>
+</tr>
+<tr>
+<td>Measure background noise</td>
+<td>Samples room noise while you are silent to calibrate the noise threshold.</td>
 </tr>
 </tbody>
 </table></div>
-<p>Raising the noise gate threshold makes it less sensitive to keyboard sounds but may ignore small voices. If the mouth does not move well, try lowering the threshold.</p>
-<h2 id="tracking">Tracking<a class="anchor" href="#tracking" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="tracking-sources">Tracking Sources<a class="anchor" href="#tracking-sources" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-tracking-sources.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-tracking-sources.webp" width="550" height="772" style="--image-width:550px" alt="Choosing input for each body part" loading="lazy" decoding="async"></a><figcaption>Choosing input for each body part</figcaption></figure>
-<p>Choose what to use to move each of the face, mouth, head, eyes, arms, hands, fingers, and body.</p>
+<p>Raising the noise gate threshold filters out keyboard clicks better, but may also ignore quiet speech. If the mouth rarely opens, try lowering the threshold.</p>
+<h3 id="advanced-tracking-quality-and-webcam-sharing">Advanced Tracking Quality and Webcam Sharing<a class="anchor" href="#advanced-tracking-quality-and-webcam-sharing" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-webcam-advanced.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-webcam-advanced.webp" width="499" height="983" style="--image-width:499px" alt="Webcam Tracking FPS and Advanced quality settings" loading="lazy" decoding="async"></a><figcaption>Webcam Tracking FPS and Advanced quality settings</figcaption></figure>
+<p>Expand Tracking quality on the webcam card to set Tracking FPS to <code>Preset</code>, <code>30</code>, <code>60</code>, <code>120</code>, or <code>Auto</code>. On a 60fps webcam, choosing <code>60</code> analyzes your face roughly 60 times per second to cut latency dramatically; <code>Auto</code> picks between 60 and 30 based on your camera and CPU headroom. The status row below shows face analysis FPS, camera FPS, render FPS, and any bottleneck.</p>
+<p>Expand Advanced for finer performance controls:</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Option</th>
-<th>When to Use</th>
+<th>Control</th>
+<th>What it changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Camera resolution</td>
+<td>Choose <code>Preset</code>, <code>640×480</code>, <code>1280×720</code>, or <code>1920×1080</code>. Raising this helps if your face appears small in the frame. It is independent of your stream output resolution.</td>
+</tr>
+<tr>
+<td>Hand updates · Body updates</td>
+<td>Caps maximum updates per second to <code>Preset</code>, <code>Match face</code>, <code>30</code>, or <code>15</code>. When no hands are in view, hand detection runs at most 20 times per second to save CPU.</td>
+</tr>
+<tr>
+<td>Face first</td>
+<td>Temporarily defers hand and body analysis under heavy load to protect face tracking responsiveness.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Turning on Use the webcam in other apps too (experimental) sends an unmirrored, uncropped raw feed to the <code>Avatar Live Webcam</code> virtual camera. This lets you share the same webcam with VRChat Selfie Expression or video call apps while Avatar Live tracks it. If you installed the virtual camera before this option existed, run Install the virtual camera… shown on the card once more.</p>
+<h2 id="tracking">Tracking<a class="anchor" href="#tracking" aria-hidden="true" tabindex="-1">#</a></h2>
+<h3 id="tracking-sources">Tracking Sources<a class="anchor" href="#tracking-sources" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-tracking-sources.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-tracking-sources.webp" width="499" height="757" style="--image-width:499px" alt="Tracking sources assigning inputs to each body part" loading="lazy" decoding="async"></a><figcaption>Tracking sources assigning inputs to each body part</figcaption></figure>
+<p>Assign an input source individually for face, mouth, head, eyes, arms, hands, fingers, and body.</p>
+<div class="table-wrap settings-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>When to use it</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Webcam</td>
-<td>Follows the movements of my face, body, and hands as seen by the camera.</td>
+<td>Tracks your face, body, and hands from your camera.</td>
 </tr>
 <tr>
 <td>iPhone</td>
-<td>Moves expressions and head using the iPhone face app.</td>
+<td>Drives facial expressions and head motion from an iPhone face-tracking app.</td>
+</tr>
+<tr>
+<td>VRCFT</td>
+<td>Experimental. Receives VR headset face tracking via VRCFaceTracking.</td>
 </tr>
 <tr>
 <td>VMC</td>
-<td>Receives movements from other motion capture apps or tracker apps.</td>
+<td>Receives pose or expression data from other motion-capture or tracker apps.</td>
 </tr>
 <tr>
 <td>Ultraleap</td>
-<td>Moves the hands using a dedicated hand tracker.</td>
+<td>Tracks hands with a dedicated Ultraleap hand tracker.</td>
 </tr>
 <tr>
 <td>SteamVR</td>
-<td>Connects the HMD, controllers, and trackers to body parts.</td>
+<td>Maps SteamVR headsets, controllers, and trackers to body parts.</td>
 </tr>
 <tr>
 <td>Off</td>
-<td>Does not use tracking input for that body part.</td>
+<td>Disables tracking input for that body part.</td>
 </tr>
 </tbody>
 </table></div>
-<p>Example: You can set the face to iPhone and arms and hands to webcam. Even if a device is connected, the body part will not move if its source points to a different input.</p>
+<p>For example, you can track your face with an iPhone while tracking your arms and hands with a webcam. Even if a device is connected, a body part will not move unless its source is assigned to that device.</p>
 <h4 id="mouth">Mouth<a class="anchor" href="#mouth" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>The mouth's source is chosen in one place, the "Mouth" row of this list. Motion › Mouth only shows the source chosen now.</p>
+<p>Choose what drives the mouth in one place: the Mouth row in Tracking sources. Motion › Mouth then shows only the settings for that active source.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Choice</th>
+<th>Source</th>
 <th>How the mouth moves</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Face</td>
-<td>Follows the mouth the webcam or iPhone reads.</td>
+<td>Follows the mouth shape tracked by your webcam or iPhone.</td>
 </tr>
 <tr>
 <td>Face + mic</td>
-<td>Uses the face and the voice together. Choose how they mix right below.</td>
+<td>Combines face tracking and microphone lip sync. Pick how they blend right below.</td>
 </tr>
 <tr>
 <td>Mic</td>
-<td>The voice only (lip sync). Without sound the mouth stays closed even if you open yours.</td>
+<td>Uses voice lip sync only. The mouth stays closed without sound, even if you open your mouth silently.</td>
 </tr>
 <tr>
 <td>Off</td>
-<td>Tracking does not move the mouth; it stays as the avatar's animation leaves it.</td>
+<td>Leaves mouth movement to the avatar's own animations instead of tracking.</td>
 </tr>
 </tbody>
 </table></div>
-<p>While the face comes from an iPhone or VMC, "Face" shows as "iPhone" or "VMC".</p>
-<p>With Face + mic, the mixing appears below it and is saved per avatar.</p>
+<p>When face tracking comes from an iPhone or VMC, "Face" appears as "iPhone" or "VMC".</p>
+<p>When you choose Face + mic, a blending option appears below it and saves per avatar:</p>
 <ul>
-<li>Mic when speaking: while you speak the voice moves the mouth; while you are silent, the face does.</li>
-<li>Maximum: each mouth shape takes whichever opens it more, the face or the voice. A mouth held wide open stays open while you speak too.</li>
+<li>Mic when speaking: Your voice drives the mouth while you speak, and face tracking takes over when you are silent.</li>
+<li>Maximum: For each mouth shape, uses whichever opens wider — face tracking or voice. Holding your mouth wide open stays open even while you speak.</li>
 </ul>
-<p>The mixing only makes a difference on avatars whose mouth the face tracking moves (face tracking or Perfect Sync mouth shapes). On an avatar with only ordinary VRChat visemes the voice moves the visemes either way, so both look the same.</p>
-<p>An iPhone measures the mouth itself, so its mouth takes the voice only with "Microphone moves the iPhone's mouth" on, in the same place. It is off by default; an avatar's settings made with an older version may have it on.</p>
-<h4 id="full-body-and-fingers-with-webcam">Full Body and Fingers with Webcam<a class="anchor" href="#full-body-and-fingers-with-webcam" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>The difference between blend modes only shows on avatars whose mouth is driven by face tracking (avatars with face-tracking or Perfect Sync mouth shapes). On avatars with standard VRChat visemes only, voice drives the visemes either way, so both modes look identical.</p>
+<p>Because an iPhone measures your mouth directly, it blends microphone input only when Microphone moves the iPhone's mouth is turned on in the same section. It is off by default, though settings saved in older versions may still have it turned on.</p>
+<h4 id="webcam-full-body-and-fingers">Webcam Full Body and Fingers<a class="anchor" href="#webcam-full-body-and-fingers" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>Full body: Tracks the torso and legs visible in the camera. Legs hidden by a desk are not tracked as if they were visible.</li>
-<li>Finger joint tracking: Follows the bending and spreading of finger joints.</li>
-<li>Hand tremor correction: Increasing this reduces minor tremors, but fast movements will follow slightly delayed.</li>
+<li>Full body: Tracks the torso and legs visible to your camera. Legs hidden behind a desk cannot be tracked accurately.</li>
+<li>Finger joints: Tracks individual finger bending and spreading.</li>
+<li>Steadiness: Higher values smooth out micro-jitter, while slightly delaying rapid hand movements.</li>
 </ul>
-<h3 id="steamvr-connection">SteamVR Connection<a class="anchor" href="#steamvr-connection" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-steamvr.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-steamvr.webp" width="550" height="654" style="--image-width:550px" alt="SteamVR Device Setup" loading="lazy" decoding="async"></a><figcaption>SteamVR Device Setup</figcaption></figure>
+<h3 id="connecting-steamvr">Connecting SteamVR<a class="anchor" href="#connecting-steamvr" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-steamvr.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-steamvr.webp" width="499" height="629" style="--image-width:499px" alt="SteamVR device assignment settings" loading="lazy" decoding="async"></a><figcaption>SteamVR device assignment settings</figcaption></figure>
 <ol>
-<li>Check if the HMD, controllers, and trackers are recognized in SteamVR.</li>
-<li>Device → Turn on SteamVR.</li>
-<li>Connect the device to the corresponding part such as the head, hand, or body.</li>
-<li>Run the calibration to align the avatar with the position of my device.</li>
+<li>Verify that your headset, controllers, and trackers are detected in SteamVR.</li>
+<li>Turn on Devices → SteamVR.</li>
+<li>Assign each device to the matching body part (head, hands, body, etc.).</li>
+<li>Run calibration to align the avatar with your physical devices.</li>
 </ol>
-<h3 id="iphone-connection">iPhone Connection<a class="anchor" href="#iphone-connection" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-phone.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-phone.webp" width="550" height="772" style="--image-width:550px" alt="External face tracking connection setup" loading="lazy" decoding="async"></a><figcaption>External face tracking connection setup</figcaption></figure>
+<p>Precise finger tracking (experimental): Enable Precise finger tracking (experimental) under Devices → SteamVR → Settings, then toggle the SteamVR switch off and back on. Index controllers track each finger individually, Quest Touch and Vive reflect the finger ranges their controllers report, and Steam Link or Virtual Desktop hand tracking maps your entire hand onto the avatar's fingers. Off by default.</p>
+<h3 id="connecting-an-iphone">Connecting an iPhone<a class="anchor" href="#connecting-an-iphone" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-phone.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-phone.webp" width="499" height="757" style="--image-width:499px" alt="External face-tracking connection settings for iPhone" loading="lazy" decoding="async"></a><figcaption>External face-tracking connection settings for iPhone</figcaption></figure>
 <ol>
-<li>Connect the iPhone and PC to the same Wi-Fi.</li>
-<li>Choose iFacialMocap or FaceMotion3D in the face engine.</li>
-<li>Copy this PC's address and enter it into the target address of the phone app.</li>
-<li>Turn on the input switch and look straight ahead for a moment. Calibration will start about 3 seconds after the first facial input.</li>
-<li>Check whether data is coming in during the connection test.</li>
+<li>Connect your iPhone and PC to the same Wi-Fi network.</li>
+<li>Choose iFacialMocap or FaceMotion3D under Face engine.</li>
+<li>Copy this PC's IP address and enter it as the destination address in the phone app.</li>
+<li>Turn on the input switch and look straight ahead briefly. Initial calibration runs roughly 3 seconds after the first facial data arrives.</li>
+<li>Use Test connection to confirm data is arriving.</li>
 </ol>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Item</th>
-<th>When turned on or changed</th>
+<th>Setting</th>
+<th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Mirror</td>
-<td>Reflects left and right movement like a mirror.</td>
+<td>Flips left and right movement like a mirror.</td>
 </tr>
 <tr>
-<td>Switch to webcam if disconnected</td>
-<td>Switch to the webcam while the phone connection is disconnected.</td>
+<td>Webcam takes over if it drops</td>
+<td>Automatically falls back to your webcam while the phone connection is interrupted.</td>
 </tr>
 <tr>
-<td>iPhone Address</td>
-<td>Used in a method where the PC address is not entered in the mobile app. In a normal connection, it can be left empty.</td>
+<td>iPhone address</td>
+<td>Used only for setups where you do not enter the PC's address in the phone app. Leave it blank for normal connections.</td>
 </tr>
 </tbody>
 </table></div>
-<h3 id="vmc-connection">VMC Connection<a class="anchor" href="#vmc-connection" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-vmc.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-vmc.webp" width="550" height="983" style="--image-width:550px" alt="VMC Input and Connection Status" loading="lazy" decoding="async"></a><figcaption>VMC Input and Connection Status</figcaption></figure>
+<p>If the iPhone app shows connected but no data arrives, Windows Firewall may be blocking it. In that case, a notice and an Allow in firewall button appear on the card; clicking it and granting administrator approval adds a rule allowing only this Avatar Live installation on your current network.</p>
+<h3 id="vr-headset-face-tracking-vrcft">VR Headset Face Tracking (VRCFT)<a class="anchor" href="#vr-headset-face-tracking-vrcft" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-vrcft.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-vrcft.webp" width="499" height="757" style="--image-width:499px" alt="VR headset face tracking (VRCFT) settings" loading="lazy" decoding="async"></a><figcaption>VR headset face tracking (VRCFT) settings</figcaption></figure>
+<p>Experimental. Lets you drive your stream avatar's expressions from your VR headset's face tracker while playing VR games such as Beat Saber.</p>
 <ol>
-<li>Turn on VMC transmission in the sending app and send it to this PC's receiving address and port.</li>
-<li>Select the area to be received from the tracking source using the VMC.</li>
-<li>Check whether the number of units received in the VMC settings and the input status are displayed.</li>
-<li>If your body direction or arms are misaligned, adjust them to a T position or alignment.</li>
+<li>Run the latest Steam version of VRCFaceTracking together with your headset's tracking module.</li>
+<li>Select VRCFT under Devices → Tracking sources → Face engine.</li>
+<li>Assign head and hands to SteamVR (headset and controllers).</li>
+<li>Use Recenter and Webcam takes over if it drops if needed.</li>
 </ol>
-<p>VMC tracking tested with: ReboCap, HTC VIVE Tracker, and Tundra Tracker.</p>
-<p>If the device is connected normally but the movement is unusual, check the smoothness, calibration, and tracking return settings in <a href="07-motion.html">Motion</a>.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="05-avatar-menu.html"><span>Previous</span>Avatar Menu</a><a class="next" href="07-motion.html"><span>Next</span>Motion</a></nav><p class="updated">Last updated: 2026-10-24</p></main>
-  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#camera--microphone">Camera · microphone</a></li><li><a href="#tracking">Tracking</a></li><li class="sub"><a href="#tracking-sources">Tracking Sources</a></li><li class="sub"><a href="#steamvr-connection">SteamVR Connection</a></li><li class="sub"><a href="#iphone-connection">iPhone Connection</a></li><li class="sub"><a href="#vmc-connection">VMC Connection</a></li></ul></nav>
+<p>This cannot run simultaneously with VRChat. While VRChat is running, VRChat receives the face data; after closing VRChat, restart VRCFaceTracking once. If Avatar Live's OSC input or <a href="09-output.html#vrchat-osc">VRChat OSC output</a> is using port 9000, turn it off or change its port.</p>
+<h3 id="connecting-vmc">Connecting VMC<a class="anchor" href="#connecting-vmc" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-vmc.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-vmc.webp" width="499" height="983" style="--image-width:499px" alt="VMC input and connection status" loading="lazy" decoding="async"></a><figcaption>VMC input and connection status</figcaption></figure>
+<ol>
+<li>Enable VMC output in the sending app and point it to this PC's receiving IP address and port.</li>
+<li>Assign the body parts you want to receive to VMC in Tracking sources.</li>
+<li>Confirm that received bone count and active input status appear in VMC settings.</li>
+<li>If body orientation or arms look misaligned, use T-pose or Align to recalibrate.</li>
+</ol>
+<p>When receiving VMC from another device, an Allow in firewall button appears on the card if Windows Firewall is blocking incoming packets.</p>
+<h4 id="multiple-vmc-receivers">Multiple VMC Receivers<a class="anchor" href="#multiple-vmc-receivers" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>You can receive inputs on multiple ports at the same time — for example, combining full-body trackers with motion-capture gloves. Under Devices → External tracking → VMC input → Additional VMC receivers, click Add receiver to register three or more receivers.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-vmc-receivers.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-vmc-receivers.webp" width="499" height="983" style="--image-width:499px" alt="Multiple VMC receivers in External tracking" loading="lazy" decoding="async"></a><figcaption>Multiple VMC receivers in External tracking</figcaption></figure>
+<div class="table-wrap settings-table" tabindex="0"><table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it configures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Receiver name · Port</td>
+<td>Label and UDP port number for the receiver. Assign a unique port to each device.</td>
+</tr>
+<tr>
+<td>Target avatar</td>
+<td>Apply data to the Controlled avatar, All avatars, or one specific avatar.</td>
+</tr>
+<tr>
+<td>Priority</td>
+<td>When multiple receivers send the same bone, higher priority wins; ties follow list order.</td>
+</tr>
+<tr>
+<td>Channels</td>
+<td>Individually toggle torso/legs, head, arms, wrist rotation, left/right fingers, eye bones, and facial expressions.</td>
+</tr>
+<tr>
+<td>Pose sender · Expression sender</td>
+<td>When several apps send to the same port, choose which sender drives poses and which drives expressions.</td>
+</tr>
+</tbody>
+</table></div>
+<p>If one receiver disconnects, the remaining receivers keep running without interruption.</p>
+<p>Tested VMC tracking hardware: ReboCap, HTC VIVE Tracker, Tundra Tracker.</p>
+<p>If your devices connect normally but movement looks unnatural, check smoothness, calibration, and recovery settings in <a href="07-motion.html">Motion</a>. To send your avatar's arms and expressions out to VRChat, see <a href="09-output.html#vrchat-osc">Output › VRChat OSC</a>.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="05-avatar-menu.html"><span>Previous</span>Avatar Menu</a><a class="next" href="07-motion.html"><span>Next</span>Motion</a></nav><p class="updated">Last updated: 2026-11-30</p></main>
+  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#camera-and-microphone">Camera and Microphone</a></li><li class="sub"><a href="#advanced-tracking-quality-and-webcam-sharing">Advanced Tracking Quality and Webcam Sharing</a></li><li><a href="#tracking">Tracking</a></li><li class="sub"><a href="#tracking-sources">Tracking Sources</a></li><li class="sub"><a href="#connecting-steamvr">Connecting SteamVR</a></li><li class="sub"><a href="#connecting-an-iphone">Connecting an iPhone</a></li><li class="sub"><a href="#vr-headset-face-tracking-vrcft">VR Headset Face Tracking (VRCFT)</a></li><li class="sub"><a href="#connecting-vmc">Connecting VMC</a></li></ul></nav>
 </div>
 <footer class="site-footer">
   <div class="wrap">

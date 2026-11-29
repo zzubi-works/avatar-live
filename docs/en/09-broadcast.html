@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Broadcast — AVATAR LIVE</title>
-<meta name="description" content="New in 2.2.0; not available in 2.1.2 or earlier.">
+<meta name="description" content="Connect Twitch, CHZZK, and SOOP viewer events or Discord friend reactions so your avatar responds live. Broadcast integration is a Pro feature current…">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/09-broadcast.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/09-broadcast.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/09-broadcast.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/09-broadcast.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/09-broadcast.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AVATAR LIVE">
 <meta property="og:title" content="Broadcast — AVATAR LIVE">
-<meta property="og:description" content="New in 2.2.0; not available in 2.1.2 or earlier.">
+<meta property="og:description" content="Connect Twitch, CHZZK, and SOOP viewer events or Discord friend reactions so your avatar responds live. Broadcast integration is a Pro feature current…">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/09-broadcast.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=67f5ca41db">
+<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <script src="../assets/site.js?v=dd342080d5" defer></script>
 </head>
@@ -45,10 +45,8 @@
   <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Guide contents</button>
   <aside class="docs-side" id="docs-side"><nav aria-label="Guide contents"><p class="side-h">Guide</p><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="05-avatar-menu.html">Avatar Menu</a></li><li><a href="06-devices.html">Devices</a></li><li><a href="07-motion.html">Motion</a></li><li><a href="08-scene.html">Studio</a></li><li><a href="09-output.html">Output</a></li><li><a href="09-broadcast.html" aria-current="page">Broadcast</a></li><li><a href="10-settings.html">Settings</a></li></ul><p class="side-h">Help</p><ul><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul><p class="side-h">Legal</p><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul><p class="side-h">Updates</p><ul><li><a href="updates.html">Updates</a></li></ul></nav></aside>
   <main id="main" class="docs-main"><article class="prose"><h1 id="broadcast">Broadcast<a class="anchor" href="#broadcast" aria-hidden="true" tabindex="-1">#</a></h1>
-<blockquote class="callout tip"><p>New in 2.2.0; not available in 2.1.2 or earlier.</p>
-</blockquote>
-<p>Receive Twitch, CHZZK and SOOP viewer events and reactions from Discord friends, and make the avatar react to them. Broadcast integration is a Pro feature and is currently in beta. If something goes wrong on a real broadcast, let us know with an <a href="12-troubleshooting.html#when-broadcast-integration-does-not-work">error report</a>.</p>
-<p>The Broadcast page has two tabs.</p>
+<p>Connect Twitch, CHZZK, and SOOP viewer events or Discord friend reactions so your avatar responds live. Broadcast integration is a Pro feature currently in beta. If you hit an issue during a live stream, please send an <a href="12-troubleshooting.html#when-broadcast-integration-does-not-work">error report</a>.</p>
+<p>The Broadcast page has two tabs:</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -59,35 +57,35 @@
 <tbody>
 <tr>
 <td>Interactions</td>
-<td>Sets what happens when an event arrives. It has <a href="#simple-setup">Simple setup</a>, the <a href="#node-editor">Node editor</a>, and <a href="#falling-and-getting-up">Falling, Donation display and Test</a>.</td>
+<td>Configures how your avatar responds to incoming events, including <a href="#simple-setup">Simple setup</a>, the <a href="#node-editor">Node editor</a>, and <a href="#falling-and-getting-up">Falling, Donation display, and Test</a>.</td>
 </tr>
 <tr>
 <td>Connections</td>
-<td>Connects platform accounts and Discord channels, and opens the WebSocket and the <a href="#remote-collaboration">remote collaboration</a> session.</td>
+<td>Connects streaming accounts and Discord channels, and manages WebSocket and <a href="#remote-collaboration">Remote collaboration</a> sessions.</td>
 </tr>
 </tbody>
 </table></div>
-<figure><a class="zoomable" href="../assets/shots/en/guide-broadcast-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-broadcast-connect.webp" width="550" height="578" style="--image-width:550px" alt="Platform list in the Broadcast › Connections tab" loading="lazy" decoding="async"></a><figcaption>Platform list in the Broadcast › Connections tab</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/en/guide-broadcast-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-broadcast-connect.webp" width="499" height="578" style="--image-width:499px" alt="Platform list on the Broadcast › Connections tab" loading="lazy" decoding="async"></a><figcaption>Platform list on the Broadcast › Connections tab</figcaption></figure>
 <h2 id="connections">Connections<a class="anchor" href="#connections" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="connecting-twitch-chzzk-and-soop">Connecting Twitch, CHZZK and SOOP<a class="anchor" href="#connecting-twitch-chzzk-and-soop" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="connecting-twitch-chzzk-and-soop">Connecting Twitch, CHZZK, and SOOP<a class="anchor" href="#connecting-twitch-chzzk-and-soop" aria-hidden="true" tabindex="-1">#</a></h3>
 <ol>
 <li>Open Broadcast → Connections.</li>
-<li>Turn on the switch of the platform you want to connect.</li>
-<li>On the platform login page that opens in your browser, log in with your streaming account and allow the permissions.</li>
-<li>When the card shows Connected, it is ready to receive events.</li>
+<li>Turn on the switch for the platform you want to connect.</li>
+<li>In the browser login window that opens, sign in with your streaming account and approve the permissions.</li>
+<li>Once the card shows Connected, Avatar Live is ready to receive events.</li>
 </ol>
-<figure><a class="zoomable" href="../assets/shots/en/guide-twitch.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-twitch.webp" width="550" height="227" style="--image-width:550px" alt="Receive whispers and Debug log settings on the Twitch card" loading="lazy" decoding="async"></a><figcaption>Receive whispers and Debug log settings on the Twitch card</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/en/guide-twitch.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-twitch.webp" width="499" height="227" style="--image-width:499px" alt="Whisper and Debug log settings on the Twitch card" loading="lazy" decoding="async"></a><figcaption>Whisper and Debug log settings on the Twitch card</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
 <th>Platform</th>
-<th>Events you can receive</th>
+<th>Supported events</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Twitch</td>
-<td>Channel points redeemed, chat, follows, subscriptions (including gifts and subscription messages), bits, raids, hype trains, whispers</td>
+<td>Channel point redemptions, chat, follows, subscriptions (including gifts and resub messages), bits, raids, hype trains, whispers</td>
 </tr>
 <tr>
 <td>CHZZK</td>
@@ -99,49 +97,49 @@
 </tr>
 </tbody>
 </table></div>
-<p>Turn the switch off to stop receiving events. Your saved login and rules are not deleted. Turn on Debug log to record the received events in detail in the diagnostic log.</p>
-<blockquote class="callout privacy"><p>The Twitch, CHZZK and SOOP login connects through the Avatar Live server. Your login information is saved only on your own PC; nothing is kept on the server.</p>
+<p>Turning a switch off pauses incoming events without deleting your saved login or rules. Turn on Debug log to record incoming event details in the diagnostic log.</p>
+<blockquote class="callout privacy"><p>Twitch, CHZZK, and SOOP logins authenticate through the Avatar Live server. Your credentials are stored only on your PC and are never retained on the server.</p>
 </blockquote>
 <h3 id="connecting-discord">Connecting Discord<a class="anchor" href="#connecting-discord" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>Friends who are not watching the stream can also move the avatar from a Discord channel with buttons or the <code>/react</code> command. It works only while the Avatar Live app is running.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-discord.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-discord.webp" width="550" height="861" style="--image-width:550px" alt="Reactions list on the Discord card" loading="lazy" decoding="async"></a><figcaption>Reactions list on the Discord card</figcaption></figure>
-<h4 id="1-add-the-discord-app">1. Add the Discord app<a class="anchor" href="#1-add-the-discord-app" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>Open <a href="https://discord.com/oauth2/authorize?client_id=1563157504995754014">Add the Avatar Live Discord app</a> and choose where to add it. The app asks only for the commands (<code>applications.commands</code>) permission. It does not read messages or manage servers.</p>
+<p>Friends do not even need to be watching your stream — they can trigger avatar reactions right from a Discord channel using buttons or the <code>/react</code> command. Works whenever Avatar Live is running.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-discord.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-discord.webp" width="499" height="852" style="--image-width:499px" alt="Reactions list on the Discord card" loading="lazy" decoding="async"></a><figcaption>Reactions list on the Discord card</figcaption></figure>
+<h4 id="1-add-the-discord-app">1. Add the Discord App<a class="anchor" href="#1-add-the-discord-app" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>Open <a href="https://discord.com/oauth2/authorize?client_id=1563157504995754014">Add the Avatar Live Discord app</a> and choose where to install it. The app requests only the commands (<code>applications.commands</code>) permission — it cannot read channel messages or manage your server.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Where to add</th>
-<th>When to use</th>
+<th>Install location</th>
+<th>When to use it</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Add to server</td>
-<td>Use it in a channel of your Discord server. You need permission to manage the server. Your friends do not install anything.</td>
+<td>Use in a channel on your Discord server (requires Manage Server permission). Friends do not need to install anything.</td>
 </tr>
 <tr>
 <td>Add to my account</td>
-<td>Use it when you have no server, or in a group DM. To type the commands themselves in a group DM, friends must also add the app to their own account. Friends who did not install it press the buttons you posted.</td>
+<td>Use without a server or inside group DMs. Friends who want to type commands in a group DM must also add the app to their own accounts, while anyone can click the buttons you post.</td>
 </tr>
 </tbody>
 </table></div>
-<h4 id="2-link-a-channel">2. Link a channel<a class="anchor" href="#2-link-a-channel" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="2-link-a-channel">2. Link a Channel<a class="anchor" href="#2-link-a-channel" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
-<li>In the app, turn on the switch in Broadcast → Connections → Discord.</li>
-<li>Press Make a connect code. An 8-character code is shown for 10 minutes.</li>
-<li>In the Discord channel you want to link, choose the <code>/link</code> command, put the code in the code field and send it.</li>
-<li>When the app shows a window asking whether to connect the channel, check the server and channel names and press Connect.</li>
-<li>The channel appears in Linked channels.</li>
+<li>Turn on Broadcast → Connections → Discord in Avatar Live.</li>
+<li>Click Make a connect code. An 8-character code stays valid for 10 minutes.</li>
+<li>In the Discord channel you want to link, run <code>/link</code> and enter that code in the code field.</li>
+<li>When Avatar Live prompts to link the channel, confirm the server and channel name and click Connect.</li>
+<li>The channel now appears in Linked channels.</li>
 </ol>
-<p>A code can be used only once. A channel someone else has already linked cannot be linked.</p>
-<h4 id="3-post-reaction-buttons">3. Post reaction buttons<a class="anchor" href="#3-post-reaction-buttons" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>Each code works once, and a channel already linked by another user cannot be linked again.</p>
+<h4 id="3-post-reaction-buttons">3. Post Reaction Buttons<a class="anchor" href="#3-post-reaction-buttons" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
-<li>Send <code>/panel</code> in the linked channel. The reactions in the Reactions list are posted as buttons.</li>
-<li>When a friend presses a button or chooses a reaction with <code>/react</code>, the rule that handles that reaction runs.</li>
-<li>The Discord message shows who did what.</li>
+<li>Send <code>/panel</code> in the linked channel to post your Reactions list as clickable buttons.</li>
+<li>Whenever a friend clicks a button or picks a reaction with <code>/react</code>, the assigned rule executes.</li>
+<li>Discord replies with who triggered which reaction.</li>
 </ol>
-<p>In the Reactions list, set the name, emoji, value and rule for each button. The value is the number that the rule's minimum and maximum count conditions look at. Press Rule to cycle through the rules; the Discord reaction trigger of the chosen rule is turned on.</p>
-<h4 id="discord-commands">Discord commands<a class="anchor" href="#discord-commands" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>In the Reactions list, set each button's name, emoji, value (up to 1,000,000), and handling rule. The value is evaluated by the rule's minimum and maximum count conditions. Clicking the rule button cycles through available rules and enables that rule's Discord reaction trigger.</p>
+<h4 id="discord-commands">Discord Commands<a class="anchor" href="#discord-commands" aria-hidden="true" tabindex="-1">#</a></h4>
 <div class="table-wrap" tabindex="0"><table>
 <thead>
 <tr>
@@ -154,146 +152,146 @@
 <tr>
 <td><code>/link code:</code></td>
 <td>You</td>
-<td>Links this channel to your Avatar Live.</td>
+<td>Links the channel to your Avatar Live app.</td>
 </tr>
 <tr>
 <td><code>/unlink</code></td>
 <td>You or a server admin</td>
-<td>Unlinks this channel.</td>
+<td>Unlinks the channel.</td>
 </tr>
 <tr>
 <td><code>/panel</code></td>
 <td>You or a server admin</td>
-<td>Posts the reaction buttons. Works in group DMs too.</td>
+<td>Posts reaction buttons (works in group DMs too).</td>
 </tr>
 <tr>
 <td><code>/react</code></td>
 <td>Friends</td>
-<td>Picks one reaction. If none is chosen, it is the first reaction.</td>
+<td>Triggers a chosen reaction, or the first reaction if none is picked.</td>
 </tr>
 <tr>
 <td><code>/points</code> <code>/daily</code> <code>/gift</code> <code>/rank</code></td>
 <td>Friends</td>
-<td>Check, collect and share points for the point games.</td>
+<td>Checks, earns, and shares points for Point games.</td>
 </tr>
 <tr>
 <td><code>/roulette</code> <code>/slots</code> <code>/highlow</code> <code>/blackjack</code> <code>/duel</code> <code>/predict</code> <code>/lottery</code> <code>/race</code> <code>/quiz</code> <code>/boss</code></td>
 <td>Friends</td>
-<td>Mini-games of the point games.</td>
+<td>Point-game mini-games.</td>
 </tr>
 </tbody>
 </table></div>
-<p>When the Discord client language is Korean, Japanese or Chinese, Discord shows the commands under localized names such as <code>/연결</code>, <code>/接続</code> or <code>/连接</code>.</p>
-<p>Set the point games' rules and point values in Point games on the Discord card. Points are saved on this PC for each channel.</p>
-<blockquote class="callout privacy"><p>The developer's server relays between Discord and the app. Your friends' Discord names and profile pictures are passed to your app and used for display and stickers. The app never posts to Discord on its own; it only answers your friends' commands.</p>
+<p>If your Discord client language is Korean, Japanese, or Chinese, Discord displays localized command names such as <code>/연결</code>, <code>/接続</code>, or <code>/连接</code>.</p>
+<p>Configure point-game rules and payouts under Point games on the Discord card. Points are stored locally on your PC per channel.</p>
+<blockquote class="callout privacy"><p>The developer's server relays messages between Discord and your app. Friends' Discord display names and avatars are passed to your app for display cards and stickers. The app never posts to Discord unprompted — it only replies to friend commands.</p>
 </blockquote>
 <h3 id="websocket">WebSocket<a class="anchor" href="#websocket" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-websocket.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-websocket.webp" width="550" height="172" style="--image-width:550px" alt="Port setting on the WebSocket card" loading="lazy" decoding="async"></a><figcaption>Port setting on the WebSocket card</figcaption></figure>
-<p>Lets other programs on this PC exchange events with Avatar Live. It is off by default, and the port is 19190. Only programs on the same PC can connect, at <code>ws://127.0.0.1:port</code>. Handle what is exchanged with the WebSocket nodes in the <a href="#node-editor">Node editor</a>.</p>
-<h3 id="remote-collaboration">Remote collaboration<a class="anchor" href="#remote-collaboration" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>Bring avatars moving on different PCs together into a single studio scene. Every participant needs Pro and the same Avatar Live version supporting remote sessions.</p>
-<p>Open the session card at the bottom of Broadcast → Connections. One person hosts a room; everyone else joins using the host's address.</p>
-<h4 id="host-open-a-room">Host: open a room<a class="anchor" href="#host-open-a-room" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/en/guide-session.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-session.webp" width="550" height="833" style="--image-width:550px" alt="Session settings with an example connection address" loading="lazy" decoding="async"></a><figcaption>Session settings with an example connection address</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/en/guide-websocket.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-websocket.webp" width="499" height="172" style="--image-width:499px" alt="Port setting on the WebSocket card" loading="lazy" decoding="async"></a><figcaption>Port setting on the WebSocket card</figcaption></figure>
+<p>Allows local programs on the same PC to exchange events with Avatar Live. Off by default, using port 19190. Only local software on this PC can connect via <code>ws://127.0.0.1:port</code>, and messages are handled using WebSocket nodes in the <a href="#node-editor">Node editor</a>.</p>
+<h3 id="remote-collaboration">Remote Collaboration<a class="anchor" href="#remote-collaboration" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Bring avatars tracked on different PCs together into one studio scene. Every participant needs Pro and the same Avatar Live version.</p>
+<p>Open the Session card at the bottom of Broadcast → Connections. One person hosts the server and everyone else joins using the host's address. The room and props arranged by the host are shared with participants as well (except custom My rooms imported directly from a file on the host's PC).</p>
+<h4 id="host-opening-a-room">Host: Opening a Room<a class="anchor" href="#host-opening-a-room" aria-hidden="true" tabindex="-1">#</a></h4>
+<figure><a class="zoomable" href="../assets/shots/en/guide-session.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-session.webp" width="499" height="818" style="--image-width:499px" alt="Session settings with an example connection address" loading="lazy" decoding="async"></a><figcaption>Session settings with an example connection address</figcaption></figure>
 <ol>
-<li>Expand Open server.</li>
-<li>Set your name, a password and the maximum number of people.</li>
-<li>Enable the Server switch.</li>
-<li>Give participants the connection address and password.</li>
+<li>Expand Open a server.</li>
+<li>Set your display name, password, and maximum number of people.</li>
+<li>Turn on the Server switch.</li>
+<li>Share your connection address and password with participants.</li>
 </ol>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
 <th>Setting</th>
-<th>What it controls</th>
+<th>What it configures</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Port</td>
-<td>Connection port, 47700 by default.</td>
+<td>Connection port (47700 by default).</td>
 </tr>
 <tr>
 <td>Maximum people</td>
-<td>Participant limit, including the host.</td>
+<td>Total participant limit, including the host.</td>
 </tr>
 <tr>
 <td>Password</td>
-<td>Password required to join.</td>
+<td>Password required to join the room.</td>
 </tr>
 <tr>
 <td>Server switch</td>
-<td>Opens or closes the room; closing it disconnects participants.</td>
+<td>Opens or closes the room. Closing it disconnects all participants.</td>
 </tr>
 <tr>
 <td>My address</td>
-<td>Host PC's local address. Give friends outside your home the public address and port instead.</td>
+<td>The host PC's local LAN address. Give friends on outside networks your public IP address and port instead.</td>
 </tr>
 </tbody>
 </table></div>
-<p>If others cannot join, see <a href="#troubleshooting-connections">Troubleshooting connections</a>.</p>
-<h4 id="participant-join-a-room">Participant: join a room<a class="anchor" href="#participant-join-a-room" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>If friends cannot connect, see <a href="#troubleshooting-connections">Troubleshooting Connections</a>.</p>
+<h4 id="participant-joining-a-room">Participant: Joining a Room<a class="anchor" href="#participant-joining-a-room" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
 <li>Expand Join.</li>
-<li>Enter the address:port given by the host.</li>
-<li>Enter your name and the password.</li>
-<li>Enable the Connect switch. The first time you enter, read the entry notice that appears and agree to it once.</li>
-<li>Confirm that participant names appear in the list.</li>
+<li>Enter the <code>address:port</code> shared by the host.</li>
+<li>Enter your display name and the room password.</li>
+<li>Turn on the Connect switch. On your first join, review and accept the session notice.</li>
+<li>Confirm that everyone's names appear in the participant list.</li>
 </ol>
-<p>Turn off Connect to leave.</p>
-<h4 id="avatar-display-and-placement">Avatar display and placement<a class="anchor" href="#avatar-display-and-placement" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/en/guide-session-options.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-session-options.webp" width="550" height="546" style="--image-width:550px" alt="Participant display, avatar sharing and layout options" loading="lazy" decoding="async"></a><figcaption>Participant display, avatar sharing and layout options</figcaption></figure>
+<p>Turn off Connect to leave the room.</p>
+<h4 id="avatar-display-and-placement">Avatar Display and Placement<a class="anchor" href="#avatar-display-and-placement" aria-hidden="true" tabindex="-1">#</a></h4>
+<figure><a class="zoomable" href="../assets/shots/en/guide-session-options.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-session-options.webp" width="499" height="546" style="--image-width:499px" alt="Participant display, avatar sharing, and layout settings" loading="lazy" decoding="async"></a><figcaption>Participant display, avatar sharing, and layout settings</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
 <th>Setting</th>
-<th>What happens when you change it</th>
+<th>Effect</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Share data with the session</td>
-<td>One switch to exchange avatar data with session participants; off by default.</td>
+<td>Single toggle to exchange avatar data with participants. Off by default.</td>
 </tr>
 <tr>
 <td>Individual settings</td>
-<td>Expand to set Show the others' avatars and Send my avatar separately.</td>
+<td>Expand to control viewing others' avatars and sending your own avatar separately.</td>
 </tr>
 <tr>
 <td>Substitute avatar</td>
-<td>Selects a local model to show if the original cannot be used.</td>
+<td>Selects a fallback avatar when another participant's model cannot be shown.</td>
 </tr>
 <tr>
 <td>Layout sync</td>
-<td>Applies the host's placements plus individual position adjustments.</td>
+<td>Applies the host's room layout together with individual offsets.</td>
 </tr>
 <tr>
-<td>Lock placements</td>
-<td>The host restricts participant changes to position, rotation and scale.</td>
+<td>Lock places</td>
+<td>Lets the host restrict participants from changing position, rotation, or scale.</td>
 </tr>
 <tr>
 <td>Position, rotation, scale</td>
-<td>Adjusts the selected participant's placement.</td>
+<td>Adjusts placement for the selected participant.</td>
 </tr>
 <tr>
 <td>Find again</td>
-<td>Searches your local folders for an identical VRM that you already own.</td>
+<td>Re-scans local folders for a matching VRM file you already own.</td>
 </tr>
 </tbody>
 </table></div>
-<p>A placement you set for another participant may affect only your own view. Use layout sync when several people need a matching arrangement.</p>
-<h4 id="before-sending-your-avatar">Before sending your avatar<a class="anchor" href="#before-sending-your-avatar" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>The original creators' terms determine whether you may transmit an avatar, clothing or props. Buying Pro or encrypting the data does not give permission to share copyrighted assets. VRM models whose redistribution is prohibited are not transmitted.</p>
-<p>If transfer is not permitted, leave Send my avatar data off and select a substitute avatar. See <a href="13-license.html">Content usage and ownership</a>.</p>
-<h4 id="troubleshooting-connections">Troubleshooting connections<a class="anchor" href="#troubleshooting-connections" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>First check that the host's server is on, the address, port and password are correct, and everyone uses the same compatible version.</p>
+<p>Manual adjustments you make to another participant's position may only apply on your screen. Use Layout sync when everyone needs the same arrangement.</p>
+<h4 id="before-sending-your-avatar">Before Sending Your Avatar<a class="anchor" href="#before-sending-your-avatar" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>Whether you are permitted to transmit an avatar, outfit, or prop depends on each creator's terms. Purchasing Pro or using encryption does not grant sharing rights. VRM models whose license forbids redistribution are never transmitted.</p>
+<p>If transfer is not permitted, leave sending your avatar turned off and use a substitute avatar instead. Check <a href="13-license.html#avatars-and-props">Avatars and Props</a> for permissions and responsibilities.</p>
+<h4 id="troubleshooting-connections">Troubleshooting Connections<a class="anchor" href="#troubleshooting-connections" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>First verify that the host's server is turned on, the address, port, and password match, and everyone is running the same Avatar Live version.</p>
 <details>
-<summary>A friend in another home cannot join — port forwarding</summary>
-<p>On the host's router, forward incoming connections to the host PC.</p>
+<summary>A friend on another network cannot join — port forwarding</summary>
+<p>Configure port forwarding on the host's router to direct incoming traffic to the host PC.</p>
 <ol>
-<li>Find the host PC's IPv4 address.</li>
-<li>Open the router's Port Forwarding / Port Mapping settings.</li>
-<li>Create the following rule:</li>
+<li>Check the host PC's local IPv4 address.</li>
+<li>Open the Port Forwarding or Port Mapping section of your router's admin page.</li>
+<li>Add the following rule:</li>
 </ol>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
@@ -321,83 +319,82 @@
 </tr>
 </tbody>
 </table></div>
-<p>If you changed the port in Avatar Live, change both port values accordingly. People outside the home connect using the host router's public IP address and port. Private addresses beginning with 192.168 cannot be reached directly from another home.</p>
+<p>If you changed the port in Avatar Live, update both ports to match. Friends outside your home must connect using your router's public IP address and port — local <code>192.168.x.x</code> addresses cannot be reached from outside networks.</p>
 </details>
 <details>
-<summary>The address and port are correct but there is no response — firewall</summary>
-<p>Allow Avatar Live through the host PC's Windows firewall. If manually creating rules, permit inbound TCP and UDP for the session port. You do not need to disable the entire firewall.</p>
-<p>If the host PC's internal IP changes, update the router's forwarding target too. A DHCP address reservation can prevent that address from changing.</p>
+<summary>Address and port are right, but there is no response — firewall</summary>
+<p>Make sure Windows Firewall on the host PC allows Avatar Live. If you create rules manually, permit inbound TCP and UDP on the session port — you do not need to disable the firewall completely.</p>
+<p>If the host PC's local IP address changes, update your router's port-forwarding rule to match. Setting a DHCP reservation on your router helps prevent the PC's local IP from changing.</p>
 </details>
 <details>
-<summary>Port forwarding and the firewall look correct — router or ISP</summary>
-<p>If the router's WAN address is private or your ISP uses CGNAT, forwarding on your own router may not enable outside connections. Check the upstream router or ask the ISP about public IP availability.</p>
-<p>Testing the public address from the same Wi-Fi can fail if the router lacks NAT loopback. Test with a participant on a different network.</p>
+<summary>Port forwarding and firewall are configured, yet connections still fail — router or ISP</summary>
+<p>If your router's WAN address is private or your ISP uses CGNAT, port forwarding on your router alone may not expose incoming connections. Check upstream routers or ask your ISP about public IP availability.</p>
+<p>Testing your own public IP from the same Wi-Fi network can fail if your router lacks NAT loopback. Always test with someone on a separate network.</p>
 </details>
-<h4 id="session-data-notice">Session data notice<a class="anchor" href="#session-data-notice" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="session-data-notice">Session Data Notice<a class="anchor" href="#session-data-notice" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>One participant's PC acts as the room server. Avatar Live does not store session avatars on a central service.</li>
-<li>Avatar data transferred with consent uses AES-256-GCM encryption and is temporarily cached on the host and receiving PCs for that session.</li>
-<li>When a participant leaves or the session ends, the app deletes temporary caches and discards decryption keys.</li>
-<li>An encrypted cache alone does not allow reconstruction or export of the original avatar asset.</li>
-<li>Live pose, expression and control messages travel separately from avatar-file transfer and do not have the same end-to-end encryption.</li>
-<li>Encryption of transferred files does not grant redistribution rights for avatars, clothes or props.</li>
+<li>One participant's PC acts as the host server. Avatar Live's servers never store your avatars.</li>
+<li>Avatar data shared with consent is encrypted with AES-256-GCM and stored in a temporary session cache on the host and receiving PCs.</li>
+<li>When the session ends or you leave, temporary caches are deleted and decryption keys are discarded.</li>
+<li>Real-time pose, expression, and control messages travel separately from avatar files and do not use the same end-to-end encryption.</li>
+<li>File encryption does not create redistribution rights for avatars, outfits, or props.</li>
 </ul>
 <h2 id="interactions">Interactions<a class="anchor" href="#interactions" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="simple-setup">Simple setup<a class="anchor" href="#simple-setup" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>Simple setup is a list where each line says "when this event arrives, react like this". For example, throw an object when someone follows, and pour water on the avatar for a donation of 10,000 won or more. It is a broadcast integration feature, so it needs Pro, and it is currently in beta.</p>
-<p>Make items on the Simple setup card in Broadcast → Interactions.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-interactions.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-interactions.webp" width="550" height="818" style="--image-width:550px" alt="Simple setup list and the Interactions tab" loading="lazy" decoding="async"></a><figcaption>Simple setup list and the Interactions tab</figcaption></figure>
+<h3 id="simple-setup">Simple Setup<a class="anchor" href="#simple-setup" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Simple setup lets you build one-line "when this event arrives, react like this" rules — such as throwing an object on a follow or splashing water on a 10,000-won donation. Requires Pro and is currently in beta.</p>
+<p>Create rules on the Simple setup card under Broadcast → Interactions.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-interactions.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-interactions.webp" width="499" height="818" style="--image-width:499px" alt="Simple setup list on the Interactions tab" loading="lazy" decoding="async"></a><figcaption>Simple setup list on the Interactions tab</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>What a row shows</th>
+<th>Row element</th>
 <th>Meaning</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Platform icon</td>
-<td>The platform this item receives events from.</td>
+<td>The platform this rule listens to.</td>
 </tr>
 <tr>
 <td>Name</td>
-<td>The item's name. At first it is named like "Rule 1".</td>
+<td>The rule's name (defaults to names like "Rule 1").</td>
 </tr>
 <tr>
 <td>Trigger → Action</td>
-<td>A summary of which event does what.</td>
+<td>Summarizes what triggers the rule and what reaction runs.</td>
 </tr>
 <tr>
 <td>▶</td>
-<td>Sends one made-up event to test it right away.</td>
+<td>Fires a simulated event so you can test the rule right away.</td>
 </tr>
 <tr>
 <td>⋯</td>
-<td>The Rename, Duplicate, Turn on/Turn off and Delete menu. Right-clicking the row opens it too.</td>
+<td>Menu to rename, duplicate, enable/disable, or delete the rule. Right-clicking the row opens it too.</td>
 </tr>
 <tr>
 <td>Switch</td>
-<td>Turns the item on and off.</td>
+<td>Turns each rule on or off directly. Rules edited in the node editor (<code>Edited</code>) can still be switched on or off here.</td>
 </tr>
 </tbody>
 </table></div>
-<h4 id="making-a-new-item">Making a new item<a class="anchor" href="#making-a-new-item" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="creating-a-new-rule">Creating a New Rule<a class="anchor" href="#creating-a-new-rule" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
-<li>Press + on the Simple setup card.</li>
-<li>In the Platform step, turn on the platforms to receive events from. You can turn on several together.</li>
-<li>Press Next.</li>
-<li>In the Connect step, check that you are logged in to those platforms. If not, connect with the login button.</li>
-<li>In the Throw, Sticker and Liquid steps, choose which events run each of them. A step with no event chosen is not made.</li>
-<li>Press Make to add the item to the list.</li>
+<li>Click <code>+</code> on the Simple setup card.</li>
+<li>In the Platform step, switch on one or more platforms to listen to.</li>
+<li>Click Next.</li>
+<li>In the Connect step, verify you are logged in to those platforms, or click Login to connect.</li>
+<li>In the Throw, Sticker, and Liquid steps, pick an event for each reaction you want to create (unselected steps are skipped).</li>
+<li>Click Create to add the rules to your list.</li>
 </ol>
-<figure><a class="zoomable" href="../assets/shots/en/guide-simple-setup.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-simple-setup.webp" width="550" height="469" style="--image-width:550px" alt="Platform step of Simple setup" loading="lazy" decoding="async"></a><figcaption>Platform step of Simple setup</figcaption></figure>
-<figure><a class="zoomable" href="../assets/shots/en/guide-simple-setup-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-simple-setup-connect.webp" width="550" height="321" style="--image-width:550px" alt="Login guide in the Connect step" loading="lazy" decoding="async"></a><figcaption>Login guide in the Connect step</figcaption></figure>
-<p>Fields left empty are filled with the default objects, sounds, effects and sticker folder, so the item works right away. Change the details later by expanding the item.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-simple-setup.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-simple-setup.webp" width="499" height="469" style="--image-width:499px" alt="Platform selection step in Simple setup" loading="lazy" decoding="async"></a><figcaption>Platform selection step in Simple setup</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/en/guide-simple-setup-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-simple-setup-connect.webp" width="499" height="323" style="--image-width:499px" alt="Login guidance in the Connect step" loading="lazy" decoding="async"></a><figcaption>Login guidance in the Connect step</figcaption></figure>
+<p>Fields left blank are prefilled with default objects, sounds, effects, and sticker folders so rules work right away. Expand a rule later to customize any detail.</p>
 <h4 id="examples">Examples<a class="anchor" href="#examples" aria-hidden="true" tabindex="-1">#</a></h4>
 <div class="table-wrap" tabindex="0"><table>
 <thead>
 <tr>
-<th>What you want</th>
+<th>Goal</th>
 <th>Trigger</th>
 <th>Action</th>
 </tr>
@@ -409,33 +406,33 @@
 <td>Throw</td>
 </tr>
 <tr>
-<td>Pour water for a donation of 10,000 won or more</td>
-<td>CHZZK donation, minimum amount 10000</td>
+<td>Splash water for a 10,000-won+ donation</td>
+<td>CHZZK Donation, minimum amount 10000</td>
 <td>Liquid</td>
 </tr>
 <tr>
-<td>Pour water for 100 or more star balloons</td>
-<td>SOOP star balloon, minimum count 100</td>
+<td>Splash water for 100+ star balloons</td>
+<td>SOOP Star Balloon, minimum count 100</td>
 <td>Liquid</td>
 </tr>
 <tr>
-<td>Throw on a Discord friend's reaction</td>
+<td>Throw an object from a Discord reaction</td>
 <td>Discord reaction</td>
 <td>Throw</td>
 </tr>
 <tr>
-<td>Change the lights with channel points</td>
+<td>Change lighting with channel points</td>
 <td>Twitch Reward, reward title</td>
 <td>Light</td>
 </tr>
 </tbody>
 </table></div>
-<p>The action settings of the examples are explained in detail in <a href="#throw">Throw, Liquid and Falling</a>.</p>
-<h4 id="expanding-an-item">Expanding an item<a class="anchor" href="#expanding-an-item" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>Press the arrow on the right of a row to expand the item.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-rule-trigger.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-rule-trigger.webp" width="550" height="905" style="--image-width:550px" alt="An item with a channel points Reward trigger expanded" loading="lazy" decoding="async"></a><figcaption>An item with a channel points Reward trigger expanded</figcaption></figure>
+<p>Action parameters for these examples are detailed below starting at <a href="#throw">Throw</a>.</p>
+<h4 id="expanding-a-rule">Expanding a Rule<a class="anchor" href="#expanding-a-rule" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>Click the arrow on the right edge of a rule row to expand its settings.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-rule-trigger.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-rule-trigger.webp" width="499" height="905" style="--image-width:499px" alt="Expanded rule showing a channel points Reward trigger" loading="lazy" decoding="async"></a><figcaption>Expanded rule showing a channel points Reward trigger</figcaption></figure>
 <h5 id="triggers">Triggers<a class="anchor" href="#triggers" aria-hidden="true" tabindex="-1">#</a></h5>
-<p>Triggers are grouped by platform. Add a trigger with + next to a platform. One item can hold triggers from several platforms together.</p>
+<p>Triggers are grouped by platform. Click <code>+</code> beside a platform to add more triggers — a single rule can combine triggers across multiple platforms.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -446,33 +443,33 @@
 <tbody>
 <tr>
 <td>Reward (Twitch)</td>
-<td>A channel points reward with the same reward title</td>
+<td>Matches a channel points reward with the specified title</td>
 </tr>
 <tr>
 <td>Chat</td>
-<td>Text the message must contain</td>
+<td>Text that must appear in the chat message</td>
 </tr>
 <tr>
 <td>Bits, donations, star balloons</td>
-<td>Minimum and maximum amount or count</td>
+<td>Minimum and maximum amount or count (up to 1,000,000)</td>
 </tr>
 <tr>
 <td>Subscribe</td>
-<td>New, continued and gift subscriptions</td>
+<td>New, resub, or gift subscriptions</td>
 </tr>
 <tr>
 <td>Discord reaction</td>
-<td>The reaction to handle, minimum and maximum count</td>
+<td>Reaction to match, plus minimum and maximum count</td>
 </tr>
 <tr>
 <td>Discord mini-game result</td>
-<td>The game, Only a jackpot, at least this many points back</td>
+<td>Specific game, jackpot-only filter, and minimum points won</td>
 </tr>
 </tbody>
 </table></div>
-<p>Expand Test values to set the nickname, amount and message that the ▶ test sends.</p>
+<p>Expand Test values to set the sender name, amount, and message sent when you click <code>▶</code>.</p>
 <h5 id="actions">Actions<a class="anchor" href="#actions" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/en/guide-rule-throw.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-rule-throw.webp" width="550" height="905" style="--image-width:550px" alt="Object, From and To settings of the Throw action" loading="lazy" decoding="async"></a><figcaption>Object, From and To settings of the Throw action</figcaption></figure>
+<figure><a class="zoomable" href="../assets/shots/en/guide-rule-throw.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-rule-throw.webp" width="499" height="905" style="--image-width:499px" alt="Object, From, and To controls for the Throw action" loading="lazy" decoding="async"></a><figcaption>Object, From, and To controls for the Throw action</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -483,7 +480,7 @@
 <tbody>
 <tr>
 <td>Quick Action</td>
-<td>Runs one quick action.</td>
+<td>Executes a saved Quick Action.</td>
 </tr>
 <tr>
 <td>One-shot</td>
@@ -491,29 +488,29 @@
 </tr>
 <tr>
 <td>Throw</td>
-<td>Throws props at the avatar. The count can grow with the donation amount.</td>
+<td>Throws props at the avatar, optionally scaling the count with donation amount.</td>
 </tr>
 <tr>
 <td>Liquid</td>
-<td>Pours a liquid such as water or milk.</td>
+<td>Pours liquid such as water or milk onto the avatar.</td>
 </tr>
 <tr>
 <td>Sticker</td>
-<td>Sticks a picture on the avatar. It can also use the viewer's profile picture.</td>
+<td>Places an image on the avatar, including the viewer's profile picture.</td>
 </tr>
 <tr>
 <td>Light</td>
-<td>Briefly turns a light on or off, or changes its color, brightness, effect or preset, then goes back after the set time.</td>
+<td>Temporarily toggles a light or switches color, brightness, effect, or preset before restoring it.</td>
 </tr>
 <tr>
 <td>Avatar</td>
-<td>Turns tracking off, loops a dance, or puts a pose on for a while.</td>
+<td>Disables tracking, loops a dance, or holds a pose temporarily.</td>
 </tr>
 </tbody>
 </table></div>
-<p>These are the avatar reactions that <a href="#simple-setup">Simple setup</a> items and the <a href="#node-editor">Node editor</a> run. They work with any avatar and any camera. They are broadcast integration features, so they need Pro, and they are currently in beta.</p>
+<p>Avatar reactions triggered by <a href="#simple-setup">Simple setup</a> and the <a href="#node-editor">Node editor</a> work with any avatar and any camera.</p>
 <h5 id="throw">Throw<a class="anchor" href="#throw" aria-hidden="true" tabindex="-1">#</a></h5>
-<p>Throws objects from the props library at the avatar. When hit, the avatar is pushed while standing and then comes back.</p>
+<p>Launches props from the props library at your avatar. On impact, the avatar recoils naturally while staying on its feet.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -524,45 +521,45 @@
 <tbody>
 <tr>
 <td>Object</td>
-<td>Choose the objects to throw by thumbnail, category or search. If you choose several, one of them is thrown at random each time.</td>
+<td>Picks props by thumbnail, category, or search. Selecting multiple throws one at random each time.</td>
 </tr>
 <tr>
 <td>From</td>
-<td>Where the object flies in from: Off screen, Edge, Above head or Face front.</td>
+<td>Sets the launch origin: off screen, screen edge, above the head, or in front of the face.</td>
 </tr>
 <tr>
 <td>To</td>
-<td>Aims at Anywhere on body, or at a body part such as the head, chest or hands.</td>
+<td>Targets anywhere on the body or a specific part such as head, chest, or hands.</td>
 </tr>
 <tr>
 <td>Speed, Weight, Size</td>
-<td>How fast and how hard it hits, and the object's size.</td>
+<td>Controls travel speed, impact force, and prop scale.</td>
 </tr>
 <tr>
 <td>Count</td>
-<td>How many are thrown at once, and the interval. Turn on By amount to add more objects for each donation amount.</td>
+<td>Sets how many objects are thrown per event and the spacing between them. Turn on scaling by amount to throw more for bigger donations.</td>
 </tr>
 <tr>
 <td>Sound</td>
-<td>Sounds on launch and on hit. You can add your own sound files too.</td>
+<td>Launch and hit sounds; you can also add your own audio files.</td>
 </tr>
 <tr>
 <td>Effect</td>
-<td>Plays an Impact, Sparkle, Stars, Dust, Hearts, Drops or Confetti effect on hit.</td>
+<td>Plays Impact, Sparkle, Stars, Dust, Hearts, Drops, or Confetti on hit.</td>
 </tr>
 <tr>
 <td>Expression when hit</td>
-<td>The expression the avatar makes while being hit.</td>
+<td>Chooses the facial expression played while being hit.</td>
 </tr>
 <tr>
 <td>More</td>
-<td>Sets gravity, spin, how long it stays, Vanish on hit and Stick on hit.</td>
+<td>Configures gravity, spin, linger duration, vanish on hit, stick on hit, trail amount, and Trail size (0.25–3x).</td>
 </tr>
 </tbody>
 </table></div>
 <h5 id="liquid">Liquid<a class="anchor" href="#liquid" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/en/guide-rule-liquid.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-rule-liquid.webp" width="550" height="905" style="--image-width:550px" alt="Speed, Amount and Stop settings of the Liquid action" loading="lazy" decoding="async"></a><figcaption>Speed, Amount and Stop settings of the Liquid action</figcaption></figure>
-<p>Choose a liquid (water, juice, milk, honey, slime, ink or gold) and pour it on the avatar. The liquid runs down the body from where it hits, and the avatar looks wet for a while and then dries.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-rule-liquid.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-rule-liquid.webp" width="499" height="905" style="--image-width:499px" alt="Speed, Amount, and Stop controls for the Liquid action" loading="lazy" decoding="async"></a><figcaption>Speed, Amount, and Stop controls for the Liquid action</figcaption></figure>
+<p>Pick a liquid (water, juice, milk, honey, slime, ink, or gold) to pour onto your avatar. Liquid streams down the body from the impact point and leaves a wet sheen that gradually dries.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -573,75 +570,75 @@
 <tbody>
 <tr>
 <td>From, To</td>
-<td>Where the liquid comes from and where it aims. It can also pour from in front of the face.</td>
+<td>Chooses where the stream originates and aims — including directly in front of the face.</td>
 </tr>
 <tr>
 <td>Speed, Amount</td>
-<td>How hard and how much it pours.</td>
+<td>Controls stream force and volume.</td>
 </tr>
 <tr>
-<td>Stop by itself, Stop after</td>
-<td>Stops after the set time. When off, it keeps flowing until the rule or the link is switched off.</td>
+<td>Auto stop, Stop after</td>
+<td>Stops pouring after a set duration. When off, pouring continues until you turn off the rule or connection.</td>
 </tr>
 <tr>
 <td>Thickness</td>
-<td>0 flows like water, 1 flows like syrup.</td>
+<td>0 flows like water; 1 flows thickly like syrup.</td>
 </tr>
 <tr>
 <td>Sound</td>
-<td>The default "Splat" splashes at the first hit over the sound of pouring and flowing. Choose another sound and it repeats while the liquid pours; choose none and it is silent. With the default "Splat · random" still on beside another sound, one of them plays at random, so turn the default off to hear only yours.</td>
+<td>The default "Splat" plays an initial splash over pouring and flowing audio. Choosing another sound loops it while pouring; selecting none stays silent. Leaving the default "Splat · random" enabled alongside a custom sound chooses randomly between them, so turn off the default if you want only your sound.</td>
 </tr>
 <tr>
 <td>Look and flow</td>
-<td>Look values such as color, glow, reflection and surface tension. A PC that cannot run the fluid draws simple drops.</td>
+<td>Visual properties such as color, glow, reflection, and surface tension. PCs that cannot run fluid simulation render simple droplets instead.</td>
 </tr>
 <tr>
 <td>Wet look</td>
-<td>How the places the liquid touched look wet, and the time to dry. It is the same for every liquid, and by default it dries after 30 seconds.</td>
+<td>Controls wet appearance and drying time across all liquids (dries in 30 seconds by default).</td>
 </tr>
 </tbody>
 </table></div>
 <h5 id="sticker">Sticker<a class="anchor" href="#sticker" aria-hidden="true" tabindex="-1">#</a></h5>
-<p>Sticks your own picture files or folders (one of them at random), online pictures, or animated GIF, APNG and WebP on the avatar. Choose the viewer's picture to fetch and stick the profile picture of the viewer who sent the event.</p>
+<p>Attaches local image files, a random image from a folder, an online image, or animated GIF, APNG, and WebP files onto the avatar. Choosing the viewer's profile picture fetches and applies the avatar of the viewer who triggered the event. Under More, you can also adjust trail amount and Trail size (0.25–3x).</p>
 <h5 id="light">Light<a class="anchor" href="#light" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/en/guide-rule-light.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-rule-light.webp" width="550" height="905" style="--image-width:550px" alt="On/off and How long settings of the Light action" loading="lazy" decoding="async"></a><figcaption>On/off and How long settings of the Light action</figcaption></figure>
-<p>Turns one light on, off or to the opposite, or briefly applies a color, brightness, effect or preset. After the hold time, your own lighting comes back. The hold time is at least 1 second.</p>
-<h5 id="cooldown-and-per-viewer-limit">Cooldown and per-viewer limit<a class="anchor" href="#cooldown-and-per-viewer-limit" aria-hidden="true" tabindex="-1">#</a></h5>
+<figure><a class="zoomable" href="../assets/shots/en/guide-rule-light.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-rule-light.webp" width="499" height="905" style="--image-width:499px" alt="On/off and hold-time settings for the Light action" loading="lazy" decoding="async"></a><figcaption>On/off and hold-time settings for the Light action</figcaption></figure>
+<p>Turns a light on, off, or toggles its state, or temporarily applies a color, brightness, effect, or lighting preset. Your previous lighting restores once the hold time ends (minimum 1 second).</p>
+<h5 id="cooldown-and-per-viewer-limits">Cooldown and Per-Viewer Limits<a class="anchor" href="#cooldown-and-per-viewer-limits" aria-hidden="true" tabindex="-1">#</a></h5>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Item</th>
+<th>Option</th>
 <th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>Cooldown (s)</td>
-<td>How long to wait after one run before the next run.</td>
+<td>Minimum wait time between triggers.</td>
 </tr>
 <tr>
 <td>Per viewer</td>
-<td>Applies the cooldown separately to each viewer's events.</td>
+<td>Tracks cooldown separately for each viewer.</td>
 </tr>
 <tr>
 <td>Delete this rule</td>
-<td>Deletes the item.</td>
+<td>Permanently removes the rule.</td>
 </tr>
 <tr>
 <td>Open in the node editor…</td>
-<td>Opens the graph this item made in the <a href="#node-editor">Node editor</a>.</td>
+<td>Opens the underlying graph for this rule in the <a href="#node-editor">Node editor</a>.</td>
 </tr>
 </tbody>
 </table></div>
-<h4 id="testing-and-checking-problems">Testing and checking problems<a class="anchor" href="#testing-and-checking-problems" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="testing-and-troubleshooting">Testing and Troubleshooting<a class="anchor" href="#testing-and-troubleshooting" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>Press ▶ to test the item without a broadcast.</li>
-<li>If it does not react to real events, check the platform connection, the item switch, the cooldown and the minimum amount in turn.</li>
-<li>If it still does not work, see <a href="12-troubleshooting.html#when-broadcast-integration-does-not-work">When broadcast integration does not work</a> and send an error report.</li>
+<li>Click <code>▶</code> to test any rule without going live.</li>
+<li>If live events do not trigger, check the platform connection, rule switch, cooldown, and minimum amount in order.</li>
+<li>If the issue persists, see <a href="12-troubleshooting.html#when-broadcast-integration-does-not-work">When Broadcast Integration Does Not Work</a> and send an error report.</li>
 </ul>
-<h3 id="falling-and-getting-up">Falling and getting up<a class="anchor" href="#falling-and-getting-up" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-fall.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-fall.webp" width="550" height="337" style="--image-width:550px" alt="Falling and getting up settings" loading="lazy" decoding="async"></a><figcaption>Falling and getting up settings</figcaption></figure>
-<p>When the avatar is hit hard or a knock-down action arrives, it falls to the floor and slowly gets up. Set it in Broadcast → Interactions → Falling and getting up.</p>
+<h3 id="falling-and-getting-up">Falling and Getting Up<a class="anchor" href="#falling-and-getting-up" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-fall.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-fall.webp" width="499" height="392" style="--image-width:499px" alt="Falling and getting up settings" loading="lazy" decoding="async"></a><figcaption>Falling and getting up settings</figcaption></figure>
+<p>When struck hard or triggered by a knock-down action, your avatar collapses to the floor and slowly gets back up. Configure this under Broadcast → Interactions → Falling and getting up.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -652,22 +649,22 @@
 <tbody>
 <tr>
 <td>Fall strength</td>
-<td>How hard the avatar is pushed back as it falls. At 0 it collapses right where it stood.</td>
+<td>How far the avatar is knocked backward when falling. At 0, it collapses straight down in place.</td>
 </tr>
 <tr>
 <td>Time lying down</td>
-<td>How long it lies down before getting up. When a node knocks it down, the node's wait time is used.</td>
+<td>How long the avatar stays on the floor before standing up. Knock-down nodes use their own wait time.</td>
 </tr>
 <tr>
 <td>Getting up time</td>
-<td>How long it takes to get up from the floor to its original pose. At 0 it gets up at once.</td>
+<td>How long it takes to stand back up into the normal pose. 0 stands up immediately.</td>
 </tr>
 </tbody>
 </table></div>
-<p>For an avatar that cannot fall, the test shows "This avatar cannot fall".</p>
-<h3 id="donation-display">Donation display<a class="anchor" href="#donation-display" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-donation.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-donation.webp" width="550" height="668" style="--image-width:550px" alt="Donation box settings of Donation display" loading="lazy" decoding="async"></a><figcaption>Donation box settings of Donation display</figcaption></figure>
-<p>Shows donors' names and messages as cards in a box inside the scene. It is off by default.</p>
+<p>If an avatar does not support falling, the test displays "This avatar cannot fall".</p>
+<h3 id="donation-display">Donation Display<a class="anchor" href="#donation-display" aria-hidden="true" tabindex="-1">#</a></h3>
+<figure><a class="zoomable" href="../assets/shots/en/guide-donation.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-donation.webp" width="499" height="869" style="--image-width:499px" alt="Donation display box settings" loading="lazy" decoding="async"></a><figcaption>Donation display box settings</figcaption></figure>
+<p>Displays donor names and messages as floating cards inside a box in your scene. Off by default.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -677,34 +674,36 @@
 </thead>
 <tbody>
 <tr>
-<td>Place</td>
-<td>Move and resize the box like an object in the scene.</td>
+<td>Size and text</td>
+<td>Adjusts the box's width, maximum height, text size, scrolling, and resets to default size or default position.</td>
 </tr>
 <tr>
 <td>Card</td>
-<td>Choose what to show: badge, nickname, message and amount.</td>
+<td>Chooses whether to show badges, nicknames, messages, and amounts.</td>
 </tr>
 <tr>
 <td>Events</td>
-<td>The events to show: CHZZK donations, Twitch bits, subscriptions and channel points.</td>
+<td>Chooses which events appear: CHZZK donations, Twitch bits, subscriptions, and channel points.</td>
 </tr>
 <tr>
 <td>Stack</td>
-<td>Number of cards, display time, message length and minimum amount.</td>
+<td>Controls card count, display duration, message length, and minimum amount.</td>
 </tr>
 <tr>
 <td>Colors by amount</td>
-<td>Changes the card color for each amount range.</td>
+<td>Assigns distinct card colors to different donation tiers.</td>
 </tr>
 <tr>
 <td>Test card</td>
-<td>Enter a nickname, message and amount to add one card as a try.</td>
+<td>Enter a sample nickname, message, and amount to preview a card.</td>
 </tr>
 </tbody>
 </table></div>
-<h3 id="node-editor">Node editor<a class="anchor" href="#node-editor" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>Connect nodes with lines to build "when this event arrives, under this condition, do this" yourself. Use it when <a href="#simple-setup">Simple setup</a> is not enough. Editing and running need Pro; on Basic you can only view, pan and zoom. It is a broadcast integration feature, so it is currently in beta.</p>
-<h4 id="how-is-it-different-from-simple-setup">How is it different from Simple setup?<a class="anchor" href="#how-is-it-different-from-simple-setup" aria-hidden="true" tabindex="-1">#</a></h4>
+<h3 id="node-editor">Node Editor<a class="anchor" href="#node-editor" aria-hidden="true" tabindex="-1">#</a></h3>
+<p>Wire nodes together to create custom "when this event happens, under these conditions, run these actions" logic whenever <a href="#simple-setup">Simple setup</a> is not enough. Editing and running require Pro; Basic allows viewing, panning, and zooming only.</p>
+<blockquote class="callout tip"><p>To build node graphs, lighting, and rules with an AI app, see <a href="10-settings.html#mcp-connect-your-ai">Settings › MCP (Connect Your AI)</a>.</p>
+</blockquote>
+<h4 id="how-is-it-different-from-simple-setup">How Is It Different from Simple Setup?<a class="anchor" href="#how-is-it-different-from-simple-setup" aria-hidden="true" tabindex="-1">#</a></h4>
 <div class="table-wrap" tabindex="0"><table>
 <thead>
 <tr>
@@ -715,103 +714,103 @@
 </thead>
 <tbody>
 <tr>
-<td>How you make it</td>
-<td>Choose triggers and actions from a list.</td>
-<td>Drag nodes in and connect them with lines.</td>
+<td>How you build</td>
+<td>Pick triggers and actions from dropdown lists.</td>
+<td>Drag nodes onto a canvas and wire them together.</td>
 </tr>
 <tr>
 <td>What it can do</td>
-<td>Set reactions such as throw, liquid, sticker, light and avatar actions</td>
-<td>About 400 built-in nodes: math, variables, branches, loops, camera, lights, expressions, blend shapes, bones, keyboard, mouse, WebSocket and more</td>
+<td>Preset reactions like Throw, Liquid, Sticker, Light, and Avatar actions</td>
+<td>Around 400 nodes covering math, variables, branches, loops, playing sound, cameras, lights, expressions, blendshapes, bones, showing/hiding avatars, screen capture, WebSocket, and more</td>
 </tr>
 <tr>
-<td>Good for</td>
-<td>One reaction to one event</td>
-<td>Mixing several conditions, or chaining reactions in order</td>
+<td>Best for</td>
+<td>One reaction per event</td>
+<td>Combining multiple conditions or chaining sequenced reactions</td>
 </tr>
 </tbody>
 </table></div>
-<p>Simple setup items also run as graphs inside. Expand an item and press Open in the node editor… to see the graph that item made.</p>
-<h4 id="opening-the-editor">Opening the editor<a class="anchor" href="#opening-the-editor" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>Simple setup rules actually run as node graphs under the hood. Expand any rule and click Open in the node editor… to inspect its generated graph.</p>
+<h4 id="opening-the-editor">Opening the Editor<a class="anchor" href="#opening-the-editor" aria-hidden="true" tabindex="-1">#</a></h4>
 <ol>
 <li>Open Broadcast → Interactions.</li>
-<li>Press Open node editor on the Node editor card.</li>
-<li>The editor window opens inside the app. Drag the title to move it, and drag the edges to resize it. Use the buttons at the top right to enlarge or close it.</li>
+<li>Click Open node editor on the Node editor card.</li>
+<li>The editor opens inside Avatar Live. Click Open in a separate window at the top to pop it out into its own independent Windows window that you can move, resize, and maximize freely.</li>
 </ol>
-<p>The graphs stay and keep running after you close it.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-node-editor-lists.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-node-editor-lists.webp" srcset="../assets/shots/en/guide-node-editor-lists-960.webp 960w, ../assets/shots/en/guide-node-editor-lists.webp 1860w" sizes="(max-width: 900px) 100vw, 860px" width="1860" height="1020" style="--image-width:1860px" alt="Node editor with the graph list and node list open" loading="lazy" decoding="async"></a><figcaption>Node editor with the graph list and node list open</figcaption></figure>
+<p>The main window and separate window stay synced in real time. Even if you edit a live graph, active waits, cooldowns, poses, and variable values keep running smoothly. If both windows edit the same graph at once, Avatar Live warns you instead of overwriting and preserves pending edits. Closing the editor leaves your enabled graphs running.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-node-editor-lists.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-node-editor-lists.webp" srcset="../assets/shots/en/guide-node-editor-lists-960.webp 960w, ../assets/shots/en/guide-node-editor-lists.webp 1860w" sizes="(max-width: 900px) 100vw, 860px" width="1860" height="1020" style="--image-width:1860px" alt="Node editor with graph list and node list open" loading="lazy" decoding="async"></a><figcaption>Node editor with graph list and node list open</figcaption></figure>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
-<th>Where</th>
+<th>Area</th>
 <th>What it does</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Book icon at the top left</td>
+<td>Top-left book icon</td>
 <td>Shows or hides the graph list.</td>
 </tr>
 <tr>
 <td>Choose a graph</td>
-<td>Chooses the graph to edit. The eye icon turns a graph on and off.</td>
+<td>Picks the graph to edit. Use the eye icon to enable or disable a graph.</td>
 </tr>
 <tr>
-<td>Grid icon at the top right</td>
-<td>Shows or hides the node list.</td>
+<td>Right panel (Nodes · Variables)</td>
+<td>Opens the categorized node list (<code>Ctrl+K</code> to search, star to favorite) and the Variables tab to add and manage variables.</td>
 </tr>
 <tr>
-<td>Buttons under the graph list</td>
-<td>Add, delete, duplicate and rename graphs, make groups, and the ⋯ menu (Format layout, import and export).</td>
+<td>Buttons under graph list</td>
+<td>Add, delete, duplicate, rename, or group graphs, plus the <code>⋯</code> menu (Format layout, import, and export).</td>
 </tr>
 <tr>
-<td>Node list</td>
-<td>Nodes by category. Search with Ctrl+K, and star a node to add it to Favorites.</td>
+<td>Open in a separate window</td>
+<td>Pops the editor out into an independent Windows window.</td>
 </tr>
 <tr>
 <td>Minimap</td>
-<td>Shows the whole graph at the bottom right; click to go to that spot.</td>
+<td>Shows an overview of the entire graph at the bottom right; click to jump anywhere.</td>
 </tr>
 <tr>
-<td>Undo, redo</td>
-<td>Ctrl+Z, Ctrl+Y</td>
+<td>Undo · Redo</td>
+<td><code>Ctrl+Z</code>, <code>Ctrl+Y</code></td>
 </tr>
 </tbody>
 </table></div>
-<p>A new graph is made switched off. When it is finished, turn it on with the eye icon so it runs.</p>
-<h4 id="nodes-and-links">Nodes and links<a class="anchor" href="#nodes-and-links" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>New graphs start disabled. Turn on the eye icon once your graph is ready to run.</p>
+<h4 id="nodes-and-links">Nodes and Links<a class="anchor" href="#nodes-and-links" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>Drag a node from the node list onto the canvas to add it.</li>
-<li>Drag from a node's right dot (output) to another node's left dot (input) to connect them.</li>
-<li>Flow links (green lines) set the order things run in. They go from EXIT to ENTER.</li>
-<li>Value links (gray lines) pass values such as an amount or a name.</li>
-<li>Flow links and value links cannot be connected to each other. If you drop a link where it cannot go, the reason is shown.</li>
-<li>Right-click a node for the Delete, Duplicate and Disconnect all menu.</li>
-<li>For an input with no link, type the value directly in the field inside the node.</li>
+<li>Drag nodes from the node list onto the canvas to add them.</li>
+<li>Drag from a node's right dot (output) to another node's left dot (input) to wire them together.</li>
+<li>Flow links (green wires) control execution order, running from EXIT to ENTER.</li>
+<li>Value links (gray wires) carry data such as amounts or usernames.</li>
+<li>Flow and value sockets cannot be connected together; dropping an invalid wire explains why.</li>
+<li>Right-click input fields to Copy value or Paste value, and drag numeric labels left or right to scrub values quickly (hold <code>Shift</code> for 10x, <code>Alt</code> for 0.1x). Drag the left handle (<code>Drag to reorder</code>) to reorder items in a list.</li>
+<li>Notable nodes: Play sound (segment playback, fade in/out, open sounds folder), read/write Variables, Switch the camera director, Set a value of a scene object (including toggling scene effects), Show or hide an avatar / Avatar shown (hidden avatars pause rendering and physics to save PC load), Capture broadcast screen · Capture shared screen, and Play animation (supports Motion Sequencer <code>.anim</code> clips with facial shape keys).</li>
 </ul>
-<h4 id="example-pour-water-for-a-donation-of-10000-won-or-more">Example: pour water for a donation of 10,000 won or more<a class="anchor" href="#example-pour-water-for-a-donation-of-10000-won-or-more" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="example-pour-water-for-a-donation-of-10000-won-or-more">Example: Pour Water for a Donation of 10,000 Won or More<a class="anchor" href="#example-pour-water-for-a-donation-of-10000-won-or-more" aria-hidden="true" tabindex="-1">#</a></h4>
 <figure><a class="zoomable" href="../assets/shots/en/guide-node-editor.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-node-editor.webp" srcset="../assets/shots/en/guide-node-editor-960.webp 960w, ../assets/shots/en/guide-node-editor.webp 1860w" sizes="(max-width: 900px) 100vw, 860px" width="1860" height="1020" style="--image-width:1860px" alt="CHZZK donation → integer comparison → If → Pour liquid graph" loading="lazy" decoding="async"></a><figcaption>CHZZK donation → integer comparison → If → Pour liquid graph</figcaption></figure>
 <ol>
-<li>Make a new graph with + in the graph list.</li>
-<li>From the CHZZK category in the node list, drag in CHZZK donation. When a donation arrives, the flow goes out of EXIT and the node outputs Amount (won) as a value.</li>
-<li>From the Math and text category, add Integer: A ≥ B, and connect the donation node's Amount (won) to A. Enter 10000 in B.</li>
-<li>From the Control flow category, add If. Connect the donation node's EXIT to its ENTER, and the comparison node's result to its condition.</li>
-<li>From the Interactions category, add Pour liquid, and connect If true of the If node to its ENTER.</li>
-<li>Turn the graph on with the eye icon.</li>
-<li>Enter 15000 in the donation node's Test amount and press Test to see that water is poured. Change it to 5000 and test again; it should not pour.</li>
+<li>Click <code>+</code> in the graph list to create a new graph.</li>
+<li>From the CHZZK category in the node list, drag in CHZZK donation. When a donation arrives, flow exits EXIT and outputs Amount (won).</li>
+<li>From Math and text, add Integer: A ≥ B, wire Amount (won) into A, and enter 10000 in B.</li>
+<li>From Control flow, add If. Wire the donation node's EXIT to ENTER, and wire the comparison result to Condition.</li>
+<li>From Interactions, add Pour liquid and wire the If node's If true output to ENTER.</li>
+<li>Enable the graph with its eye icon.</li>
+<li>Enter 15000 in the donation node's Test amount field and click Test to confirm water pours. Change it to 5000 and test again — nothing should pour.</li>
 </ol>
-<p>Every event node has test fields and a Test button, so you can try it without a broadcast. When the graph is off, tests do not run either.</p>
-<h4 id="when-you-edit-a-simple-setup-item-in-the-node-editor">When you edit a Simple setup item in the node editor<a class="anchor" href="#when-you-edit-a-simple-setup-item-in-the-node-editor" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>Every event node includes test fields and a Test button so you can test offline. Disabled graphs will not run tests either.</p>
+<h4 id="editing-a-simple-setup-rule-in-the-node-editor">Editing a Simple Setup Rule in the Node Editor<a class="anchor" href="#editing-a-simple-setup-rule-in-the-node-editor" aria-hidden="true" tabindex="-1">#</a></h4>
 <ul>
-<li>The item is marked "Edited in the node editor", and it no longer makes the graph again. From then on, the graph decides what happens.</li>
-<li>Press Back to Simple setup in the item's menu to make the graph again from the item's settings. What you changed in the node editor is lost.</li>
-<li>If the nodes of an automatically made graph overlap, press Format layout in the ⋯ menu.</li>
+<li>Once edited in the node editor, the rule displays Edited and stops regenerating its graph from Simple setup. The graph now controls its behavior, while the Simple setup switch still turns it on and off.</li>
+<li>Choose Back to Simple setup from the rule's menu to rebuild the graph from the Simple setup fields (discarding node-editor edits).</li>
+<li>If nodes in an auto-generated graph overlap, run Format layout from the <code>⋯</code> menu.</li>
 </ul>
-<h4 id="sharing-graphs">Sharing graphs<a class="anchor" href="#sharing-graphs" aria-hidden="true" tabindex="-1">#</a></h4>
-<p>Use Export to clipboard in the ⋯ menu to copy a graph as text, and Import from clipboard or Import from file… to load one. Imported graphs come in switched off. Check the contents of a graph someone else gave you before you turn it on.</p>
+<h4 id="sharing-graphs">Sharing Graphs<a class="anchor" href="#sharing-graphs" aria-hidden="true" tabindex="-1">#</a></h4>
+<p>Use Export to clipboard in the <code>⋯</code> menu to copy a graph as text, and Import from clipboard or Import from file… to load one. Imported graphs arrive disabled — always review graphs received from others before turning them on.</p>
 <h3 id="test">Test<a class="anchor" href="#test" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-interaction-test.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-interaction-test.webp" width="550" height="847" style="--image-width:550px" alt="Interaction Test card" loading="lazy" decoding="async"></a><figcaption>Interaction Test card</figcaption></figure>
-<p>On the Test card at the bottom of Broadcast → Interactions, try reactions right away with no rule or event. One button runs one reaction once.</p>
+<figure><a class="zoomable" href="../assets/shots/en/guide-interaction-test.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-interaction-test.webp" width="499" height="818" style="--image-width:499px" alt="Interaction Test card" loading="lazy" decoding="async"></a><figcaption>Interaction Test card</figcaption></figure>
+<p>Use the Test card at the bottom of Broadcast → Interactions to try reactions immediately without setting up rules or events. Each button runs its reaction once.</p>
 <div class="table-wrap settings-table" tabindex="0"><table>
 <thead>
 <tr>
@@ -822,7 +821,7 @@
 <tbody>
 <tr>
 <td>Throw</td>
-<td>Throws objects with the aim, strength and count you set. With no object chosen, a random one from the library is used.</td>
+<td>Throws props using your chosen target, force, and count (picks randomly from the library if none is selected).</td>
 </tr>
 <tr>
 <td>Knock down</td>
@@ -830,19 +829,19 @@
 </tr>
 <tr>
 <td>Hit</td>
-<td>Shows the reaction when the chosen part is hit, once. Turn on Throw a small object to have an object fly in too.</td>
+<td>Plays a single hit reaction on the chosen body part. Turn on Throw a small object to launch a prop as well.</td>
 </tr>
 <tr>
 <td>Pour liquid</td>
-<td>Pours with the amount and direction you set (At the face, From above, From the left, From the right).</td>
+<td>Pours liquid with your chosen amount and direction (at the face, from above, left, or right).</td>
 </tr>
 <tr>
 <td>Sticker</td>
-<td>Sticks one of your pictures at random.</td>
+<td>Applies one of your pictures at random.</td>
 </tr>
 <tr>
 <td>Reset</td>
-<td>Removes the objects, liquid and stickers in the scene and puts the avatar back in its original pose.</td>
+<td>Clears active props, liquid, and stickers and restores the avatar's normal pose.</td>
 </tr>
 </tbody>
 </table></div>
@@ -858,28 +857,28 @@
 <tbody>
 <tr>
 <td>View the Broadcast page</td>
-<td>Yes</td>
-<td>Yes</td>
+<td>Available</td>
+<td>Available</td>
 </tr>
 <tr>
-<td>Platform, Discord and WebSocket connections</td>
+<td>Platform, Discord, and WebSocket connections</td>
 <td>Locked</td>
-<td>Yes</td>
+<td>Available</td>
 </tr>
 <tr>
 <td>Simple setup, Donation display, Test</td>
 <td>Locked</td>
-<td>Yes</td>
+<td>Available</td>
 </tr>
 <tr>
 <td>Node editor</td>
-<td>View, pan and zoom only</td>
+<td>View, pan, and zoom only</td>
 <td>Edit and run</td>
 </tr>
 </tbody>
 </table></div>
-<p>Even on Basic, your saved logins, rules and graphs are not deleted; they stay, locked.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="09-output.html"><span>Previous</span>Output</a><a class="next" href="10-settings.html"><span>Next</span>Settings</a></nav><p class="updated">Last updated: 2026-10-24</p></main>
-  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#connections">Connections</a></li><li class="sub"><a href="#connecting-twitch-chzzk-and-soop">Connecting Twitch, CHZZK and SOOP</a></li><li class="sub"><a href="#connecting-discord">Connecting Discord</a></li><li class="sub"><a href="#websocket">WebSocket</a></li><li class="sub"><a href="#remote-collaboration">Remote collaboration</a></li><li><a href="#interactions">Interactions</a></li><li class="sub"><a href="#simple-setup">Simple setup</a></li><li class="sub"><a href="#falling-and-getting-up">Falling and getting up</a></li><li class="sub"><a href="#donation-display">Donation display</a></li><li class="sub"><a href="#node-editor">Node editor</a></li><li class="sub"><a href="#test">Test</a></li><li><a href="#basic-and-pro">Basic and Pro</a></li></ul></nav>
+<p>Even on Basic, your saved logins, rules, and graphs remain safely stored while locked.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="09-output.html"><span>Previous</span>Output</a><a class="next" href="10-settings.html"><span>Next</span>Settings</a></nav><p class="updated">Last updated: 2026-11-30</p></main>
+  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#connections">Connections</a></li><li class="sub"><a href="#connecting-twitch-chzzk-and-soop">Connecting Twitch, CHZZK, and SOOP</a></li><li class="sub"><a href="#connecting-discord">Connecting Discord</a></li><li class="sub"><a href="#websocket">WebSocket</a></li><li class="sub"><a href="#remote-collaboration">Remote Collaboration</a></li><li><a href="#interactions">Interactions</a></li><li class="sub"><a href="#simple-setup">Simple Setup</a></li><li class="sub"><a href="#falling-and-getting-up">Falling and Getting Up</a></li><li class="sub"><a href="#donation-display">Donation Display</a></li><li class="sub"><a href="#node-editor">Node Editor</a></li><li class="sub"><a href="#test">Test</a></li><li><a href="#basic-and-pro">Basic and Pro</a></li></ul></nav>
 </div>
 <footer class="site-footer">
   <div class="wrap">

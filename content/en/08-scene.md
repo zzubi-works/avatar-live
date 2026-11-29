@@ -1,526 +1,547 @@
 # Studio
 
-Arrange the background, lighting, and props, and save the camera and scene to be shot. The screen’s color tone and lens effects are explained separately in [Effects](#effects).
+Arrange backgrounds, lighting, rooms, and objects, manage studio cameras, and save scenes. Screen color grading and lens effects are covered in [Effects](#effects).
 
 ## Scene
 
 ### Avatar Placement
 
-![Setting Avatar Position, Rotation, and Size](img/guide-studio-avatar.png)
+![Avatar position, rotation, and scale settings](img/guide-studio-avatar.png)
 
-| Control | Things that change |
+| Control | What it changes |
 |---|---|
-| Position X | Move left and right. |
-| Position Y | Move up and down. |
-| Position Z | Moves forward and backward. |
-| Rotation | Changes the direction the avatar is facing. |
-| Size | Makes the avatar in the scene bigger or smaller. |
+| Position X | Moves the avatar left or right. |
+| Position Y | Moves the avatar up or down. |
+| Position Z | Moves the avatar forward or backward. |
+| Rotation | Turns the direction the avatar faces. |
+| Size | Scales the avatar larger or smaller in the scene. |
 | Brightness | Adjusts the brightness applied to the avatar. |
-| Center | Returns the avatar to the default position. |
+| Back to the centre | Returns the avatar to the default position. |
 
 #### Multiple Avatars (Pro)
 
-Add additional avatars to place more characters in the same scene. After selecting an avatar, changing the control target will switch which character receives your tracking input.
+Click Add avatar to place additional characters in the same scene. Select an avatar and change the active control target to switch which character receives your tracking input.
 
-- Same Action: Multiple avatars move together with the same tracking input.
-- Lip Sync All: Moves the mouths of multiple avatars together.
-- Lip Sync Main: Only the main controlled avatar moves its mouth.
-- Lip Sync Off: Does not use shared lip sync.
+- Copy motion: Moves multiple avatars together using the same tracking input.
+- Lip sync all: Drives the mouths of all avatars together.
+- Lip sync main: Drives only the main controlled avatar's mouth.
+- Lip sync off: Disables shared lip sync.
 
 ### Posing (Pro)
 
-![Posing settings to create your own posture](img/guide-posing.png)
+![Posing controls for creating custom poses](img/guide-posing.png)
 
-1. In the Studio → Pose, turn on Pose Mode.
-2. Select a bone and drag the rotation ring or move the hands and feet.
-3. Press Complete to save the posture.
-4. Apply it in the detail card of the avatar menu.
+1. Turn on Posing mode under Studio → Posing.
+2. Select a bone to rotate it with the rotation ring, or switch to the Move tool (`W`) to drag its axis arrows.
+3. Click Done to save the pose.
+4. Apply the saved pose from the Poses card in Avatar Menu.
 
-| Operation·Button | Result |
+| Control or button | Result |
 |---|---|
-| Bone Selection·Rotation | Changes the direction of the selected joint. |
-|Hand and foot drag|Move the end point so that the arms or legs follow.|
-| Alt+Drag | Changes the direction the elbows and knees are facing. |
-| Symmetric Editing | Changes the other side as well. |
-| Flip Left/Right | Changes the left and right sides of the pose. |
-| Fixed | Prevents the selected bone from moving during tracking and animation. |
-| Stick to the floor | Place your feet on the floor. |
-| Complete | Save the created pose. |
-| Discard | Exit without applying the edited posture. |
+| Select and rotate bone (`E`) | Rotates the selected joint with the rotation ring (hold `Ctrl` for 15° increments). |
+| Move along axis (`W`) | Shows X, Y, and Z arrows on the selected bone without leaving Posing mode. Drag an arrow to move along that axis (hold `Ctrl` for 1 cm increments). |
+| Drag hands or feet | Moves the end point so the arm or leg follows naturally. |
+| Alt + drag | Rotates the direction the elbow or knee points. |
+| Symmetry | Mirrors edits onto the opposite side. |
+| Flip left / right | Mirrors the entire pose horizontally. |
+| Lock | Locks the selected bone so tracking and animations cannot move it. |
+| Feet on floor | Aligns the avatar's feet with the floor. |
+| Done | Saves the pose you created. |
+| Discard | Exits Posing mode without applying your edits. |
+
+While holding a saved pose, the torso and limbs still move subtly with your Breathing and sway settings, while the hands and feet stay naturally anchored.
 
 #### Pose Library (Pro)
 
-![A library for finding and applying pose files](img/guide-pose-library.png)
+![Pose library for browsing and applying pose files](img/guide-pose-library.png)
 
-1. Studio → Posing → Open the Pose Library.
-2. Select the folder that contains the `.anim` file.
-3. Select a pose thumbnail and apply it.
-4. Press Cancel to go back.
+1. Open Studio → Posing → Pose library.
+2. Select the folder containing your `.anim` files.
+3. Click a pose thumbnail to apply it.
+4. Click Release to return to normal tracking.
 
-You can find frequently used poses through search and favorites, and correct and save them in posing mode through editing.
+Use search and favorites to find poses quickly, and toggle Allow tracking to save per-pose tracking permissions (if no tracking input is active yet, a notice appears). Click Edit motion to edit and save a new motion in Motion Sequencer without overwriting the original file.
 
-### Object (Pro)
+#### Motion Sequencer and Motion Player (Pro)
 
-You can use text, images, shapes, and `.vprop` 3D models.
+Open Motion Sequencer and Motion Player from the Studio → Posing card to build timeline-based animations and play them across multiple avatars in sync.
 
-![Objects and Props Library](img/guide-props.png)
+![Motion Sequencer for editing timeline motions](img/guide-motion-sequencer.png)
 
-- Add Object: Place text, images, shapes, and 3D props.
-- World Fixed: Objects stay in place even if the avatar moves.
-- Attach to Avatar/Bone: Moves along with the body, hands, or head.
-- Offset: Slightly move or rotate from the attachment point. Used to adjust the position of items held in hand.
-- Avatar-Owned: Follows the avatar even when moving to another scene.
-- Studio-Owned: Remains in the current scene.
+- New motion (`+` button): Starts a fresh 30-second sequence under a new name with one track for each loaded avatar (never overwrites existing files, and `Ctrl+Z` restores your previous motion).
+- Export .anim · Export .vmd: Under Playable files, export `.anim` clips (for Unity and the Node editor's animation node, including facial shape keys) or `.vmd` files (for MMD, converting VRM expressions to standard MMD morphs and the first directional light into lighting motion).
+- Camera track: Capture camera viewpoint keyframes with Key camera and preview them with Follow track. Moving the camera with your mouse or picking a viewpoint while editing automatically pauses Follow track.
+- Expression and timeline editing: Adjust blendshape sliders grouped by mesh with shape search, nudge selected keys one frame at a time with `Alt + ←/→`, drag loop-range endpoints and markers on the ruler (`Alt + click` or right-click to delete), play in reverse with Play backwards (`Shift + Space`), use Save the room too, and animate lighting and prop motion tracks.
+- Motion Player: Plays a saved sequence (`.avsequence`) across multiple avatars in the scene on a shared clock (including Play backwards). Turn on Live face per avatar to drive eyes and jaw with live face tracking, or turn it off to play the sequence values as authored. Pick a Look-at target to keep gazing at it during playback, and use Saved places, Camera track, and Use its room to apply the sequence's full setup together.
 
-The usage rights for props and avatars follow the original creator’s terms respectively. For more details, see [Avatars and Props](13-license.md#avatars-and-props).
+### Objects (Pro)
+
+Place text, images, shapes, and `.vprop` 3D models in your scene or attach them to an avatar.
+
+![Objects and props library](img/guide-props.png)
+
+- Add object: Adds text, images, shapes, or 3D props.
+- Fixed to the world: Keeps the object in place even as the avatar moves.
+- Attach to avatar or bone: Moves along with the body, hand, or head.
+- Offset: Shifts or rotates the object relative to its attachment point — handy for lining up held items.
+- Avatar-owned: Travels with the avatar when you switch scenes.
+- Studio-owned: Stays inside the current scene.
+
+Usage rights for props and avatars follow each original creator's terms. See [Avatars and Props](13-license.md#avatars-and-props) for details.
 
 ### Room
 
-![Room Preset and Layout Settings](img/guide-room.png)
+![Room presets and placement controls](img/guide-room.png)
 
-Choose a room preset to place the background space. Adjust the position, rotation, and scale to fit the stage and avatar. For extra rooms bought on BOOTH, see [DLC room packs](#dlc-room-packs).
+Use the Pack dropdown to choose Built-in rooms, purchased DLC room packs, or My rooms, then pick a room from the grid. Adjust position, rotation, and scale to align the room with your avatar.
 
-### DLC room packs
+- My rooms (Pro): Click `+` (Add a room) beside the Pack dropdown to import an `.fbx` or `.vprop` model as your own room (you can also register one via Use as a room in the Objects menu). Custom rooms you import are not transmitted to participants in remote collaboration sessions.
+- Room sky: Opening a room that includes a sky applies its matching Room sky automatically, and you can also select any room's sky under Studio → Background → Sky.
 
-> 💡 New in 2.2.0; not available in 2.1.2 or earlier.
+For additional rooms bought on BOOTH, see [DLC Room Packs](#dlc-room-packs).
 
-When you buy additional content (DLC) on BOOTH, more rooms appear in the Studio's room list. This pack includes a Japanese alley (day and night), a Japanese apartment, a school pool, a showroom gallery, classrooms (Classroom 01 and 02 by day, evening and night, plus Ver02) and a coworking office.
+### DLC Room Packs
 
-| Edition | DLC rooms | Built-in rooms / room piece editing |
+Purchasing add-on (DLC) room packs on BOOTH adds new rooms to Studio's room list, including a Japanese alley (day and night), Japanese apartment, school pool, showroom gallery, classrooms, coworking office, and more.
+
+| Edition | DLC rooms | Built-in rooms · My rooms (FBX) · room editing |
 |---|---|---|
 | Basic + DLC | Available | Not available |
 | Pro + DLC | Available | Available |
 
-DLC rooms do not show in the room list until you buy the DLC.
+DLC rooms appear in the list only after you register your DLC purchase.
 
-#### Buy and register in the app
+#### Buying and Registering in the App
 
-1. Buy the DLC product on BOOTH. It is a separate product from the license, so order it separately.
-2. In the app, open Settings → License.
-3. Press **Enter another code** and enter the BOOTH order number. It is the same field where you enter a license code.
-4. When a notice says the rooms are open, you are done. Your current license stays as it is.
+1. Purchase the DLC room pack on BOOTH. It is a separate item from your Avatar Live license.
+2. Open Settings → License in the app.
+3. Click Enter another code and enter your BOOTH order number.
+4. Once the confirmation notice says the rooms are unlocked, you are ready. Your existing license remains unchanged.
 
-A DLC order does not change your license; it only adds the right to download the room pack on this PC. One purchase is used on one PC, and you can move it to another PC once. Do not show your order number to anyone.
+Each purchase is for one PC and can be transferred to another PC once.
 
-#### Download rooms
+#### Downloading Rooms
 
-![Room list and placement settings](img/guide-room.png)
+![Room list and placement controls](img/guide-room.png)
 
 1. Open Studio → Room.
-2. Room cards you have not downloaded yet show **Download · size**. Press the card to start the download.
-3. When the progress bar finishes, the room opens in the scene.
+2. Rooms you have not downloaded yet display Download and their file size. Click a card to start downloading.
+3. Once the progress bar completes, the room opens in your scene.
 
-Press × during the download to stop it, and press the card again to continue. A downloaded room works just like a built-in room.
+Click `×` while downloading to pause, and click the card again to resume. Downloaded rooms work identically to built-in rooms.
 
 | On a downloaded room card | What it does |
 |---|---|
-| Right-click → Delete | Deletes the room files from your PC. Your right stays, so you can download it again at any time. |
-| Update mark | A new version is out. Download it with right-click → Update. |
+| Right-click → Delete | Removes the room files from your PC. Your license remains, so you can re-download it anytime. |
+| Update badge | Indicates a newer version is available. Right-click → Update to download it. |
 
-#### What changes when you choose a room
+#### What Changes When You Choose a Room
 
-A DLC room carries the lighting and mood of its original scene.
+DLC rooms come with the lighting and atmosphere of their original scenes.
 
-- When you choose the room, the Studio's ambient light, reflection strength and fog change once to the room's values. After that you can change them freely in your own scene settings, and switching rooms does not undo your changes.
-- The room's lamp lights are in the room settings. Use the **Lamp lights** switch to turn them all on or off, and **Brightness** to set the overall brightness from 0 to 3 times. With lights by area, you can turn on only some of them, such as the living room lights.
-- The room's lamp lights only light the room; they do not shine on the avatar. Set the avatar's brightness in [Lighting](#lighting).
-- The room's light settings are saved in the scene together with the room.
+- Choosing a room applies its ambient light, reflection intensity, fog, and Room sky once to Studio. Afterward, you can adjust them freely in your scene settings.
+- Lamp lights: Toggle every light in the room on or off with the Lamp lights switch, adjust overall Brightness, or toggle lights selectively by area.
+- Lights the avatar too: On by default. Room lamps illuminate your avatar as well; turning it off restricts room lamps to the room and objects so you can light the avatar purely through [Lighting](#lighting).
+- Room look: Applies the pack's light bounce, corner contact shadows, and reflections. Contact shadows in Room look affect walls, floors, and furniture without darkening your avatar's face or skin.
+- Room lighting settings save with the scene alongside the room.
 
-#### Walls that block the camera
+#### Walls Blocking the Camera
 
-Turn on **Hide what blocks the camera** to leave out of the picture the walls between the broadcast camera and the avatar, and what hangs on those walls. Their shadows and lights stay. It is on by default.
+Enable Hide what blocks the camera to visually hide walls — and props mounted on them — that sit between the output camera and your avatar, while preserving their shadows and lighting. On by default.
 
 #### Tips
 
-- Large rooms such as the alley take a little time to open the first time.
-- The coworking office opens among the desks inside the office.
-- The avatar starts at the spot the pack sets in the room. You can move it with position, rotation and size.
+- Large rooms such as the alley may take a moment to open the first time.
+- The coworking office opens right among the desks inside the office.
+- The avatar starts at the spot defined by the pack and can be repositioned with position, rotation, and size controls.
 
 ### Camera (Pro)
 
-![Camera list and settings of selected camera](img/guide-studio-camera.png)
+![Camera list and settings for the selected studio camera](img/guide-studio-camera.png)
 
-1. Camera → Press + on Studio Camera to create a camera.
-2. Click the camera name to expand detailed settings.
-3. Adjust the target, position, gaze, and lens.
-4. Select the camera as the broadcast target.
+1. Click `+` under Camera → Studio camera to create a camera.
+2. Click the camera's name to expand its settings.
+3. Adjust its target, position, aim, and lens.
+4. Select that camera as your output target.
 
-Turn on Grab to see the camera in the scene view and move or turn it like a prop. Grab and Put on the current view are in the first line of each camera's settings and in the camera's ⋯ menu. To keep the current working composition, use Put on the current view.
+Turn on Grab to show the camera in the scene view so you can move and rotate it like an object. Both Grab and Put on the current view appear on the first row of camera settings and in the camera's `⋯` menu; click Put on the current view to copy your current workspace framing directly onto the camera. Use the single Preview switch to show or hide the broadcast preview.
 
 #### Position Mode
 
-![Camera position mode and target to follow](img/guide-camera-position.png)
+![Camera position mode and follow target](img/guide-camera-position.png)
 
-| Option | How the camera moves |
+| Mode | How the camera moves |
 |---|---|
-| Stay | Remains at the set position. Does not follow the avatar if it moves. |
-| Follow Target | Attaches to the selected bone or point. If you choose the head, it may enter inside the head. |
-| Following at a Distance | Follow while maintaining a position X, Y, Z away from the target. |
-| Orbiting the Target | Move around the target at a set distance. Change the front/side composition by ring angle. |
+| Stays in place | Stays at its fixed coordinates even when the avatar moves. |
+| Follow avatar | Attaches directly to the selected bone or point. Picking the head may place the camera inside it. |
+| Follow at a distance | Maintains a set X, Y, and Z offset from the target as it moves. |
+| Orbit avatar | Orbits around the target at a fixed radius. Change the ring angle for front or side shots. |
 
-- Target: Choose the reference points for the avatar to follow, such as head or body.
-- Distance X, Y, Z: Determine how far the camera stays from the target horizontally, vertically, and front/back.
-- Smoothness: Higher settings follow slowly and reduce shaking, lower settings respond immediately.
+- Follows: Picks the avatar and reference point (head, body, etc.) to follow.
+- Distance X, Y, Z: Sets how far left/right, up/down, and forward/back the camera sits from the target.
+- Smoothing: Higher values follow more gently to reduce jitter; lower values respond immediately.
 
-#### Rotation Reference
+#### Turn Style
 
-| Option | When the Avatar Turns |
+| Option | Behavior when the avatar turns |
 |---|---|
-| World Coordinates | The camera’s relative direction remains based on the scene. |
-| Simple Follow | Move following behind the target. |
-| Follow Target Rotation, Keep Up as World | Follow left-right rotation, but keep the top of the screen upright. |
-| Rotate, No Roll | Follow left-right and up-down rotation, but do not follow head tilt. |
-| Fixed to Target | The camera position rotates with the target’s full rotation, including head tilt. |
+| World space | Keeps the camera's offset direction fixed relative to the scene. |
+| Loose follow | Trails behind the target as it moves. |
+| Turn with the avatar (stay upright) | Follows left/right turning while keeping the horizon level. |
+| Turn and tilt with the avatar | Follows left/right and up/down rotation without head roll. |
+| Lock to target | Rotates fully with the target, including head tilt. |
 
-These settings determine the camera positioning. To keep the face on screen, also choose the gaze method below.
+Turn style only controls where the camera sits. To keep the face framed continuously, configure Aim Mode below as well.
 
-#### Gaze Method
+#### Aim Mode
 
-![Camera Gaze and Lens Settings](img/guide-camera-aim.png)
+![Camera aim and lens settings](img/guide-camera-aim.png)
 
-| Option | Where the Lens Looks |
+| Mode | Where the lens points |
 |---|---|
-| Fixed | Continuously look in the specified direction. |
-| With target | Rotates together in the direction the target is looking back. |
-| Focus on target | Continually looks at the selected face or point. |
-| First-person | Views as the person’s perspective based on the starting angle. |
-| Screen composition | Adjusts direction to place the target at a specific position on the screen. |
+| Fixed | Keeps aiming in a fixed direction. |
+| Follow target facing | Turns with the direction the target faces. |
+| Look at it | Continuously points at the chosen face or target point. |
+| First person | Looks from the character's point of view relative to the starting angle. |
+| Frame it | Rotates the camera so the target stays at a chosen spot on screen. |
 
-- Aim point: Moves the focus point on the target to X·Y·Z coordinates.
-- Screen position: 0.5 for horizontal and vertical is the center. Changing the value places the avatar in a different position on the screen.
-- Gaze smoothness: Increasing makes the lens direction change slowly, decreasing makes it follow immediately.
+- Look-at offset: Shifts the focus point on the target along X, Y, and Z.
+- On screen: 0.5 horizontally and vertically is dead center. Change these values to position the avatar elsewhere in the frame.
+- Aim smoothing: Higher values pan the lens gently; lower values track immediately.
 
-#### Lens and transition
+#### Lens and Transitions
 
-| Item | Changing value does |
+| Control | What it changes |
 |---|---|
-| Field of view | Lowering makes it zoom in like telephoto, raising makes it capture wide like wide-angle. |
-| Orthographic size | Raising captures more widely and makes the avatar smaller. |
-| Near clipping distance | Objects closer than this distance are not rendered. Raising may cut off faces or props. |
-| Far clipping distance | Objects farther than this distance are not rendered. |
-| Aspect ratio | Changes the screen shape, e.g., horizontal broadcast or vertical video. |
-| Shake intensity | Increasing makes it feel like handheld shooting. 0 means no shake. |
-| Shake speed | Increasing makes it shake faster. |
-| Cut | Instantly switches to another camera. |
-| Crossfade | The two camera screens overlap and change during the transition time. |
+| Field of view | Lower values zoom in like a telephoto lens; higher values widen the shot. |
+| Orthographic size | Higher values show a wider area, making the avatar appear smaller. |
+| Near clip plane | Hides objects closer than this distance. Raising it too much can clip faces or props. |
+| Far clip plane | Hides objects farther than this distance. |
+| Aspect ratio | Changes the frame shape, such as landscape streaming or vertical video. |
+| Shake intensity | Higher values add stronger handheld camera shake. 0 disables shake. |
+| Shake speed | Higher values make camera shake faster. |
+| Cut | Switches instantly to another camera. |
+| Crossfade | Blends smoothly between cameras over the transition duration, including transitions between Scene view and a studio camera. |
 
 #### Director and Multiview
 
-![Director Mode and Multiview Settings](img/guide-camera-multiview.png)
+![Director mode and Multiview settings](img/guide-camera-multiview.png)
 
-- Director Mode: Switch cameras to configure the broadcast screen.
-- Multi-view: View previews from multiple cameras in one place. Turn it on with a separate switch.
-- Grid: Increasing it allows you to see more cameras at once, and each cell becomes smaller.
-- Downsampling: Increasing it reduces both preview quality and the load on the PC.
-- Refresh rate: Lowering it makes previews less smooth and reduces the load on the PC.
-- Automatic switching: Selects the next camera based on tags and weights. Cameras with a weight of 0 will not be automatically selected.
-- Spout2 per camera: Sends the selected camera video to OBS under a separate name. You can output up to 3 additional streams.
+- Director mode: Switches between studio cameras to direct your live feed. While directing a camera output, the workspace Scene view renders lighter to reduce PC load, while Spout2, Virtual camera, recordings, and screen share keep full quality and frame rate.
+- Multiview: Displays live previews of multiple cameras in one grid. Enable it with its own switch.
+- Grid: Increasing the grid size shows more cameras at once in smaller tiles.
+- Downsampling: Higher values lower preview resolution to save GPU load.
+- Refresh rate: Lower values make previews update less frequently to reduce PC load.
+- Auto switching: Picks the next camera using tags and weights. Cameras with weight 0 are skipped by automatic switching.
+- Per-camera Spout2: Outputs a specific camera to OBS under its own sender name (up to 3 additional outputs).
 
-### Save Scene
+### Saving Scenes
 
 ![Scene list and save button](img/guide-scenes.png)
 
-1. Adjust the background, lighting, avatar, and camera to the desired state.
-2. Save it on the scene card.
-3. Next, selecting a thumbnail will load the composition of that scene.
+1. Arrange your background, lighting, avatar, and cameras as you want them.
+2. Click Save on the Scenes card or press `Ctrl+S`.
+3. Click the saved thumbnail anytime later to restore that complete setup.
 
-A scene also remembers the avatar's position and pose, and opening it brings them back. Switching to another avatar inside a scene makes that avatar the scene's avatar. Going back to the avatar list with unsaved changes asks whether to save them.
+Scenes also remember avatar positions and poses so everything returns exactly as you saved it. Switching avatars inside a scene sets the new avatar as that scene's avatar, and Avatar Live prompts before overwriting or leaving unsaved changes.
 
-| Item | What it does |
+| Control | What it does |
 |---|---|
-| New Scene | Create a new scene composition. |
-| Save | Records the current batch and settings. |
-| Thumbnail | Loads the saved scene. |
-| Search | Find scenes by name. |
-| ⋯ Menu | Opens commands for the scene, such as Rename or Duplicate. |
+| New scene | Creates a new scene layout. |
+| Save (`Ctrl+S`) | Saves the current arrangement and settings. |
+| Thumbnail | Loads that saved scene. |
+| Search | Filters scenes by name. |
+| ⋯ menu | Opens scene actions such as Rename and Duplicate. |
 
 ### Background
 
-![Background type settings](img/guide-background.png)
+![Background type options](img/guide-background.png)
 
-| Select | Visible Result |
+| Option | Visible result |
 |---|---|
-| Solid Color | Fills the background with a uniform color. |
-| Green | This is a background that can be removed with chroma key in OBS. Choose a color different from your outfit. |
-| Transparent | Composites without a background in Spout2·NDI. The receiving side must also support alpha compositing. |
-| Image | Use PNG·JPG pictures as the background. |
-| Sky | Uses a sky scene as the background. |
+| Color | Fills the background with a solid color. |
+| Green | Provides a chroma-key backdrop for OBS. Pick a color that contrasts with your outfit. |
+| Transparent | Outputs an alpha background for Spout2 and NDI. The receiving app must also enable alpha compositing. |
+| Image | Uses a PNG or JPG picture as the backdrop. |
+| Sky | Uses a sky environment or a Room sky from your room packs. |
 
-Zooming in or out of the image changes the size of the picture, while moving it left/right or up/down changes its position. Turning on Fill crops and fills the edges while maintaining the ratio.
+Zoom scales the background image, while horizontal and vertical position move it around the frame. Turning on Fill crops the edges while preserving aspect ratio to fill the screen.
 
-The camera screen decorations that look like a phone or camcorder have moved to the Studio → Photo & Recording tab. See [Photo & Recording](#photo--recording).
+Camera-screen overlays are located in the Studio → [Photo & Recording](#photo--recording) tab.
 
 ### Lighting
 
 ![Lighting presets and individual light settings](img/guide-lighting.png)
 
-Choose the overall mood with a preset, and press individual lights for detailed adjustments. Preset lists are folded by kind, with your own saved presets at the top.
+Pick an overall look from the presets, then select individual lights to fine-tune them. Applying a lighting preset changes only the lights while leaving your scene's ambient light, effects, and sky untouched. Preset groups collapse by category, with your custom saved presets at the top.
 
-| Item | Effect when changed |
+| Control | What it changes |
 |---|---|
-| Intensity | Increasing it makes it brighter. If too high, skin and hair may appear washed out. |
-| Color | Changes the color of the light shining on the avatar. |
-| Color Temperature | Lower gives a more orange tone, higher gives a bluer tone. |
-| Range | Makes the light from point or spot lights reach farther. |
-| Spot Angle | Narrower illuminates a specific area, wider covers the surroundings. |
-| Shadow Strength | Higher makes the shadows darker. |
-| Shadow Softness | Higher blurs the edges of the shadows. |
-| Ambient Light | Brightens areas not directly hit by the lights. |
+| Intensity | Higher values brighten the light. Too high can blow out skin and hair highlights. |
+| Color | Sets the color of the light cast onto the avatar. |
+| Color temperature | Lower values shift warmer (orange); higher values shift cooler (blue). |
+| Range | Extends how far point and spot lights reach. |
+| Spot angle | Narrower angles focus on one spot; wider angles light a broader area. |
+| Shadow strength | Higher values make shadows darker. |
+| Shadow softness | Higher values soften shadow edges. |
+| Ambient light | Brightens areas not struck directly by lights. |
+
+Click the `↺` button beside any slider or field to reset that single value, and use `Ctrl+Z` / `Ctrl+Y` to undo or redo changes made on the Lights card.
 
 #### Position and Target
 
-![Setting the light's position, direction, and target](img/guide-light-detail.png)
+![Light position, direction, and target controls](img/guide-light-detail.png)
 
-- Follow Position: The light follows the avatar or bones when they move.
-- Look at Target: Turn the light toward the target.
-- Smoothness: Increasing it makes the light less responsive to small shakes of the target.
-- Light Group: Combine multiple lights to change position, rotation, and brightness together.
-- Volumetric Spot (Pro): Creates a beam of light in the air. Increasing the density makes the light beam more intense.
+- Follow position: Moves the light along with an avatar or bone.
+- Look at target: Aims the light toward a chosen target.
+- Smoothing: Higher values ignore small target jitters.
+- Light groups: Groups multiple lights to adjust their position, rotation, and brightness together.
+- Volumetric spot · lighting effects (Pro): Adds light beams in the air as well as screen-reactive or animated lighting effects. Open any effect's `⋯` or right-click menu and click Reset Effect to restore just that effect to default.
 
 ### Effects
 
-Open **Studio → Effects**. Click an effect's heading to expand its controls, then turn on the switch on the right to apply it.
+Open Studio → Effects. Click an effect's heading to expand its sliders, and toggle the switch on the right to apply it.
 
-![Post effects, ambient occlusion and post-processing cards](img/guide-effects.png)
+![Post effect, Ambient occlusion, and Post-processing cards in Effects](img/guide-effects.png)
 
-| Effect group | Editions |
+| Group | Editions |
 |---|---|
-| Post-processing | Basic / Pro |
-| Advanced post effects | Pro |
+| Post-processing | Basic · Pro |
+| Post effect | Pro |
 | Ambient occlusion | Pro |
 
-**Bloom and depth of field** appear in more than one group. Start by enabling one effect from one group at a time and compare the result. The reset icon in a heading resets that group; **Reset** at the bottom restores all effects.
+Bloom and Depth of Field appear in both Post-processing and Post effect. Start by enabling one group at a time to compare results. Click `↺` on any row to reset that single value; click a group heading's reset icon to reset just that group; or click Reset at the bottom to reset all effects (`Ctrl+Z` undo is supported).
 
-<nav class="effect-index" aria-label="Find an effect" markdown="1">
+<nav class="effect-index" aria-label="Jump to an effect" markdown="1">
 
 [Anti-aliasing](#anti-aliasing) · [Bloom](#bloom) · [Color grading](#color-grading) · [Vignette](#vignette) · [Film grain](#film-grain) · [Chromatic aberration](#chromatic-aberration) · [Depth of field](#depth-of-field) · [Motion blur](#motion-blur)
 
-Pro: [Color and tone](#color-and-tone) · [Sharpening and dithering](#sharpening-and-dithering) · [Anamorphic flares](#anamorphic-flares) · [Lens dirt](#lens-dirt) · [Night vision](#night-vision) · [Blur](#blur) · [Pixelation](#pixelation) · [Ambient occlusion](#ambient-occlusion-pro)
+Pro: [Color and tone](#color-and-tone) · [Sharpening and dithering](#sharpening-and-dithering) · [Flares](#anamorphic-flares) · [Lens dirt](#lens-dirt) · [Night vision](#night-vision) · [Blur](#blur) · [Pixelation](#pixelation) · [Ambient occlusion](#ambient-occlusion-pro)
 
 </nav>
 
 #### Post-processing
 
-Adjust common colors, highlights and camera lens effects.
+Adjust core color balance, glow, and camera lens effects.
 
 ##### Anti-aliasing
 
-![Anti-aliasing selection](img/guide-post-aa.png)
+![Anti-aliasing method selector](img/guide-post-aa.png)
 
-Smooths jagged edges on hair and clothing.
+Smooths jagged edges along hair and clothing silhouettes.
 
-| Option | Visible result |
+| Option | Visible difference |
 |---|---|
 | Off | Disables edge smoothing. |
-| FXAA | Lightweight smoothing, but may slightly soften fine patterns. |
-| SMAA | Smooths outlines while retaining more detail. |
-| TAA | Stabilizes the image over time; moving objects may leave ghosting. |
+| FXAA | Lightweight smoothing that may slightly soften fine textures. |
+| SMAA | Cleans up jagged edges while preserving finer detail. |
+| TAA | Stabilizes edges over time, though fast motion can show slight ghosting. |
 
 ##### Bloom
 
-![Bloom intensity, threshold and diffusion](img/guide-post-bloom.png)
+![Bloom intensity, threshold, and diffusion controls](img/guide-post-bloom.png)
 
-Makes light spread around bright hair, glowing materials and accessories.
+Adds a soft glow around bright hair highlights and emissive accessories.
 
-| Control | When increased |
+| Control | Effect of increasing it |
 |---|---|
-| Intensity | The glow becomes stronger. |
-| Threshold | Only brighter areas bloom; lower values let ordinary surfaces glow too. |
-| Soft knee | The transition around the brightness threshold becomes gentler. |
-| Diffusion | Light spreads across a larger area. |
+| Intensity | Strengthens the glow. |
+| Threshold | Limits glow to brighter pixels. Lowering it lets ordinary surfaces glow too. |
+| Soft knee | Smooths the transition around the brightness threshold. |
+| Diffusion | Spreads the glow across a wider radius. |
 | Anamorphic ratio | Stretches the glow horizontally or vertically. |
-| Color | Sets the glow color. |
+| Color | Sets the tint of the glow. |
 
-##### Color grading
+##### Color Grading
 
-![Exposure, contrast, saturation, temperature and tint](img/guide-post-color.png)
+![Exposure, contrast, saturation, temperature, and tint controls](img/guide-post-color.png)
 
-| Control | Effect |
+| Control | What it changes |
 |---|---|
-| Exposure | Higher brightens the whole image; lower darkens it. |
-| Contrast | Increases the difference between highlights and shadows. |
-| Saturation | Increases color intensity; lowering it approaches black and white. |
-| Temperature | Lower appears cooler; higher gives a warmer tone. |
-| Tint | Balances between green and magenta casts. |
+| Exposure | Higher brightens the entire frame; lower darkens it. |
+| Contrast | Widens the gap between highlights and shadows. |
+| Saturation | Makes colors richer; lowering it approaches grayscale. |
+| Temperature | Lower values look cooler; higher values look warmer. |
+| Tint | Shifts color balance between green and magenta. |
 
 ##### Vignette
 
-![Vignette strength, softness and shape](img/guide-post-vignette.png)
+![Vignette intensity, smoothness, and roundness controls](img/guide-post-vignette.png)
 
-Darkens the edges of the image to draw attention to its center.
+Darkens the outer edges of the frame to draw focus toward the center.
 
-- **Intensity:** Higher makes the edges darker.
-- **Smoothness:** Higher spreads the transition over a wider region.
-- **Roundness:** Changes the shape of the vignette.
-- **Color:** Sets the color blended into the edges.
+- Intensity: Higher values make the edges darker.
+- Smoothness: Higher values widen the fade gradient.
+- Roundness: Adjusts the shape of the darkened border.
+- Color: Sets the color blended around the edges.
 
-##### Film grain
+##### Film Grain
 
-![Film grain intensity and size](img/guide-post-grain.png)
+![Film grain intensity and particle size controls](img/guide-post-grain.png)
 
-Adds fine film-like particles to the image.
+Adds subtle film-style texture to the image.
 
-- **Intensity:** Makes the grains more visible.
-- **Size:** Makes the grains larger.
-- **Colored:** Uses colored instead of monochrome grain.
+- Intensity: Makes grain more prominent.
+- Size: Makes individual grain particles larger.
+- Colored: Uses colored grain instead of monochrome.
 
-##### Chromatic aberration
+##### Chromatic Aberration
 
 ![Chromatic aberration controls](img/guide-post-chromatic.png)
 
-Separates red, green and blue near edges to simulate a lens defect. Greater intensity increases the separation.
+Splits red, green, and blue near high-contrast edges for a classic lens fringing look. Higher intensity widens the color split.
 
-##### Depth of field
+##### Depth of Field
 
-![Auto focus, aperture and lens settings](img/guide-post-dof.png)
+![Auto face focus, aperture, and lens controls](img/guide-post-dof.png)
 
-Keeps the face in focus while blurring objects in front of and behind it.
+Keeps the face sharp while softly blurring the foreground and background.
 
-| Control | Effect |
+| Control | What it changes |
 |---|---|
-| Auto face focus | Tracks a moving face when enabled. |
-| Focus distance | Sets the sharp distance when automatic focus is off. |
-| Aperture | A **lower f-number** gives stronger foreground/background blur. |
-| Focal length | Longer lenses make out-of-focus areas blur more easily. |
-| Blur quality | Produces smoother blur but increases PC/GPU load. |
+| Auto face focus | Automatically tracks focus onto your moving face. |
+| Focus distance | Sets the sharp focus distance manually when auto focus is off. |
+| Aperture | Lower f-numbers produce stronger foreground and background blur. |
+| Lens | Longer focal lengths blur out-of-focus areas more strongly. |
+| Blur quality | Produces smoother blur at a higher GPU cost. |
 
-If the f-number is too low or focus distance is wrong, **the face itself can become blurry**.
+If the f-number is too low or the focus distance does not match the face, the face itself can blur.
 
-##### Motion blur
+##### Motion Blur
 
-![Shutter angle and motion-blur sample count](img/guide-post-motion.png)
+![Motion blur shutter angle and sample count controls](img/guide-post-motion.png)
 
-Adds trails to fast movement.
+Adds motion streaks to fast movement.
 
-- **Shutter angle:** Higher creates longer motion trails.
-- **Sample count:** Higher produces smoother trails but increases PC/GPU load.
+- Shutter angle: Higher values create longer trails.
+- Sample count: Higher values make trails smoother at a higher GPU cost.
 
-#### Advanced post effects (Pro)
+#### Post Effects (Pro)
 
-A separate camera-effects group powered by Beautify. It appears as **Post Effects** in the UI.
+An additional Beautify-powered camera effects suite, shown as Post effect in the app.
 
-##### Color and tone
+##### Color and Tone
 
-![Color and tone settings in advanced post effects](img/guide-fx-color.png)
+![Color and tone settings in Post effect](img/guide-fx-color.png)
 
-| Control | Effect |
+| Control | What it changes |
 |---|---|
-| LUT | Chooses a preset color-look filter. |
-| LUT intensity | Strengthens the filter's color treatment. |
-| ACES tonemapping | Changes how highlights and shadows are represented. |
-| Saturation | Increases the strength of colors. |
-| Contrast | Changes the gap between bright and dark areas. |
-| Brightness | Adjusts overall brightness. |
-| Tint color / intensity | Blends in a chosen color. At intensity **0**, the color remains invisible. |
+| LUT | Applies a preset color-look filter. |
+| LUT intensity | Increases the strength of the chosen LUT. |
+| ACES tonemapping | Reshapes how highlights and shadows roll off. |
+| Saturation | Boosts color richness. |
+| Contrast | Adjusts the separation between light and dark tones. |
+| Brightness | Adjusts overall image brightness. |
+| Tint color · intensity | Blends a chosen tint over the frame. At intensity 0, the tint is hidden. |
 
-##### Sharpening and dithering
+##### Sharpening and Dithering
 
-![Sharpness and dithering controls](img/guide-fx-sharpen.png)
+![Sharpening and dithering controls](img/guide-fx-sharpen.png)
 
-- **Sharpen:** Makes outlines crisper. **0** disables it; excessive sharpening can make edges look rough.
-- **Dithering:** Adds small noise to reduce visible color bands in smooth gradients.
+- Sharpen: Crisps up edges. 0 turns it off; setting it too high can make outlines look harsh.
+- Dithering: Adds fine noise to hide color banding in smooth background gradients.
 
 ##### Bloom
 
-![Distance attenuation and quality in advanced bloom](img/guide-fx-bloom.png)
+![Post effect bloom distance attenuation and high-quality settings](img/guide-fx-bloom.png)
 
-- **Intensity:** Strength of the glow.
-- **Threshold:** Higher limits bloom to brighter pixels.
-- **Tint / intensity:** Color and amount added to the glow.
-- **Distance attenuation:** Reduces bloom on distant objects.
-- **Near attenuation distance:** Defines how nearby bloom should fall off.
-- **High quality:** Improves the glow at additional processing cost.
+- Intensity: Strength of the glow.
+- Threshold: Higher values restrict bloom to brighter highlights.
+- Tint · intensity: Color and strength added to the glow.
+- Distance attenuation: Reduces bloom on distant surfaces.
+- Near attenuation distance: Range where bloom fades out close to the camera.
+- High quality: Improves bloom quality at higher GPU load.
 
-##### Anamorphic flares
+##### Anamorphic Flares
 
-![Anamorphic flare strength, spread and orientation](img/guide-fx-flares.png)
+![Anamorphic flare intensity, spread, and direction controls](img/guide-fx-flares.png)
 
-Creates long shafts of light extending from bright areas.
+Creates elongated lens flare streaks radiating from bright highlights.
 
-- **Intensity:** Brightens the shafts.
-- **Threshold:** Higher limits the effect to brighter areas.
-- **Spread:** Extends the light streaks farther.
-- **Vertical:** On produces vertical streaks; off produces horizontal ones.
-- **Tint / intensity:** Sets their color and tint strength.
+- Intensity: Brightens the flare streaks.
+- Threshold: Higher values restrict flares to brighter highlights.
+- Spread: Lengthens how far the streaks extend.
+- Vertical: On produces vertical streaks; off produces horizontal streaks.
+- Tint · intensity: Sets the color and strength of the streaks.
 
-##### Depth of field
+##### Depth of Field
 
-![Advanced depth of field, focus and bokeh](img/guide-fx-dof.png)
+![Post effect depth of field focus and bokeh settings](img/guide-fx-dof.png)
 
-- **Auto head focus:** Follows the avatar's head.
-- **Focus distance:** Manually sets the sharp distance when auto focus is off.
-- **Focus speed:** Higher focuses on moving targets faster.
-- **Lens / aperture:** Control how much of the scene is blurred.
-- **Bokeh:** Turns blurred highlights into circular light spots.
-- **Bokeh threshold:** Higher limits spots to brighter highlights.
-- **Bokeh intensity:** Controls the spots' brightness.
+- Focus on the head: Tracks focus automatically onto the avatar's head.
+- Focus distance: Sets the sharp distance manually when auto focus is off.
+- Focus speed: Higher values refocus faster on moving subjects.
+- Lens · aperture: Controls how quickly areas fall out of focus.
+- Bokeh: Shapes blurred bright highlights into glowing circles.
+- Bokeh threshold: Higher values limit bokeh to brighter highlights.
+- Bokeh intensity: Controls bokeh circle brightness.
 
-Enabling **Blur** below turns this depth-of-field effect off.
+Turning on Blur below automatically disables this Depth of Field effect.
 
-##### Chromatic aberration
+##### Chromatic Aberration
 
-![Strength and smoothing for advanced chromatic aberration](img/guide-fx-chromatic.png)
+![Post effect chromatic aberration intensity and smoothing](img/guide-fx-chromatic.png)
 
-- **Intensity:** Increases the color separation around outlines.
-- **Smoothing:** Softens how that separation changes across the image.
+- Intensity: Widens color fringing along edges.
+- Smoothing: Softens the transition across the frame.
 
-This effect is disabled when the background is **transparent**.
+This effect is automatically disabled when using a transparent background.
 
-##### Lens dirt
+##### Lens Dirt
 
-![Lens dirt textures and strength](img/guide-fx-dirt.png)
+![Lens dirt texture and intensity settings](img/guide-fx-dirt.png)
 
-Overlays smudges on bright areas to simulate a dirty lens.
+Overlays subtle lens smudges over bright highlights.
 
-- **Texture:** Choose a dirt pattern; **None** disables it.
-- **Intensity:** Makes the pattern more visible.
-- **Threshold:** Brightness needed for the dirt effect.
+- Texture: Picks a dirt pattern. None disables the effect.
+- Intensity: Makes smudges more visible.
+- Threshold: Brightness required to reveal the smudges.
 
 ##### Vignette
 
-![Advanced vignette settings](img/guide-fx-vignette.png)
+![Post effect vignette settings](img/guide-fx-vignette.png)
 
-- **Color:** Edge color.
-- **Edge fade:** Amount of darkness at the edges.
-- **Blink:** Controls a closing-eye-like screen-cover effect.
+- Color: Sets the border tint.
+- Edge fade: Controls how strongly the edges darken.
+- Blink: Simulates eyelids closing across the frame.
 
-##### Night vision
+##### Night Vision
 
-![Night vision and tint settings](img/guide-fx-night.png)
+![Night vision switch and tint color](img/guide-fx-night.png)
 
-Creates a night-camera appearance in a chosen color. Enable its switch, then choose the effect color.
+Gives the scene a night-vision camera look in your chosen color. Turn on the switch and pick a tint color.
 
 ##### Blur
 
-![Full-screen blur settings](img/guide-fx-blur.png)
+![Full-screen blur controls](img/guide-fx-blur.png)
 
-Blurs the **entire** picture. Increasing strength makes everything softer. To keep the face sharp while blurring the background, use **Depth of Field** instead.
+Blurs the entire frame. Higher intensity blurs more heavily. To keep the face sharp while blurring the background, use Depth of Field instead.
 
 ##### Pixelation
 
-![Pixelation and pixel size](img/guide-fx-pixelate.png)
+![Pixelation switch and pixel size settings](img/guide-fx-pixelate.png)
 
-Turns the picture into large square pixels. Higher **pixel size** creates a coarser mosaic.
+Turns the frame into square pixels. Raising pixel size creates a chunkier mosaic.
 
-#### Ambient occlusion (Pro)
+#### Ambient Occlusion (Pro)
 
-![Ambient occlusion radius, strength and quality](img/guide-fx-hbao.png)
+![Ambient occlusion radius, intensity, and quality settings](img/guide-fx-hbao.png)
 
-HBAO adds contact shadows where surfaces are close, such as under the chin, in clothing folds or at the corners of a room.
+Powered by HBAO, adds soft contact shading where surfaces meet — such as under the chin, inside clothing folds, and in room corners. Facial blush and transparent accessories are protected from unwanted darkening.
 
-| Control | When increased |
+| Control | Effect of increasing it |
 |---|---|
-| Radius | Shadows extend over a larger region. |
-| Maximum radius | The maximum area used to calculate shadows grows. |
-| Intensity | Contact shadows become darker. |
-| Color | Changes the color of the shadows. |
-| Quality | Shadows become smoother at a greater PC/GPU cost. |
+| Radius | Spreads contact shading over a wider distance. |
+| Maximum radius | Raises the maximum screen-space range used for shading. |
+| Intensity | Darkens contact shadows. |
+| Color | Changes the shadow tint. |
+| Quality | Produces smoother shading at a higher GPU cost. |
 
-If the eyes or nose become excessively dark, lower **intensity** or **radius**.
+If areas around the eyes or nose look overly dark, lower Intensity or Radius.
 
-#### Compare before and after
+#### Before and After Comparison
 
-These examples show the same avatar and framing with actual effect values changed.
+These examples show the same avatar and framing with actual effect settings toggled on and off.
 
 <div class="effect-pair" markdown="1">
 
@@ -534,7 +555,7 @@ These examples show the same avatar and framing with actual effect values change
 
 ![Depth of field off](img/guide-example-dof-off.png)
 
-![Strong depth-of-field example](img/guide-example-dof-on.png)
+![Strong depth of field applied](img/guide-example-dof-on.png)
 
 </div>
 
@@ -550,7 +571,7 @@ These examples show the same avatar and framing with actual effect values change
 
 ![Default color grading](img/guide-example-color-off.png)
 
-![Reduced saturation](img/guide-example-color-on.png)
+![Desaturated color grading](img/guide-example-color-on.png)
 
 </div>
 
@@ -562,20 +583,22 @@ These examples show the same avatar and framing with actual effect values change
 
 </div>
 
-### My expressions
+### My Expressions
 
-The Avatar Menu's My expressions card is here too. See [My expressions](05-avatar-menu.md#my-expression) for how to make one.
+The same My expressions card from Avatar Menu is available here as well. See [My Expressions](05-avatar-menu.md#my-expressions) to learn how to create custom expressions.
 
 ## Photo & Recording
 
-The Studio → **Photo & Recording** tab holds the camera screen, photo and recording, in that order.
+The Studio → Photo & Recording tab brings together Camera screen, Photo, Studio recording, and Broadcast recording in order.
 
-![Photo Saving and Recording Settings](img/guide-photo-record.png)
+![Photo saving and Capture broadcast controls](img/guide-photo-record.png)
 
-- Camera screen: Choose screen decorations that look like a phone or camcorder, and their ratio and style.
-- Photo: Saves the current output screen as a PNG.
-- Crop: Cuts the area to include in the photo.
-- Ratio: Chooses the shape of the photo such as landscape, portrait, or square.
-- Resolution: Sets the pixel count of the saved file.
-- Recording (Pro): Saves video as MP4. Press stop after starting to complete the file.
-- Mic sound: When on, your microphone and, while screen sharing, the shared game's sound are mixed into one track. When off, only the game's sound goes in; without screen sharing, the video is recorded without sound.
+- Camera screen (Pro): Adds phone or camcorder-style viewfinder overlays along with custom aspect ratios and Look styles. Even with Look turned on, photos capture the exact framing and pose shown in the window.
+- Photo: Saves the current scene as a PNG. Basic supports up to 1080p; Pro supports 1440p, 4K, 8K (`7680×4320`), and custom resolutions so images stay crisp even after cropping.
+- Capture broadcast: Click the button below the Photo card (or trigger the Capture broadcast screen hotkey) to save the current broadcast feed as a PNG in your `Pictures/Avatar Live` folder. Works even when the window is hidden to the system tray, on both Basic and Pro.
+
+![Studio recording and Broadcast recording settings](img/guide-broadcast-record.png)
+
+- Studio recording (Pro): Records your Studio output as a standard MP4 video. You can independently toggle Mic sound and App sound (Avatar Live's own audio such as throws, liquid splashes, and sound nodes; on by default).
+- Broadcast recording (Pro): Records the combined screen-share output (game, avatar, and layers) as an MP4 video. If the target game feed is not captured yet, it displays waiting and begins recording the moment the game appears.
+- Capture shared screen (Pro): Click the button below the Broadcast recording card (or trigger the Capture shared screen hotkey) to save a PNG snapshot matching your shared layout (game, avatar, and layers) to your `Videos/Avatar Live` folder. Works even when hidden to the tray.
