@@ -2,6 +2,11 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/11/29 — v2.6.7
+
+- **Smoother held lever and button motion (Pro):** Added critically damped smoothing across held arcade levers, flight sticks, throttles, gamepad sticks, controller buttons, and pressing hands/fingers so rapid digital inputs glide smoothly instead of snapping in a single frame.
+- **Fixed arcade button bezels and thumb on button 1 (Pro):** Split the arcade and leverless button meshes so outer rims stay fixed on the body while only the inner plunger cap depresses. Also updated the near-row first arcade button so it is always pressed with the thumb, both on its own and in combinations.
+
 ## 2026/11/29 — v2.6.6
 
 - **Full code review and stability fixes:** Reviewed the whole app and fixed bugs, races, and resource leaks across held controllers, motion and tracking, rendering and screen share, node graphs and scenes, streaming integrations, and settings storage.
