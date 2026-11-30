@@ -2,6 +2,10 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/01 — v3.0.1
+
+- **Fixed Webcam Eye Gaze Range (VRCFT, Native Face Tracking, and Perfect Sync):** Fixed an issue where webcam tracking (MediaPipe and OpenSeeFace) sent only ~18-21% of the expected normalized gaze range into VRCFT parameters, VRChat Native Face Tracking, and ARKit eyeLook blendshapes, making pupils barely follow your gaze on many face-tracking avatars. Pupils now track smoothly across the full horizontal and vertical range at default settings while preserving direct eye-bone turns (Descriptor Eye Look and VRM), look-at targets, and photo eye contact.
+
 ## 2026/11/30 — v3.0.0
 
 - **Built-in Direct Livestreaming (RTMP/RTMPS Multi-Streaming):** Stream live directly from Avatar Live to YouTube, Twitch, CHZZK, SOOP, and custom RTMP/RTMPS servers—including simultaneous multi-platform streaming—without a separate broadcast app. Supports hardware and software H.264/AAC encoding, live bitrate and connection status readouts, and encrypted stream key storage.
