@@ -2,6 +2,14 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/11/30 — v3.0.0
+
+- **Built-in Direct Livestreaming (RTMP/RTMPS Multi-Streaming):** Stream live directly from Avatar Live to YouTube, Twitch, CHZZK, SOOP, and custom RTMP/RTMPS servers—including simultaneous multi-platform streaming—without a separate broadcast app. Supports hardware and software H.264/AAC encoding, live bitrate and connection status readouts, and encrypted stream key storage.
+- **Auto Facial (Beta):** Automatically builds real-time ARKit facial tracking for avatars without dedicated facial blendshapes by combining facial landmark deformation and existing expression keys. Includes both **Hybrid** and **Formula** modes, automatic matching for MMD, BOOTH, Korean, and Japanese (fullwidth/halfwidth) shape names, and a searchable manual blendshape binder.
+- **VRChat SDK 3.10.6+ Native Face Tracking:** Avatars authored with VRChat's official Native Face Tracking (Blendshapes Sets and Parameter Behaviors) exported with Avatar Exporter 1.0.10 now work automatically in Avatar Live.
+- **Warudo Avatar (`.warudo`) Support:** Load `.warudo` avatars directly for tracking, posing, and scene staging, including support for avatar toggles.
+- **Eye Tracking & Facial Compatibility Fixes:** Added automatic humanoid eye-bone fallback when `VRCAvatarDescriptor` Eye Look is disabled so eye gaze tracking still works and the Face tab's Eye Gaze switch stays active across both bone and facial-eye paths. Fixed Prefer Perfect Sync being blocked by held VRCFT eye tracking control, and fixed tracking-allowed poses freezing eye/jaw bones when head tracking is off.
+
 ## 2026/11/29 — v2.6.7
 
 - **Smoother held lever and button motion (Pro):** Added critically damped smoothing across held arcade levers, flight sticks, throttles, gamepad sticks, controller buttons, and pressing hands/fingers so rapid digital inputs glide smoothly instead of snapping in a single frame.
