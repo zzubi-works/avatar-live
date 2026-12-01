@@ -1,6 +1,6 @@
 # プライバシーポリシー
 
-施行日：2026年10月9日
+施行日：2026年10月9日（最終改定：2026年12月1日）
 
 Curious Bobby Co.（以下「当社」）は、Avatar Live および Curious Bobby - Avatar Exporter（以下「本ソフトウェア」）を提供するにあたり、必要最小限の情報のみを取り扱います。
 
@@ -36,20 +36,28 @@ Curious Bobby Co.（以下「当社」）は、Avatar Live および Curious Bob
 ライセンス・アップデートのサーバーはクラウドサービス（Cloudflare, Inc.）を利用して運営しており、情報が同社の国外のサーバーで取り扱われる場合があります。送信は、暗号化された通信（HTTPS）でのみ行われます。
 当社は、法令に基づく場合を除き、個人情報を第三者に提供しません。
 
-## 5. 利用者の権利
+## 5. Google / YouTube API 連携データ（Google API Services User Data Policy）
+
+配信連携機能で任意に YouTube Live（Google OAuth）を接続した場合、Avatar Live は読み取り専用権限（`https://www.googleapis.com/auth/youtube.readonly`）のみを要求し、配信中のチャット・スーパーチャット・メンバーシップイベントをユーザーのローカル PC でのみ受信します。
+
+- OAuth トークン交換リレー（`stream-auth.erp.pictures`）は認証リクエストの中継のみを行い、ユーザーのトークン・チャット内容・チャンネル情報を保存またはログ記録しません。
+- 発行された OAuth トークンはユーザーの Windows PC 内に Windows DPAPI で暗号化保存され、アプリ内で接続解除すると即座に削除されます。
+- Avatar Live が Google API から受け取った情報の利用および他アプリへの転送は、制限付き使用（Limited Use）要件を含め、[Google API サービス ユーザーデータポリシー（Google API Services User Data Policy）](https://developers.google.com/terms/api-services-user-data-policy)に準拠します。これらのデータを広告、第三者への販売、または汎用 AI・機械学習モデルの学習に使用することはありません。
+
+## 6. 利用者の権利
 
 利用者は、自己の情報について、開示、訂正、削除、利用停止を請求することができます。ライセンス情報を削除した場合、当該ライセンスは使用できなくなります。請求は、[販売者情報](legal-seller.md)のお問い合わせ窓口までお送りください。
 
-## 6. 安全管理措置
+## 7. 安全管理措置
 
 - 通信経路の暗号化（HTTPS）
 - アクセス権限の最小化と管理者認証
 
-## 7. 適用法令
+## 8. 適用法令
 
 本ポリシーは、日本の「個人情報の保護に関する法律」その他の関連法令に従います。
 
-## 8. 変更
+## 9. 変更
 
 本ポリシーを変更する場合は、本サイトにおいて施行日とともに告知します。
 

@@ -1,6 +1,6 @@
 # 개인정보처리방침
 
-시행일: 2026년 10월 9일
+시행일: 2026년 10월 9일 (최종 개정: 2026년 12월 1일)
 
 Curious Bobby Co.(이하 "회사")는 Avatar Live 및 Curious Bobby - Avatar Exporter(이하 "소프트웨어")를 제공하면서 필요한 최소한의 정보만 처리합니다.
 
@@ -42,20 +42,30 @@ Avatar Exporter는 아바타 파일을 로컬에 만들며 직접 전송하지 �
 라이선스·업데이트 서버는 클라우드 서비스(Cloudflare, Inc.)를 이용해 운영되며, 정보가 해당 업체의 해외 서버에서 처리될 수 있습니다. 전송은 암호화된 통신(HTTPS)으로만 이루어집니다.
 회사는 법령에 따른 경우를 제외하고 개인정보를 제3자에게 제공하지 않습니다.
 
-## 5. 이용자의 권리
+## 5. Google / YouTube API 연동 데이터 (Google API Services User Data Policy)
+
+사용자가 방송 연동 기능에서 선택적으로 YouTube Live(Google OAuth)를 연결하는 경우, Avatar Live는 읽기 전용 권한(`https://www.googleapis.com/auth/youtube.readonly`)만 요청하여 활성 라이브 방송의 채팅·슈퍼챗·멤버십 이벤트를 로컬 PC로 수신합니다.
+
+- OAuth 토큰 교환·갱신 중계 서버(`stream-auth.erp.pictures`)는 인증 요청 전달만 수행하며 사용자의 토큰, 채팅 내용, 채널 정보를 저장하거나 로그로 기록하지 않습니다.
+- 발급된 OAuth 토큰은 사용자의 Windows PC 내부에 DPAPI로 암호화하여 보관하며, 앱 내 「연결 해제」를 누르면 즉시 삭제됩니다.
+- Avatar Live의 Google API로부터 수신한 정보의 사용 및 다른 앱으로의 전송은 제한적 사용(Limited Use) 요구사항을 포함하여 [Google API 서비스 사용자 데이터 정책(Google API Services User Data Policy)](https://developers.google.com/terms/api-services-user-data-policy)을 준수합니다. 해당 데이터는 광고, 제3자 판매 또는 범용 AI·머신러닝 모델 학습에 절대 사용하지 않습니다.
+
+*(English disclosure: Avatar Live's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements.)*
+
+## 6. 이용자의 권리
 
 이용자는 자신의 정보에 대한 열람, 정정, 삭제, 이용 정지를 요청할 수 있습니다. 라이선스 정보를 삭제하면 해당 라이선스를 더 이상 사용할 수 없습니다. 요청은 [판매자 정보](legal-seller.md)의 문의 채널로 보내 주세요.
 
-## 6. 안전 관리
+## 7. 안전 관리
 
 - 전송 구간 암호화(HTTPS)
 - 접근 권한 최소화와 관리자 인증
 
-## 7. 적용 법령
+## 8. 적용 법령
 
 이 방침은 일본의 「개인정보의 보호에 관한 법률」 등 관련 법령에 따릅니다.
 
-## 8. 변경
+## 9. 변경
 
 이 방침이 바뀌면 이 사이트에 시행일과 함께 공지합니다.
 

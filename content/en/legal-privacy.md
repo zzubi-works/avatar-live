@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: October 9, 2026
+Effective date: October 9, 2026 (Last updated: December 1, 2026)
 
 In providing Avatar Live and Curious Bobby - Avatar Exporter (the "Software"), Curious Bobby Co. (the "Company") processes only the minimum information necessary.
 
@@ -36,20 +36,28 @@ The Company does not use this information for any purpose other than those state
 The license and update servers are operated using a cloud service (Cloudflare, Inc.), and information may be processed on that provider's servers outside Japan. Transmission takes place only over encrypted communication (HTTPS).
 The Company does not provide personal information to third parties except as required by laws and regulations.
 
-## 5. Rights of users
+## 5. Google / YouTube API Data (Google API Services User Data Policy)
+
+When you optionally connect YouTube Live (Google OAuth) for broadcast interactions, Avatar Live requests read-only access (`https://www.googleapis.com/auth/youtube.readonly`) solely to receive live chat, SuperChat, and membership events from your active broadcast directly on your local PC.
+
+- Our OAuth token exchange relay (`stream-auth.erp.pictures`) only forwards token issuance and refresh requests; it does not store or log user tokens, chat messages, or channel data.
+- Issued OAuth tokens are encrypted locally on your Windows PC using Windows DPAPI and are deleted immediately when you disconnect YouTube in the app.
+- Avatar Live's use and transfer to any other app of information received from Google APIs will adhere to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), including the Limited Use requirements. Google user data is never used for advertising, sold to third parties, or used to train generalized AI/ML models.
+
+## 6. Rights of users
 
 Users may request access to, correction or deletion of, or suspension of the use of their own information. If license information is deleted, the license concerned can no longer be used. Please send requests through the contact channels listed in [Seller Information](legal-seller.md).
 
-## 6. Security measures
+## 7. Security measures
 
 - Encryption in transit (HTTPS)
 - Minimized access rights and administrator authentication
 
-## 7. Applicable laws
+## 8. Applicable laws
 
 This Policy complies with Japan's Act on the Protection of Personal Information and other related laws and regulations.
 
-## 8. Changes
+## 9. Changes
 
 If this Policy changes, we will announce it on this site together with its effective date.
 

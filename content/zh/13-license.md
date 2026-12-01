@@ -89,6 +89,38 @@ NDI® 是 Vizrt NDI AB 的注册商标。[NDI 官方网站](https://ndi.video/)
 
 购买 Avatar Live 或使用软件功能并不等同于取得素材使用许可。Avatar Live 及其开发者不对用户因使用、修改、传输或分发第三方素材而引发的侵权或纠纷承担责任。
 
+## NiloToon 兼容着色器（基于 MIT 开源协议的独立实现）
+
+Avatar Live 不内置亦不再分发商业付费版 NiloToon Pro。为支持在 URP 环境下无需额外购买商业着色器授权即可渲染 NiloToon 系列形象，Avatar Live 内置了基于 MIT 开源示例 [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) 独立派生并改造的兼容着色器。
+
+- 部分渲染表现、特殊参数与功能可能与官方付费 NiloToon Pro 及原软件存在差异，且与原作者无官方合作或授权关系。
+- 后续计划逐步切换为自研原创着色器 **BobbyToon**。
+- `.meligo`、`.vsfavatar`、`.warudo`、`.vrm`、`.glb`/`.gltf` 格式及 PotaToon 兼容功能均为面向互操作性的独立实现。所有商标与产品名称权利均归各自所有者所有，部分着色器、物理与组件表现可能与原软件有所不同。
+
+```text
+MIT License
+
+Copyright (c) 2020 ColinLeung-NiloCat
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
 ## 开源与独立性
 
 软件内集成的开源组件各自遵循其对应许可证，请查阅程序与 Exporter 附带的开源声明。

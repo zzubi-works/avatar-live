@@ -89,6 +89,38 @@ NDI®는 Vizrt NDI AB의 등록 상표입니다. [NDI 공식 사이트](https://
 
 Avatar Live의 구매나 기능 사용은 콘텐츠의 이용 허락을 대신하지 않습니다. Avatar Live 및 개발사는 이용자의 콘텐츠 사용·수정·전송·배포로 발생하는 권리 침해나 분쟁에 책임을 지지 않습니다.
 
+## NiloToon 호환 셰이더 (MIT 오픈소스 기반 독자 구현)
+
+Avatar Live는 유료 상용 NiloToon Pro를 포함하거나 재배포하지 않습니다. 별도 유료 셰이더 라이선스 없이 URP 환경에서 NiloToon 계열 아바타를 렌더링할 수 있도록, MIT 라이선스로 공개된 [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) 오픈소스 예제를 기반으로 독자 포크·구현한 호환 셰이더를 제공합니다.
+
+- 공식 유료 NiloToon Pro 및 원본 앱과 일부 렌더링 표현·특수 파라미터·기능 차이가 있을 수 있으며, 원작자와 공식 제휴·승인 관계가 아닙니다.
+- 향후 자체 오리지널 셰이더 **BobbyToon**으로 대체·전환할 예정입니다.
+- `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` 포맷 및 PotaToon 호환 기능은 상호운용성을 위한 독립 구현이며, 모든 상표 및 제품명의 권리는 각 소유자에게 있습니다. 일부 셰이더·물리·컴포넌트 동작은 원본 앱과 다를 수 있습니다.
+
+```text
+MIT License
+
+Copyright (c) 2020 ColinLeung-NiloCat
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
 ## 오픈소스와 독립성
 
 포함된 오픈소스 구성 요소는 각각의 라이선스를 따릅니다. 프로그램과 Exporter에 동봉된 고지를 확인하세요.

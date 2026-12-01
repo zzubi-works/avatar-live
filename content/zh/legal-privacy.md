@@ -1,6 +1,6 @@
 # 隐私政策
 
-施行日：2026年10月9日
+施行日：2026年10月9日（最近修订：2026年12月1日）
 
 Curious Bobby Co.（以下简称“本公司”）在提供 Avatar Live 及 Curious Bobby - Avatar Exporter（以下简称“本软件”）时，仅处理必要的最少信息。
 
@@ -36,20 +36,28 @@ Curious Bobby Co.（以下简称“本公司”）在提供 Avatar Live 及 Curi
 许可证与更新服务器使用云服务（Cloudflare, Inc.）运营，信息可能在该服务商位于境外的服务器上处理。传输仅通过加密通信（HTTPS）进行。
 除依据法律法规的情形外，本公司不向第三方提供个人信息。
 
-## 5. 用户的权利
+## 5. Google / YouTube API 联动数据（Google API Services User Data Policy）
+
+当您在直播联动功能中自愿连接 YouTube Live（Google OAuth）时，Avatar Live 仅请求只读权限（`https://www.googleapis.com/auth/youtube.readonly`），用于在您的本地电脑上接收当前直播的聊天、SuperChat 与会员事件。
+
+- OAuth 令牌交换中继服务器（`stream-auth.erp.pictures`）仅转发令牌签发与刷新请求，不存储亦不记录用户的令牌、聊天内容或频道信息。
+- 签发的 OAuth 令牌使用 Windows DPAPI 加密保存在您的本地 Windows 电脑中，在应用内断开连接后立即删除。
+- Avatar Live 对从 Google API 接收到的信息的使用以及向其他应用的传输，均遵守 [Google API 服务用户数据政策（Google API Services User Data Policy）](https://developers.google.com/terms/api-services-user-data-policy)（包括有限使用 Limited Use 要求）。绝不将相关数据用于广告、向第三方出售或训练通用 AI/机器学习模型。
+
+## 6. 用户的权利
 
 用户可以请求查阅、更正、删除或停止使用其本人的信息。删除许可证信息后，该许可证将无法再使用。请通过 [卖家信息](legal-seller.md) 中的咨询渠道提出请求。
 
-## 6. 安全管理
+## 7. 安全管理
 
 - 传输过程加密（HTTPS）
 - 访问权限最小化及管理员认证
 
-## 7. 适用法律
+## 8. 适用法律
 
 本政策遵循日本《关于个人信息保护的法律》等相关法律法规。
 
-## 8. 变更
+## 9. 变更
 
 本政策如有变更，将在本网站上连同施行日一并公告。
 
