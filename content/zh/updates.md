@@ -4,7 +4,6 @@ Avatar Live各版本的更新内容，按最新版本优先排列。
 
 ## 2026/12/01 — v4.0.0
 
-### 渲染 · 超分辨率 · 着色器
 - **NVIDIA DLSS · AMD FSR 2 / FSR 1.0 硬件超分辨率（Built-in · URP）：** 在 Built-in 与 URP 双模式下全面支持 RTX 显卡的 NVIDIA DLSS、AMD FSR 2 / FSR 1.0、Unity STP 及保留透明通道的 RCAS 锐化，并新增透明背景推流安全模式与启动时后台着色器预热。
 - **双渲染管线（Built-in + URP 模式）：** 在原有 Built-in 管线之外正式支持 Unity URP 模式。光照、阴影、雾效、反射、后期处理、体积光束、Obi 流体、房间包、多画面预览与导播输出在双模式下均保持一致效果，并在双模式下内置应用 lilToon 2.4.1。
 - **NiloToon 兼容着色器与 PotaToon 支持（URP 模式）：**
@@ -12,13 +11,11 @@ Avatar Live各版本的更新内容，按最新版本优先排列。
   - **PotaToon 支持：** 在 URP 模式下支持形象自带的 PotaToon 着色器与专用渲染通道。
 - **自定义 LUT · HDRI · 高级调色：** 新增 `.cube` / `.tga` / `.png` LUT、`.hdr` / `.exr` HDRI 全景天空、色阶（Levels）与三向调色球，以及后期处理初级/专业术语切换与收藏置顶栏。
 
-### 多格式形象 · 物理 · 道具
 - **形象与道具格式扩展：** 在 `.vavatar`、`.vrm`、`.warudo` 基础上，新增直接加载 **`.meligo`**、**`.vsfavatar`** 形象及 **`.glb` / `.gltf`** 3D 场景道具。*（※ `.meligo`、`.vsfavatar`、`.warudo`、`.vrm` 兼容功能均为面向互操作性的独立实现，所有商标及产品名权利归各自所有者所有，部分着色器、物理与组件表现可能与原软件有所不同。）*
 - **Magica Cloth 2 运行时与物理桥接：** 内置 **Magica Cloth 2** 运行时（支持启用/暂停/风力/模拟频率调节及与 PhysBone 同步重置），并自动转换桥接第三方格式形象中的 DynamicBone 与 PhysBone。Avatar Exporter 同步支持导出 Magica Cloth 2 组件及 Modular Avatar Blendshape Sync。
 - **摆锤/尾巴物理与 3D FFD 晶格变形：** 新增多骨骼 1D/2D/3D 摆锤物理、情绪联动程序化尾巴物理、3D FFD 晶格变形（支持节点联动）、5 种无缝待机（AFK）循环动画及 VRM 1.0 非归一化骨骼自动归一化。
 - **3D 屏幕（网页浏览器与本地视频）：** 场景屏幕道具新增实时网页浏览器（URL/HTML、自定义 CSS、透明背景、前进/后退/刷新/缩放/静音/点击与滚动交互）以及本地视频播放源。
 
-### 直播联动 · 导播制作 · 自动化（Pro）
 - **直播平台联动扩展：** 在 Twitch、CHZZK、SOOP、Discord 之外，新增 **Bilibili 直播**（实时弹幕、礼物、醒目留言、大航海舰长及 4 个专用节点）、**Toonation** 与 **Twip** 实时打赏中继，以及 SOOP 对战任务支持。
 - **YouTube 直播联动（测试版）：** 支持实时聊天、SuperChat 与会员事件联动。目前正在进行 Google OAuth 应用审核，审核完成前可通过**联系我们登记测试账号**或使用**个人 YouTube Data API v3 密钥**进行体验。
 - **内置直播转盘与角色表面贴花：** 新增支持权重概率、打赏金额触发、队列、JSON/CSV 记录、叠加层与节点的内置转盘，以及让投掷物和贴纸直接贴合在形象表面的角色贴花系统。
@@ -26,7 +23,6 @@ Avatar Live各版本的更新内容，按最新版本优先排列。
 - **TTS 口型同步 · MIDI · Art-Net 4 DMX · 专业动捕：** 新增 Windows SAPI / VoiceVox / OpenAI TTS 语音播报与实时口型同步、MIDI 控制器输入与 MIDI Learn、Art-Net 4 DMX 灯光联动，以及 Sony Mocopi / Rokoko / OptiTrack（NatNet）与 6DoF 道具追踪。
 - **独立网页伴侣界面与安全脚本引擎：** 新增本地浏览器（`127.0.0.1`）网页伴侣控制台，以及可在控制台与节点图中安全运行的沙盒脚本引擎。
 
-### 追踪 · 动作 · 易用性 · 多语言
 - **VTube Studio / MeowFace 输入与多源追踪中枢：** 新增 VTube Studio / MeowFace（UDP 21412）52 通道 ARKit 面捕接收，支持多形象独立追踪源绑定及 VMC 10 部位精细分配。
 - **Perfect Sync 手动映射与 52 通道实时测试器：** 可在面部输出界面实时查看并测试 52 通道 ARKit 数值，并按形象搜索配置手动形态键映射覆盖。
 - **动作与媒体导出增强：** 新增动作编辑器 FBX 导出、MMD VMD 镜头轨道导入、`.lrc` 歌词同步音乐播放器，以及异步高分辨率（最高 8K）透明 PNG 截图队列。

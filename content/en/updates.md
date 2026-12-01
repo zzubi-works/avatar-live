@@ -4,7 +4,6 @@ Changes in each Avatar Live release, starting with the latest update.
 
 ## 2026/12/01 — v4.0.0
 
-### Rendering, Upscaling & Shaders
 - **Hardware Upscaling — NVIDIA DLSS & AMD FSR 2 / FSR 1.0 (Built-in & URP):** Supports NVIDIA DLSS on RTX GPUs, AMD FSR 2 / FSR 1.0, Unity STP, and alpha-preserving RCAS sharpening across both Built-in and URP pipelines, with a transparent-output safe mode and progressive background shader warmup on startup.
 - **Dual Render Pipeline (Built-in + URP Mode):** Officially supports Unity URP alongside the Built-in pipeline. Lighting, shadows, fog, reflections, post-processing, volumetric beams, Obi fluid, room packs, multiview, and Director output work consistently in both modes, with built-in lilToon 2.4.1 applied in both pipelines.
 - **NiloToon Compatible Shader & PotaToon Support (URP Mode):**
@@ -12,13 +11,11 @@ Changes in each Avatar Live release, starting with the latest update.
   - **PotaToon Support:** Supports avatar-bundled PotaToon shaders and dedicated URP render passes.
 - **Custom LUTs, HDRI & Color Grading:** Added `.cube` / `.tga` / `.png` LUT loading, `.hdr` / `.exr` HDRI panoramic skies, Levels and 3-Way Color Trackballs, plus Beginner/Expert post-processing labels and a pinned favorites bar.
 
-### Multi-Format Avatars, Physics & Props
 - **Expanded Avatar & Prop Formats:** Load **`.meligo`** and **`.vsfavatar`** avatars as well as **`.glb` / `.gltf`** 3D scene props directly alongside `.vavatar`, `.vrm`, and `.warudo`. *(Compatibility for `.meligo`, `.vsfavatar`, `.warudo`, and `.vrm` is independently implemented for interoperability. All trademarks belong to their respective owners, and some shaders, physics, or components may differ from the original applications.)*
 - **Magica Cloth 2 Runtime & Physics Bridge:** Includes the built-in **Magica Cloth 2** runtime (enable/pause/wind/simulation frequency controls and synchronized reset with PhysBones) and automatically bridges DynamicBone and PhysBone components on third-party avatar formats. Avatar Exporter also supports exporting Magica Cloth 2 components and Modular Avatar Blendshape Sync.
 - **Pendulum & Tail Physics + 3D FFD Lattice Deformation:** Added multi-bone 1D/2D/3D pendulum physics, emotion-responsive procedural tail physics, 3D FFD lattice deformation (with graph nodes), 5 seamless AFK idle loops, and automatic VRM 1.0 non-normalized bone normalization.
 - **3D Screens (Live Web Browser & Local Video):** Added live web browser screens (URL/HTML, custom CSS, transparency, navigation/zoom/mute/click & scroll controls) and local video playback on 3D scene screen objects.
 
-### Broadcast Integrations, Production & Automation (Pro)
 - **Expanded Stream Platform Integrations:** Added **Bilibili Live** (real-time danmaku, gifts, SuperChat, guard memberships, and 4 graph nodes), **Toonation** and **Twip** live donation relays, and SOOP Battle Mission alongside Twitch, CHZZK, SOOP, and Discord.
 - **YouTube Live Integration (Beta):** Supports live chat, SuperChat, and membership events. Google OAuth app verification is currently in progress; until verification completes, it can be used via **test-account registration upon inquiry** or with **your own YouTube Data API v3 key**.
 - **Built-in Stream Roulette & Character Surface Decals:** Added a built-in weighted roulette with donation triggers, FIFO queue, JSON/CSV history, overlay, and graph nodes, plus character surface decals that stick thrown items and stickers directly onto the avatar.
@@ -26,7 +23,6 @@ Changes in each Avatar Live release, starting with the latest update.
 - **TTS Lip Sync, MIDI, Art-Net 4 DMX & Pro Mocap:** Added Windows SAPI / VoiceVox / OpenAI TTS playback with live lip sync, MIDI input & MIDI Learn, Art-Net 4 DMX lighting sync, and Sony Mocopi / Rokoko / OptiTrack (NatNet) & 6DoF prop tracking.
 - **Detached Web Companion UI & Safe Scripting:** Added a local browser (`127.0.0.1`) Web Companion dashboard for live control and a sandboxed safe scripting engine accessible from the console and node graphs.
 
-### Tracking, Motion, Quality of Life & Languages
 - **VTube Studio / MeowFace Input & Multi-Source Tracking Hub:** Added VTube Studio / MeowFace (UDP 21412) 52-channel ARKit facial reception, per-avatar independent tracking bindings, and granular 10-part VMC routing.
 - **Perfect Sync Manual Mapping & Live 52-Channel Tester:** Inspect and test all 52 ARKit channels live in the Face Output panel and assign searchable per-avatar manual blendshape overrides.
 - **Enhanced Motion & Media Export:** Added Motion Sequencer FBX export, MMD VMD camera track import, `.lrc` synced lyrics music player, and an asynchronous high-resolution (up to 8K) transparent PNG capture queue.
