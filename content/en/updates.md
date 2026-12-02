@@ -2,6 +2,32 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/03 — v4.0.1
+
+- **Starts again after the first launch:** Fixed Avatar Live refusing to start with "Avatar Live's files have been changed" on every launch after the first. If 4.0.0 shows this screen, delete `AvatarLive_Data\Plugins\x86_64\VuplexWebViewChromium\log-chromium.txt` in the install folder, start the app, and update to 4.0.1.
+- **Notices close on the first click:** A notice's **OK** and **More** buttons now work on the first click. Before, a click could be ignored and the notice stayed open (this also happened in 4.0.0).
+- **Tidier UI in all five languages:** Labels that were cut off, wrapped onto a second line or ran past their card are fixed on every page in English, Korean, Japanese, Simplified Chinese and Traditional Chinese. Number fields show their whole value and unit, and Traditional Chinese uses Taiwan's terms for 30 more words. Chinese performance and camera diagnostic texts put a space before Latin names.
+- **Tabs and menus in clearer places:** **Pro mocap** and the **6DoF Prop Tracker** are now under **Devices**, and **Art-Net** is in **Studio › Scene › Lighting**. The **Photo Effects** pack has its own page in the left rail above Settings (shown only when you own it), and Studio is back to two tabs. Search takes you to the new places.
+- **Fixes by area:**
+  - **Studio:** A new **Lyrics on screen** switch shows the current and next lyric line at the bottom of the picture (window, Spout, NDI, virtual camera, share and photos). The director's split screen is now one button with a pop-up, and the photo cards use standard rows.
+  - **Scene:** The head collision box and body proportions are now in the edited avatar's card. Camera, lighting and effects rows have icons that say what they change, and the effects card's buttons sit on one line. In Cameras › Advanced, the end labels no longer run into the number next to them, and light list rows show the whole intensity value.
+  - **Motion and avatar menu:** The 52-channel test shows whole channel names and puts each channel on two lines so its slider uses the whole width. The expression editor uses standard controls, and the Motion area uses one spelling for shape keys. Settings search now finds Head motion limits, Multi-bone & shape key pendulum, Procedural tail physics and the 52-channel test. The default and AFK pose drop-downs show their values whole, the expressions menu's name is translated in Korean, Japanese and Chinese, the body-follow and pendulum labels lose their extra words in parentheses, the Face style card has a standard header, the face-tracking shape key list no longer repeats a name, and Chinese text puts a space before Latin names such as VRCFT and Perfect Sync.
+  - **Broadcast:** Rule summaries keep their first trigger visible, and the simple setup and calibration guide match the rest of the app. Minimum amount and count labels in the setup wizard and rule editor are short and without brackets, a narrow rule summary shows one part with the whole line on hover, and a platform with no trigger on says "No trigger".
+  - **Simple setup:** Choosing only YouTube or Bilibili no longer makes an empty rule that never runs.
+  - **Settings:** Every card follows the same layout, UI size is a − / + stepper, and the first-run wizard matches the rest of the app.
+  - **Output and Photo Effects:** In Output, the share cards use standard rows, a narrow Share › Audio summary shows its first part and "+n" with the whole on hover, the share transition and layer filter cards put the file name on its own line with one label column, the **Start share output** hint no longer covers the layer boxes, and the **VRChat OSC** card's switch labels fit on one line in every language. On the Photo Effects page, the avatar mask shows whole avatar names.
+- **Settings › MCP:** A long AI proposal on the approval card now shows every line. Its first line and last words were hidden before.
+- **Web companion:**
+  - Browser commands go through the same checks and undo as the app, and the page updates as soon as something changes in the app.
+  - **Pad** tab: A grid of shortcut buttons you can add, edit and save in the browser. Its editing tools appear only after you press **Edit**.
+  - **Multiview** tab: Live previews of the output and of each camera. Click a camera, or press its number key, to send it to the output.
+  - **Node graph editing:** Edit node graphs from the browser. Each edit is one undo step, and an edit made on an out-of-date copy is refused. Keyboard, WebSocket-receive and other-graph nodes can be used only while **Avatar Live settings** is switched on in Settings › Web companion, and file nodes and nodes that send data out never; a graph with nodes the browser may not use can only be moved, renamed or turned off there. Changing the language on the graph page also updates its connection chip.
+  - Opening a scene from the browser is refused while the scene on screen has unsaved edits (4.0.0 discarded them). **Settings › Web companion** now has switches for what the companion may change and a choice for this case (don't open, save then open, or open without saving).
+  - Once connected, the page's status line says "Connected to Avatar Live." instead of still asking for the token (this also happened in 4.0.0).
+  - **Speak** works only while TTS is turned on in the app.
+- **Ultraleap (Leap Motion):** When Ultraleap cannot be used, the app now says why and what to do; before, it only showed "unavailable" (this also happened in 4.0.0). It also finds LeapC beside the installed Ultraleap service and inside Steam's Ultraleap Gemini and Hyperion, and picks up software installed while the app is running without a restart.
+- **Text-to-speech:** Speech is now made inside the app instead of starting a PowerShell process for every line. Windows' newer (OneCore) voices work too when you type their name in the voice field, and errors appear as short messages in your language.
+
 ## 2026/12/01 — v4.0.0
 
 - **Hardware Upscaling — NVIDIA DLSS & AMD FSR 2 / FSR 1.0 (Built-in & URP):** Supports NVIDIA DLSS on RTX GPUs, AMD FSR 2 / FSR 1.0, Unity STP, and alpha-preserving RCAS sharpening across both Built-in and URP pipelines, with a transparent-output safe mode and progressive background shader warmup on startup.

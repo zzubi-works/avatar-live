@@ -7,7 +7,7 @@ Start with the section matching your issue. If you are not sure where a setting 
 | Symptom | What to try first |
 |---|---|
 | Startup fails or freezes | Hold Shift while launching to open Safe Start with the webcam and microphone disabled. |
-| App reports modified files | Extract the original ZIP downloaded from your store into a clean folder and run it from there. |
+| App reports modified files | Extract the original ZIP downloaded from your store into a clean folder and run it from there. **If it appears on every launch after the first run of 4.0.0,** delete `AvatarLive_Data\Plugins\x86_64\VuplexWebViewChromium\log-chromium.txt` in the install folder, start the app, and update to 4.0.1 from the in-app update (fixed in 4.0.1). |
 | Avatar is not visible | Reset framing using Face, Upper Body, or Full Body on the bottom camera toolbar. |
 | Some parts look pink | Check the materials and shaders in the original Unity project, then re-export. |
 | Hair or clothes look tangled | Click the top Reset button. |

@@ -98,6 +98,33 @@ Avatar Live は有料商用版 NiloToon Pro を同梱・再配布していませ
 - `.meligo`・`.vsfavatar`・`.warudo`・`.vrm`・`.glb`/`.gltf` 形式および PotaToon 互換機能は相互運用性のための独自実装です。すべての商標および製品名の権利は各所有者に帰属し、一部のシェーダー・物理・コンポーネントの挙動は元アプリと異なる場合があります。
 - 著作権表示：`Copyright (c) 2020 ColinLeung-NiloCat`（MIT License）。ライセンス全文はアプリ配布パッケージ内の `THIRD_PARTY_NOTICES.md` で確認できます。
 
+## Lua
+
+Avatar Live のスクリプト機能で使う [Lua](https://www.lua.org/) 5.4.9 は、配布物の `AvatarLiveLua.dll` に含まれています。Lua は MIT ライセンスに従います。
+
+```text
+Copyright (C) 1994-2026 Lua.org, PUC-Rio.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+```
+
 ## オープンソースと独立性
 
 同梱されているオープンソースコンポーネントは各ライセンスに従います。アプリおよび Exporter に同梱された告知文書を確認してください。
