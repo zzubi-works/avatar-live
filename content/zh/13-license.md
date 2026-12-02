@@ -98,33 +98,6 @@ Avatar Live 不内置亦不再分发商业付费版 NiloToon Pro。为支持在 
 - `.meligo`、`.vsfavatar`、`.warudo`、`.vrm`、`.glb`/`.gltf` 格式及 PotaToon 兼容功能均为面向互操作性的独立实现。所有商标与产品名称权利均归各自所有者所有，部分着色器、物理与组件表现可能与原软件有所不同。
 - 版权声明：`Copyright (c) 2020 ColinLeung-NiloCat`（MIT License）。完整许可证文本请参阅应用程序发行包内的 `THIRD_PARTY_NOTICES.md`。
 
-## Lua
-
-Avatar Live 脚本功能使用的 [Lua](https://www.lua.org/) 5.4.9 以 `AvatarLiveLua.dll` 的形式包含在发行包中。Lua 遵循 MIT 许可证。
-
-```text
-Copyright (C) 1994-2026 Lua.org, PUC-Rio.
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-```
-
 ## 开源与独立性
 
 软件内集成的开源组件各自遵循其对应许可证，请查阅程序与 Exporter 附带的开源声明。

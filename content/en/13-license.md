@@ -98,33 +98,6 @@ Avatar Live does not bundle or redistribute the commercial NiloToon Pro asset. T
 - Compatibility with `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` formats and PotaToon URP passes is an independent implementation for interoperability. All trademarks and product names belong to their respective owners, and some shaders, physics, or components may differ from the original applications.
 - Attribution: `Copyright (c) 2020 ColinLeung-NiloCat` (MIT License). See `THIRD_PARTY_NOTICES.md` bundled with the app for the full license text.
 
-## Lua
-
-[Lua](https://www.lua.org/) 5.4.9, used by Avatar Live's scripting features, is included in the app as `AvatarLiveLua.dll`. Lua is distributed under the MIT License.
-
-```text
-Copyright (C) 1994-2026 Lua.org, PUC-Rio.
-
-Permission is hereby granted, free of charge, to any person obtaining
-a copy of this software and associated documentation files (the
-"Software"), to deal in the Software without restriction, including
-without limitation the rights to use, copy, modify, merge, publish,
-distribute, sublicense, and/or sell copies of the Software, and to
-permit persons to whom the Software is furnished to do so, subject to
-the following conditions:
-
-The above copyright notice and this permission notice shall be
-included in all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
-CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
-TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
-SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-```
-
 ## Open Source and Independence
 
 Included open-source components remain subject to their respective licenses; refer to the notices bundled with Avatar Live and Avatar Exporter.
