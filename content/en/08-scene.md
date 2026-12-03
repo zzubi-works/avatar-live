@@ -594,7 +594,7 @@ The Studio → Photo & Recording tab brings together Camera screen, Photo, Studi
 ![Photo saving and Capture broadcast controls](img/guide-photo-record.png)
 
 - Camera screen (Pro): Adds phone or camcorder-style viewfinder overlays along with custom aspect ratios and Look styles. Even with Look turned on, photos capture the exact framing and pose shown in the window.
-- Photo: Saves the current scene as a PNG. Basic supports up to 1080p; Pro supports 1440p, 4K, 8K (`7680×4320`), and custom resolutions so images stay crisp even after cropping.
+- Photo: Saves the current scene as a PNG. All editions support 1080p, 1440p, 4K, 8K (`7680×4320`), and custom resolutions (`64` to `7680` × `64` to `4320`, within what your GPU VRAM allows), so images stay crisp even after cropping.
 - Capture broadcast: Click the button below the Photo card (or trigger the Capture broadcast screen hotkey) to save the current broadcast feed as a PNG in your `Pictures/Avatar Live` folder. Works even when the window is hidden to the system tray, on both Basic and Pro.
 
 ![Studio recording and Broadcast recording settings](img/guide-broadcast-record.png)
