@@ -91,6 +91,15 @@ Purchasing or using Avatar Live does not substitute for permission to use third-
 
 ## NiloToon Compatible Shader (Independent MIT Open-Source Based Implementation)
 
+Avatar Live does not bundle or redistribute the commercial NiloToon Pro asset. To render NiloToon-style avatars in URP without requiring a separate paid shader license, Avatar Live includes an independent compatible shader forked and adapted from the MIT-licensed [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) open-source example.
+
+- Rendering appearance, special parameters, and features may differ from commercial NiloToon Pro or original applications, and Avatar Live is not officially affiliated with or endorsed by the original author.
+- Avatar Live plans to replace this compatibility shader with its own original shader, **BobbyToon**, in a future release.
+- Compatibility with `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` formats and PotaToon URP passes is an independent implementation for interoperability. All trademarks and product names belong to their respective owners, and some shaders, physics, or components may differ from the original applications.
+- Attribution: `Copyright (c) 2020 ColinLeung-NiloCat` (MIT License). See `THIRD_PARTY_NOTICES.md` bundled with the app for the full license text.
+
+## Open Source and Independence
+
 Included open-source components remain subject to their respective licenses. The full license texts and the Chromium open-source notices are in the app's `THIRD_PARTY_NOTICES.md`.
 
 | Component | License |
@@ -108,6 +117,8 @@ Included open-source components remain subject to their respective licenses. The
 | Noto Sans JP · Pretendard | SIL OFL 1.1 |
 | AMD FidelityFX SDK (FSR) | MIT |
 | NVIDIA FXAA3_11 | BSD-3-Clause |
+| Unity Companion License packages (URP, SRP Core, Burst, Input System, uGUI, etc.) | Unity Companion License v1.4 |
+| NVIDIA DLSS SDK (NVIDIA RTX™) | NVIDIA RTX SDKs License |
 | UniVRM · UniGLTF · MToon | MIT |
 | lilToon | MIT |
 | UnityURPToonLitShaderExample (NiloToon compatible shader) | MIT |
@@ -117,17 +128,9 @@ Included open-source components remain subject to their respective licenses. The
 | MediaPipe | Apache-2.0 |
 | Bouncy Castle | MIT |
 | Monocypher | BSD-2-Clause / CC0 |
+| Modular Avatar (Avatar Exporter) | MIT |
 | Twemoji | CC BY 4.0 |
 | Held-prop 3D models | CC BY 4.0 / CC0 |
-
-- Rendering appearance, special parameters, and features may differ from commercial NiloToon Pro or original applications, and Avatar Live is not officially affiliated with or endorsed by the original author.
-- Avatar Live plans to replace this compatibility shader with its own original shader, **BobbyToon**, in a future release.
-- Compatibility with `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` formats and PotaToon URP passes is an independent implementation for interoperability. All trademarks and product names belong to their respective owners, and some shaders, physics, or components may differ from the original applications.
-- Attribution: `Copyright (c) 2020 ColinLeung-NiloCat` (MIT License). See `THIRD_PARTY_NOTICES.md` bundled with the app for the full license text.
-
-## Open Source and Independence
-
-Included open-source components remain subject to their respective licenses; refer to the notices bundled with Avatar Live and Avatar Exporter.
 
 Avatar Live and Avatar Exporter are independent products of Curious Bobby Co. They do not distribute VRChat SDK, NDMF, Modular Avatar, or VRCFury, are not official or endorsed products of those developers, and do not connect to VRChat accounts or servers.
 

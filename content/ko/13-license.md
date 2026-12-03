@@ -91,6 +91,15 @@ Avatar Live의 구매나 기능 사용은 콘텐츠의 이용 허락을 대신�
 
 ## NiloToon 호환 셰이더 (MIT 오픈소스 기반 독자 구현)
 
+Avatar Live는 유료 상용 NiloToon Pro를 포함하거나 재배포하지 않습니다. 별도 유료 셰이더 라이선스 없이 URP 환경에서 NiloToon 계열 아바타를 렌더링할 수 있도록, MIT 라이선스로 공개된 [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) 오픈소스 예제를 기반으로 독자 포크·구현한 호환 셰이더를 제공합니다.
+
+- 공식 유료 NiloToon Pro 및 원본 앱과 일부 렌더링 표현·특수 파라미터·기능 차이가 있을 수 있으며, 원작자와 공식 제휴·승인 관계가 아닙니다.
+- 향후 자체 오리지널 셰이더 **BobbyToon**으로 대체·전환할 예정입니다.
+- `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` 포맷 및 PotaToon 호환 기능은 상호운용성을 위한 독립 구현이며, 모든 상표 및 제품명의 권리는 각 소유자에게 있습니다. 일부 셰이더·물리·컴포넌트 동작은 원본 앱과 다를 수 있습니다.
+- 원저작 표시: `Copyright (c) 2020 ColinLeung-NiloCat` (MIT License). 라이선스 전문은 앱 배포본의 `THIRD_PARTY_NOTICES.md`에서 확인할 수 있습니다.
+
+## 오픈소스와 독립성
+
 포함된 오픈소스 구성 요소는 각각의 라이선스를 따릅니다. 라이선스 전문과 Chromium 오픈소스 고지는 앱의 `THIRD_PARTY_NOTICES.md`에 있습니다.
 
 | 구성 요소 | 라이선스 |
@@ -108,6 +117,8 @@ Avatar Live의 구매나 기능 사용은 콘텐츠의 이용 허락을 대신�
 | Noto Sans JP · Pretendard | SIL OFL 1.1 |
 | AMD FidelityFX SDK (FSR) | MIT |
 | NVIDIA FXAA3_11 | BSD-3-Clause |
+| Unity Companion License packages (URP, SRP Core, Burst, Input System, uGUI, etc.) | Unity Companion License v1.4 |
+| NVIDIA DLSS SDK (NVIDIA RTX™) | NVIDIA RTX SDKs License |
 | UniVRM · UniGLTF · MToon | MIT |
 | lilToon | MIT |
 | UnityURPToonLitShaderExample (NiloToon compatible shader) | MIT |
@@ -117,17 +128,9 @@ Avatar Live의 구매나 기능 사용은 콘텐츠의 이용 허락을 대신�
 | MediaPipe | Apache-2.0 |
 | Bouncy Castle | MIT |
 | Monocypher | BSD-2-Clause / CC0 |
+| Modular Avatar (Avatar Exporter) | MIT |
 | Twemoji | CC BY 4.0 |
 | 손에 쥐는 소품 3D 모델 | CC BY 4.0 / CC0 |
-
-- 공식 유료 NiloToon Pro 및 원본 앱과 일부 렌더링 표현·특수 파라미터·기능 차이가 있을 수 있으며, 원작자와 공식 제휴·승인 관계가 아닙니다.
-- 향후 자체 오리지널 셰이더 **BobbyToon**으로 대체·전환할 예정입니다.
-- `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` 포맷 및 PotaToon 호환 기능은 상호운용성을 위한 독립 구현이며, 모든 상표 및 제품명의 권리는 각 소유자에게 있습니다. 일부 셰이더·물리·컴포넌트 동작은 원본 앱과 다를 수 있습니다.
-- 원저작 표시: `Copyright (c) 2020 ColinLeung-NiloCat` (MIT License). 라이선스 전문은 앱 배포본의 `THIRD_PARTY_NOTICES.md`에서 확인할 수 있습니다.
-
-## 오픈소스와 독립성
-
-포함된 오픈소스 구성 요소는 각각의 라이선스를 따릅니다. 프로그램과 Exporter에 동봉된 고지를 확인하세요.
 
 Avatar Live와 Avatar Exporter는 Curious Bobby Co.의 독립 제품입니다. VRChat SDK·NDMF·Modular Avatar·VRCFury를 배포하지 않으며, 각 개발사의 공식 제품이나 승인 제품이 아닙니다. VRChat 계정과 서버에 접속하지 않습니다.
 

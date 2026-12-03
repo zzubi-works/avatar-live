@@ -91,6 +91,15 @@ NDI® 是 Vizrt NDI AB 的注册商标。[NDI 官方网站](https://ndi.video/)
 
 ## NiloToon 兼容着色器（基于 MIT 开源协议的独立实现）
 
+Avatar Live 不内置亦不再分发商业付费版 NiloToon Pro。为支持在 URP 环境下无需额外购买商业着色器授权即可渲染 NiloToon 系列形象，Avatar Live 内置了基于 MIT 开源示例 [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) 独立派生并改造的兼容着色器。
+
+- 部分渲染表现、特殊参数与功能可能与官方付费 NiloToon Pro 及原软件存在差异，且与原作者无官方合作或授权关系。
+- 后续计划逐步切换为自研原创着色器 **BobbyToon**。
+- `.meligo`、`.vsfavatar`、`.warudo`、`.vrm`、`.glb`/`.gltf` 格式及 PotaToon 兼容功能均为面向互操作性的独立实现。所有商标与产品名称权利均归各自所有者所有，部分着色器、物理与组件表现可能与原软件有所不同。
+- 版权声明：`Copyright (c) 2020 ColinLeung-NiloCat`（MIT License）。完整许可证文本请参阅应用程序发行包内的 `THIRD_PARTY_NOTICES.md`。
+
+## 开源与独立性
+
 软件内集成的开源组件各自遵循其对应许可证。许可证全文与 Chromium 开源声明收录于应用的 `THIRD_PARTY_NOTICES.md`。
 
 | 组件 | 许可证 |
@@ -108,6 +117,8 @@ NDI® 是 Vizrt NDI AB 的注册商标。[NDI 官方网站](https://ndi.video/)
 | Noto Sans JP · Pretendard | SIL OFL 1.1 |
 | AMD FidelityFX SDK (FSR) | MIT |
 | NVIDIA FXAA3_11 | BSD-3-Clause |
+| Unity Companion License packages (URP, SRP Core, Burst, Input System, uGUI, etc.) | Unity Companion License v1.4 |
+| NVIDIA DLSS SDK (NVIDIA RTX™) | NVIDIA RTX SDKs License |
 | UniVRM · UniGLTF · MToon | MIT |
 | lilToon | MIT |
 | UnityURPToonLitShaderExample (NiloToon compatible shader) | MIT |
@@ -117,17 +128,9 @@ NDI® 是 Vizrt NDI AB 的注册商标。[NDI 官方网站](https://ndi.video/)
 | MediaPipe | Apache-2.0 |
 | Bouncy Castle | MIT |
 | Monocypher | BSD-2-Clause / CC0 |
+| Modular Avatar (Avatar Exporter) | MIT |
 | Twemoji | CC BY 4.0 |
 | 手持道具 3D 模型 | CC BY 4.0 / CC0 |
-
-- 部分渲染表现、特殊参数与功能可能与官方付费 NiloToon Pro 及原软件存在差异，且与原作者无官方合作或授权关系。
-- 后续计划逐步切换为自研原创着色器 **BobbyToon**。
-- `.meligo`、`.vsfavatar`、`.warudo`、`.vrm`、`.glb`/`.gltf` 格式及 PotaToon 兼容功能均为面向互操作性的独立实现。所有商标与产品名称权利均归各自所有者所有，部分着色器、物理与组件表现可能与原软件有所不同。
-- 版权声明：`Copyright (c) 2020 ColinLeung-NiloCat`（MIT License）。完整许可证文本请参阅应用程序发行包内的 `THIRD_PARTY_NOTICES.md`。
-
-## 开源与独立性
-
-软件内集成的开源组件各自遵循其对应许可证，请查阅程序与 Exporter 附带的开源声明。
 
 Avatar Live 与 Avatar Exporter 是 Curious Bobby Co. 的独立产品，不分发 VRChat SDK、NDMF、Modular Avatar 或 VRCFury，亦非相关开发商的官方或授权产品，且不会访问 VRChat 账号与服务器。
 
