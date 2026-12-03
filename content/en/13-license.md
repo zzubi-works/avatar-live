@@ -91,7 +91,34 @@ Purchasing or using Avatar Live does not substitute for permission to use third-
 
 ## NiloToon Compatible Shader (Independent MIT Open-Source Based Implementation)
 
-Avatar Live does not bundle or redistribute the commercial NiloToon Pro asset. To render NiloToon-style avatars in URP without requiring a separate paid shader license, Avatar Live includes an independent compatible shader forked and adapted from the MIT-licensed [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) open-source example.
+Included open-source components remain subject to their respective licenses. The full license texts and the Chromium open-source notices are in the app's `THIRD_PARTY_NOTICES.md`.
+
+| Component | License |
+|---|---|
+| Chromium Embedded Framework | BSD |
+| Chromium | about:credits |
+| FFmpeg | LGPL-2.1+ |
+| ufbx | MIT |
+| Lua | MIT |
+| KlakSpout | Unlicense |
+| KlakNDI · NDI Runtime | NDI SDK |
+| OpenVR | BSD-3-Clause |
+| Unity Capture | MIT / zlib |
+| VB-CABLE | Donationware |
+| Noto Sans JP · Pretendard | SIL OFL 1.1 |
+| AMD FidelityFX SDK (FSR) | MIT |
+| NVIDIA FXAA3_11 | BSD-3-Clause |
+| UniVRM · UniGLTF · MToon | MIT |
+| lilToon | MIT |
+| UnityURPToonLitShaderExample (NiloToon compatible shader) | MIT |
+| VRCFaceTracking | Apache-2.0 |
+| uLipSync | MIT |
+| OpenSeeFace | BSD-2-Clause |
+| MediaPipe | Apache-2.0 |
+| Bouncy Castle | MIT |
+| Monocypher | BSD-2-Clause / CC0 |
+| Twemoji | CC BY 4.0 |
+| Held-prop 3D models | CC BY 4.0 / CC0 |
 
 - Rendering appearance, special parameters, and features may differ from commercial NiloToon Pro or original applications, and Avatar Live is not officially affiliated with or endorsed by the original author.
 - Avatar Live plans to replace this compatibility shader with its own original shader, **BobbyToon**, in a future release.

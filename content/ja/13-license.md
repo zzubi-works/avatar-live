@@ -91,7 +91,34 @@ Avatar Live の購入や機能利用は、コンテンツの利用許諾に代�
 
 ## NiloToon 互換シェーダー（MIT オープンソースベースの独自実装）
 
-Avatar Live は有料商用版 NiloToon Pro を同梱・再配布していません。別途有料シェーダーライセンスなしで URP 環境の NiloToon 系アバターを描画できるよう、MIT ライセンスで公開されている [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) オープンソースサンプルをベースに独自フォーク・実装した互換シェーダーを搭載しています。
+同梱されているオープンソースコンポーネントは各ライセンスに従います。ライセンス全文と Chromium のオープンソース告知はアプリの `THIRD_PARTY_NOTICES.md` に収録されています。
+
+| コンポーネント | ライセンス |
+|---|---|
+| Chromium Embedded Framework | BSD |
+| Chromium | about:credits |
+| FFmpeg | LGPL-2.1+ |
+| ufbx | MIT |
+| Lua | MIT |
+| KlakSpout | Unlicense |
+| KlakNDI · NDI Runtime | NDI SDK |
+| OpenVR | BSD-3-Clause |
+| Unity Capture | MIT / zlib |
+| VB-CABLE | Donationware |
+| Noto Sans JP · Pretendard | SIL OFL 1.1 |
+| AMD FidelityFX SDK (FSR) | MIT |
+| NVIDIA FXAA3_11 | BSD-3-Clause |
+| UniVRM · UniGLTF · MToon | MIT |
+| lilToon | MIT |
+| UnityURPToonLitShaderExample (NiloToon compatible shader) | MIT |
+| VRCFaceTracking | Apache-2.0 |
+| uLipSync | MIT |
+| OpenSeeFace | BSD-2-Clause |
+| MediaPipe | Apache-2.0 |
+| Bouncy Castle | MIT |
+| Monocypher | BSD-2-Clause / CC0 |
+| Twemoji | CC BY 4.0 |
+| 手に持つ小物の 3D モデル | CC BY 4.0 / CC0 |
 
 - 公式有料版 NiloToon Pro および元アプリとは一部描画表現・特殊パラメーター・機能が異なる場合があり、原作者との公式な提携・公認関係はありません。
 - 今後、自社オリジナルシェーダー **BobbyToon** への置き換え・移行を予定しています。

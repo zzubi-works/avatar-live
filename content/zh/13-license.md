@@ -91,7 +91,34 @@ NDI® 是 Vizrt NDI AB 的注册商标。[NDI 官方网站](https://ndi.video/)
 
 ## NiloToon 兼容着色器（基于 MIT 开源协议的独立实现）
 
-Avatar Live 不内置亦不再分发商业付费版 NiloToon Pro。为支持在 URP 环境下无需额外购买商业着色器授权即可渲染 NiloToon 系列形象，Avatar Live 内置了基于 MIT 开源示例 [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) 独立派生并改造的兼容着色器。
+软件内集成的开源组件各自遵循其对应许可证。许可证全文与 Chromium 开源声明收录于应用的 `THIRD_PARTY_NOTICES.md`。
+
+| 组件 | 许可证 |
+|---|---|
+| Chromium Embedded Framework | BSD |
+| Chromium | about:credits |
+| FFmpeg | LGPL-2.1+ |
+| ufbx | MIT |
+| Lua | MIT |
+| KlakSpout | Unlicense |
+| KlakNDI · NDI Runtime | NDI SDK |
+| OpenVR | BSD-3-Clause |
+| Unity Capture | MIT / zlib |
+| VB-CABLE | Donationware |
+| Noto Sans JP · Pretendard | SIL OFL 1.1 |
+| AMD FidelityFX SDK (FSR) | MIT |
+| NVIDIA FXAA3_11 | BSD-3-Clause |
+| UniVRM · UniGLTF · MToon | MIT |
+| lilToon | MIT |
+| UnityURPToonLitShaderExample (NiloToon compatible shader) | MIT |
+| VRCFaceTracking | Apache-2.0 |
+| uLipSync | MIT |
+| OpenSeeFace | BSD-2-Clause |
+| MediaPipe | Apache-2.0 |
+| Bouncy Castle | MIT |
+| Monocypher | BSD-2-Clause / CC0 |
+| Twemoji | CC BY 4.0 |
+| 手持道具 3D 模型 | CC BY 4.0 / CC0 |
 
 - 部分渲染表现、特殊参数与功能可能与官方付费 NiloToon Pro 及原软件存在差异，且与原作者无官方合作或授权关系。
 - 后续计划逐步切换为自研原创着色器 **BobbyToon**。
