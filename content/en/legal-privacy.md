@@ -12,7 +12,13 @@ In providing Avatar Live and Curious Bobby - Avatar Exporter (the "Software"), C
 - Avatar files and screen share video
 - VRChat account information
 
-These inputs are used only within the user's PC to move the avatar. Avatar Exporter does not transmit any information.
+Regular avatar control is processed on the user's PC. When you turn on video output or a remote session, the video you selected, or tracking and control data such as pose and expression, is passed to the other PC or receiving program.
+
+If you separately agree to send avatar data in a remote session, the data needed to display the avatar on the other PC is transferred between participants. This data is encrypted and stored as a temporary session cache on the host's and receiving PCs. Under normal usage conditions, the encrypted cache alone cannot be used to recover the original avatar or to use it separately. When the session ends or you leave, the temporary cache is deleted and the decryption key is discarded.
+
+Real-time pose, expression and control messages are separate from the avatar display data transfer and are not covered by the same end-to-end encryption. For details, see [Session Data Notice in Remote Sessions](09-broadcast.md#session-data-notice).
+
+Avatar Exporter creates avatar files locally and does not transmit them directly.
 
 ## 2. Information we process and its purposes
 

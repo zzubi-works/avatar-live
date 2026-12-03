@@ -8,7 +8,7 @@ Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, lic
 
 ![Language and UI appearance settings](img/guide-settings-ui.png)
 
-Choose 한국어, English, 日本語, or 简体中文 under Language. Customize the theme, panel position, and text size under UI — increase UI scale if text looks too small. Drag the outer edge of the settings drawer to resize its width, or double-click the edge to restore the default width.
+Choose 한국어, English, 日本語, 简体中文, or 繁體中文 under Language. Customize the theme, panel position, and text size under UI — increase UI scale if text looks too small. Drag the outer edge of the settings drawer to resize its width, or double-click the edge to restore the default width.
 
 ### Hotkeys
 
