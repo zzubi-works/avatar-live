@@ -5,189 +5,189 @@ Changes in each Avatar Live release, starting with the latest update.
 ## 2026/12/07 — v4.0.2
 
 - **Interface and fonts:**
-  - Panels, toolbars and menus use Liquid Glass styling. Small tools and notifications over the scene adjust their contrast to the background and respond smoothly when pressed or opened. Transparency, reduced motion and high-contrast settings are respected.
-  - Buttons, values and icons in settings rows are better aligned. Hovering a row with a changed value reveals its reset button; waiting and delay times use an hourglass icon distinct from reset.
-  - Fixed numeric input being disrupted when reset buttons appeared or disappeared, and hidden reset buttons activating from an earlier press.
-  - Corrected the positioning of zoomed nodes and handling of the editing-area boundaries in the node editor so nodes line up with input fields, connection lines and the grid.
-  - Japanese UI uses Pretendard JP, Simplified Chinese uses Noto Sans SC, and Traditional Chinese uses Noto Sans TC. Panel numbers and symbols use the font for their language too.
-  - Drop-downs with long values move below their label when there is not enough room on one row. Input, output, mirror and other action icons are easier to distinguish.
-  - App update notes and license messages are available in Traditional Chinese.
+    - Panels, toolbars and menus use Liquid Glass styling. Small tools and notifications over the scene adjust their contrast to the background and respond smoothly when pressed or opened. Transparency, reduced motion and high-contrast settings are respected.
+    - Buttons, values and icons in settings rows are better aligned. Hovering a row with a changed value reveals its reset button; waiting and delay times use an hourglass icon distinct from reset.
+    - Fixed numeric input being disrupted when reset buttons appeared or disappeared, and hidden reset buttons activating from an earlier press.
+    - Corrected the positioning of zoomed nodes and handling of the editing-area boundaries in the node editor so nodes line up with input fields, connection lines and the grid.
+    - Japanese UI uses Pretendard JP, Simplified Chinese uses Noto Sans SC, and Traditional Chinese uses Noto Sans TC. Panel numbers and symbols use the font for their language too.
+    - Drop-downs with long values move below their label when there is not enough room on one row. Input, output, mirror and other action icons are easier to distinguish.
+    - App update notes and license messages are available in Traditional Chinese.
 - **Lua scripts:** A new **Run script** node (under **Scripts** in the node menu) runs a short Lua script inside a node graph. When you open the node editor in its own window, the **Scripts** tab lets you make and edit script packs and check them for errors, starting from seven example packs. The user guide has a new "Scripts" chapter in five languages.
-  - Turn installed packs on and off one by one in the **Broadcast › Interactions › Scripts** card. Turning a pack on shows the permissions it will use and asks for your OK. A pack you turn on runs right away and starts with the app every time until you turn it off. Packs can be turned on only with a license that includes the broadcast features.
-  - A pack that keeps going over its time limit, takes far too long for one step, or uses too much memory stops by itself, and the card shows why. **Turn on again** starts it again.
-  - The **Stop all scripts** switch stops every script pack and every script in the node graphs at once, and keeps them stopped, also after a restart, until you turn it off. It works with any license. A hotkey or a Quick Action can also turn it on, even when no avatar is loaded; you turn it off with the switch on the card.
-  - audio.speakTts runs at most once every 2 seconds and interact.spinRoulette once a second. Calls made more often wait their turn (up to 5 for speech and 2 for the roulette); a call beyond that, or one made where the script cannot wait, is not run and becomes a script error. Ragdoll (once every 2 seconds), stickers, sounds, throws, particles and liquids also have set limits, and a call over them becomes a script error at once without waiting.
-  - A script pack suggested by your AI (MCP) is installed only after you check its permissions one by one and approve it in **Settings › MCP**, and it is installed turned off.
-  - When you bring in other settings with **Import**, their script packs all come in turned off, and turning one on asks for its permissions again. Restoring a backup the app made itself leaves them as they were.
-  - Lua nodes now preserve text, numbers, true/false and empty values in **Any** inputs when saving and loading a graph. Invalid input defaults and pack-validation errors are shown separately, and pack changes are picked up after recovering from a failed read.
-  - A rejected graph edit restores the previous nodes, inputs and connections.
-  - Script screen-sharing permission checks now account for the targets actually affected by live screens attached to bones and additional avatars in copy mode. They cover face and eye movement as well as position and body movement.
+    - Turn installed packs on and off one by one in the **Broadcast › Interactions › Scripts** card. Turning a pack on shows the permissions it will use and asks for your OK. A pack you turn on runs right away and starts with the app every time until you turn it off. Packs can be turned on only with a license that includes the broadcast features.
+    - A pack that keeps going over its time limit, takes far too long for one step, or uses too much memory stops by itself, and the card shows why. **Turn on again** starts it again.
+    - The **Stop all scripts** switch stops every script pack and every script in the node graphs at once, and keeps them stopped, also after a restart, until you turn it off. It works with any license. A hotkey or a Quick Action can also turn it on, even when no avatar is loaded; you turn it off with the switch on the card.
+    - audio.speakTts runs at most once every 2 seconds and interact.spinRoulette once a second. Calls made more often wait their turn (up to 5 for speech and 2 for the roulette); a call beyond that, or one made where the script cannot wait, is not run and becomes a script error. Ragdoll (once every 2 seconds), stickers, sounds, throws, particles and liquids also have set limits, and a call over them becomes a script error at once without waiting.
+    - A script pack suggested by your AI (MCP) is installed only after you check its permissions one by one and approve it in **Settings › MCP**, and it is installed turned off.
+    - When you bring in other settings with **Import**, their script packs all come in turned off, and turning one on asks for its permissions again. Restoring a backup the app made itself leaves them as they were.
+    - Lua nodes now preserve text, numbers, true/false and empty values in **Any** inputs when saving and loading a graph. Invalid input defaults and pack-validation errors are shown separately, and pack changes are picked up after recovering from a failed read.
+    - A rejected graph edit restores the previous nodes, inputs and connections.
+    - Script screen-sharing permission checks now account for the targets actually affected by live screens attached to bones and additional avatars in copy mode. They cover face and eye movement as well as position and body movement.
 - **4.0.0 Safe Scripts become Lua automatically:** The Safe Script card and node are gone. A Safe Script node in a graph you already made turns into a Lua script node with the same place, name and connections when the app reads the graph.
-  - Scripts that use log, setVar, getVar, speak and spinRoulette mostly work as before. setVar and getVar values are now kept per graph, lower and upper change only A to Z, and a variable that gets its value only inside a condition goes on with an empty value instead of stopping when it has none.
-  - A node whose script uses the expression, pose, camera, scene loading or sticker functions, a node whose **Script** input was connected, a script that did not run in 4.0.0 either, and some scripts that cannot be carried over to Lua exactly keep the old text as a comment and end at **On error** until you rewrite them in Lua. A "Some 4.0.0 scripts were not converted to Lua" notice tells you when this happens.
-  - Until you edit and save a converted graph, it is converted again, and the notice shown again, every time the app starts.
-  - Scripts in an imported graph, or in a graph from settings someone gave you, do not run until you allow them, and those nodes end at **On error** until then. The warning in the graph list, **Allow its scripts** in the row menu, or the warning button on the node opens "Allow the scripts in this graph?", where you can see what the scripts could do and allow them. Graphs in your own settings run as before.
+    - Scripts that use log, setVar, getVar, speak and spinRoulette mostly work as before. setVar and getVar values are now kept per graph, lower and upper change only A to Z, and a variable that gets its value only inside a condition goes on with an empty value instead of stopping when it has none.
+    - A node whose script uses the expression, pose, camera, scene loading or sticker functions, a node whose **Script** input was connected, a script that did not run in 4.0.0 either, and some scripts that cannot be carried over to Lua exactly keep the old text as a comment and end at **On error** until you rewrite them in Lua. A "Some 4.0.0 scripts were not converted to Lua" notice tells you when this happens.
+    - Until you edit and save a converted graph, it is converted again, and the notice shown again, every time the app starts.
+    - Scripts in an imported graph, or in a graph from settings someone gave you, do not run until you allow them, and those nodes end at **On error** until then. The warning in the graph list, **Allow its scripts** in the row menu, or the warning button on the node opens "Allow the scripts in this graph?", where you can see what the scripts could do and allow them. Graphs in your own settings run as before.
 - **Web companion:** The **Quick Safe Script** card, which sent any script to run, is gone. Outside tools that sent scripts through the companion are refused from 4.0.2. Instead, the commands of the script packs you have turned on can be run from the **Script Pack Command** card and from pad buttons.
-  - Expressions turned on from the companion now show as active while they are on even when they are not shape keys (gestures, VRM emotions, clips, menu items), and go back to inactive when cleared or undone.
-  - In the node graph editor, a node with flow inputs gets a **Run** button in the inspector that runs that input in the app. It works only while the graph is on and **Avatar Live settings** is switched on in Settings › Web companion.
-  - With the **Pad** tab editor open, turning a script pack on or off in the app updates the script pack command list without a reload.
-  - Fixed ordinary web-companion commands being unavailable before the interaction graphs are ready.
-  - Buttons held with the keyboard on the web-companion pad now release correctly when focus changes or the window loses focus.
+    - Expressions turned on from the companion now show as active while they are on even when they are not shape keys (gestures, VRM emotions, clips, menu items), and go back to inactive when cleared or undone.
+    - In the node graph editor, a node with flow inputs gets a **Run** button in the inspector that runs that input in the app. It works only while the graph is on and **Avatar Live settings** is switched on in Settings › Web companion.
+    - With the **Pad** tab editor open, turning a script pack on or off in the app updates the script pack command list without a reload.
+    - Fixed ordinary web-companion commands being unavailable before the interaction graphs are ready.
+    - Buttons held with the keyboard on the web-companion pad now release correctly when focus changes or the window loses focus.
 - **MCP and remote controls:**
-  - If a render-mode change requested through MCP or the companion is refused, the response reports the reason instead of success.
-  - MCP graph and quick-setup changes and undo are checked before applying them. MCP cannot trigger restricted capture actions through quick actions, roulette or connected graphs.
-  - Screen-sharing permission checks for avatar movement and posing now follow the targets actually affected.
+    - If a render-mode change requested through MCP or the companion is refused, the response reports the reason instead of success.
+    - MCP graph and quick-setup changes and undo are checked before applying them. MCP cannot trigger restricted capture actions through quick actions, roulette or connected graphs.
+    - Screen-sharing permission checks for avatar movement and posing now follow the targets actually affected.
 - **Stickers:** Stickers now fit the surface of the moving avatar and follow its pose. In a sticker rule under **Broadcast › Interactions › Simple setup**, when the target is the character you can pick a **Face part** (left cheek, right cheek, forehead, nose or chin) to place the sticker there to fit the head's size, and nudge it left/right, up/down and forward/back with **Target offset**. The Sticker node in the node editor has the same inputs. Rules with **Project on avatar surface** turned on now land more exactly, so their stickers may sit a little differently.
-  - Stickers are lit by the scene's lights, and HDR and post effects apply to them too (Built-in and URP). A sticker reacts only to lights that light the character. Under colored or stage lights, stickers you already placed may look different in brightness than before.
-  - Fixed stickers showing through room objects directly in front of the avatar.
+    - Stickers are lit by the scene's lights, and HDR and post effects apply to them too (Built-in and URP). A sticker reacts only to lights that light the character. Under colored or stage lights, stickers you already placed may look different in brightness than before.
+    - Fixed stickers showing through room objects directly in front of the avatar.
 - **Body proportions:** **Body proportions** on the avatar card in **Studio › Scene** has been reworked.
-  - The change follows the avatar as it moves. Choose the **Pivot part** (feet, hips, chest, head, left hand, right hand or object center) and what it **Applies to** (whole avatar, chosen parts or an object).
-  - The big-head shape has a new **Grow the head itself** option.
-  - Make your own shapes with **New shape**, rename or delete them, and **Export** or **Import** all shapes through the clipboard (importing replaces all current shapes). Shapes made in 4.0.0 still work.
-  - Turn on **Edit points in the view** to drag the points on screen and shape the change. Right-click a point to put it back; Esc ends editing.
-  - Additional avatars you are not controlling can turn body proportions on and off on their own cards.
-  - Simple setup rules have a new **Proportions** action that changes the body proportions for a while when an event comes in and returns them automatically.
+    - The change follows the avatar as it moves. Choose the **Pivot part** (feet, hips, chest, head, left hand, right hand or object center) and what it **Applies to** (whole avatar, chosen parts or an object).
+    - The big-head shape has a new **Grow the head itself** option.
+    - Make your own shapes with **New shape**, rename or delete them, and **Export** or **Import** all shapes through the clipboard (importing replaces all current shapes). Shapes made in 4.0.0 still work.
+    - Turn on **Edit points in the view** to drag the points on screen and shape the change. Right-click a point to put it back; Esc ends editing.
+    - Additional avatars you are not controlling can turn body proportions on and off on their own cards.
+    - Simple setup rules have a new **Proportions** action that changes the body proportions for a while when an event comes in and returns them automatically.
 - **Broadcast platforms:**
-  - Text conditions in Simple setup rules can choose a **Match** mode (contains or exact).
-  - Rule triggers now include SOOP **battle missions**, YouTube Live (chat, Super Chats, memberships), Toonation, Twip and Bilibili (danmaku, gifts, Super Chats, captains). The Simple setup wizard can also set up **Donation alerts** (Toonation, Twip).
-  - The YouTube Live card shows your **Daily quota** use and warns when it is nearly used up. **Save quota when quiet** (on by default) checks less often while chat is quiet.
-  - The Bilibili Live card lets you choose the **Connection**: **Web danmaku** or **Official** Open Live.
-  - A new **Douyin Live** card can, for now, pretend events in **Test mode** so you can try your rules and nodes; it cannot receive events from a real broadcast yet.
-  - SOOP's star balloon unit in donations now shows in the app's language.
-  - Connection screens and broadcast settings show the service logos for YouTube, bilibili, Toonation, Twip and Douyin. Twip uses its official X profile logo.
-  - YouTube is included in the default direct-streaming connection list. It is also added to existing settings when a slot is available, preserving your custom connections.
-  - Toonation and Twip connections now retry after an HTTP timeout instead of remaining stopped. Invalid YouTube connection details no longer change the existing connection settings or selected video.
-  - Turning off one broadcast platform keeps graph actions running while another connection is enabled. Turning off the last connection clears actions that were being held.
-  - YouTube, bilibili and TTS also distinguish request timeouts from user cancellation in their error reporting.
+    - Text conditions in Simple setup rules can choose a **Match** mode (contains or exact).
+    - Rule triggers now include SOOP **battle missions**, YouTube Live (chat, Super Chats, memberships), Toonation, Twip and Bilibili (danmaku, gifts, Super Chats, captains). The Simple setup wizard can also set up **Donation alerts** (Toonation, Twip).
+    - The YouTube Live card shows your **Daily quota** use and warns when it is nearly used up. **Save quota when quiet** (on by default) checks less often while chat is quiet.
+    - The Bilibili Live card lets you choose the **Connection**: **Web danmaku** or **Official** Open Live.
+    - A new **Douyin Live** card can, for now, pretend events in **Test mode** so you can try your rules and nodes; it cannot receive events from a real broadcast yet.
+    - SOOP's star balloon unit in donations now shows in the app's language.
+    - Connection screens and broadcast settings show the service logos for YouTube, bilibili, Toonation, Twip and Douyin. Twip uses its official X profile logo.
+    - YouTube is included in the default direct-streaming connection list. It is also added to existing settings when a slot is available, preserving your custom connections.
+    - Toonation and Twip connections now retry after an HTTP timeout instead of remaining stopped. Invalid YouTube connection details no longer change the existing connection settings or selected video.
+    - Turning off one broadcast platform keeps graph actions running while another connection is enabled. Turning off the last connection clears actions that were being held.
+    - YouTube, bilibili and TTS also distinguish request timeouts from user cancellation in their error reporting.
 - **Connection error messages:**
-  - Hovering an error for donation or chat connections, Art-Net, TTS, MIDI or motion input explains the cause in the current language. Status rows no longer append the raw English technical error.
-  - Motion-input connections keep the failure reason visible while retrying and clear the previous error when you explicitly stop the connection or start a new one.
+    - Hovering an error for donation or chat connections, Art-Net, TTS, MIDI or motion input explains the cause in the current language. Status rows no longer append the raw English technical error.
+    - Motion-input connections keep the failure reason visible while retrying and clear the previous error when you explicitly stop the connection or start a new one.
 - **Logs and diagnostics:** Improved how credentials are masked in logs and diagnostics, keeping normal file paths, names and error details from being unnecessarily removed or cut short.
 - **Multiview and split screen:**
-  - **Split Screen** has a **Border color**.
-  - Saved layouts (up to six) can be overwritten, renamed and deleted, and with Pro the **Split screen layout** hotkey brings up a saved layout.
-  - The free layout can **Add pane** (up to four), **Remove pane** and **Bring to front**.
-  - Auto switching can **Switch between** cameras or saved layouts, and **Reset times** clears each one's own time. Whether auto switching is on is now saved with the scene, and it keeps running while the split screen is hidden.
-  - A **High split render load** notice appears when drawing the split screen is heavy, whatever the number of panes.
-  - The node editor has new **Set the split screen** and **Read the split screen** nodes.
+    - **Split Screen** has a **Border color**.
+    - Saved layouts (up to six) can be overwritten, renamed and deleted, and with Pro the **Split screen layout** hotkey brings up a saved layout.
+    - The free layout can **Add pane** (up to four), **Remove pane** and **Bring to front**.
+    - Auto switching can **Switch between** cameras or saved layouts, and **Reset times** clears each one's own time. Whether auto switching is on is now saved with the scene, and it keeps running while the split screen is hidden.
+    - A **High split render load** notice appears when drawing the split screen is heavy, whatever the number of panes.
+    - The node editor has new **Set the split screen** and **Read the split screen** nodes.
 - **Supersampling:** A camera's **Supersampling** now keeps that camera's Spout and NDI output size and changes only the resolution it draws at (above 1 for a smoother picture, below 1 for a lighter load). When that camera is the one on air, it applies to the broadcast picture too, so a value above 1 can add load.
 - **Go back to an earlier version:** In **Settings › Updates › Earlier versions**, **Load** lists the earlier versions you can get (up to six). **Go back** → **Back up and go back** first backs up your data to `rollback-snapshots` in the settings folder (files over 64 MB are skipped) and downloads that version. When it is ready, press **Restart to go back** to install it; this also turns off automatic downloads and install on quit so the newer version is not fetched again right away. Some settings and graphs made in the newer version may not appear, or may change, in the earlier version. This needs an internet connection and a license activated on this PC.
 - **Repair install:** The "Avatar Live's files have been changed" screen now has **Repair install** and **Earlier version** buttons. Repair install gets the signed files of the same version, puts changed files back, and moves unknown files that block the app aside before removing them. If the app stops while starting, `AvatarLive-Recovery.cmd` in the install folder opens **Recovery mode** to do the same. Avatars and settings stay.
 - **License activation:** If you activate a purchased license while a trial response is pending, the late trial response no longer overwrites that license.
 - **Earlier saves of the settings file:** **Settings › Settings files › Earlier saves** automatically keeps the last few saves of the settings file and lists how many saves ago each was written and when. Pick one and press **Restore** (it asks once more) to apply it at the next start.
-  - Only one restore waits at a time: restoring an earlier save withdraws a waiting backup restore, and restoring a backup withdraws a waiting restore of an earlier save.
-  - **Cancel** withdraws the waiting restore. **Delete** on a backup whose restore is waiting withdraws that restore first, then deletes the backup.
+    - Only one restore waits at a time: restoring an earlier save withdraws a waiting backup restore, and restoring a backup withdraws a waiting restore of an earlier save.
+    - **Cancel** withdraws the waiting restore. **Delete** on a backup whose restore is waiting withdraws that restore first, then deletes the backup.
 - **Camera, output and rendering:**
-  - Cameras have a **When ratio differs** choice (**Margins** or **Fill**). It shows only on fixed-ratio cameras.
-  - A camera's **Virtual camera** item sends it to one of the extra virtual cameras that Discord, broadcasting software and Zoom list. Using cameras 2 to 4 needs the driver installed again.
-  - Picking a **Render mode** asks you to confirm, then the app restarts with the same avatar and scene. The upscaling status shows the **AMD FSR 3.1** and **NVIDIA DLAA** names. LUTs have a **LUT preview**, and backgrounds have a **Sky tint**.
-  - The **Transparent output** card sets the alpha mode, what stays visible, and the room shown in the work view.
-  - Fixed resources being left behind when repeatedly creating and removing screen-sharing sources and effects.
-  - Game audio capture now refuses a capture when the selected game's process tree contains an excluded app.
-  - Fixed post-process anti-aliasing not returning when hardware upscaling is turned off. URP now correctly applies MSAA settings and anti-aliasing changes for each output.
-  - Screen sharing shows a starting state and can be cancelled with its switch. Recording and direct streaming wait for the sharing engine to be ready, and startup failures show their reason. Failed or cancelled output startups are cleaned up.
-  - Corrected color and transparency in transparent outputs and photos that carry a watermark, and prevented duplicate watermarks when saving photos or copying frames to virtual cameras.
-  - In Pro, you can turn lightweight rendering of the app window on or off while a director camera is being broadcast, recorded or shared. It is on by default; turning it off renders the app window at full quality.
+    - Cameras have a **When ratio differs** choice (**Margins** or **Fill**). It shows only on fixed-ratio cameras.
+    - A camera's **Virtual camera** item sends it to one of the extra virtual cameras that Discord, broadcasting software and Zoom list. Using cameras 2 to 4 needs the driver installed again.
+    - Picking a **Render mode** asks you to confirm, then the app restarts with the same avatar and scene. The upscaling status shows the **AMD FSR 3.1** and **NVIDIA DLAA** names. LUTs have a **LUT preview**, and backgrounds have a **Sky tint**.
+    - The **Transparent output** card sets the alpha mode, what stays visible, and the room shown in the work view.
+    - Fixed resources being left behind when repeatedly creating and removing screen-sharing sources and effects.
+    - Game audio capture now refuses a capture when the selected game's process tree contains an excluded app.
+    - Fixed post-process anti-aliasing not returning when hardware upscaling is turned off. URP now correctly applies MSAA settings and anti-aliasing changes for each output.
+    - Screen sharing shows a starting state and can be cancelled with its switch. Recording and direct streaming wait for the sharing engine to be ready, and startup failures show their reason. Failed or cancelled output startups are cleaned up.
+    - Corrected color and transparency in transparent outputs and photos that carry a watermark, and prevented duplicate watermarks when saving photos or copying frames to virtual cameras.
+    - In Pro, you can turn lightweight rendering of the app window on or off while a director camera is being broadcast, recorded or shared. It is on by default; turning it off renders the app window at full quality.
 - **3D screens and sharing layouts:**
-  - Clicks and wheel input on flat and curved web screens now respect objects blocking them. Nodes can control a screen prop's video playback/pause, seeking, volume, mute and loop, and read its state.
-  - Sharing-layout presets save and restore the settings for layer filters, avatar filters and base filters. Loading an older preset without filter data preserves the current filters. Layer blend modes are saved too.
-  - Fixed unintended brightness changes during SDR screen-sharing transitions. Changes to the layout, position, crop and opacity are now reflected in the first frame of a transition too.
-  - You can cancel a sharing-layout transition while it is still being prepared. If preparation for a fade transition fails, the reason is also shown on screen.
+    - Clicks and wheel input on flat and curved web screens now respect objects blocking them. Nodes can control a screen prop's video playback/pause, seeking, volume, mute and loop, and read its state.
+    - Sharing-layout presets save and restore the settings for layer filters, avatar filters and base filters. Loading an older preset without filter data preserves the current filters. Layer blend modes are saved too.
+    - Fixed unintended brightness changes during SDR screen-sharing transitions. Changes to the layout, position, crop and opacity are now reflected in the first frame of a transition too.
+    - You can cancel a sharing-layout transition while it is still being prepared. If preparation for a fade transition fails, the reason is also shown on screen.
 - **Effects:**
-  - Each effect group in **Studio › Scene › Effects** has a reset button that opens a menu to choose **Scene default** or **Factory default**. **Scene default** returns the group to the values saved in that scene; **Factory default** turns the group off and restores the factory values. A scene without saved effect defaults cannot use **Scene default**.
-  - With **Effect terms** set to **English**, the parameters inside each effect also use their technical English names. Settings search finds those parameters (for example Bloom threshold, exposure, focus distance).
-  - In URP mode, press **Add** on **Volume override** under **Extra volume effects** to add **Split toning**, **Channel mixer**, **Lift, gamma, gain**, **Lens distortion** or **Panini projection** and tune its values. In Built-in mode it is unavailable and the values you saved are kept.
-  - Fixed HDR sky-image orientation, right-origin TGA LUTs and some PIZ EXR data being read incorrectly. If a custom sky image cannot be loaded, the scene's existing sky and background are restored.
-  - URP photo capture preserves the live view's TAA state and correctly includes background and avatar effects and masks in saved photos.
-  - Fixed VSF avatar effects disappearing or being applied twice when changing other view settings or taking a photo.
+    - Each effect group in **Studio › Scene › Effects** has a reset button that opens a menu to choose **Scene default** or **Factory default**. **Scene default** returns the group to the values saved in that scene; **Factory default** turns the group off and restores the factory values. A scene without saved effect defaults cannot use **Scene default**.
+    - With **Effect terms** set to **English**, the parameters inside each effect also use their technical English names. Settings search finds those parameters (for example Bloom threshold, exposure, focus distance).
+    - In URP mode, press **Add** on **Volume override** under **Extra volume effects** to add **Split toning**, **Channel mixer**, **Lift, gamma, gain**, **Lens distortion** or **Panini projection** and tune its values. In Built-in mode it is unavailable and the values you saved are kept.
+    - Fixed HDR sky-image orientation, right-origin TGA LUTs and some PIZ EXR data being read incorrectly. If a custom sky image cannot be loaded, the scene's existing sky and background are restored.
+    - URP photo capture preserves the live view's TAA state and correctly includes background and avatar effects and masks in saved photos.
+    - Fixed VSF avatar effects disappearing or being applied twice when changing other view settings or taking a photo.
 - **Music, lyrics and photos:**
-  - The music card lets you select a file and control playback/pause, position, volume and looping. LRC lyrics gain karaoke-style highlighting and a height setting; 3D lyrics gain position and scale controls.
-  - Timed photo capture lets you specify width and height. For a burst of two or more photos, the interval can be set from 0.05 to 5 seconds. Photo sizes remain subject to the edition and graphics-memory limits.
-  - Regular photos now include lyrics and roulette overlays correctly. The capture countdown is kept out of saved photos and broadcast output.
-  - Photo-initialization failures, capture cancellations and encoding failures are reported in the current language. If initialization fails, the app prompts you to restart it.
+    - The music card lets you select a file and control playback/pause, position, volume and looping. LRC lyrics gain karaoke-style highlighting and a height setting; 3D lyrics gain position and scale controls.
+    - Timed photo capture lets you specify width and height. For a burst of two or more photos, the interval can be set from 0.05 to 5 seconds. Photo sizes remain subject to the edition and graphics-memory limits.
+    - Regular photos now include lyrics and roulette overlays correctly. The capture countdown is kept out of saved photos and broadcast output.
+    - Photo-initialization failures, capture cancellations and encoding failures are reported in the current language. If initialization fails, the app prompts you to restart it.
 - **Tracking inputs and adjustments:**
-  - In Pro, each additional avatar can follow the main avatar or use an independent input source. Independent-source choices are saved separately for each PC.
-  - VMC can optionally receive jaw-bone rotation without duplicating mouth opening or conflicting with the avatar's lip sync. Jaw-bone input is off by default in new settings.
-  - A MOVIN TRACIN receiver preset can be added. Its default port is 39540; the add button is disabled if another receiver or the VMC output is configured to use that port.
-  - Pro mocap provides body-part application, pelvis movement scale, strength, smoothing, input priority, and T-pose calibration and reset controls. You can also choose a Rokoko actor, NatNet server/local interface/skeleton, and Xsens character ID.
-  - Head-tracking movement limits, forward correction, upper-body weight and head/body transfer ratios are now applied to the actual tracking motion.
+    - In Pro, each additional avatar can follow the main avatar or use an independent input source. Independent-source choices are saved separately for each PC.
+    - VMC can optionally receive jaw-bone rotation without duplicating mouth opening or conflicting with the avatar's lip sync. Jaw-bone input is off by default in new settings.
+    - A MOVIN TRACIN receiver preset can be added. Its default port is 39540; the add button is disabled if another receiver or the VMC output is configured to use that port.
+    - Pro mocap provides body-part application, pelvis movement scale, strength, smoothing, input priority, and T-pose calibration and reset controls. You can also choose a Rokoko actor, NatNet server/local interface/skeleton, and Xsens character ID.
+    - Head-tracking movement limits, forward correction, upper-body weight and head/body transfer ratios are now applied to the actual tracking motion.
 - **Avatars and motion:**
-  - VRM 1.0 avatars have an **Auto-normalize VRM 1.0 bones** switch with a result line, and the avatar menu's **VSF toggles** are localized. VSF effect toggles are turned on per avatar, and turning them on for added avatars needs Pro.
-  - Tail physics has **Pick tail root**, and AFK has **Keep face tracking while AFK**.
-  - The expression editor has **Enter delay**, **Exit delay**, **Release conditions**, and **Turn off now** and **Turn off all triggers**. The shape key panel can limit eye look range and mouth size and scale the brow, nose, cheek and mouth strength.
-  - The **Avatar toggles** card of an added avatar uses the same menu widget as the expression menu of the avatar you drive. A **Search toggles** box appears when there are 9 or more items, and sub-menus, puppets and hold buttons work the same way. Switching the avatar you drive keeps the toggles you turned on; only open sub-menus and puppets go back to the start.
-  - Fixed face hold not applying to an added avatar's independent face input.
-  - Face calibration no longer completes a step using stale or interrupted input. Capture stops when valid input is unavailable, and you can capture the current step again.
-  - In posing, Shift-click or Ctrl/Cmd-click bones to select and rotate several together. The last selected bone sets the rotation axes, while each bone rotates around its own position. Press Esc to clear the selection. The same modifier keys extend a box selection, and symmetry does not overwrite bones that are selected together.
-  - Fixed the calculation that refines a held-object thumb pose at its adjustment boundary. Stale VRCFT frames no longer feed delayed facial movement.
-  - FBX export gains an option to use the original bone names, with fixes for exported motion placement, scale and reference poses. Imported VMD camera motion has a scale control, and Pro lets you choose its target camera.
-  - Reloading an avatar preserves its saved preset settings.
-  - Applying advanced expression settings no longer clears expressions that are active or manually selected.
-  - VSF toggles now look up their display targets again after objects move, are renamed or temporarily disappear, even when the object count stays the same.
+    - VRM 1.0 avatars have an **Auto-normalize VRM 1.0 bones** switch with a result line, and the avatar menu's **VSF toggles** are localized. VSF effect toggles are turned on per avatar, and turning them on for added avatars needs Pro.
+    - Tail physics has **Pick tail root**, and AFK has **Keep face tracking while AFK**.
+    - The expression editor has **Enter delay**, **Exit delay**, **Release conditions**, and **Turn off now** and **Turn off all triggers**. The shape key panel can limit eye look range and mouth size and scale the brow, nose, cheek and mouth strength.
+    - The **Avatar toggles** card of an added avatar uses the same menu widget as the expression menu of the avatar you drive. A **Search toggles** box appears when there are 9 or more items, and sub-menus, puppets and hold buttons work the same way. Switching the avatar you drive keeps the toggles you turned on; only open sub-menus and puppets go back to the start.
+    - Fixed face hold not applying to an added avatar's independent face input.
+    - Face calibration no longer completes a step using stale or interrupted input. Capture stops when valid input is unavailable, and you can capture the current step again.
+    - In posing, Shift-click or Ctrl/Cmd-click bones to select and rotate several together. The last selected bone sets the rotation axes, while each bone rotates around its own position. Press Esc to clear the selection. The same modifier keys extend a box selection, and symmetry does not overwrite bones that are selected together.
+    - Fixed the calculation that refines a held-object thumb pose at its adjustment boundary. Stale VRCFT frames no longer feed delayed facial movement.
+    - FBX export gains an option to use the original bone names, with fixes for exported motion placement, scale and reference poses. Imported VMD camera motion has a scale control, and Pro lets you choose its target camera.
+    - Reloading an avatar preserves its saved preset settings.
+    - Applying advanced expression settings no longer clears expressions that are active or manually selected.
+    - VSF toggles now look up their display targets again after objects move, are renamed or temporarily disappear, even when the object count stays the same.
 - **Sessions and collaboration:**
-  - The room-capacity setting now allows up to 64 participants, including the host, instead of 16. The host's place counts toward capacity, and a full room can no longer admit someone beyond that limit.
-  - Fixed asset-sharing proposals being dropped just after a collaboration connection was established.
+    - The room-capacity setting now allows up to 64 participants, including the host, instead of 16. The host's place counts toward capacity, and a full room can no longer admit someone beyond that limit.
+    - Fixed asset-sharing proposals being dropped just after a collaboration connection was established.
 - **Physics and idle motion:**
-  - Magica Cloth 1 BoneCloth, BoneSpring and colliders are converted on import. MeshCloth itself is not supported; imports containing it are reported as partially supported overall. Dynamic Bone 1.3 settings for multiple roots, blend weight, update rate, distance-based suspension and friction are also applied.
-  - The physics card shows compatibility status and provides Magica Cloth 2 enable, pause, frequency, wind and reset controls. Settings are applied to and saved for avatars and props.
-  - Extended pendulum physics can search an avatar's child objects and shape keys to select rule targets, and add shape key effects to existing expressions. It uses the loaded reference axes instead of the pose at the moment it is enabled, and migrating older pendulum settings prevents both systems running together.
-  - Tail rotation follows the bones' axes to reduce twisting, while hair and clothing branches in the same physics group remain active when tail physics is replaced. VRM tail springs are restored when the tail feature is turned off, and happy expressions enabled by hotkeys or graphs also affect tail motion.
-  - Refined full-body, finger and root motion in the existing five idle loops. Hover a card to preview it, then click to select it as an idle pose.
-  - Fixed collision-data preparation in rooms containing multiple objects that share the same mesh.
+    - Magica Cloth 1 BoneCloth, BoneSpring and colliders are converted on import. MeshCloth itself is not supported; imports containing it are reported as partially supported overall. Dynamic Bone 1.3 settings for multiple roots, blend weight, update rate, distance-based suspension and friction are also applied.
+    - The physics card shows compatibility status and provides Magica Cloth 2 enable, pause, frequency, wind and reset controls. Settings are applied to and saved for avatars and props.
+    - Extended pendulum physics can search an avatar's child objects and shape keys to select rule targets, and add shape key effects to existing expressions. It uses the loaded reference axes instead of the pose at the moment it is enabled, and migrating older pendulum settings prevents both systems running together.
+    - Tail rotation follows the bones' axes to reduce twisting, while hair and clothing branches in the same physics group remain active when tail physics is replaced. VRM tail springs are restored when the tail feature is turned off, and happy expressions enabled by hotkeys or graphs also affect tail motion.
+    - Refined full-body, finger and root motion in the existing five idle loops. Hover a card to preview it, then click to select it as an idle pose.
+    - Fixed collision-data preparation in rooms containing multiple objects that share the same mesh.
 - **Avatar loading and export:**
-  - When an avatar fails to load, the reason is shown in your language. It tells apart an incompatible bundle ("This AssetBundle cannot be loaded by Avatar Live", Unity version or platform mismatch), a bundle with no character prefab, an earlier version of the avatar still in the scene, a MELIGO shader variant pack (.variant), and an encrypted MELIGO file. Hover the failure line on the start screen to see the localized explanation and file name. The original technical error and full path are recorded in the logs. Before, the English technical sentence was shown as is. The messages for a failed add or switch of an avatar and for locating a file from the recent list are in your language too.
-  - An unencrypted MELIGO SDK staging workspace folder can be opened from the command line, and in the recent avatar list this folder now opens with **Open** instead of "Locate…".
-  - When a MELIGO avatar's materials are repaired, the original shader keywords are carried over as far as the new shader supports them. On MELIGO avatars, the ARKit values from face tracking passed to Animator parameters take effect one frame earlier.
-  - VSF and .warudo materials whose shader is missing or broken now keep their saved base and shade colors.
-  - The VRM 1.0 spring bones inside MELIGO, VSF and .warudo avatars are cleaned up together with that avatar when it is removed. Removing one avatar does not affect the spring bones of the avatars that remain.
-  - If an avatar's author turned on **Global Collision** on a PhysBone collider, that collider now also collides with the other loaded avatars and scene props. It is an option per collider, so avatars that do not use it move exactly as in 4.0.0 and 4.0.1.
-  - The new Avatar Exporter package (1.0.12, updated separately through VCC/ALCOM or BOOTH) adds **Curious Bobby → MELIGO Exporter**. Under **Export mode**, pick **Avatar prefab or scene object**, **Staging workspace folder** or **MELIGO SDK project asset**, then press **Export .meligo.zip** to make an unencrypted .meligo.zip that Avatar Live opens. **MELIGO SDK project asset** works only when that SDK's builder is installed in the project.
-  - The same exporter package adds **繁體中文** to the exporter windows' languages. Auto picks Traditional Chinese when the Windows display language is Traditional Chinese.
+    - When an avatar fails to load, the reason is shown in your language. It tells apart an incompatible bundle ("This AssetBundle cannot be loaded by Avatar Live", Unity version or platform mismatch), a bundle with no character prefab, an earlier version of the avatar still in the scene, a MELIGO shader variant pack (.variant), and an encrypted MELIGO file. Hover the failure line on the start screen to see the localized explanation and file name. The original technical error and full path are recorded in the logs. Before, the English technical sentence was shown as is. The messages for a failed add or switch of an avatar and for locating a file from the recent list are in your language too.
+    - An unencrypted MELIGO SDK staging workspace folder can be opened from the command line, and in the recent avatar list this folder now opens with **Open** instead of "Locate…".
+    - When a MELIGO avatar's materials are repaired, the original shader keywords are carried over as far as the new shader supports them. On MELIGO avatars, the ARKit values from face tracking passed to Animator parameters take effect one frame earlier.
+    - VSF and .warudo materials whose shader is missing or broken now keep their saved base and shade colors.
+    - The VRM 1.0 spring bones inside MELIGO, VSF and .warudo avatars are cleaned up together with that avatar when it is removed. Removing one avatar does not affect the spring bones of the avatars that remain.
+    - If an avatar's author turned on **Global Collision** on a PhysBone collider, that collider now also collides with the other loaded avatars and scene props. It is an option per collider, so avatars that do not use it move exactly as in 4.0.0 and 4.0.1.
+    - The new Avatar Exporter package (1.0.12, updated separately through VCC/ALCOM or BOOTH) adds **Curious Bobby → MELIGO Exporter**. Under **Export mode**, pick **Avatar prefab or scene object**, **Staging workspace folder** or **MELIGO SDK project asset**, then press **Export .meligo.zip** to make an unencrypted .meligo.zip that Avatar Live opens. **MELIGO SDK project asset** works only when that SDK's builder is installed in the project.
+    - The same exporter package adds **繁體中文** to the exporter windows' languages. Auto picks Traditional Chinese when the Windows display language is Traditional Chinese.
 - **Gaze fixes:**
-  - With **Look at a target** set to the camera (or another target), the eyes no longer drift off it because the webcam's pupil movement was added on top. The target now replaces the tracked gaze by **Target over eye tracking**: at 1 the eyes look only at the target, at 0 only the tracked eyes remain.
-  - With **Eye gaze tracking** off, the webcam no longer moves the pupils on shape-key outputs (eyeLook, VRCFT, Native FT), and the automatic idle gaze and blinking keep running. On avatars using the VRChat descriptor Eye Look (eye bones) the switch turns Eye Look itself off, so the eye bones and eyelids go back to the animation pose; on VRM the eye bones follow neither the webcam nor the idle gaze and go straight back to the animation pose (blinking continues; VRM driven by look clips behaves like shape-key outputs).
-  - Profiles saved in 4.0.0 or 4.0.1 with this switch off now really behave as off.
-  - On shape-key and VRCFT outputs, switching it on or off no longer snaps the gaze; it fades like the other tracking switches. Descriptor Eye Look returns to the animation pose right away, and so do VRM eye bones.
-  - Added avatars follow their own **Eye gaze tracking** switch.
-  - Fixed automatic gaze and camera look-at for VRM avatars that use gaze clips. Added VRM avatars now respect their saved automatic-gaze settings and changes made on their cards.
+    - With **Look at a target** set to the camera (or another target), the eyes no longer drift off it because the webcam's pupil movement was added on top. The target now replaces the tracked gaze by **Target over eye tracking**: at 1 the eyes look only at the target, at 0 only the tracked eyes remain.
+    - With **Eye gaze tracking** off, the webcam no longer moves the pupils on shape-key outputs (eyeLook, VRCFT, Native FT), and the automatic idle gaze and blinking keep running. On avatars using the VRChat descriptor Eye Look (eye bones) the switch turns Eye Look itself off, so the eye bones and eyelids go back to the animation pose; on VRM the eye bones follow neither the webcam nor the idle gaze and go straight back to the animation pose (blinking continues; VRM driven by look clips behaves like shape-key outputs).
+    - Profiles saved in 4.0.0 or 4.0.1 with this switch off now really behave as off.
+    - On shape-key and VRCFT outputs, switching it on or off no longer snaps the gaze; it fades like the other tracking switches. Descriptor Eye Look returns to the animation pose right away, and so do VRM eye bones.
+    - Added avatars follow their own **Eye gaze tracking** switch.
+    - Fixed automatic gaze and camera look-at for VRM avatars that use gaze clips. Added VRM avatars now respect their saved automatic-gaze settings and changes made on their cards.
 - **Broadcast tools:**
-  - You can make several roulettes (**Add roulette**, **Duplicate**, **Delete roulette**) and set **Sound effects**, donation trigger (minimum donation), chat commands (cooldowns) and per-prize win actions for each. The log can be exported and imported as JSON.
-  - A roulette spun from the companion or MCP without a name now shows "Viewer" (the viewer word of the current language) in its caption instead of "Studio" or "MCP".
-  - TTS has **Read donations aloud** and **Read chat aloud**, masking of blocked words, and an **Include in stream and recording** choice.
-  - MIDI has a **Bindings** list and **Auto-reconnect USB**.
-  - Share filters have **Pick from preview** to pick a color by clicking the preview.
-  - The **Vertical** throw now falls straight down from directly above its target, as its name says (rules made in 4.0.0 included).
-  - Windows TTS lets you choose from installed voices and refresh the list. Voices already read remain selectable if an error occurs while listing the rest.
-  - Donations with the same ID on different platforms are treated separately by roulette and automatic reading. Amounts in currencies that cannot be converted are no longer incorrectly counted as Korean won.
-  - Changing a MIDI channel releases held notes. Fixed held states remaining after a note-off or controller message was missed.
-  - Fixed concurrent prediction-game limits, the total bet limit for blackjack doubles, and group-game cooldowns, entry requirements and betting limits in Discord minigames. A quiz question is no longer skipped when a full channel prevents the quiz from starting.
-  - Fixed some emoji in donation-box names and messages being split at a line break.
-  - Arc throws now offer a launch-angle control. Changes to the position and size of the head collision region are saved in each avatar's profile.
-  - External TTS errors distinguish address, connection, authentication, server and audio-file problems in the current language, with technical details in the log. Windows voice-list timeouts and cancellations are also distinguished from speech-synthesis failures.
-  - If a custom roulette WAV sound cannot be read, the app explains why and uses the default sound. Selecting the same file again after editing it reloads its new contents.
+    - You can make several roulettes (**Add roulette**, **Duplicate**, **Delete roulette**) and set **Sound effects**, donation trigger (minimum donation), chat commands (cooldowns) and per-prize win actions for each. The log can be exported and imported as JSON.
+    - A roulette spun from the companion or MCP without a name now shows "Viewer" (the viewer word of the current language) in its caption instead of "Studio" or "MCP".
+    - TTS has **Read donations aloud** and **Read chat aloud**, masking of blocked words, and an **Include in stream and recording** choice.
+    - MIDI has a **Bindings** list and **Auto-reconnect USB**.
+    - Share filters have **Pick from preview** to pick a color by clicking the preview.
+    - The **Vertical** throw now falls straight down from directly above its target, as its name says (rules made in 4.0.0 included).
+    - Windows TTS lets you choose from installed voices and refresh the list. Voices already read remain selectable if an error occurs while listing the rest.
+    - Donations with the same ID on different platforms are treated separately by roulette and automatic reading. Amounts in currencies that cannot be converted are no longer incorrectly counted as Korean won.
+    - Changing a MIDI channel releases held notes. Fixed held states remaining after a note-off or controller message was missed.
+    - Fixed concurrent prediction-game limits, the total bet limit for blackjack doubles, and group-game cooldowns, entry requirements and betting limits in Discord minigames. A quiz question is no longer skipped when a full channel prevents the quiz from starting.
+    - Fixed some emoji in donation-box names and messages being split at a line break.
+    - Arc throws now offer a launch-angle control. Changes to the position and size of the head collision region are saved in each avatar's profile.
+    - External TTS errors distinguish address, connection, authentication, server and audio-file problems in the current language, with technical details in the log. Windows voice-list timeouts and cancellations are also distinguished from speech-synthesis failures.
+    - If a custom roulette WAV sound cannot be read, the app explains why and uses the default sound. Selecting the same file again after editing it reloads its new contents.
 - **Lights, devices and power saving:**
-  - Art-Net has **Auto-send stage lights** and **Light channel mapping**. Props can be attached to a tracker under **Trackers**.
-  - The game saver has **Also lower stream & recording FPS** and lists of programs that always or never count as a game, and the top bar shows when it is saving.
-  - The first-run wizard asks for the **Output resolution**.
-  - Switching a Pro mocap source (mocopi, Rokoko, NatNet, Xsens) off eases the pose it sent out over 0.4 s and then forgets it, so switching it on again never flashes an old pose. A pose from another source stays. When the sender goes quiet, the **Driving** row of **Pro mocap** shows "Holding the last pose from {source}".
-  - When Art-Net DMX input no longer addresses a light (**Include decor and effect lights** turned off, a light turned off or removed, or taken out of **Light channel mapping** or switched off there), that light goes back to its own color, brightness and direction at once instead of waiting for the input to stop.
-  - More switches can be found by name in Settings search: **Receive DMX**, **Send DMX**, **Include decor and effect lights**, and in Pro mocap **Drive the main avatar**, **Switch source when one stops**, **Move hips**, **Use mocopi skeleton data**, Rokoko's **World space** and **Mirror left/right**, and NatNet's **Multicast receive** and **Skeleton in world space**.
-  - Art-Net now distinguishes lights belonging to different avatars and recreated lights, so ending DMX input does not restore another light's values onto them.
-  - With GPU priority enabled, you can choose **High** or **Max**; **High** is the default.
-  - The 10 FPS power-saving rule for a minimized or tray window with no active output or effect needing frames now also applies to the launcher before an avatar is loaded.
-  - Art-Net lights have per-light universe, starting-channel, channel-format/layout, pan/tilt range and brightness-scale controls. Automatic send rate and keepalive interval can be set, with an option to send immediately.
+    - Art-Net has **Auto-send stage lights** and **Light channel mapping**. Props can be attached to a tracker under **Trackers**.
+    - The game saver has **Also lower stream & recording FPS** and lists of programs that always or never count as a game, and the top bar shows when it is saving.
+    - The first-run wizard asks for the **Output resolution**.
+    - Switching a Pro mocap source (mocopi, Rokoko, NatNet, Xsens) off eases the pose it sent out over 0.4 s and then forgets it, so switching it on again never flashes an old pose. A pose from another source stays. When the sender goes quiet, the **Driving** row of **Pro mocap** shows "Holding the last pose from {source}".
+    - When Art-Net DMX input no longer addresses a light (**Include decor and effect lights** turned off, a light turned off or removed, or taken out of **Light channel mapping** or switched off there), that light goes back to its own color, brightness and direction at once instead of waiting for the input to stop.
+    - More switches can be found by name in Settings search: **Receive DMX**, **Send DMX**, **Include decor and effect lights**, and in Pro mocap **Drive the main avatar**, **Switch source when one stops**, **Move hips**, **Use mocopi skeleton data**, Rokoko's **World space** and **Mirror left/right**, and NatNet's **Multicast receive** and **Skeleton in world space**.
+    - Art-Net now distinguishes lights belonging to different avatars and recreated lights, so ending DMX input does not restore another light's values onto them.
+    - With GPU priority enabled, you can choose **High** or **Max**; **High** is the default.
+    - The 10 FPS power-saving rule for a minimized or tray window with no active output or effect needing frames now also applies to the launcher before an avatar is loaded.
+    - Art-Net lights have per-light universe, starting-channel, channel-format/layout, pan/tilt range and brightness-scale controls. Automatic send rate and keepalive interval can be set, with an option to send immediately.
 - **Defaults of new settings files:** The switches below are on by default in a new settings file. Existing values are preserved; settings missing from a 4.0.0 file use values that keep its earlier behavior.
-  - TTS **Include in stream and recording**, roulette **Play sound effects**.
-  - VMC output **Send adjusted shape keys**, expression trigger **Toggle off when re-triggered**.
-  - Pro mocap: Rokoko **World space**, NatNet **Multicast receive**, **Move hips**, **Smoothing**, **Switch source when one stops**, **Use mocopi skeleton data**. In every file the avatar keeps the last pose when the signal stops; a 4.0.0 file also stays on the first source in the list when it stops.
-  - Art-Net **Auto-send stage lights** and **Include decor and effect lights**. **Lights sent** defaults to 85 (a 4.0.0 file keeps auto-send off, 4 lights, and decor and effect lights out).
+    - TTS **Include in stream and recording**, roulette **Play sound effects**.
+    - VMC output **Send adjusted shape keys**, expression trigger **Toggle off when re-triggered**.
+    - Pro mocap: Rokoko **World space**, NatNet **Multicast receive**, **Move hips**, **Smoothing**, **Switch source when one stops**, **Use mocopi skeleton data**. In every file the avatar keeps the last pose when the signal stops; a 4.0.0 file also stays on the first source in the list when it stops.
+    - Art-Net **Auto-send stage lights** and **Include decor and effect lights**. **Lights sent** defaults to 85 (a 4.0.0 file keeps auto-send off, 4 lights, and decor and effect lights out).
 - **Planned improvements:**
-  - Diagnostic records will include more detail about the causes of errors when loading or saving avatars or files, or connecting to devices or external services.
-  - Test-only input and diagnostic controls will be excluded from release builds.
-  - The layout of the mouse-pose save and clear buttons will be adjusted to keep longer translated labels readable.
-  - Update notes will retain their formatting and scroll within their own area, keeping the confirmation and install buttons reachable even when the notes are long.
-  - Wrapping and height will adapt to long hints, settings-folder paths and changing diagnostic messages to prevent text from overlapping or being cut off.
-  - Clipped dropdown values, field text and light names will show their full text on hover, and XYZ input rows in narrow panels will use adjusted spacing and field widths.
+    - Diagnostic records will include more detail about the causes of errors when loading or saving avatars or files, or connecting to devices or external services.
+    - Test-only input and diagnostic controls will be excluded from release builds.
+    - The layout of the mouse-pose save and clear buttons will be adjusted to keep longer translated labels readable.
+    - Update notes will retain their formatting and scroll within their own area, keeping the confirmation and install buttons reachable even when the notes are long.
+    - Wrapping and height will adapt to long hints, settings-folder paths and changing diagnostic messages to prevent text from overlapping or being cut off.
+    - Clipped dropdown values, field text and light names will show their full text on hover, and XYZ input rows in narrow panels will use adjusted spacing and field widths.
 
 ## 2026/12/03 — v4.0.1
 
@@ -196,22 +196,22 @@ Changes in each Avatar Live release, starting with the latest update.
 - **Tidier UI in all five languages:** Labels that were cut off, wrapped onto a second line or ran past their card are fixed on every page in English, Korean, Japanese, Simplified Chinese and Traditional Chinese. Number fields show their whole value and unit, and Traditional Chinese uses Taiwan's terms for 30 more words. Chinese performance and camera diagnostic texts put a space before Latin names.
 - **Tabs and menus in clearer places:** **Pro mocap** and the **6DoF Prop Tracker** are now under **Devices**, and **Art-Net** is in **Studio › Scene › Lighting**. The **Photo Effects** pack has its own page in the left rail above Settings (shown only when you own it), and Studio is back to two tabs. Search takes you to the new places.
 - **Fixes by area:**
-  - **Studio:** A new **Lyrics on screen** switch shows the current and next lyric line at the bottom of the picture (window, Spout, NDI, virtual camera, share and photos). The director's split screen is now one button with a pop-up, and the photo cards use standard rows.
-  - **Scene:** The head collision box and body proportions are now in the edited avatar's card. Camera, lighting and effects rows have icons that say what they change, and the effects card's buttons sit on one line. In Cameras › Advanced, the end labels no longer run into the number next to them, and light list rows show the whole intensity value.
-  - **Motion and avatar menu:** The 52-channel test shows whole channel names and puts each channel on two lines so its slider uses the whole width. The expression editor uses standard controls, and the Motion area uses one spelling for shape keys. Settings search now finds Head motion limits, Multi-bone & shape key pendulum, Procedural tail physics and the 52-channel test. The default and AFK pose drop-downs show their values whole, the expressions menu's name is translated in Korean, Japanese and Chinese, the body-follow and pendulum labels lose their extra words in parentheses, the Face style card has a standard header, the face-tracking shape key list no longer repeats a name, and Chinese text puts a space before Latin names such as VRCFT and Perfect Sync.
-  - **Broadcast:** Rule summaries keep their first trigger visible, and the simple setup and calibration guide match the rest of the app. Minimum amount and count labels in the setup wizard and rule editor are short and without brackets, a narrow rule summary shows one part with the whole line on hover, and a platform with no trigger on says "No trigger".
-  - **Simple setup:** Choosing only YouTube or Bilibili no longer makes an empty rule that never runs.
-  - **Settings:** Every card follows the same layout, UI size is a − / + stepper, and the first-run wizard matches the rest of the app.
-  - **Output and Photo Effects:** In Output, the share cards use standard rows, a narrow Share › Audio summary shows its first part and "+n" with the whole on hover, the share transition and layer filter cards put the file name on its own line with one label column, the **Start share output** hint no longer covers the layer boxes, and the **VRChat OSC** card's switch labels fit on one line in every language. On the Photo Effects page, the avatar mask shows whole avatar names.
+    - **Studio:** A new **Lyrics on screen** switch shows the current and next lyric line at the bottom of the picture (window, Spout, NDI, virtual camera, share and photos). The director's split screen is now one button with a pop-up, and the photo cards use standard rows.
+    - **Scene:** The head collision box and body proportions are now in the edited avatar's card. Camera, lighting and effects rows have icons that say what they change, and the effects card's buttons sit on one line. In Cameras › Advanced, the end labels no longer run into the number next to them, and light list rows show the whole intensity value.
+    - **Motion and avatar menu:** The 52-channel test shows whole channel names and puts each channel on two lines so its slider uses the whole width. The expression editor uses standard controls, and the Motion area uses one spelling for shape keys. Settings search now finds Head motion limits, Multi-bone & shape key pendulum, Procedural tail physics and the 52-channel test. The default and AFK pose drop-downs show their values whole, the expressions menu's name is translated in Korean, Japanese and Chinese, the body-follow and pendulum labels lose their extra words in parentheses, the Face style card has a standard header, the face-tracking shape key list no longer repeats a name, and Chinese text puts a space before Latin names such as VRCFT and Perfect Sync.
+    - **Broadcast:** Rule summaries keep their first trigger visible, and the simple setup and calibration guide match the rest of the app. Minimum amount and count labels in the setup wizard and rule editor are short and without brackets, a narrow rule summary shows one part with the whole line on hover, and a platform with no trigger on says "No trigger".
+    - **Simple setup:** Choosing only YouTube or Bilibili no longer makes an empty rule that never runs.
+    - **Settings:** Every card follows the same layout, UI size is a − / + stepper, and the first-run wizard matches the rest of the app.
+    - **Output and Photo Effects:** In Output, the share cards use standard rows, a narrow Share › Audio summary shows its first part and "+n" with the whole on hover, the share transition and layer filter cards put the file name on its own line with one label column, the **Start share output** hint no longer covers the layer boxes, and the **VRChat OSC** card's switch labels fit on one line in every language. On the Photo Effects page, the avatar mask shows whole avatar names.
 - **Settings › MCP:** A long AI proposal on the approval card now shows every line. Its first line and last words were hidden before.
 - **Web companion:**
-  - Browser commands go through the same checks and undo as the app, and the page updates as soon as something changes in the app.
-  - **Pad** tab: A grid of shortcut buttons you can add, edit and save in the browser. Its editing tools appear only after you press **Edit**.
-  - **Multiview** tab: Live previews of the output and of each camera. Click a camera, or press its number key, to send it to the output.
-  - **Node graph editing:** Edit node graphs from the browser. Each edit is one undo step, and an edit made on an out-of-date copy is refused. Keyboard, WebSocket-receive and other-graph nodes can be used only while **Avatar Live settings** is switched on in Settings › Web companion, and file nodes and nodes that send data out never; a graph with nodes the browser may not use can only be moved, renamed or turned off there. Changing the language on the graph page also updates its connection chip.
-  - Opening a scene from the browser is refused while the scene on screen has unsaved edits (4.0.0 discarded them). **Settings › Web companion** now has switches for what the companion may change and a choice for this case (don't open, save then open, or open without saving).
-  - Once connected, the page's status line says "Connected to Avatar Live." instead of still asking for the token (this also happened in 4.0.0).
-  - **Speak** works only while TTS is turned on in the app.
+    - Browser commands go through the same checks and undo as the app, and the page updates as soon as something changes in the app.
+    - **Pad** tab: A grid of shortcut buttons you can add, edit and save in the browser. Its editing tools appear only after you press **Edit**.
+    - **Multiview** tab: Live previews of the output and of each camera. Click a camera, or press its number key, to send it to the output.
+    - **Node graph editing:** Edit node graphs from the browser. Each edit is one undo step, and an edit made on an out-of-date copy is refused. Keyboard, WebSocket-receive and other-graph nodes can be used only while **Avatar Live settings** is switched on in Settings › Web companion, and file nodes and nodes that send data out never; a graph with nodes the browser may not use can only be moved, renamed or turned off there. Changing the language on the graph page also updates its connection chip.
+    - Opening a scene from the browser is refused while the scene on screen has unsaved edits (4.0.0 discarded them). **Settings › Web companion** now has switches for what the companion may change and a choice for this case (don't open, save then open, or open without saving).
+    - Once connected, the page's status line says "Connected to Avatar Live." instead of still asking for the token (this also happened in 4.0.0).
+    - **Speak** works only while TTS is turned on in the app.
 - **Ultraleap (Leap Motion):** When Ultraleap cannot be used, the app now says why and what to do; before, it only showed "unavailable" (this also happened in 4.0.0). It also finds LeapC beside the installed Ultraleap service and inside Steam's Ultraleap Gemini and Hyperion, and picks up software installed while the app is running without a restart.
 - **Text-to-speech:** Speech is now made inside the app instead of starting a PowerShell process for every line. Windows' newer (OneCore) voices work too when you type their name in the voice field, and errors appear as short messages in your language.
 
@@ -220,8 +220,8 @@ Changes in each Avatar Live release, starting with the latest update.
 - **Hardware Upscaling — NVIDIA DLSS & AMD FSR 2 / FSR 1.0 (Built-in & URP):** Supports NVIDIA DLSS on RTX GPUs, AMD FSR 2 / FSR 1.0, Unity STP, and alpha-preserving RCAS sharpening across both Built-in and URP pipelines, with a transparent-output safe mode and progressive background shader warmup on startup.
 - **Dual Render Pipeline (Built-in + URP Mode):** Officially supports Unity URP alongside the Built-in pipeline. Lighting, shadows, fog, reflections, post-processing, volumetric beams, Obi fluid, room packs, multiview, and Director output work consistently in both modes, with built-in lilToon 2.4.1 applied in both pipelines.
 - **NiloToon Compatible Shader & PotaToon Support (URP Mode):**
-  - **NiloToon Compatible Shader (Independent MIT Open-Source Based Implementation):** Independently implemented from an MIT-licensed open-source example so NiloToon-style URP avatars can render without requiring a separate commercial shader license. Rendering appearance, special parameters, and features may differ from commercial NiloToon Pro or original applications, and Avatar Live is not affiliated with the original author. We plan to transition to our own original shader, **BobbyToon**, in a future release.
-  - **PotaToon Support:** Supports avatar-bundled PotaToon shaders and dedicated URP render passes.
+    - **NiloToon Compatible Shader (Independent MIT Open-Source Based Implementation):** Independently implemented from an MIT-licensed open-source example so NiloToon-style URP avatars can render without requiring a separate commercial shader license. Rendering appearance, special parameters, and features may differ from commercial NiloToon Pro or original applications, and Avatar Live is not affiliated with the original author. We plan to transition to our own original shader, **BobbyToon**, in a future release.
+    - **PotaToon Support:** Supports avatar-bundled PotaToon shaders and dedicated URP render passes.
 - **Custom LUTs, HDRI & Color Grading:** Added `.cube` / `.tga` / `.png` LUT loading, `.hdr` / `.exr` HDRI panoramic skies, Levels and 3-Way Color Trackballs, plus Beginner/Expert post-processing labels and a pinned favorites bar.
 
 - **Expanded Avatar & Prop Formats:** Load **`.meligo`** and **`.vsfavatar`** avatars as well as **`.glb` / `.gltf`** 3D scene props directly alongside `.vavatar`, `.vrm`, and `.warudo`. *(Compatibility for `.meligo`, `.vsfavatar`, `.warudo`, and `.vrm` is independently implemented for interoperability. All trademarks belong to their respective owners, and some shaders, physics, or components may differ from the original applications.)*
@@ -307,20 +307,20 @@ Changes in each Avatar Live release, starting with the latest update.
 ## 2026/11/24 — v2.5.5
 
 - **Remote session fixes:**
-  - A room the host decorated with their own files (models, photos, props, textures) no longer misses pieces on a guest's screen or stops at "Receiving the host's room".
-  - Prop files of the room now arrive even while a guest who just joined is still receiving an avatar.
-  - Props no longer stay empty after their files arrive, and props a guest attached to their own avatar no longer show up empty.
-  - The other person's avatar no longer fails to arrive, and their face no longer freezes, while room files are being sent.
-  - The avatar of someone who left no longer jumps to another place; it stays where it was.
-  - When someone turns clothes or props on or off, their face no longer flickers to a wrong expression for a moment.
+    - A room the host decorated with their own files (models, photos, props, textures) no longer misses pieces on a guest's screen or stops at "Receiving the host's room".
+    - Prop files of the room now arrive even while a guest who just joined is still receiving an avatar.
+    - Props no longer stay empty after their files arrive, and props a guest attached to their own avatar no longer show up empty.
+    - The other person's avatar no longer fails to arrive, and their face no longer freezes, while room files are being sent.
+    - The avatar of someone who left no longer jumps to another place; it stays where it was.
+    - When someone turns clothes or props on or off, their face no longer flickers to a wrong expression for a moment.
 - **Face:** Avatars that get face tracking through names without "v2/" no longer keep their eyes closed after you turn face input on, until the first face arrives.
 - **Wind and gravity (PhysBones):**
-  - You can now turn the wind off while editing a .vrm avatar.
-  - With "Gusts" on during a long stream, hair no longer jumps once in a while.
+    - You can now turn the wind off while editing a .vrm avatar.
+    - With "Gusts" on during a long stream, hair no longer jumps once in a while.
 - **Motion Player:**
-  - With "Live face" on, the eyes and jaw now follow the tracking too.
-  - When you choose a gaze target (such as the camera), the avatar now looks at it while playing.
-  - A seated motion no longer sits further forward than it does in the sequencer.
+    - With "Live face" on, the eyes and jaw now follow the tracking too.
+    - When you choose a gaze target (such as the camera), the avatar now looks at it while playing.
+    - A seated motion no longer sits further forward than it does in the sequencer.
 
 ## 2026/11/23 — v2.5.4
 
@@ -340,11 +340,11 @@ Changes in each Avatar Live release, starting with the latest update.
 ## 2026/11/20 — v2.5.1
 
 - **Motion fixes:**
-  - "Replace" with a library pose now works; it did nothing before.
-  - Setting a key on a bone such as a hand no longer changes every earlier frame. It now eases in from the start to that key.
-  - When a motion plays, the fists from the sequencer preview no longer open and a seated pose no longer stands up.
-  - In the Motion Player, turning "Live face" off no longer lets the tracking move the expression, head and body. They follow the motion's values; with it on, only the face follows the tracking.
-  - "Edit motion" on a library card no longer overwrites a saved motion. It saves as a new motion, and the Motion Player lists them all.
+    - "Replace" with a library pose now works; it did nothing before.
+    - Setting a key on a bone such as a hand no longer changes every earlier frame. It now eases in from the start to that key.
+    - When a motion plays, the fists from the sequencer preview no longer open and a seated pose no longer stands up.
+    - In the Motion Player, turning "Live face" off no longer lets the tracking move the expression, head and body. They follow the motion's values; with it on, only the face follows the tracking.
+    - "Edit motion" on a library card no longer overwrites a saved motion. It saves as a new motion, and the Motion Player lists them all.
 - **Save sequences made in 2.5.0 once more in the sequencer.** Until then the fists and seated pose are missing from them, and the Motion Player says so.
 - Turning on "Allow tracking" on a library card when no tracking input exists yet now tells you.
 - Avatar menu › Meshes has a search field.
