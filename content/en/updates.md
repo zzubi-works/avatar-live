@@ -2,6 +2,20 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/07 — v4.0.3
+
+- **Interface:**
+    - Fixed Liquid Glass panels appearing opaque in letterboxed views.
+    - Fixed black and dark areas behind glass panels incorrectly appearing blue, purple or pink.
+    - Fixed the right edges of light, prop and pose lists being cut off.
+    - Fixed file names being shortened to “…” even when there was enough room to show them.
+- **Saving:** Fixed a failure in the disk free-space check that caused repeated warnings when saving.
+- **Built-in rendering with upscaling:**
+    - Corrected bone displays, transform gizmos and light guides appearing out of alignment with the rendered avatar.
+    - Fixed post-processing failing to return after being turned off and on again, until a broadcast or recording was started.
+- **Avatar parameters:** Reset controls for avatar expression parameters now return values to the defaults declared by the avatar. Also fixed an issue where clicking “Reset to defaults” made the confirmation button disappear and prevented the reset.
+- **Tracking warnings:** Fixed intermittent warnings about lost tracking data while tracking was working normally.
+
 ## 2026/12/07 — v4.0.2
 
 - **Interface and fonts:**
