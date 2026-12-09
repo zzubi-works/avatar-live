@@ -31,7 +31,7 @@ OUT = os.path.join(ROOT, "docs")
 SHOTS = os.path.join(ROOT, "shots")
 BASE = "https://zzubi-works.github.io/avatar-live"
 BOOTH = "https://curiousbobby.booth.pm/items/8953441"
-X_URL = "https://x.com/User_Not_Online"
+X_URL = "https://x.com/hiria_user"
 DISCORD_INVITE = "https://discord.com/oauth2/authorize?client_id=1563157504995754014"
 UPDATED = "2026-11-30"
 UPDATES_UPDATED = "2026-11-29"  # Release notes updated independently from the unchanged guides.
