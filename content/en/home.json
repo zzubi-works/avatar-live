@@ -286,7 +286,7 @@
       },
       {
         "name": "Pro",
-        "price": "¥3,980",
+        "price": "¥6,990",
         "for": "Streaming · publishing videos · commercial use",
         "badge": "Recommended",
         "features": [
@@ -300,7 +300,7 @@
         "cta": "Buy Pro"
       }
     ],
-    "upgrade": "Already using Basic? Buy the Upgrade (¥1,990) on BOOTH to unlock Pro.",
+    "upgrade": "Already using Basic? Buy the Upgrade (¥5,000) on BOOTH to unlock Pro.",
     "note": "Prices reflect BOOTH listings. Because this is a digital product, refunds are generally not available after purchase — please review the requirements before buying.",
     "noteLink": "Refund Policy"
   },

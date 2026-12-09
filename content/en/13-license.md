@@ -7,7 +7,7 @@ Usage rights for Avatar Live itself, third-party tools, and your avatars or prop
 | Feature | Basic | Pro |
 |---|---|---|
 | Usage scope | Personal and private use | Streaming, publishing videos, and commercial use |
-| Price | ¥1,990 | ¥3,980 |
+| Price | ¥1,990 | ¥6,990 |
 | Tracking, Avatar Menu, Wind and gravity (PhysBones) | Supported | Supported |
 | OBS, Virtual camera, VRChat OSC, Stream Deck, MCP | Supported | Supported |
 | Basic screen effects | Supported | Supported |
