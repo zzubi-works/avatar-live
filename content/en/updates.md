@@ -2,6 +2,33 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/09 — v4.0.4
+
+- **Body-proportion deformation (Built-in rendering):** Fixed body-proportion deformations such as “Big head” and “Flatten” changing only the shadows while the avatar itself looked unchanged. This now works with every shader, Poiyomi included, and hair, ears, tails, ornaments attached to the head and effects such as breath follow the deformation too.
+- **Re-exported avatars:** An avatar you fix in Unity and export again now inherits the earlier avatar's settings (blink strength, face and hand tracking, desk, mouse and more). The question shown when re-importing lets you choose to keep the settings, and hotkeys and Quick Action graphs move along with them.
+- **Copy settings to the avatar in use:** The **⋯** menu (or right-click) on an avatar row has a new **Copy settings to the avatar in use…** item. Pick which of face tracking, hands and desk, mouse hand, motion, graphs and hotkeys to bring over from another avatar.
+- **Camera rotation:** While a camera is grabbed, the rotate tool turns the camera instead of the avatar. A camera that automatically looks at a target keeps tracking it and only its aim offset changes; one drag is one undo step, and holding Ctrl snaps to 15 degrees.
+- **“Look at camera” in poses:** With a saved or library motion opened in posing, turning it on keeps the eyes on the camera while the motion plays, and turning it off holds the frame being shown. Handing a playing motion over to posing no longer makes it jump, and the text of tools that are on reads as well as that of tools that are off.
+- **Recording, broadcast and outputs:** Fixed shadows and corrections changing when recording starts after setting an aspect ratio. Recording, the broadcast camera, Spout, the virtual camera and the share output now all match what the window shows (shadows, corrections, indirect light and ambient occlusion). When the background is transparent and “Show room in workspace preview” is on, the window shows the stage but the outputs leave it out; a hint now says so and points to turning “Transparent background” off to send it.
+- **Virtual camera (webcam sharing):** The virtual camera driver has been rebuilt so that webcam tracking works when “Avatar Live Webcam” is chosen in VRChat's selfie expression. If the registered driver is not this version's, the app says so, and you can register it again under Output › Stream.
+- **Webcam tracking:** Fixed webcam tracking not working with cameras such as phone webcam apps like Iriun, which deliver only one frame per second when MJPG is requested. Such a camera is now opened again in its own format.
+- **Share source list:** Sources can be reordered by dragging. Actions such as Change source and Add filter are gathered in each row's **⋯** menu, and layer name tags in the preview and row names in narrow panels are no longer cut off or lost.
+- **FBX props:** An imported FBX is no longer a single lump: its nodes (hierarchy) can be seen, switched on and off, and moved, rotated and scaled one by one in prop editing. This is saved in the prop's settings, nodes can be found with settings search, and newly switched-on parts count toward the prop's bounds.
+- **Built-in rendering with upscaling:** Fixed skin such as the thighs smearing and showing the tail behind it when the camera is far away and the tail moves (DLSS and FSR).
+- **Lua scripts:** Fixed scripts being quarantined for using too much time after a single first call into an app function. A first call is now counted against its own allowance for each pack, and scripts that abuse the same function in a loop are still quarantined as before.
+- **License:** A license no longer lapses because this PC's license key does not answer for a moment: it is retried at start-up and while running, and a **Check again** button was added. Entering a second Basic on a PC that already has Basic now says “This PC already has a Basic license. To make it Pro, buy the Upgrade product on BOOTH and enter it here.”
+- **Interface:**
+    - In narrow panels, text that broke one letter per line or was left as “…” is now handled by one rule in every language. A word that fits on a line is never cut in the middle (only a word longer than a line is split), and when a label has no room, its controls move to the line below.
+    - The hover mark on row-end icons such as ↺, ⋯ and × no longer spills outside the row, and hovered spots on Liquid Glass are easier to see.
+    - The share page's properties popover opens beside its row and stays inside the window, and the right-click menu opens at the pointer.
+    - With effect names switched to English terms, names that stayed in the app language (color and tone, lens dust, blur and others) now change too, and search finds the same names.
+    - There is a way back to the main window from the node editor and script editor opened in separate windows, and the buttons at the ends of both editors' toolbars now look and sit the same.
+    - The camera popover opens small at its content height and remembers the height you set by dragging.
+    - Diagnostics entries wrap to show their whole text, and numbers in the status line and performance table no longer shift in width when they go from one digit to two.
+    - Alignment and button shapes were refined in the expression menu, Add pose, drop-down rows, this PC's address, pendulum presets, hand rest poses, the license card, the pro mocap icons, adding RTMP targets, the web companion, animation layers, the output list and the photo card (one resolution row), and the Motion tab has a new **Physics** group for pendulums and tail physics. Descriptions of the selected option are now tooltips shown on hover instead of a line that is always visible.
+    - Jumping to a search result now waits until the list row appears.
+    - Settings folder and avatar folder paths in narrow panels no longer break in the middle of a folder name, and Japanese folder names no longer break in the middle of a katakana word.
+
 ## 2026/12/07 — v4.0.3
 
 - **Interface:**
