@@ -154,14 +154,14 @@
 </li>
 <li>直播平台：<ul>
 <li>简易设置规则的文字条件可以选择 匹配方式（包含、精确匹配）。</li>
-<li>规则触发器新增 SOOP 挑战任务、YouTube Live（聊天、超级留言、会员）、Toonation、Twip 和 Bilibili（弹幕、礼物、醒目留言、舰长）。在简易设置向导中也可以设置 打赏提醒（Toonation、Twip）。</li>
+<li>规则触发器新增 SOOP 挑战任务、YouTube Live（聊天、超级留言、会员）、Toonation 和 Bilibili（弹幕、礼物、醒目留言、舰长）。在简易设置向导中也可以设置 打赏提醒（Toonation）。</li>
 <li>YouTube Live 卡片会显示 每日配额 的使用量，快用完时会发出警告。安静时节省配额（默认开启）会在聊天冷清时拉长检查间隔。</li>
 <li>Bilibili Live 卡片可以在 网页弹幕 和 官方 Open Live 之间选择 连接方式。</li>
 <li>新增 抖音直播 卡片。目前可以用 模拟模式 模拟事件来试用规则和节点，暂时还无法接收真实直播的事件。</li>
 <li>SOOP 打赏的星气球单位会按应用语言显示。</li>
-<li>连接界面和直播设置使用 YouTube、bilibili、Toonation、Twip 和 Douyin 各自的服务标志。Twip 使用其官方 X 个人资料图片中的标志。</li>
+<li>连接界面和直播设置使用 YouTube、bilibili、Toonation 和 Douyin 各自的服务标志。</li>
 <li>直接直播的默认连接列表新增 YouTube。已有设置中有空位时也会添加 YouTube，并保留你创建的连接。</li>
-<li>Toonation 和 Twip 连接在 HTTP 响应超时后会重试，不再停留在停止状态。无效的 YouTube 连接信息也不会更改已有连接设置或所选视频。</li>
+<li>Toonation 连接在 HTTP 响应超时后会重试，不再停留在停止状态。无效的 YouTube 连接信息也不会更改已有连接设置或所选视频。</li>
 <li>关闭一个直播平台时，只要其他连接仍开启就会保留节点图动作；关闭最后一个连接时会清理仍在保持的动作。</li>
 <li>YouTube、bilibili 和 TTS 也会在错误提示中区分请求超时与用户主动取消。</li>
 </ul>
@@ -381,7 +381,7 @@
 <p>3D 屏幕（网页浏览器与本地视频）： 场景屏幕道具新增实时网页浏览器（URL/HTML、自定义 CSS、透明背景、前进/后退/刷新/缩放/静音/点击与滚动交互）以及本地视频播放源。</p>
 </li>
 <li>
-<p>直播平台联动扩展： 在 Twitch、CHZZK、SOOP、Discord 之外，新增 Bilibili 直播（实时弹幕、礼物、醒目留言、大航海舰长及 4 个专用节点）、Toonation 与 Twip 实时打赏中继，以及 SOOP 对战任务支持。</p>
+<p>直播平台联动扩展： 在 Twitch、CHZZK、SOOP、Discord 之外，新增 Bilibili 直播（实时弹幕、礼物、醒目留言、大航海舰长及 4 个专用节点）、Toonation 实时打赏中继，以及 SOOP 对战任务支持。</p>
 </li>
 <li>YouTube 直播联动（测试版）： 支持实时聊天、SuperChat 与会员事件联动。目前正在进行 Google OAuth 应用审核，审核完成前可通过联系我们登记测试账号或使用个人 YouTube Data API v3 密钥进行体验。</li>
 <li>内置直播转盘与角色表面贴花： 新增支持权重概率、打赏金额触发、队列、JSON/CSV 记录、叠加层与节点的内置转盘，以及让投掷物和贴纸直接贴合在形象表面的角色贴花系统。</li>

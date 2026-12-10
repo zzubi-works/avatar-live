@@ -90,14 +90,14 @@ Changes in each Avatar Live release, starting with the latest update.
     - Simple setup rules have a new **Proportions** action that changes the body proportions for a while when an event comes in and returns them automatically.
 - **Broadcast platforms:**
     - Text conditions in Simple setup rules can choose a **Match** mode (contains or exact).
-    - Rule triggers now include SOOP **battle missions**, YouTube Live (chat, Super Chats, memberships), Toonation, Twip and Bilibili (danmaku, gifts, Super Chats, captains). The Simple setup wizard can also set up **Donation alerts** (Toonation, Twip).
+    - Rule triggers now include SOOP **battle missions**, YouTube Live (chat, Super Chats, memberships), Toonation and Bilibili (danmaku, gifts, Super Chats, captains). The Simple setup wizard can also set up **Donation alerts** (Toonation).
     - The YouTube Live card shows your **Daily quota** use and warns when it is nearly used up. **Save quota when quiet** (on by default) checks less often while chat is quiet.
     - The Bilibili Live card lets you choose the **Connection**: **Web danmaku** or **Official** Open Live.
     - A new **Douyin Live** card can, for now, pretend events in **Test mode** so you can try your rules and nodes; it cannot receive events from a real broadcast yet.
     - SOOP's star balloon unit in donations now shows in the app's language.
-    - Connection screens and broadcast settings show the service logos for YouTube, bilibili, Toonation, Twip and Douyin. Twip uses its official X profile logo.
+    - Connection screens and broadcast settings show the service logos for YouTube, bilibili, Toonation and Douyin.
     - YouTube is included in the default direct-streaming connection list. It is also added to existing settings when a slot is available, preserving your custom connections.
-    - Toonation and Twip connections now retry after an HTTP timeout instead of remaining stopped. Invalid YouTube connection details no longer change the existing connection settings or selected video.
+    - Toonation connections now retry after an HTTP timeout instead of remaining stopped. Invalid YouTube connection details no longer change the existing connection settings or selected video.
     - Turning off one broadcast platform keeps graph actions running while another connection is enabled. Turning off the last connection clears actions that were being held.
     - YouTube, bilibili and TTS also distinguish request timeouts from user cancellation in their error reporting.
 - **Connection error messages:**
@@ -270,7 +270,7 @@ Changes in each Avatar Live release, starting with the latest update.
 - **Pendulum & Tail Physics + 3D FFD Lattice Deformation:** Added multi-bone 1D/2D/3D pendulum physics, emotion-responsive procedural tail physics, 3D FFD lattice deformation (with graph nodes), 5 seamless AFK idle loops, and automatic VRM 1.0 non-normalized bone normalization.
 - **3D Screens (Live Web Browser & Local Video):** Added live web browser screens (URL/HTML, custom CSS, transparency, navigation/zoom/mute/click & scroll controls) and local video playback on 3D scene screen objects.
 
-- **Expanded Stream Platform Integrations:** Added **Bilibili Live** (real-time danmaku, gifts, SuperChat, guard memberships, and 4 graph nodes), **Toonation** and **Twip** live donation relays, and SOOP Battle Mission alongside Twitch, CHZZK, SOOP, and Discord.
+- **Expanded Stream Platform Integrations:** Added **Bilibili Live** (real-time danmaku, gifts, SuperChat, guard memberships, and 4 graph nodes), **Toonation** live donation relay, and SOOP Battle Mission alongside Twitch, CHZZK, SOOP, and Discord.
 - **YouTube Live Integration (Beta):** Supports live chat, SuperChat, and membership events. Google OAuth app verification is currently in progress; until verification completes, it can be used via **test-account registration upon inquiry** or with **your own YouTube Data API v3 key**.
 - **Built-in Stream Roulette & Character Surface Decals:** Added a built-in weighted roulette with donation triggers, FIFO queue, JSON/CSV history, overlay, and graph nodes, plus character surface decals that stick thrown items and stickers directly onto the avatar.
 - **18 Native Share GPU Filters & 3-Column Director Split Output:** Expanded the native screen-share engine to 18 GPU layer filters (including Blur, Glow/Drop Shadow, Outline, Vignette, Rounded Corners, Scroll, and Invert). Director mode adds 7 split-screen layouts (including 3-column split), sequence auto-switching, per-camera render masks, per-camera render scale (0.5x–2.0x), per-camera NDI output, and dual transparent Spout2 modes.
