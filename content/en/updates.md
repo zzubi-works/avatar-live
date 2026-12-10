@@ -2,6 +2,17 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/10 — v4.0.5
+
+- **Content packs (DLC):** Basic can now run DLC content packs. A pack runs only as its signed files, and a pack whose files were changed stops running. Edited packs work only with Pro and stop when the Pro license ends.
+- **Toonation donations:** Fixed the app being unable to connect after Toonation changed its alert page and moved its alert server. It now connects to the new server, shows every donation (only the first one appeared before), and never shows a donor's login account in place of the name. You can check it with Toonation's own test-alert button.
+- **Douyin connection:** The Douyin connection cannot receive real live events yet, so it now shows “Coming soon” and can no longer be turned on or sent test events.
+- **Photo filters (new in Pro):** Photo filters such as light, ambient occlusion, bokeh, grading, art styles, lens, film, masks and look slots are now available on the Effects card under **Studio › Background·Lighting·Effects**. **Studio › Photo & Recording** gains animated photos (GIF/APNG), saved photos and saved looks (all Pro).
+- **Saving poses:** Saving as a new pose now keeps the tracking you have on (face, head, arms, fingers, body) in the pose, and the choices of the pose you were editing are left alone.
+- **Head lean:** Fixed the body leaning forward and back when the head turned left and right after turning “Look at the camera” on and off. Since 4.0.2 the head sway was copied into the multi-bone pendulum when an avatar was first loaded, and head yaw was read there as sideways drive. The copy is now handed back to the sway once, the two engines never run together, and a pendulum you turn on yourself stays yours.
+- **Body-proportion deformation (Built-in rendering):** Body-proportion deformations such as “Big head” and “Flatten” no longer re-skin the avatar on every render, which lowers their cost.
+- **Interface:** Fixed the effects drawer layout in Japanese and Chinese, where a switch wrapped to the next line and a header split onto two lines.
+
 ## 2026/12/09 — v4.0.4
 
 - **Body-proportion deformation (Built-in rendering):** Fixed body-proportion deformations such as “Big head” and “Flatten” changing only the shadows while the avatar itself looked unchanged. This now works with every shader, Poiyomi included, and hair, ears, tails, ornaments attached to the head and effects such as breath follow the deformation too.
