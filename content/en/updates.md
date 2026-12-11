@@ -2,6 +2,22 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/12 — v4.0.6
+
+- **Photo shading:** Fixed the window's shading darkening on every photo and taking a few seconds to recover. Taking a photo cleared the light the indirect lighting (Radiant GI) had built up. Also fixed a large photo keeping photo-sized graphics memory afterwards.
+- **Rim light (Pro):** Fixed the photo filters' **Rim light** and **Backlight** drawing lines along edges inside the character, such as hair strands, eyes, clothing folds and the side of an object in front of it. The light now follows only the character's outer silhouette.
+- **Long MCP proposals:** A long change proposal from your AI no longer sends you to Settings › MCP. The whole proposal scrolls in the confirmation window, where you can apply or reject it. Fixed the Settings page staying stretched after you answer, and reviewing a script pack now brings you back to the page you were on.
+- **MCP: apply without asking:** **Settings › MCP · connect your AI** has a new **Apply changes without asking** switch (off by default). When it is on, changes from your AI that can be undone apply at once, and a notice with an Undo button stays for 12 seconds. Actions that cannot be undone and script packs still ask.
+- **MCP posing (Pro):** Your AI can read the pose of the avatar you are editing, turn joints one by one, lay the body down or on its side, reach a hand or foot to a point, and save the result as a new pose. It works like the app's own pose editing and goes through approval and undo.
+- **Brightness and vignette merged:** The **Post-processing** card's exposure and vignette are merged into the **Post effect**'s brightness and vignette, and these two now work in Basic too. A scene's old exposure and vignette values move to them once when the scene is opened. The post-processing vignette's smoothness, roundness and rounded options are gone, and a scene that used exposure together with a tone mapper may look slightly different. The Post effect's “Saturation” is renamed **Vibrance**, which is what it does.
+- **URP colours:** In URP mode, fixed levels not matching Built-in mode, the vignette brightening the edges, and the tint, bloom tint, flare tint and night-vision colour coming out paler.
+- **Photo mode:** The **Studio › Photo & Recording › Camera screen** card has a new **Photo mode** switch. Lighting you change while it is on is only for the shoot: turning it off puts the lighting from before back, and it is never saved. It covers the lights of every avatar in the scene.
+- **Horizon backdrop:** The **Background** card has a new **Horizon backdrop**: a floor that curves up into the wall behind the avatar with no edge. You can set the curve radius, the distance to the wall, the size, and the top and bottom colours.
+- **Lower-body tracking in poses:** A saved pose's tracking settings have a new **Hips and legs** switch (off by default). When it is on, the upper body keeps the pose while the hips and legs follow VMC lower-body (full-body tracker) tracking.
+- **Built-in hand shapes:** The 20 built-in hand shapes can be picked in the animation settings' hand pose list and in the graph's hand pose choices.
+- **Lights and camera:** Adding a light, choosing a lighting preset and duplicating a light can be undone. Lights that follow the camera, such as the eye catchlight and ring light, are sized for the broadcast camera while you are on air. A VMD camera turn of 180° or more survives a hand edit, live symmetry changes only the twins of the bones you edit, and a focus click on the camera screen is lighter.
+- **Interface:** Fixed colour wheel names being cut short with “…” in a narrow drawer. Photo mode and the horizon backdrop can be found by search.
+
 ## 2026/12/10 — v4.0.5
 
 - **Content packs (DLC):** Basic can now run DLC content packs. A pack runs only as its signed files, and a pack whose files were changed stops running. Edited packs work only with Pro and stop when the Pro license ends.
