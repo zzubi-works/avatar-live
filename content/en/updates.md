@@ -2,6 +2,13 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/14 — v4.0.7
+
+- **Orthographic view:** Fixed hair and outline edges breaking up into saw teeth in the orthographic view and flickering as the avatar moves. Since 4.0.0 the work camera drew out to the far clip (5000 m by default), which left the orthographic view short of depth precision. The orthographic view now draws no farther than 200 m. The perspective view and your saved setting are unchanged.
+- **Depth of field:** Fixed the depth of field blurring the avatar's transparent parts, such as a veil or hair tips, as much as the background when the background is a solid colour or a green screen. Transparent parts are now in focus by their own distance.
+- **Expressions menu:** Fixed an Int toggle in the expressions menu showing as off after you turned it on, and not turning off when pressed again, on avatars whose layers hold a parameter of the same name with different types.
+- **MCP undo and photo mode:** Fixed AI changes made before photo mode no longer being undoable after photo mode ended. AI changes made in photo mode cannot be undone once it ends, so they leave the undo list and the next Undo takes the change before them. A change made before photo mode can be undone after photo mode ends.
+
 ## 2026/12/12 — v4.0.6
 
 - **Photo shading:** Fixed the window's shading darkening on every photo and taking a few seconds to recover. Taking a photo cleared the light the indirect lighting (Radiant GI) had built up. Also fixed a large photo keeping photo-sized graphics memory afterwards.
