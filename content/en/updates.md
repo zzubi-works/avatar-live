@@ -2,6 +2,12 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/15 — v4.0.8
+
+- **SteamVR:** Fixed turning on the SteamVR switch asking "SteamVR is not running" while SteamVR was running. A running SteamVR is now detected two ways, and the screen no longer freezes while it checks. Checking never starts SteamVR when it is off.
+- **Depth of field in the orthographic view:** Fixed the avatar fading into a grey blur when you switched to the orthographic view with depth of field on. In the orthographic view the avatar in focus now stays sharp and only the background blurs. Other screen effects that use depth also work correctly in the orthographic view.
+- **Rim light (Pro):** The photo filters' **Rim light** now follows the light's direction. Turning **Azimuth** lights only the edges facing the light, and raising **Elevation** gathers it toward the top edges. A light behind the character lights the whole outline; a light on the camera's side shows almost no rim. **Backlight** still lights the whole outline whatever the direction.
+
 ## 2026/12/14 — v4.0.7
 
 - **Orthographic view:** Fixed hair and outline edges breaking up into saw teeth in the orthographic view and flickering as the avatar moves. Since 4.0.0 the work camera drew out to the far clip (5000 m by default), which left the orthographic view short of depth precision. The orthographic view now draws no farther than 200 m. The perspective view and your saved setting are unchanged.
