@@ -2,6 +2,20 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/17 — v4.0.10
+
+- **Live Deco 3D drawing:** Drawing on the character now works on avatars where the ink did not show. On avatars slimmed by an optimizer, on scaled-up avatars and in views with anti-aliasing on, the ink stays where you drew it. The app no longer slows down while or after drawing in 3D.
+  - Each part gets a paint space sized to it, so a whole avatar can be painted within the memory limit. When memory runs short the resolution steps down instead of the stroke being refused, and when a part can't be painted the 3D card's status line says why.
+  - The 3D card shows the brush list too. Brushes the surface can't draw are greyed out, and with such a brush chosen in 2D, 3D strokes use the basic brush. Choosing a brush sets the 3D size, hardness and opacity to that brush's values (the basic brush's values for a brush the surface can't draw).
+  - A stroke over a cut-out in clothing (a see-through part) paints the body behind it.
+  - Drawing on the character is in saved photos and moving photos; 8K photos get the drawing without its glow.
+  - Stickers attached to a character's surface also sit in place on scaled-up avatars.
+- **Sticker and picture names:** The sticker list, frames made from stickers and the image stamp's row show the file name you picked, also after re-applying a look slot. A duplicated sticker gets a name of its own. Several pictures added at once are spread inside the photo area instead of stacked. The image stamp keeps your picture after you use another brush.
+- **Cut-off buttons and labels:** The drawing card's layer buttons, the saved photo editor's buttons and the cut frame's buttons wrap to the next line in a narrow panel instead of being cut off. The sequencer camera card's **Playback** no longer shows only "…", and the cut frame cell's position sliders now say they move the photo inside the cell.
+- **Photos:** The app hitches far less when taking a large photo with **Save depth for editing** on. The photo card's file name example (**Saved as …**) follows the chosen size and the current time.
+- **Camera work:** Adding a checkpoint while **Follow track** is on turns following off, so the checkpoint is the view you see.
+- **Traditional Chinese:** The sequencer's motion labels and bone names, and notices, no longer show in English when the app is in Traditional Chinese. Discord mini-games and reaction replies come in Traditional Chinese too, also to Discord users with a Traditional Chinese locale.
+
 ## 2026/12/16 — v4.0.9
 
 - **Live Deco (new pack):** Live Deco is for decorating the live picture, not only photos: draw on the screen or straight onto the avatar, put stickers on the screen or attach them to the avatar, and use all of it in streams and recordings. It is a separate purchase on BOOTH and works with Basic and Pro; enter the order number in the existing code field to unlock it, and without it nothing of the pack shows in the app. The page that was called **Decorate** is now **Live Deco**.
