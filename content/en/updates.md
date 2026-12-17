@@ -2,6 +2,26 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/17 — v4.0.11
+
+- **Studio photo:** The example under the photo card's **File name** (**Saved as …**) no longer flips between one line and two as the seconds change, so the rows below it stop moving up and down. The example's time is taken again when you change the name or the size.
+- **Devices › Webcam:** In "running · 23 ms" the word "running" no longer shifts sideways as the number changes. The phone's and headset's fps, Ultraleap's fps and the VMC receive rate behave the same.
+- **Saved photos:** Fixed the app freezing when the card opens and while you scroll it. Thumbnails are read in the background and fill in as they are ready.
+  - It no longer freezes when you click a photo to see it large or open its editing either. While it is read, the list's thumbnail is shown large.
+  - The same goes for folders on a network drive (NAS).
+  - A broken picture does not freeze the app, and it is read again a moment later.
+- **Camera screen:** Fixed the look changing when you turn **Show** on. The camera screen's **Exposure**, **Filter** and **Night mode** are now added on top of the scene's own adjustments. The scene's post-processing layer and anti-aliasing are no longer switched on or changed behind your back.
+  - When the scene's colour grading is off, the filter's and night mode's colours are not added, and the reason is shown under the filter.
+- **Camera and avatar jitter:**
+  - In **Orbit** mode, fixed the picture jumping for a frame or staying slightly tilted after a view change, framing, a saved view or a camera command. The orbit keeps the angle it was placed at.
+  - Fixed the camera staying tilted when you change the view right after switching from **Free look** to **Orbit**.
+  - Fixed the head jumping at the moment a Live Deco 3D stroke ends. It now eases back smoothly.
+  - Reduced the slowdown while drawing in 3D. On densely built parts such as the body, long strokes slow down less, and the hitch when a stroke ends is smaller.
+- **Less hitching:** Reduced the hitch when you first open Studio's **Effects** card with the **Upscaler** not in use (about 1.6 seconds), when you open **Library** on the **Objects** card, and when you first open the **Motion Sequencer**.
+  - Also removed the hitch right after you pick a 4K or 8K picture under **Background** › **Image**. If a picture can't be read, the reason is shown (missing, in use by another program, no permission, not a PNG or JPG), and it is read again when the file appears or changes. It comes back even when the NAS connects late.
+- **MCP lighting:** `lighting.*` for your AI now also handles the lights and groups inside an avatar's groups: listing, editing, deleting, adding, moving to a group, effects and switches. An avatar's light is saved in that avatar's file. A script pack cannot put a light into an avatar's file, so adding a light to an avatar's group or moving a studio light into one is refused for it.
+- **Lighting panel:** Fixed a studio light going dark when you drag it into the group of the avatar beside yours in **Lighting**.
+
 ## 2026/12/17 — v4.0.10
 
 - **Live Deco 3D drawing:** Drawing on the character now works on avatars where the ink did not show. On avatars slimmed by an optimizer, on scaled-up avatars and in views with anti-aliasing on, the ink stays where you drew it. The app no longer slows down while or after drawing in 3D.
