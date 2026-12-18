@@ -2,6 +2,13 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/18 — v4.0.12
+
+- **Studio photo › Crop:** Fixed photos still being taken at the old crop area and resolution after you turned **Crop** on and then off. With it off, a photo now takes the whole view at the resolution you picked. Turn it on again and the crop area you used comes back.
+- **Moving photos (GIF/APNG):** Fixed them being recorded at a different camera angle than the Studio view or the MP4. They now record the same picture as the MP4, also with **Director** on and with a portrait or square camera screen. Also fixed GIF and APNG coming out brighter than the MP4 with **Director** on.
+- **Cameras › Director:** Fixed the preview window that opens with **Director** on blocking the bottom toolbar's or the camera screen's buttons when it overlapped them, so they could not be pressed. The window now sits clear of the bottom toolbar, and clear of the camera screen's buttons and bars when there is room. Its size and shape are unchanged.
+- **Live Deco:** The **Live Deco** icon in the left menu was the same as **Effects**. It is now a pen.
+
 ## 2026/12/17 — v4.0.11
 
 - **Studio photo:** The example under the photo card's **File name** (**Saved as …**) no longer flips between one line and two as the seconds change, so the rows below it stop moving up and down. The example's time is taken again when you change the name or the size.
