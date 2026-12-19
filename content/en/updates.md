@@ -2,6 +2,14 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/19 — v4.0.13
+
+- **Devices › Microphone:** Fixed **Nearly silent** showing every time you paused for 3 seconds when your microphone goes through noise removal, which silences the gaps between words. Once a microphone has picked up your voice, pauses no longer raise the warning. A microphone that sends no sound from the start (muted, or gain at zero) is still flagged.
+- **Studio › Objects › Floor grid:** Light shadows from your avatar and 3D objects now fall on the floor. With a transparent background, the shadows come out semi-transparent too. Shadows come from lights with **Lights the room** on and follow that light's shadow setting; apart from the shadows the picture is as before.
+- **Moving photos (GIF/APNG) · transparent background:** Fixed the camera angle and region going wrong with a transparent background while the **Director** was on air or the output shape differed from the window. With a transparent background they now take the same picture as without it, with only the background left out. Live Deco follows the same rule as MP4 recording: drawings hidden from the broadcast are not in GIF/APNG either.
+- **Split Screen › Crossfade:** Fixed the crossfade being recorded longer than set when the recording skipped frames (for example a 60 fps stage recorded at 30 fps). It now takes the length you set.
+- **DLC and licenses:** DLC you register is now bound to your license instead of your PC. Move your license to a new PC and your DLC comes with it, with no code to type again. DLC already registered to another license is not registered, and you are asked to contact support. A license is needed to register DLC. The DLC you have now keeps working.
+
 ## 2026/12/18 — v4.0.12
 
 - **Studio photo › Crop:** Fixed photos still being taken at the old crop area and resolution after you turned **Crop** on and then off. With it off, a photo now takes the whole view at the resolution you picked. Turn it on again and the crop area you used comes back.
