@@ -2,6 +2,13 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/21 — v4.0.14
+
+- **Node graph › Look at a target:** New nodes **Change gaze for a while** and **Reset gaze** change an avatar's gaze from a graph. For a set time they change what it looks at (the camera, another avatar, or nothing), the gaze strength, and how it looks (eyes only, or eyes and head). When the time is up, the reset node runs or the graph is turned off, the gaze eases back to the avatar's settings. Nothing the nodes change is saved. Use them to turn the gaze off or point it elsewhere only during an animation or IK scene. While a graph is changing the gaze, the **Look at a target** card says so in one line.
+- **Node graph › Help text and notes:** Fixed the last line of node input help and of note nodes being cut off in Chinese and Japanese (and in a few places in Korean). The boxes now fit the font they are drawn in. The avatar picker's default now reads **Controlled avatar**, which is no longer cut off.
+- **Node graph › Simple setup and templates:** Fixed some nodes overlapping when a graph made by Simple setup was opened in the editor. Graphs of new or edited rules, and template graphs, are laid out to the nodes' sizes when they first appear. If a graph made earlier overlaps, tidy it with **Format layout** in the editor menu.
+- **Node graph › Separate window:** With Basic, moving or zooming the node editor opened in a separate window no longer shows a license error and stops syncing.
+
 ## 2026/12/19 — v4.0.13
 
 - **Devices › Microphone:** Fixed **Nearly silent** showing every time you paused for 3 seconds when your microphone goes through noise removal, which silences the gaps between words. Once a microphone has picked up your voice, pauses no longer raise the warning. A microphone that sends no sound from the start (muted, or gain at zero) is still flagged.
