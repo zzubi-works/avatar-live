@@ -2,6 +2,12 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/22 — v4.0.15
+
+- **Studio › Effects › Post-processing:** Fixed bloom and film grain barely changing the picture when switched on. The effect values the Spot Light preset brought were too weak to show on toon avatars. A new scene now starts with only color grading on, and bloom and film grain start at values that show as soon as they are switched on. The first picture looks almost the same. A scene still holding the old Spot Light values takes the new ones. A scene where you changed any effect value or applied an effects preset keeps the values of the effects that are on, so its bloom and film grain may still be as faint as before.
+- **Node graph › Motion sequence (Pro):** New nodes **Play motion sequence** and **Stop motion sequence** play and stop a sequence saved in the Motion Sequencer, together with its camera track (VMD cameras too) and its music. The nodes play nothing while the Motion Sequencer is open. The motion and the music start together, and **When it ends** carries on to the next node once the sequence is over. Afterwards the camera can go back to where it was or stay on the last shot. While a sequence plays, its music takes the place of the app's music, and your song comes back when it ends.
+- **Motion Sequencer › Music (Pro):** Give a sequence its own music with **Music…** in the Motion Sequencer's file menu, and take it off with **Remove the music**. The sequencer and the motion player then play that music in step with the motion.
+
 ## 2026/12/21 — v4.0.14
 
 - **Node graph › Look at a target:** New nodes **Change gaze for a while** and **Reset gaze** change an avatar's gaze from a graph. For a set time they change what it looks at (the camera, another avatar, or nothing), the gaze strength, and how it looks (eyes only, or eyes and head). When the time is up, the reset node runs or the graph is turned off, the gaze eases back to the avatar's settings. Nothing the nodes change is saved. Use them to turn the gaze off or point it elsewhere only during an animation or IK scene. While a graph is changing the gaze, the **Look at a target** card says so in one line.
