@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: October 9, 2026 (Last updated: December 1, 2026)
+Effective date: October 9, 2026 (Last updated: December 23, 2026)
 
 In providing Avatar Live and Curious Bobby - Avatar Exporter (the "Software"), Curious Bobby Co. (the "Company") processes only the minimum information necessary.
 
@@ -12,7 +12,13 @@ In providing Avatar Live and Curious Bobby - Avatar Exporter (the "Software"), C
 - Avatar files and screen share video
 - VRChat account information
 
-These inputs are used only within the user's PC to move the avatar. Avatar Exporter does not transmit any information.
+Normal avatar control is processed on the user's PC. When video output or a remote session is turned on, the selected video, or tracking and control data such as pose and facial expression, is sent to the other person's PC or the receiving program.
+
+If the user separately agrees to send avatar data in a remote session, the data needed to display the avatar on the other person's PC is transmitted between the participants. This data is encrypted and stored as a temporary session cache on the host and receiving PCs. In normal use, the original avatar cannot be recovered or used separately from the encrypted cache alone. When the session ends or the user leaves, the temporary cache is deleted and the decryption keys are discarded.
+
+Real-time pose, facial expression, and control messages are separate from the transmission of avatar display data, and the same end-to-end encryption does not apply to them. For details, see [Session Data Notice](09-broadcast.md#session-data-notice).
+
+Avatar Exporter does not transmit any information.
 
 ## 2. Information we process and its purposes
 
