@@ -24,16 +24,17 @@ Avatar Exporter does not transmit any information.
 
 | Category | Items | Purpose |
 |---|---|---|
-| License | License information, device and installation identifiers, app version, IP address and time of access | License verification, management of the one-person-one-device rule, prevention of unauthorized use |
-| Updates | License information, app version | Providing new versions |
+| License | License information, device and installation identifiers, app version, app build information (build number and a hash of the build's file list), connection records and their numbers, IP address and time of access | License verification, management of the one-person-one-device rule, confirming that the app is a released build, prevention of unauthorized use |
+| Updates | License information, app version, app build number | Providing new versions |
 | Error reports | What the user writes, contact details (optional), diagnostic information (excluding file paths and account names), app logs | Analyzing errors and responding — only when the user clicks "Send" |
 | Purchases | Buyer and payment information | Processed by BOOTH (pixiv Inc.); the Company does not receive payment information |
 
-The Company does not use this information for any purpose other than those stated above, and does not track users for advertising or marketing purposes.
+The Company does not use this information for any purpose other than those stated above, and does not track users for advertising or marketing purposes. If the connection records suggest use such as license sharing, a member of staff reviews it. A license is never stopped automatically on the basis of these records alone.
 
 ## 3. Retention period
 
 - License information: while the license is valid, and for the period necessary to handle disputes and prevent unauthorized use
+- Connection records: 90 days. Records older than 90 days are deleted once a day
 - Error reports: for the period necessary to resolve the problem
 - Where laws and regulations require retention, for the period so required
 
