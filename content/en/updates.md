@@ -2,6 +2,23 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/25 — v4.0.17
+
+- **Christmas Streaming Studios › GPU load:** With the room open, the app uses about 27% less GPU time in "Fireplace Living Room" and about 19% less in "Attic Bedroom" (1080p, default lighting). This change does not alter how the rooms look, and you do not need to download the room pack again. How much you save depends on your graphics card and settings.
+- **Streaming studio rooms › chair position:** Move the chair with "Chair front/back" and "Chair left/right". Reset it and it follows the avatar on its own again.
+- **Busy PCs:** Fixed the app freezing for several seconds at a time while the PC is busy.
+- **Settings › MCP · connect your AI › Claude Desktop:** Addressed the "Invalid character in chunk size" error that kept some PCs from connecting. **If you already installed the extension, update the app, then press "Install extension" for Claude Desktop under "Add to your AI app" again.**
+- **Streaming studio rooms › hands and mouse on the desk:** Fixed some avatars' hands not going to the keyboard, and the mouse on the desk sliding by itself while the hands rest.
+- **Christmas Streaming Studios › desk:** Fixed the desk looking pitch black behind the hands and the keyboard. You do not need to download the room pack again.
+- **Studio › Scene › Room › Lights the avatar too:** Turning it off now also turns off the light the streaming studio rooms shine on the avatar alone.
+- **Streaming studio rooms › brightness after closing a room:** Fixed items and screens in the scene staying darker than before after a room was closed.
+- **"URP" mode › screens in the scene:** Fixed screens (pictures, monitor captures and so on) not showing while "Receive lighting" is off.
+- **Motion Sequencer and Motion Player › MMD motions with a camera:** Fixed avatars briefly disappearing or showing in the wrong place, with their hair dragged along, at the moment the camera cuts.
+- **Motion Sequencer › Convert to keys (Pro):** Fixed the face changing when overlapping clips were converted to keys while an expression was held.
+- **Node editor › Scripts:** Fixed the code and line numbers not showing on some PCs.
+- **Find settings:** The search now finds "Sitting" and, while a streaming studio room is open, that room's settings.
+- **Avatar Exporter 1.0.13 (updated separately) › avatar thumbnails:** Fixed the face sitting too low in the thumbnails of some avatars. For an avatar you already exported, update Avatar Exporter and export it again.
+
 ## 2026/12/23 — v4.0.16
 
 - **Studio › Scene › Room › Christmas Streaming Studios (separate pack):** Two rooms made for streaming, "Fireplace Living Room" and "Attic Bedroom", each with a desk, a chair and a chat panel. Enter your BOOTH order number under Settings › License › "Enter another code", then click a room in the room list to download it. "Show the stream's view" frames the room for your stream. You can show or hide each item, set the strength of the fireplace fire, twinkling bulbs, flickering light and keyboard RGB, and set how bright the room's lights are. Snow falls outside the window. The room's own color tone, soft glow and background blur can be turned off with "Room look". The desk height follows your avatar. The rooms open when "Render mode" is "Built-in" (the default). They do not open in "URP" mode yet.
