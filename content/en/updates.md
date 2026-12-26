@@ -2,6 +2,46 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/26 — v5.0.0
+
+- **Menus:** Menus now open as windows inside the app. Open several at once, move them by the title bar and resize them from a corner. They keep their place and size the next time you start the app. You can also move a window out of the app, for example to another monitor.
+- **Hotbar:** The menu bar on the left is now a hotbar. Drag windows, functions and folders into it and change their order. It can sit on the left, at the bottom or on the right. Your quick actions are moved into the hotbar.
+- **Studio:** Studio is now split into the "Scene", "Camera", "Lights", "Effects" and "Capture" windows. Photos and recording are in "Capture". If you cannot find something, press Ctrl+F to search or open "All Features" in the hotbar.
+- **Going back to an earlier version:** If 4.0.17 or earlier saves your settings, the hotbar layout and window positions are lost. Your hotkeys stay.
+- **Beta features:** New features marked "Beta" may not look right on every avatar.
+- **Edit avatar (Pro, Beta):** A new window. Drop in clothes you bought (.unitypackage, .zip) and the avatar wears the ones that fit it. Change the body, such as the head, waist, arms and legs, and the clothes follow. You can also add sway to skirts and hair, and make toggles that show or hide clothes and accessories. Save what it is wearing under "Saved outfits" and change outfits from the hotbar or with a hotkey.
+- **Edit avatar › Colors (Pro, Beta):** Click the avatar to change the color of its hair, clothes and face. Add dyes and patterns, copy the makeup of another avatar, and blend the seam between head and body. Switch saved color combinations from the hotbar or with a hotkey.
+- **Scene › Avatar › Left-click grabs PhysBones and cloth:** You can now pull swaying cloth with the mouse too (Beta).
+- **Motion › Walking (Beta):** Use the keyboard or a controller to make the avatar walk, run, climb stairs and sit on a nearby chair. The camera can follow along.
+- **Motion › Ear motion (Beta):** Animal ears twitch now and then, relax to the sides when you smile and prick up when you are surprised.
+- **Motion › Neat hand shapes:** With hand tracking on, make a rough heart, peace sign or praying hands and the avatar's hands form the neat shape.
+- **Motion › Situations (Pro):** Press "Singing", "Gaming" or "Chatting" to change the hand pose, the held item and the camera at once. Press it again to go back to how things were.
+- **Scene › Posing (Pro):** In "Pose tools", pick a pose, rest a hand on the cheek or waist, and adjust joints and fingers one by one. You can also apply a pose to just the upper body or one arm.
+- **BobbyToon shader:** Avatars that use BobbyToon are drawn with their own shader in "URP" mode.
+- **Broadcast › Connections › Kick (Pro):** React to KICKs, subscriptions, gifted subscriptions and channel points from your Kick channel. Get your stream key from Kick and go live there directly. Kick chat is not received.
+- **Broadcast › Interactions › Donation reactions (Pro):** Switch on a ready-made set, and donations of ₩1,000 or more set off thrown things, a water splash, stickers or a big head. Some sets react more strongly to bigger donations.
+- **Broadcast › Interactions › Donation goal (Pro):** A bar on the screen fills up with every donation.
+- **Broadcast › Connections › Heart rate (Pro):** Show your heart rate on screen, from a heart rate sensor or Pulsoid, and run an action of your choice when it rises. Pulsoid needs one of its paid plans (its trial counts).
+- **Broadcast › Interactions › Saying a phrase (Pro):** Say a phrase of your choice to run an action. It understands Korean, English, Japanese and Chinese, but may miss very short words. Download "Voice recognition" the first time you use it. Voice recognition runs only on this PC.
+- **Broadcast › Interactions › Dice:** 3D dice roll across your stream. Roll them with a hotkey, channel points, a donation or a chat command.
+- **Broadcast studio › Keep for replay:** Switch it on, and while you stream or record you can save what just happened as a video.
+- **Broadcast studio › Stream delay:** Viewers of "Go live" see the stream later, by the time you choose. Discord, OBS and recordings are not delayed.
+- **Camera › Camera sets (Pro):** Choose "Singing", "Chatting" or "Dancing" and several cameras move and take turns on their own.
+- **Scene › Background › 2D set:** A drawn background with walls behind the avatar and things like a desk in front. Change the time of day and switch items on or off. You can add your own pictures too.
+- **Scene › Save to a file:** Put a scene with its pictures, models and videos into one file and take it to another PC. For avatars and room packs, only the names are included.
+- **Effects › Floor reflection:** The floor reflects the avatar like a mirror.
+- **Lights · Effects:** Drag lights around in "Seen from above" and set their colors on a color wheel. Compare the original and the current picture, half and half.
+- **Capture › Photo editor (Pro):** Choose a photo in "Saved photos" and press "Edit" to open it. Adjust the light and color of your photos, crop them, remove blemishes and change just one part with a mask. Lightroom presets can be opened. The original file is not changed. The editor is downloaded once, the first time.
+- **Capture › Signature on photos · panorama:** Add your own text or image to every photo you save. You can also take wide panoramas and 360° photos.
+- **Settings › Add-ons:** Download, update and delete the features and rooms that come separately from the app. The Live Deco pictures are now a separate download too: get them once when you first open Live Deco after updating.
+- **New installs:** The file you download from BOOTH is smaller. If you are updating, the rooms and skies you already have stay, and you do not need to download them again. A new install comes with "Basic sky" only; rooms and other skies are downloaded when you need them.
+- **Motion Sequencer (Pro):** The screen is all new. It gains curve cleanup, bone paths, a fix for sliding feet, joint limits, motion that follows a sound, and USD export.
+- **Loading avatars:** The app freezes less while an avatar is loading.
+- **Live Deco › 3D drawing:** Fixed drawing not working on some avatars while "This part cannot be painted" kept showing.
+- **Christmas Streaming Studios › Room look:** Fixed the GPU load staying the same or even going up when "Room look" was turned off.
+- **Streaming studio rooms › keyboard and mouse on the desk:** Fixed the keyboard and mouse being dragged along when the avatar dances or gestures.
+- **White dots at the avatar's edge:** Fixed rows of white dots along the avatar's edge under a bright backlight.
+
 ## 2026/12/25 — v4.0.17
 
 - **Christmas Streaming Studios › GPU load:** With the room open, the app uses about 27% less GPU time in "Fireplace Living Room" and about 19% less in "Attic Bedroom" (1080p, default lighting). This change does not alter how the rooms look, and you do not need to download the room pack again. How much you save depends on your graphics card and settings.
