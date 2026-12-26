@@ -2,6 +2,18 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/26 — v5.0.1
+
+- **Go live › CHZZK, SOOP:** Fixed streams not connecting with the server addresses that came with the app. A saved old address is replaced by itself. Addresses you typed and your stream keys stay as they are.
+- **Go live › Check the key:** Fixed a wrong stream key being reported as "The platform could not be reached". It now says "The platform does not take this key".
+- **Edit avatar › Clothes (Pro, Beta):** Fixed clothes not being fitted to the body, or turning black, on some avatars.
+- **Broadcast studio:** Fixed the resize handles being cut off and hard to grab when the avatar or the game picture touches the edge of the screen.
+- **Lights, Effects › Original:** Fixed the original view staying on screen when "Original" was released somewhere else. The same goes for the original of a photo in "Saved photos".
+- **Settings › Add-ons:** Fixed another add-on being downloaded when "Cancel" was pressed twice during a download.
+- **Quick settings › Search menus:** Quick settings, which you pull down from the top middle of the window, can now search menus and settings. You can put the search in the hotbar too. Ctrl+F works as before.
+- **Lights › Add light:** Most lights now have the same name in the add window and in the list. You can still search by the old names.
+- **Windows and menus:** Fixed small display flaws, such as buttons lighting up while a slider is dragged across them and windows folding without their motion.
+
 ## 2026/12/26 — v5.0.0
 
 - **Menus:** Menus now open as windows inside the app. Open several at once, move them by the title bar and resize them from a corner. They keep their place and size the next time you start the app. You can also move a window out of the app, for example to another monitor.
