@@ -2,6 +2,12 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/26 — v5.0.2
+
+- **Live Deco › Instant photo:** You can now write and draw on the white border of the instant photo frame. It shows in your stream, recordings and photos too.
+- **Capture › Saved photos › Write:** You can write and draw on photos you have already taken, with your Live Deco brush. "Save edited copy" makes a new copy and leaves the original as it is. Live Deco is required.
+- **Moving frames:** The app now supports six sets of moving frames, sold separately: Live Stream Screens, Inside the Phone, Retro Video, Cute, Game, and Seasons and Celebrations. They work without Live Deco, and on Basic.
+
 ## 2026/12/26 — v5.0.1
 
 - **Go live › CHZZK, SOOP:** Fixed streams not connecting with the server addresses that came with the app. A saved old address is replaced by itself. Addresses you typed and your stream keys stay as they are.
