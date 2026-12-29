@@ -38,4 +38,4 @@ python check_site.py                  # links, anchors, files, the four language
 uv run --no-project --with playwright python tools/verify_site.py http://127.0.0.1:8151   # every page in a browser at three widths
 ```
 
-`make_og.py` redraws the share images from the homepage's title and first picture.
+`make_og.py` redraws the share images from the homepage's title and first picture, in the site's own type (needs playwright).

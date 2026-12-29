@@ -11,6 +11,8 @@ CHAPTERS = [("convert", "App", ()), ("outfit", "Avatar", ("pro", "beta")), ("tra
             ("react", "Broadcast", ("pro", "beta")), ("photo", "PhotoEditor", ("pro",)), ("motion", "Sequencer", ("pro",)), ("video", "VideoEditor", ("soon",)), ("ai", "Settings", ())]
 EDITORS = ("photo", "motion", "video")
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
+ON_BLACK = {"H-01", "H-18", "H-30"}  # films of an avatar alone on the black stage; the others are the owner's scenes and fill the window. Take a name out when its new film comes in
+HERO = os.environ.get("SITE_HERO", "H-01")  # another film for the first screen, to put two versions side by side
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 
 
@@ -26,7 +28,8 @@ def lines(title):
 
 
 def marks(kinds, lang):
-    return "".join('<span class="mark mark-%s">%s</span>' % (k, esc(T[lang][k])) for k in kinds)
+    inside = "".join('<span class="mark mark-%s">%s</span>' % (k, esc(T[lang][k])) for k in kinds)
+    return '<span class="marks">%s</span>' % inside if inside else ""  # they go to the next line together
 
 
 class Page:
@@ -121,11 +124,13 @@ class Page:
         return '<div class="lamp" data-lamp data-frames="%s"><div class="lamp-words">%s%s</div><div class="lamp-face">%s</div></div>' % (srcs, head, map_, lit)
 
     def react(self, c, head):
-        water = self.box("bleed", self.film("H-16", c["alt"]))
+        """H-16 is the owner's street: it fills the window and the words begin at its lower end. H-18, once filmed in a room with a floor, fills the window too."""
+        water = self.film("H-16", c["alt"])
+        top = '<div class="under"><div class="under-show">%s</div>%s</div>' % (water, head) if water else head
         cards = [(self.film(n, alt), '<h3>%s</h3>' % esc(name), kind) for n, kind, (name, alt) in zip(("H-17", "H-18"), ("wide", "wide"), c["tiles"])]
         shown = [x for x in cards if x[0]]
-        small = self.shelf(cards, c["label"]) if len(shown) > 1 else self.box("stage floor", shown[0][0]) if shown else ""
-        return head + water + small + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
+        small = self.shelf(cards, c["label"]) if len(shown) > 1 else self.box("stage floor" if "H-18" in ON_BLACK else "bleed", shown[0][0]) if shown else ""
+        return top + small + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
 
     def photo(self, c, head):
         both = self.compare("H-24-a", "H-24-b", c) if self.there("H-24-a", "H-24-b") else self.blank("H-24", c["alt"])
@@ -206,13 +211,17 @@ class Page:
 
     def html(self, titles, pages_of):
         lang, t, h, c = self.lang, self.t, self.t["hero"], self.t["cta"]
-        hero = ('<section class="hero" id="top"><div class="hero-show">%s</div><div class="hero-text"><p class="eyebrow">%s</p><h1>%s</h1><p class="sub">%s</p>'
+        hero = ('<section class="hero%s" id="top"><div class="hero-show">%s</div><div class="hero-text"><p class="eyebrow">%s</p><h1>%s</h1><p class="sub">%s</p>'
                 '<p class="hero-links"><a class="button white" href="%s">%s</a><a class="more" href="#features">%s%s</a></p></div></section>') % (
-            self.film("H-01", h["alt"], eager=True), esc(h["eyebrow"]), lines(h["title"]), phrases(h["sub"]) if lang == "zh" else esc(h["sub"]), BOOTH, esc(h["primary"]), esc(h["secondary"]), ICON["chev"])
+            "" if HERO in ON_BLACK else " full", self.film(HERO, h["alt"], eager=True), esc(h["eyebrow"]), lines(h["title"]), phrases(h["sub"]) if lang == "zh" else esc(h["sub"]), BOOTH, esc(h["primary"]), esc(h["secondary"]), ICON["chev"])
         faq = '<section class="faq" id="faq"><h2>%s</h2>%s</section>' % (esc(t["faq"]["title"]), "".join('<details><summary>%s%s</summary><p>%s</p></details>' % (esc(q), ICON["chev"], esc(a)) for q, a in t["faq"]["items"]))
-        end = '<section class="end"><div class="hero-show">%s</div><div class="hero-text"><h2>%s</h2><p class="sub">%s</p><p class="hero-links"><a class="button white" href="%s">%s</a></p></div></section>' % (
-            self.film("H-30", c["alt"]), lines([c["title"]]), esc(c["sub"]), BOOTH, esc(c["primary"]))
-        notes = '<div class="foot-notes"><ol>%s</ol><p>%s</p></div>' % ("".join('<li id="note-%d">%s</li>' % (i + 1, esc(n)) for i, n in enumerate(t["notes"])), esc(t["trademarks"]))
+        end = '<section class="end%s"><div class="hero-show">%s</div><div class="hero-text"><h2>%s</h2><p class="sub">%s</p><p class="hero-links"><a class="button white" href="%s">%s</a></p></div></section>' % (
+            "" if "H-30" in ON_BLACK else " full", self.film("H-30", c["alt"]), lines([c["title"]]), esc(c["sub"]), BOOTH, esc(c["primary"]))
+        texts = list(t["notes"])
+        if self.there("H-27-1", "H-27-2"):  # the film in which clothes are put on leaves out the wait, and says so
+            number, more = t["note_wait"]
+            texts[number - 1] += more
+        notes = '<div class="foot-notes"><ol>%s</ol><p>%s</p></div>' % ("".join('<li id="note-%d">%s</li>' % (i + 1, esc(n)) for i, n in enumerate(texts)), esc(t["trademarks"]))
         body = '<main id="main">%s<div id="features">%s</div>%s%s%s%s%s</main>' % (hero, self.chapters(), self.dlc(), self.value(), self.editions(), faq, end)
         return "%s\n<body class=\"home\">\n%s\n%s\n%s\n</body>\n</html>\n" % (
             head(lang, "index.html", t["meta"]["title"], t["meta"]["description"], ["site.css", "home.css"], ["site.js", "home.js"], list(pages_of), dark=True),

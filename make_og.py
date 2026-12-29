@@ -1,60 +1,60 @@
 """Makes the share images (assets/brand/og-<lang>.jpg, 1200x630): the homepage's first screen, the avatar on the dark stage over its title.
 
-    uv run --no-project --with pillow python make_og.py
+    uv run --no-project --with playwright --with pillow --with markdown python make_og.py
 
-The words are content/<lang>/home.json's hero.title, the picture assets/home/H-01.webp. The fonts are Windows' own for each script.
+The words are content/<lang>/home.json's hero.title, the picture assets/home/H-01.webp. The browser draws them, so that they stand in the site's own type.
 """
-import json
+import asyncio
+import base64
+import io
 import os
 import re
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image
+from playwright.async_api import async_playwright
+
+from sitebuild.common import LANGS, esc, load
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-BRAND = os.path.join(ROOT, "assets", "brand")
-FONTS = {"ko": "malgunbd.ttf", "en": "segoeuib.ttf", "ja": "YuGothB.ttc", "zh": "msyhbd.ttc"}
-W, H = 1200, 630
+PAGE = """<!doctype html><html lang="%s"><meta charset="utf-8"><link rel="stylesheet" href="%s"><style>%s
+html, body { width: 1200px; height: 630px; overflow: hidden; background: #000; color: #f5f5f7; }
+img { position: absolute; left: 96px; top: -14px; width: 1008px; max-width: none; }
+i { position: absolute; inset: 0; background: linear-gradient(transparent 262px, rgba(0, 0, 0, .57) 337px, #000 412px); }
+div { position: absolute; inset: auto 60px 46px; text-align: center; font-weight: 600; letter-spacing: -.028em; }
+div:is(:lang(ja), :lang(zh-Hans)) { letter-spacing: -.01em; }
+span { display: block; width: fit-content; margin: 0 auto; white-space: nowrap; transform-origin: 50%% 100%%; }
+.tools { margin-bottom: 12px; color: #d2d2d7; font-size: 38px; line-height: 1.3; } .big { font-size: 72px; line-height: 1.18; }
+</style><img src="data:image/webp;base64,%s"><i></i><div><span class="tools">%s</span>%s</div>"""
+FIT = """async () => { await document.fonts.ready; await Promise.all([...document.images].map(i => i.decode()));
+for (const kind of ['tools', 'big']) { const all = [...document.querySelectorAll('.' + kind)]; let size = kind == 'big' ? 72 : 38;
+  while (all.some(x => x.scrollWidth > 1080 || x.offsetWidth > 1080)) { size--; all.forEach(x => x.style.fontSize = size + 'px'); } }
+await document.fonts.ready; return [getComputedStyle(document.querySelector('.big')).fontSize, [...document.fonts].filter(f => f.status == 'loaded').map(f => f.family)[0]]; }"""
 
 
-def font(lang, size):
-    return ImageFont.truetype(os.path.join(r"C:\Windows\Fonts", FONTS[lang]), size)
-
-
-def fit(lang, text, size, width):
-    while font(lang, size).getlength(text) > width:
-        size -= 1
-    return font(lang, size)
-
-
-def lines(text, lang):
-    """A title that would come out small stands on two lines, broken after its first sentence."""
+def lines(text):
+    """A long title stands on two lines, broken after its first sentence."""
     parts = [p.strip() for p in re.findall(r".+?(?:[.?!。？！]\s*|$)", text) if p.strip()]
-    return parts if len(parts) == 2 and font(lang, 60).getlength(text) > W - 120 else [text]
+    wide = sum(2 if ord(c) > 0x2E80 else 1 for c in text)
+    return parts if len(parts) == 2 and wide > 34 else [text]
 
 
-def og(lang, visual):
-    title = json.load(open(os.path.join(ROOT, "content", lang, "home.json"), encoding="utf-8"))["hero"]["title"]
-    title = [x.replace("\u2060", "").replace("\u200b", "") for x in title]
-    im = Image.new("RGB", (W, H))
-    im.paste(visual, ((W - visual.width) // 2, -14))  # the chin stays above the words
-    shade = Image.new("L", (1, H))
-    for y in range(H):
-        shade.putpixel((0, y), round(255 * min(1, max(0, (y - 262) / 150)) ** .8))
-    im.paste(Image.new("RGB", (W, H)), (0, 0), shade.resize((W, H)))
-    draw = ImageDraw.Draw(im)
-    big = lines(title[1], lang)
-    f = min((fit(lang, x, 72, W - 120) for x in big), key=lambda f: f.size)
-    y = H - 62
-    for x in reversed(big):
-        draw.text((W / 2, y), x, font=f, fill=(245, 245, 247), anchor="ms")
-        y -= round(f.size * 1.22)
-    draw.text((W / 2, y - 6), title[0], font=fit(lang, title[0], 38, W - 120), fill=(210, 210, 215), anchor="ms")
-    im.save(os.path.join(BRAND, "og-%s.jpg" % lang), quality=88, optimize=True, progressive=True)
-    print("og-%s.jpg" % lang, f.size)
+async def main():
+    with open(os.path.join(ROOT, "assets", "home", "H-01.webp"), "rb") as f:
+        picture = base64.b64encode(f.read()).decode()
+    with open(os.path.join(ROOT, "assets", "site.css"), encoding="utf-8") as f:
+        css = f.read()
+    async with async_playwright() as p:
+        browser = await p.chromium.launch(channel="msedge", headless=True)
+        for lang, about in LANGS.items():
+            small, big = (x.replace("\u2060", "").replace("\u200b", "") for x in load(lang, "home.json")["hero"]["title"])
+            page = await browser.new_page(viewport={"width": 1200, "height": 630})
+            await page.set_content(PAGE % (about["html"], about["font"], css, picture, esc(small), "".join('<span class="big">%s</span>' % esc(x) for x in lines(big))), wait_until="networkidle")
+            print("og-%s.jpg" % lang, await page.evaluate(FIT))
+            shot = Image.open(io.BytesIO(await page.screenshot())).convert("RGB")
+            shot.save(os.path.join(ROOT, "assets", "brand", "og-%s.jpg" % lang), quality=88, optimize=True, progressive=True)
+            await page.close()
+        await browser.close()
 
 
 if __name__ == "__main__":
-    picture = Image.open(os.path.join(ROOT, "assets", "home", "H-01.webp")).convert("RGB")
-    picture = picture.resize((round(W * .84), round(picture.height * W * .84 / picture.width)), Image.LANCZOS)
-    for language in FONTS:
-        og(language, picture)
+    asyncio.run(main())

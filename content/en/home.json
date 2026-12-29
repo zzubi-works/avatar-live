@@ -5,7 +5,7 @@
   },
   "hero": {
     "eyebrow": "AVATAR LIVE 5",
-    "title": ["Tracking app, outfit tool, photo editor, reaction plugin.", "Why buy them separately? It’s all right here."],
+    "title": ["Tracking app, outfit tool, photo editor, reaction plugin.", "Why buy them ​separately? It’s all right here."],
     "sub": "The all⁠-⁠in⁠-⁠one studio that runs your VRChat avatar as it is, with no VRM conversion. Basic from ¥1,990.",
     "primary": "Buy", "secondary": "Take a look",
     "alt": "An avatar looking into the camera on a dark stage"
@@ -60,7 +60,7 @@
     },
     "motion": {
       "label": "Motion editing",
-      "title": ["A streaming app that edits motion on a timeline, like Blender?", "Bet you don’t have one."],
+      "title": ["A streaming app that edits motion on a timeline, like Blender?", "Bet you won’t find another."],
       "body": "Bring in an MMD motion (.vmd), refine it **down to the curves and finger joints,** and pin sliding feet in place right here.[^8]",
       "before": "Before", "after": "After", "alt": "An avatar’s feet stepping on the floor", "screen": "The motion sequencer"
     },
@@ -135,9 +135,10 @@
     ]
   },
   "cta": {"title": "Tonight, as that avatar.", "sub": "Windows 10 / 11", "primary": "Get started now", "alt": "An avatar looking into the camera on a night stage"},
+  "note_wait": [2, " Waiting time is shortened on this page."],
   "notes": [
     "VRChat avatars are exported once from the Unity project they were made in. They may look different depending on the shader, and some features are not supported.",
-    "A Pro feature in beta. Results vary with the avatar and the outfit, and outfits made for a different avatar can’t be worn. Waiting time is shortened on this page.",
+    "A Pro feature in beta. Results vary with the avatar and the outfit, and outfits made for a different avatar can’t be worn.",
     "Holding controllers is a Pro feature. Supported: two gamepad layouts, racing wheel, flight stick, two arcade stick layouts, pen tablet, and two rhythm controller layouts.",
     "With Keep for replay turned on, up to the last 5 minutes are saved as a video file while you stream, record, or share your screen. HDR screens are sent converted to SDR. Streaming and publishing videos require Pro.",
     "Multiple cameras are a Pro feature. Six kinds of lights, bloom, and depth of field are also in Basic.",
