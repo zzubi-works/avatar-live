@@ -13,11 +13,11 @@ If you stream from a separate PC, send your avatar's picture over your home netw
 Both PCs must be connected to the same router. OBS on the receiving PC needs a plugin that receives NDI®.
 
 1. On the receiving PC, install [DistroAV](https://github.com/DistroAV/DistroAV/releases), and install NDI Runtime as its instructions say. Then restart OBS.
-2. On the PC with your avatar, open {icon:Output} Output in the hotbar and click “NDI®”.
+2. On the PC with your avatar, open {icon:Output} Output in the hotbar and turn on the switch for “NDI®”.
 
-    ![The NDI setup window](img/g-099.png)
+    ![NDI® opened in the Output window](img/g-099.png#3x4)
 
-3. Choose the picture to send and click “All set”.
+3. To send only your avatar without the room, choose “Avatar only” under “Background” at the top of the window.
 4. In OBS on the receiving PC, add a source with `+` → NDI Source, and choose the one with Avatar Live in its name.
 
 To check the picture without OBS, you can use Studio Monitor from [NDI Tools](https://ndi.video/tools/).

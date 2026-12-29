@@ -77,6 +77,7 @@ While Avatar Live uses your webcam, you can use the same webcam in Discord or VR
 ## If something goes wrong {#trouble}
 
 - The camera doesn't turn on: Check whether another app is using it. Also check the camera permission in Windows Settings.
+- “This camera is not connected.” appears: Plug the webcam back in, or click the name box under “Webcam” and choose another camera. It doesn't switch to another camera by itself.
 - It's on but nothing moves: In “Tracking sources”, check that the part is set to the webcam.
 - Only the arms and hands don't move: If “Face engine” is OpenSeeFace, change it to “Auto”.
 - Tracking keeps dropping: Brighten the room, and sit back a little so your face and hands fit in the picture.

@@ -24,10 +24,10 @@ Record your avatar directly, without OBS. You can make vertical videos and anima
 Record the screen you made in [Broadcast studio](46-broadcast-studio.md) just as it is.
 
 1. In Broadcast studio, choose a game or monitor and place your avatar.
-2. In {icon:Photo} Capture, open “Broadcast recording”.
-3. Click “Record”. Click it again to stop and save.
+2. In {icon:Output} Output, turn on the switch for “Record live”.
+3. Turn off the switch to stop and save.
 
-For a sharper result, raise “Quality” under “Recording settings”. Click “Capture shared screen” to save the same screen as a photo.
+You can also record from “Broadcast recording” in {icon:Photo} Capture. For a sharper result, raise “Quality” under “Recording settings” there. Click “Capture shared screen” to save the same screen as a photo.
 
 ## Add sound {#sound}
 

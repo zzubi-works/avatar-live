@@ -95,13 +95,13 @@ Unity 프로젝트에서 그 부분의 재질과 셰이더를 확인한 뒤 [다
 
 <details markdown="1"><summary>OBS에서 아바타 뒤가 검습니다</summary>
 
-보낼 화면을 「아바타만」으로 바꾸고, OBS의 Spout2 Capture에서 알파를 쓰는 합성 방식을 고릅니다. 순서는 [투명하게 겹치기](41-obs.md#alpha)에 있습니다.
+{icon:Output} 출력 맨 위의 「배경」에서 「아바타만」을 고르고, OBS의 Spout2 Capture에서 알파를 쓰는 합성 방식을 고릅니다. 순서는 [투명하게 겹치기](41-obs.md#alpha)에 있습니다.
 
 </details>
 
 <details markdown="1"><summary>디스코드나 Zoom에 카메라가 안 나옵니다</summary>
 
-그 프로그램을 트레이에서 완전히 끈 뒤 다시 켭니다. 그래도 없으면 {icon:Output} 출력의 「가상 카메라」를 열고 설치하거나 다시 등록하는 단추를 누릅니다.
+그 프로그램을 트레이에서 완전히 끈 뒤 다시 켭니다. 그래도 없으면 {icon:Output} 출력의 「가상 카메라」를 눌러 펼치고, 「설치…」나 「다시 등록…」이 나오면 누릅니다.
 
 </details>
 
@@ -121,7 +121,7 @@ Unity 프로젝트에서 그 부분의 재질과 셰이더를 확인한 뒤 [다
 
 <details markdown="1"><summary>목록에 Avatar Live가 없습니다</summary>
 
-{icon:Output} 출력의 「디스코드」에서 「공유 켜기」를 누른 뒤, 디스코드의 애플리케이션 칸에서 Avatar Live Share Output을 찾습니다.
+{icon:Output} 출력에서 「디스코드」의 스위치를 켠 뒤, 디스코드의 애플리케이션 칸에서 Avatar Live Share Output을 찾습니다.
 
 </details>
 

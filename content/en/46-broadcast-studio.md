@@ -10,13 +10,13 @@ Place your avatar, text, and pictures over a game to make the screen viewers see
 
 ## Make a screen {#make}
 
-1. In the hotbar, open {icon:Output} Output and click “Broadcast studio” on the screen picture.
+1. In the hotbar, open {icon:Output} Output and click “Broadcast”.
 
     ![The Broadcast studio](img/g-107.png)
 
-2. Under “What should viewers see?”, choose “Game or window”, “Whole monitor”, or “Avatar only”.
+2. Under “Sources” on the left, click the arrows next to “My scene only”. Choose “Game or window” or “Monitor”, then double-click what you want to show. To show only your avatar, leave it as it is.
 3. Drag the avatar on the screen to place it, and drag a corner to resize it.
-4. Under “Compositions” at the bottom, click “Save this screen”. Next time, just click its picture to get this screen.
+4. Click `+` next to “Compositions” at the bottom, enter a name, and click “Save”. Next time, just click its picture to get this screen.
 
 When you finish, leave with [[Esc]] or “Close”.
 
@@ -80,7 +80,7 @@ If you have two or more monitors, you can fill one of them with the screen your 
 
 ## Balance the sound {#mixer}
 
-In the sound area at the bottom, set the volume with the sliders, and click a speaker to mute. Use “Add an app” to include sound from another program. If your voice is quiet, raise the microphone's slider above 0 dB. It goes up to +30 dB. If mouth movement and sound don't match, adjust the delay under “Sound details” on that line.
+In the sound area at the bottom, set the volume with the sliders, and click a speaker to mute. Click `+` in the sound area to include sound from another program. If your voice is quiet, raise the microphone's slider above 0 dB. It goes up to +30 dB. If mouth movement and sound don't match, adjust the delay under “Sound details” on that line.
 
 ## If something goes wrong {#trouble}
 

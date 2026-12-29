@@ -11,12 +11,10 @@ related: 34-vr-face, 33-trackers, 09-output
 ## 让 VRChat 角色动起来 {#osc}
 
 1. 在 VRChat 里打开动作菜单，开启 Options → OSC → Enabled。
-2. 在 Avatar Live 的快捷栏打开 {icon:Output} 输出，点按“仅发送动作”。
-3. 打开“VRChat OSC”。
+2. 在 Avatar Live 的快捷栏打开 {icon:Output} 输出，在下方的“仅发送动作”里打开“VRChat OSC”的开关。
+3. 点按“VRChat OSC”展开，选择要发送的内容。
 
     ![仅发送动作](img/g-110.png#3x4)
-
-4. 选择要发送的内容。
 
 | 项目 | 打开后 |
 |---|---|
@@ -29,7 +27,7 @@ related: 34-vr-face, 33-trackers, 09-output
 
 ## 发送到其他应用 {#vmc}
 
-对于能接收 VMC 的应用，打开“VMC 输出”，填入接收应用上标明的“端口”。默认值是 `39540`。如果也要发送表情，保持“形态键”打开。
+对于能接收 VMC 的应用，打开“VMC 输出”的开关，再点按名称展开，填入接收应用上标明的“端口”。默认值是 `39540`。如果也要发送表情，保持“形态键”打开。
 
 ## 出问题时 {#trouble}
 

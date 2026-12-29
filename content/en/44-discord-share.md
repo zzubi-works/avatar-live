@@ -10,21 +10,23 @@ Put your avatar over your game and show it with Discord screen share. The game s
 
 ## Share {#share}
 
-1. In the hotbar, open {icon:Output} Output and click “Discord”.
-
-    ![The Discord setup window](img/g-102.png)
-
-2. Click “Choose…” and double-click the game or monitor you want to show.
+1. In the hotbar, open {icon:Output} Output and click “Add a game or monitor”.
+2. Double-click the game or monitor you want to show.
 
     ![Choosing the window to show](img/g-103.png)
 
-3. Click “Start sharing”.
+3. Turn on the switch for “Discord”.
+
+    ![Discord turned on in the Output window](img/g-102.png#3x4)
+
 4. In a Discord call, click screen share.
 5. Under Applications, choose Avatar Live Share Output and turn on sound sharing.
 
     ![Discord's screen share window](img/g-104.png)
 
-Change the avatar's position and size in the [Broadcast studio](46-broadcast-studio.md).
+To hide the game, monitor, or avatar for a while, use the switches under “Broadcast”. Change the avatar's position and size in the [Broadcast studio](46-broadcast-studio.md).
+
+With {basic}, you can add one game or monitor. To change it to another one, click “Change source…”.
 
 > 💡 When you choose a monitor, drag over its picture to send only that area.
 
@@ -32,9 +34,9 @@ An HDR monitor's picture also goes out at the same brightness as a regular scree
 
 ## Choose the sound that goes out {#audio}
 
-1. In the “Output” window, click “Broadcast studio” on the screen picture.
+1. In the “Output” window, click “Broadcast”. The Broadcast studio opens.
 2. In the sound area at the bottom, use the sliders to set the volume of the game and Avatar Live.
-3. To send sound from another app too, such as a music player, click “Add an app”.
+3. To send sound from another app too, such as a music player, click `+` in the sound area.
 
 ![The sound area](img/g-105.png)
 
@@ -42,7 +44,7 @@ When you show a whole monitor, choose “Desktop audio”, “Added apps only”
 
 ## If there's no sound {#sound}
 
-To send sound to Discord, your PC needs a virtual audio device. If there's a problem, the setup window shows why.
+To send sound to Discord, your PC needs a virtual audio device. If there's a problem, the lower part of the “Output” window shows why.
 
 | Message | What to do |
 |---|---|
@@ -54,7 +56,7 @@ Also check that you turned on sound sharing in Discord. If you hear the sound be
 
 ## If something goes wrong {#trouble}
 
-- It's not in Discord's list: Check that you clicked “Start sharing”, and look under Applications in Discord.
+- It's not in Discord's list: Check that the switch for “Discord” is on in the app, and look under Applications in Discord.
 - The screen is black: Set the game to borderless window mode. If you opened Avatar Live as administrator, close it and open it normally.
 - The game still isn't captured: In [Broadcast studio](46-broadcast-studio.md), click the game and change “Capture method”. If you change to the monitor, other windows on top of the game also show.
 - A movie or show appears black: Windows blocks protected video.

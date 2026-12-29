@@ -95,13 +95,13 @@ Unityプロジェクトでその部分のマテリアルとシェーダーを確
 
 <details markdown="1"><summary>OBSでアバターの後ろが黒い</summary>
 
-送る画面を「アバターのみ」に変え、OBSのSpout2 Captureでアルファを使う合成方法を選びます。手順は[透明のまま重ねる](41-obs.md#alpha)にあります。
+{icon:Output} 出力のいちばん上にある「背景」で「アバターのみ」を選び、OBSのSpout2 Captureでアルファを使う合成方法を選びます。手順は[透明のまま重ねる](41-obs.md#alpha)にあります。
 
 </details>
 
 <details markdown="1"><summary>DiscordやZoomにカメラが表示されない</summary>
 
-そのアプリをトレイから完全に終了して、起動し直します。それでも表示されない場合は、{icon:Output} 出力の「仮想カメラ」を開き、インストールまたは再登録するボタンをクリックします。
+そのアプリをトレイから完全に終了して、起動し直します。それでも表示されない場合は、{icon:Output} 出力の「仮想カメラ」をクリックして開き、「インストール…」か「再登録…」が表示されたらクリックします。
 
 </details>
 
@@ -121,7 +121,7 @@ Unityプロジェクトでその部分のマテリアルとシェーダーを確
 
 <details markdown="1"><summary>一覧にAvatar Liveがない</summary>
 
-{icon:Output} 出力の「Discord」で「共有を開始」をクリックしてから、Discordのアプリケーション欄でAvatar Live Share Outputを探します。
+{icon:Output} 出力で「Discord」のスイッチをオンにしてから、Discordのアプリケーション欄でAvatar Live Share Outputを探します。
 
 </details>
 

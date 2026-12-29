@@ -11,12 +11,10 @@ related: 34-vr-face, 33-trackers, 09-output
 ## VRChat 아바타 움직이기 {#osc}
 
 1. VRChat에서 액션 메뉴를 열고 Options → OSC → Enabled를 켭니다.
-2. Avatar Live의 핫바에서 {icon:Output} 출력을 열고 「움직임만 보내기」를 누릅니다.
-3. 「VRChat OSC」를 켭니다.
+2. Avatar Live의 핫바에서 {icon:Output} 출력을 열고, 아래쪽 「움직임만 보내기」에서 「VRChat OSC」의 스위치를 켭니다.
+3. 「VRChat OSC」를 눌러 펼치고 보낼 것을 고릅니다.
 
     ![움직임만 보내기](img/g-110.png#3x4)
-
-4. 보낼 것을 고릅니다.
 
 | 항목 | 켜면 |
 |---|---|
@@ -29,7 +27,7 @@ related: 34-vr-face, 33-trackers, 09-output
 
 ## 다른 앱으로 보내기 {#vmc}
 
-VMC를 받는 앱이라면 「VMC 출력」을 켜고, 받는 앱에 적힌 「포트」를 넣습니다. 처음 값은 `39540`입니다. 표정도 보내려면 「쉐이프키」를 켜 두세요.
+VMC를 받는 앱이라면 「VMC 출력」의 스위치를 켜고, 이름을 눌러 펼친 뒤 받는 앱에 적힌 「포트」를 넣습니다. 처음 값은 `39540`입니다. 표정도 보내려면 「쉐이프키」를 켜 두세요.
 
 ## 잘 안될 때 {#trouble}
 

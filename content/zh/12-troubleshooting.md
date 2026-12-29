@@ -95,13 +95,13 @@ related: 05-find-and-undo, 93-updates-and-backup, 13-license
 
 <details markdown="1"><summary>OBS 里角色后面是黑的</summary>
 
-把送出的画面改为“仅角色”，在 OBS 的 Spout2 Capture 里选择使用 Alpha 的合成方式。步骤见[透明叠加](41-obs.md#alpha)。
+在 {icon:Output} 输出最上方的“背景”里选择“仅角色”，再在 OBS 的 Spout2 Capture 里选择使用 Alpha 的合成方式。步骤见[透明叠加](41-obs.md#alpha)。
 
 </details>
 
 <details markdown="1"><summary>Discord 或 Zoom 里看不到摄像头</summary>
 
-从系统托盘完全退出那个程序，再重新打开。还是没有的话，打开 {icon:Output} 输出的“虚拟摄像头”，点按安装或重新注册的按钮。
+从系统托盘完全退出那个程序，再重新打开。还是没有的话，在 {icon:Output} 输出里点按“虚拟摄像头”展开，如果出现“安装…”或“重新注册…”，就点按它。
 
 </details>
 
@@ -121,7 +121,7 @@ related: 05-find-and-undo, 93-updates-and-backup, 13-license
 
 <details markdown="1"><summary>列表里没有 Avatar Live</summary>
 
-在 {icon:Output} 输出的“Discord”里点按“开始共享”，然后在 Discord 的应用程序栏里找 Avatar Live Share Output。
+在 {icon:Output} 输出里打开“Discord”的开关，然后在 Discord 的应用程序栏里找 Avatar Live Share Output。
 
 </details>
 
