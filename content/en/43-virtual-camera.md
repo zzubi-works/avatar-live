@@ -32,5 +32,5 @@ You can use three more virtual cameras. In the {icon:Camera} Camera window, open
 ## If something goes wrong {#trouble}
 
 - The camera isn't in the list: Quit that program completely from the tray, then open it again.
-- It stopped appearing after you moved the app folder, or the folder path has non-English characters: Open “Virtual camera” and click the button to register it again.
+- It doesn't appear after you moved the app folder, or from a folder with non-English characters in its path: Open “Virtual camera” and click the button to register it again.
 - Installation fails: Check that you clicked “Yes” when Windows asked, and that security software didn't block it.
