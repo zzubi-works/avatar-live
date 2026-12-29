@@ -28,6 +28,8 @@ Put a color, photo, or sky behind your avatar. To remove the background in OBS, 
 
 With Transparent, the background looks black in the app. In your streaming software, it's empty.
 
+Add sky pictures you have with “Add sky file…” under “Sky”. `.hdr` and `.exr` files work too.
+
 ## Add your own photo {#photo}
 
 1. Under “My photos”, click “Add photo…” and choose one.

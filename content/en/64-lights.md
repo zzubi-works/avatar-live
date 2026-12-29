@@ -11,20 +11,40 @@ Click a picture to change the mood, and move lights one by one if you like.
 ## Change everything at once {#presets}
 
 1. In the hotbar, open {icon:Lights} Lights.
-2. Rest your pointer on a preset picture. You see a preview on screen.
-3. Click it if you like it.
+2. Under “Preset”, choose what you want to change.
+3. Rest your pointer on a picture. You see a preview on screen.
+4. Click it if you like it.
 
     ![Changing the lights with a preset](video/g-171.mp4)
 
-Click “Show all” to see more. Move “Color of all light” to make everything cooler or warmer.
+| Choose | What changes |
+|---|---|
+| “All” | The light on the room and the avatar |
+| “Avatar” | Only the light on the avatar. The room stays as it is. |
+| “Room” | Only the light in the room. The avatar stays as it is. |
+
+You can also right-click a picture under “All” and apply only its avatar or room part.
+
+Click “Show all” to see more. There you can search by name, or turn on “Compare large” to view big pictures. Move “Color of all light” to make everything cooler or warmer.
 
 ![A warm evening](img/g-172.png) ![Neon](img/g-173.png)
 
+### Compare with how it was {#compare}
+
+- “Original”: Shows the screen as it was before, while you hold it.
+- “Halves”: Half of the screen shows before and half shows after.
+- “Only this”: Turns on just the light you chose.
+
+If you want to see a change before your viewers while streaming, turn on “Try first while live” under `⋯` at the top of the window. The preset you click shows only to you, and goes out on your stream when you click “Apply”.
+
 ## Save your lights {#save}
 
-After changing the lights, click “Save” in the presets and type a name. Right-click it to add it to the hotbar.
+1. Click “Save this light” in the first box of the presets and type a name.
+2. Under “What to save”, choose All, Avatar, or Room.
+3. To include the color look, turn on “Save the effects too”.
+4. Click “Save”.
 
-When you save, choose under “What to save” what goes along with the lights. Turn on “Effects” to save the screen effects too.
+Right-click a saved picture to rename it or add it to the hotbar.
 
 ## When your face is dark {#brightness}
 
@@ -40,6 +60,10 @@ Raise “Avatar brightness” under “Avatar lights”. If only the room is dar
     ![Add light](img/g-174.png)
 
 Lights such as photo lights, stage beams, neon, and lasers need {pro}.
+
+To put an avatar light in the room, click the person picture at the right of its line. It moves to the scene lights. Click it again to make it an avatar light again.
+
+For a light you set up with care, click “Save light as preset” under `⋯` on its line. After that it appears under “Saved by me” in “Add light”.
 
 ## Move and aim a light {#aim}
 
@@ -68,9 +92,9 @@ In `⋯`, click “New group” and drag lights into it. You can change their br
 
 ## Make moving lights {pro} {#animate}
 
-Click a light's row and add pulse, flicker, or color cycle under “Movement and pattern”. Choose sound reaction to make the light change with music.
+Click a light's row and add pulse, flicker, or color cycle under “Movement and pattern”. Choose “Sound reaction” to make the light change with the music.
 
-> ⚠️ Fast flashing light can trigger photosensitive seizures. At first, it's limited to three flashes a second.
+> ⚠️ Fast flashing light can trigger photosensitive seizures. By default, flashing is limited to three times a second.
 
 ## Catch light from your game {pro} {#game}
 

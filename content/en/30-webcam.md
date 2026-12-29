@@ -13,11 +13,9 @@ One webcam moves your avatar's face, hands, and upper body. You don't need any o
 1. Click {icon:Input} Devices in the hotbar.
 2. Under “Webcam”, choose your camera and turn on the switch. After a moment, the avatar follows your movements.
 
-    ![The Devices window with the webcam on](img/g-050.png#3x4)
+    ![Choosing a camera in the Devices window](img/g-050.png#3x4)
 
 3. Look straight at the screen and click “Recenter”.
-
-    ![Before and after clicking Recenter](video/g-051.mp4)
 
 Place the camera at the top center of your monitor, and keep a bright light on your face. A bright window behind you makes your face dark and harder to read.
 
@@ -33,6 +31,7 @@ Your hands are followed automatically when the camera can see them. To turn each
 | “Steadiness” | A higher value means less shaking, but quick gestures follow a little later. |
 | “Upper body gain” | Changes how much your upper body moves. |
 | “Full body” | Moves the legs too when the camera can see your whole body. |
+| “Torso follows” | Choose whether your upper body moves from your head alone, or also from the shoulders and hips the camera sees. |
 
 Legs hidden behind a desk can't be read. Choose the pose for when your hands leave the camera in [When your hands are lost](36-tune-body.md#lost).
 
@@ -62,6 +61,8 @@ Under “Webcam”, open “Tracking quality” and choose one.
 If you have a 60 FPS camera, try raising “Tracking FPS” to 60. The avatar reacts faster. If your face looks small to the camera, raise “Camera resolution” under “Advanced”.
 
 If expressions stutter, turn on “Face first” under “Advanced”. When your PC is busy, it reads your face before your hands and body. To read hands and body less often, lower “Hand updates” and “Body updates”.
+
+If you move the face with an iPhone or other equipment, turn off “Webcam face tracking”. The webcam then reads only your hands and body.
 
 ## Share the webcam with other apps {#share}
 

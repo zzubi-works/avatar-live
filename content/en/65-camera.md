@@ -17,7 +17,10 @@ Switch between face, upper body, and full body with one button, then find the an
 | Closer or farther | Roll the wheel |
 | Closer or farther a little at a time | Hold [[Alt]] and drag with the right button |
 | Tilt | Hold [[Ctrl]] and roll the wheel |
+| Move slowly | Hold [[Ctrl]] and drag |
 | Find your avatar | Double-click an empty spot |
+| Go back in front of your avatar | [[F]] |
+| Switch between orbit and free look | [[V]] |
 
 To avoid bumping it while you stream, click the lock on the camera bar.
 
@@ -45,6 +48,8 @@ Use the camera bar on screen.
 
 Call up your saved framings, from the first one, with [[Ctrl+4]] through [[Ctrl+9]]. You can drag the bar to move it.
 
+Right-click a saved framing to rename it, save it again at the current angle, or turn on “Start with this framing”. Choose a side or back view right away with “Direction” on the bar.
+
 ## When your face looks wide {#lens}
 
 In the lens menu on the bar, choose “Narrow” to distort your face less, or “Wide” to show more of the room.
@@ -63,6 +68,9 @@ If you need a camera that moves by itself, make one.
 4. To use it on stream, click “Put on air”.
 
     ![Studio cameras](img/g-181.png)
+
+- To move a studio camera, click “Control this camera” and drag the screen. Press [[Esc]] to return to your view.
+- You can choose what each camera shows. Under “What it shows · shape”, leave out the room or props, or change to another shape such as 9:16.
 
 ## Follow your avatar {pro} {#follow}
 
@@ -84,6 +92,8 @@ Whether the camera turns when your avatar turns is set by “Turn style” under
 Choose the face or body under “Where it looks” to keep it in the picture as your avatar moves. If following feels abrupt, raise the smoothing.
 
 To make it feel like it's filmed by hand, turn on handheld.
+
+To see through your avatar's eyes, use “First person”. To blur the background for each camera, turn on “Focus and blur”.
 
 ## If something goes wrong {#trouble}
 

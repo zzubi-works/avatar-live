@@ -3,7 +3,7 @@ where: 直播 › 互动 › 节点编辑器
 icon: Nodes
 edition: pro
 keywords: 蓝图 节点图 脚本 WebSocket 自动化 高级 变量 条件 反应 充气锤 摸头
-related: 09-interactions, 54-roulette-and-dice, 94-ai
+related: 09-interactions, 56-scripts, 94-ai
 ---
 # 用节点自己制作
 
@@ -65,6 +65,12 @@ related: 09-interactions, 54-roulette-and-dice, 94-ai
 3. 把打赏节点的 EXIT 连到“触发反应”的 ENTER。
 
 > ℹ️ 只有在至少购买了一种反应的电脑上，列表里才会出现这个节点。购买后请[登记订单号](08-rooms.md#packs)。
+
+## 找出拖慢应用的节点 {pro} {#cost}
+
+1. 点按右侧的“时间”，打开“测量运行时间”。
+2. 像平时一样直播，或点按测试。
+3. 耗时长的节点图和节点会排在上面。先减少“每帧”里的节点，它们一直在运行。
 
 ## 接着简易设置继续修改 {#from-rule}
 

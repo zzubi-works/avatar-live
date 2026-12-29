@@ -37,6 +37,8 @@ To leave, turn off “Connect”.
 - Turn on “Share the host's scene” to make the room and lights match too. A room bought separately must also be owned by the person receiving it.
 - Under “People”, move each person or choose an avatar to show in their place. Places you move yourself change only on your screen.
 - Turn on “Lock places” so only the host can move places.
+- Under “Individual settings”, choose separately whether to send your avatar and room, and whether to receive theirs.
+- The person who opened the room can click “Kick” or “Ban” under “People”. A banned name can't come in again.
 
 ![Avatars gathered on one screen](img/g-144.png)
 

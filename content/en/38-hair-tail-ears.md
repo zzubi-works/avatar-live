@@ -23,6 +23,12 @@ It may look odd on some avatars. If the tail isn't found, choose its first bone 
 
 Turn on “Head-driven sway”, and your arms and body sway softly together when you move your head. Set the amount with “Sway strength”.
 
+To choose what sways yourself, add an item and set the bone or shape key to move. You can save what you made as a profile and load it on another avatar.
+
+To sway several bones like a spring, turn on “Multi-bone & shape key pendulum”. At first, choose one of the included presets. Turning this on turns off “Head-driven sway”.
+
+If your avatar has clothes or hair made with Magica Cloth 2, you can stop them under “Magica Cloth 2”, or have them catch the wind too.
+
 ## Add wind {#wind}
 
 This is handy when you take photos or videos.

@@ -121,7 +121,7 @@ Unity 프로젝트에서 그 부분의 재질과 셰이더를 확인한 뒤 [다
 
 <details markdown="1"><summary>목록에 Avatar Live가 없습니다</summary>
 
-{icon:Output} 출력의 「디스코드 화면 공유」에서 「공유 켜기」를 누른 뒤, 디스코드의 애플리케이션 칸에서 Avatar Live Share Output을 찾습니다.
+{icon:Output} 출력의 「디스코드」에서 「공유 켜기」를 누른 뒤, 디스코드의 애플리케이션 칸에서 Avatar Live Share Output을 찾습니다.
 
 </details>
 

@@ -42,6 +42,19 @@ Change the buttons' names and emoji under “Discord” in the app. You can make
 
 You can also give a button a “Value”. To react bigger to a bigger value, enter that value in the minimum and maximum of the rule.
 
+## Run point games {#games}
+
+Each friend starts with points. They get more as time passes or when they check in, and spend them to send reactions or play games. Open games under “Point games” in “Discord”.
+
+| Game | How to play |
+|---|---|
+| “Hit guess” | Friends bet on where the next thing thrown will hit. |
+| “Face guess” | Friends guess your avatar's expression. |
+| “Boss fight” | Friends fight a boss together. |
+| “Prediction” | Write the “Question”, write the answers to choose from separated by `|`, and click “Open the prediction”. After “Close the bets”, choose the right answer. |
+
+You can turn each game on or off, and set the highest bet and the number of plays a day. Click “New season” to put everyone back to the starting points. To let a friend run games too, enter that friend's Discord user ID in “Host IDs”.
+
 ## All the commands {#commands}
 
 | Command | What it does |
@@ -51,7 +64,8 @@ You can also give a button a “Value”. To react bigger to a bigger value, ent
 | `/panel` | Posts the reaction buttons. Only you and server admins can use it. |
 | `/react` | A friend picks a reaction. With none picked, the first one plays. |
 | `/points` `/daily` `/gift` `/rank` | Friends check, earn, and share points. |
-| `/roulette` `/slots` `/highlow` `/blackjack` `/duel` `/predict` `/lottery` `/race` `/quiz` `/boss` | Games played with points. |
+
+The commands for the games played with points are `/roulette`, `/slots`, `/highlow`, `/blackjack`, `/duel`, `/predict`, `/lottery`, `/race`, `/quiz`, and `/boss`.
 
 When Discord is set to English, you see these names, such as `/link`, `/panel`, and `/react`. Set how many points are given and which games are open in the point games section of “Discord”. Points are saved on this PC, separately for each channel.
 

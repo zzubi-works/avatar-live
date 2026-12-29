@@ -47,6 +47,14 @@ After you change clothes or hair in Unity, export again the same way and open th
 
 > 💡 Turn on “Auto-reload exports” under “Settings files” in {icon:Settings} Settings, and the avatar in the app updates each time you export.
 
+## Make a prop file {#props}
+
+You can also turn things such as a hat, a cup, or a chair into a `.vprop` file in Unity, and [place them in a room or attach them to your avatar](63-objects.md#add).
+
+1. In the Unity menu at the top, click Curious Bobby → Prop Exporter.
+2. Drag the object into the Object or prefab box.
+3. Set the file name and output folder, then click Export .vprop.
+
 ## If something goes wrong {#trouble}
 
 - You can't click the export button: Leave Play mode and wait until Unity finishes loading scripts. If there are red errors in the Console, fix them first.

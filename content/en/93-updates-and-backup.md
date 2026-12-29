@@ -40,6 +40,8 @@ Do this under “Settings files” in Settings.
 
     ![The list of backups](img/g-247.png#3x4)
 
+If you don't like what you just changed, you can go back to the settings from just before with “Earlier saves”. This also takes effect when you restart the app.
+
 ## Move to a new PC {#move}
 
 1. On your old PC, click “Open folder” under “Settings files”.
@@ -50,6 +52,10 @@ Do this under “Settings files” in Settings.
 Only settings move over. Copy your avatar files and motion sequences separately and open them, and sign in to your streaming accounts again on the new PC.
 
 For the rules on moving your license to another PC, see [Activation and upgrades](13-license.md#activation).
+
+### Save to another drive {#location}
+
+If your C drive is running low, keep your settings somewhere else. Click “Change location” under “Settings files” and choose a folder. When the copy finishes, click “Restart now”.
 
 ## Get add-ons {#add-ons}
 

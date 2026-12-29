@@ -52,20 +52,39 @@ On each line, click the eye to hide it, or click the lock to keep it from moving
 
 In the properties at the bottom left, you can type a position, rotate, and make items transparent. Under “Layer filters”, add filters such as removing a green background (chroma key), rounded corners, and outlines.
 
+Right-click a source to fit it to the screen or move it to the center. You can also use “Copy place” to give one source the same place as another.
+
 ## Switch screens {#switch}
 
 - Click a picture under “Compositions” to switch screens. To choose how the change looks, right-click a composition and pick under “Transition for all compositions”.
 - Choose “Prepare · Live” at the top to look at the next screen first. It goes out when you click “Change”.
-- Click “Cover” to hide the screen for a while. Click it again to bring it back.
+- Choose “Multiview” to see all your saved compositions as small screens. Click one once to get it ready, and twice to switch to it.
+- Click “Cover” to hide the screen for a while. Click it again to bring it back. With the arrow next to it, choose whether to cover with a frozen picture, a black screen, or a saved composition, and set “Mute the sound too”.
 
 ![The Prepare and Live screens](img/g-109.png)
 
+### Settings for each composition {#each}
+
+Right-click a composition to see these.
+
+| Choose | What it does |
+|---|---|
+| “Scene to open with it” | Changes the [scene](60-scenes.md) too when you switch to this composition. |
+| “Transition for this composition only” | Uses a different look only when switching to this composition. You can also use your own video as a stinger. |
+| “Save windows and sources too” | Also remembers the game window and the sources you added. |
+| “Save to a file” | Puts it in one file, pictures and videos included. On another PC, open it with “Add from a file”. |
+
+## See it large on another monitor {#monitor}
+
+If you have two or more monitors, you can fill one of them with the screen your viewers see. While the broadcast screen is on, choose a monitor under “What goes out, on a whole monitor” in “View”. Double-click that screen to close it.
+
 ## Balance the sound {#mixer}
 
-In the sound area at the bottom, set the volume with the sliders, and click a speaker to mute. Use “Add an app” to include sound from another program. If mouth movement and sound don't match, adjust the delay under “Sound details” on that line.
+In the sound area at the bottom, set the volume with the sliders, and click a speaker to mute. Use “Add an app” to include sound from another program. If your voice is quiet, raise the microphone's slider above 0 dB. It goes up to +30 dB. If mouth movement and sound don't match, adjust the delay under “Sound details” on that line.
 
 ## If something goes wrong {#trouble}
 
 - “The broadcast screen is off”: Click “Start”, or start your stream.
 - You chose a game but it's black: Set the game to borderless window mode.
+- Your stream stutters: Look at “Status” at the bottom. If dropped frames go up, your internet is slow. If late or missed frames go up, your PC is struggling.
 - It asks whether to save when you switch screens: To keep your changes, choose “Save and apply”.

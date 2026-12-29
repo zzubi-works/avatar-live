@@ -121,7 +121,7 @@ related: 05-find-and-undo, 93-updates-and-backup, 13-license
 
 <details markdown="1"><summary>列表里没有 Avatar Live</summary>
 
-在 {icon:Output} 输出的“Discord 屏幕共享”里点按“开始共享”，然后在 Discord 的应用程序栏里找 Avatar Live Share Output。
+在 {icon:Output} 输出的“Discord”里点按“开始共享”，然后在 Discord 的应用程序栏里找 Avatar Live Share Output。
 
 </details>
 

@@ -29,6 +29,15 @@ With several avatars, choose an “Avatar” for each role. They all move in tim
 
 Add it to the hotbar, or set “Play sequence” in [hotkeys](91-hotkeys.md). To dance when a donation comes in, use Play motion sequence in the [Node editor](09-node-editor.md).
 
+## Keep your avatar moving all stream {#layers}
+
+Change what your avatar does when idle, and layer other motions on top.
+
+1. In the hotbar, open {icon:Broadcast} Broadcast, and open “Animation layers” under “Interactions”.
+2. In “Idle animation”, choose a motion to play all the time. If it's empty, first choose a folder in the [pose library](71-pose-library.md#open).
+3. Click “Add layer”, and choose the motion to layer and the parts it moves.
+4. Type a name in “Animation profile” and save.
+
 ## Export to a file {#export}
 
 1. Click “Export” at the top right of the Motion Sequencer.

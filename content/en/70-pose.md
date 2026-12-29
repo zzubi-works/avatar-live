@@ -12,7 +12,7 @@ Drag your avatar's hands and feet into the pose you want, save it, and call it u
 ## Make your first pose {#make}
 
 1. In the hotbar, open {icon:Studio} Scene and turn on “Posing mode” under “Posing”. Dots appear on your avatar and “Pose tools” opens.
-2. Under “Pose” in “Pose tools”, click a pose close to what you want.
+2. Under “Pose” in “Pose tools”, click a pose close to what you want. With “Apply to”, you can also choose to apply it only to parts such as the upper body or arms.
 3. Drag the dot on a hand or foot to move it. The arm or leg follows.
 4. Click “Done” at the top of the screen. It appears in “Saved poses”.
 
@@ -60,6 +60,10 @@ To keep a foot or hand in place and move only the body, turn on “Hold in place
 ## Use saved poses {#use}
 
 Click a pose in “Saved poses” or under “Poses” in the {icon:Menu} Menu to strike it. Right-click it to add it to the hotbar, set a hotkey, or use it as your everyday pose.
+
+To change a pose, right-click it and click “Edit pose”. Click “Use when tracking is lost” to have your avatar take this pose when the camera loses you.
+
+Load several `.anim` poses you have at once with “Add pose”. When you have many, make a new folder and drag them into it.
 
 To move only your face and hands while holding a pose, [allow tracking](05-avatar-menu.md#pose-tracking).
 

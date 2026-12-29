@@ -13,6 +13,8 @@ In the Motion Sequencer, load dance files and string your own poses together ove
 
 In the hotbar, open {icon:Studio} Scene and click “Motion Sequencer” under “Posing”. To leave, click “Back” at the top left.
 
+To work while watching the app's screen, click “Move out of the app” at the top right. The sequencer comes out as its own window that you can put on another monitor. Click “Move back into the app” to return it.
+
 ## Get to know the screen {#parts}
 
 ![The Motion Sequencer](img/g-203.png)

@@ -2,7 +2,7 @@
 where: Capture
 icon: Photo
 keywords: screenshot capture 4K 8K transparent PNG timer burst panorama 360 signature save folder
-related: 70-pose, 81-record, 65-camera
+related: 82-edit-photo, 81-record, 65-camera
 ---
 # Take a photo
 
@@ -19,7 +19,7 @@ Take a large photo of your avatar. Menus are left out, and you can make the back
 
 Photos are saved as PNG files in Avatar Live inside your Windows Pictures folder. {basic} takes up to 1080p, and {pro} up to 8K.
 
-You can also take one by clicking the shutter on the camera bar without opening the window.
+You can also take one by clicking the shutter on the camera bar without opening the window. Change the start of the saved name under “File name”.
 
 ## Make the background transparent {#transparent}
 
@@ -45,7 +45,16 @@ Click the arrow next to the shutter to take panorama and 360° photos.
 
 ## View your photos {pro} {#gallery}
 
-Click a photo under “Saved photos” to see it large. You can crop and rotate it there.
+Click a photo under “Saved photos” to see it large. Here you can crop it, rotate it, and apply “Filters”, then click “Save edited copy”. The original stays as it is. To adjust light and color too, click “Edit” to open the [Photo editor](82-edit-photo.md).
+
+To choose several photos, hold [[Ctrl]] and click them. Delete the chosen photos with “Move to trash”, or move them to another folder with “Send to…”.
+
+## Take the same look again {pro} {#looks}
+
+Keep the pose, expression, camera, and effects all together. The background and lights don't change.
+
+1. When you like how it looks, type a name under “Saved looks” and click “Save look”.
+2. Next time, click “Apply” on that line.
 
 ## If something goes wrong {#trouble}
 

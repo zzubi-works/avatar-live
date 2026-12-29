@@ -60,7 +60,7 @@ When you end your stream, the remaining footage keeps going out. To stop right a
 2. Start streaming or recording. From then on, the app remembers what just went by.
 3. When something you want to keep happens, click the button with the length on it, such as “Save 30 s”, in the top row of the Broadcast studio.
 
-The video is saved in the `Videos\Avatar Live` folder. To save while you're streaming, set “Save the last moments” as a [hotkey](91-hotkeys.md).
+The video is saved in the `Videos\Avatar Live` folder. To save while you're streaming, set “Save replay” as a [hotkey](91-hotkeys.md).
 
 ## If something goes wrong {#trouble}
 

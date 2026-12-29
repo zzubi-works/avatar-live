@@ -14,12 +14,12 @@ Click {icon:Output} Output in the hotbar to see “Send to”. Choose what fits 
 
 | What you want to do | What to choose |
 |---|---|
-| Put your avatar in your OBS screen | [“Broadcast program”](41-obs.md) |
+| Put your avatar in your OBS screen | [“OBS”](41-obs.md) |
 | Stream to CHZZK, SOOP, YouTube, Twitch, or Kick without OBS | [“Go live”](45-go-live.md) |
-| Show your game and avatar together to Discord friends | [“Discord screen share”](44-discord-share.md) |
+| Show your game and avatar together to Discord friends | [“Discord”](44-discord-share.md) |
 | Use it as a camera in Discord or Zoom | [“Virtual camera”](43-virtual-camera.md) |
 | Send the picture to another PC | [“NDI®”](42-another-pc.md) |
-| Keep your stream screen as a video | [“Broadcast recording”](81-record.md) {pro} |
+| Keep your stream screen as a video | [“Record live”](81-record.md) {pro} |
 
 ![Send to in the Output window](img/g-090.png#3x4)
 
@@ -41,10 +41,10 @@ There are two kinds of outgoing picture.
 
 | Picture | What it shows | Used by |
 |---|---|---|
-| “My view” | The avatar and room you see in the app | Broadcast program, Virtual camera, NDI® |
+| “My view” | The avatar and room you see in the app | OBS, Virtual camera, NDI® |
 | “Broadcast picture” | Your avatar, text, and pictures placed over a game | Discord screen share, Go live, Broadcast recording |
 
-You can also choose “Broadcast picture” in the setup windows for Broadcast program, Virtual camera, and NDI®. Design it in the [Broadcast studio](46-broadcast-studio.md).
+You can also choose “Broadcast picture” in the setup windows for OBS, Virtual camera, and NDI®. Design it in the [Broadcast studio](46-broadcast-studio.md).
 
 > ℹ️ If you've placed several cameras and use them on your stream, the picture from the [camera on air](66-many-cameras.md) is sent instead of My view.
 

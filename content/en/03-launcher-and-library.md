@@ -28,6 +28,7 @@ You can also open `.warudo`, `.vsfavatar`, and `.meligo` files. They may look or
 
 - “Recent”, “Folders”, “Imported”: See avatars you used before, avatars in folders you chose, and avatars imported into the app.
 - If you have saved scenes, choose which scene to open at startup.
+- Right-click an avatar to see “Set as default”, “Show file”, and “Remove”. Removing it from the list keeps the file.
 
 ## Devices to turn on at startup {#start-devices}
 
@@ -45,6 +46,8 @@ Choose under “Startup”.
 | “Last used” | It starts right away with the last avatar. |
 | “Default” | It starts right away with the avatar you picked with “Set as default”. |
 
+To change this while you use the app, open “Start-up” under {icon:Settings} Settings. Click “Use this one” to make the current avatar the default.
+
 ## Switch while using the app {#switch}
 
 1. Click the avatar picture at the top of the hotbar.
@@ -56,6 +59,17 @@ Choose under “Startup”.
 
 To place them together on one screen, click “Add to this scene” {pro}.
 
+### Copy another avatar's settings {#copy-settings}
+
+Move the values you set up for an earlier avatar to the current one.
+
+1. In the avatar list, right-click the avatar whose settings you want.
+2. Click “Copy settings to the avatar in use”.
+3. From face tracking, hands and desk, mouse hand, motion, graphs, and hotkeys, keep only the ones you want to copy.
+4. Click “Copy settings”.
+
+> ⚠️ This changes the current avatar's settings, and you can't undo it.
+
 ## Open an updated avatar {#update}
 
 If you changed the same avatar in Unity and made it again, just open the new file. When asked whether to keep your settings, choose “Update & keep presets”.
@@ -65,3 +79,4 @@ If you changed the same avatar in Unity and made it again, just open the new fil
 - Some parts are pink or missing: Check the materials in Unity and [make the file again](02-avatar-exporter.md#again).
 - You see “Missing”: The file was moved. Use “Locate…” to point the app to it again.
 - A message says the avatar didn't finish loading last time: Choose another avatar, or choose Safe Start.
+- A VRM 1.0 avatar's body moves twisted: Click the avatar picture at the top of the hotbar, turn on “Auto-normalize VRM 1.0 bones”, and open the avatar again.

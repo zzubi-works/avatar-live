@@ -47,6 +47,14 @@ https://raw.githubusercontent.com/zzubi-works/avatar-exporter/main/index.json
 
 > 💡 在 {icon:Settings} 设置的“设置文件”里打开“自动重载导出文件”，每次重新导出，应用里的角色会自动更新。
 
+## 做道具文件 {#props}
+
+帽子、杯子、椅子之类的物件，也可以在 Unity 里做成 `.vprop` 文件，[放进房间或装到角色身上](63-objects.md#add)。
+
+1. 在 Unity 顶部菜单点按 Curious Bobby → Prop Exporter。
+2. 把物件拖进对象或预制件栏。
+3. 设好文件名和输出文件夹，点按导出 .vprop。
+
 ## 出问题时 {#trouble}
 
 - 导出按钮点不动：退出播放模式，等 Unity 读完脚本。控制台里有红色错误时，先修好。

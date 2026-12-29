@@ -11,7 +11,6 @@ Learn where everything is, and how to open and move windows.
 
 ::: parts img/g-001.png "The Avatar Live main screen"
 2,45 | Hotbar | Holds the icons that open windows.
-50,2 | Quick settings handle | Click it or pull it down to see the switches you use often.
 18,20 | Window | Opens when you click a hotbar icon. You can open several at once.
 50,95 | Camera bar | Shows the avatar larger or smaller.
 97,3 | App window buttons | Minimize or close the app.
@@ -20,7 +19,6 @@ Learn where everything is, and how to open and move windows.
 | Icon | What you do there |
 |---|---|
 | {icon:Menu} Menu | Change expressions, outfits, and poses. |
-| {icon:Avatar} Edit avatar {beta} | Put on clothes and change colors and body shape. |
 | {icon:Input} Devices | Connect a webcam, microphone, iPhone, or trackers. |
 | {icon:Motion} Motion | Adjust how the face, body, and hands move. |
 | {icon:Studio} Scene | Place backgrounds, rooms, objects, and other avatars. |
@@ -33,7 +31,11 @@ Learn where everything is, and how to open and move windows.
 | {icon:Settings} Settings | Change the language, theme, hotkeys, and updates. |
 | {icon:All} All Features | See every window and feature in one place. |
 
-Click the avatar picture at the top to [switch to another avatar](03-launcher-and-library.md#switch). Click {icon:Power} Quit at the bottom to close the app.
+Open windows that aren't in the hotbar from {icon:All} All Features. {icon:Avatar} Edit avatar {beta}, where you change clothes and body shape, is there too.
+
+Click the avatar picture at the top to [switch to another avatar](03-launcher-and-library.md#switch). Click {icon:Power} Quit at the bottom to close the app. Right-click Quit and click “Return to avatar selection” to go to the start screen without closing the app.
+
+The top right of the screen shows the current status. Click the fps to change the app's FPS, or click the name of the camera that's live to open the camera window. If a device's name appears there, something is wrong with that device.
 
 ## Work with windows {#windows}
 
@@ -58,12 +60,13 @@ Press [[F1]] to hide all windows and the hotbar, so only the avatar shows. Press
 - Add: Open {icon:All} All Features and drag what you want to the hotbar. You can add expressions and features you use often, too.
 - Group: Hold an icon over another icon for a moment to make a folder.
 - Change its side: Right-click an empty spot on the hotbar and choose left, bottom, or right.
+- Tidy up at once: Right-click an empty spot on the hotbar and click “Edit the hotbar”. Click an icon to remove it, then click “Done” when you finish.
 
 ![Adding an icon to the hotbar](video/g-005.mp4)
 
 ## Open quick settings {#quick}
 
-Click the handle at the top center of the screen, or pull it down. You can change the microphone, sending, recording, recentering, and light brightness right there.
+Move your pointer to the very top of the screen and a handle appears in the center. Click it or pull it down to see the switches you use often. You can change the microphone, sending, recording, recentering, and light brightness right there.
 
 ![Quick settings](img/g-006.png)
 

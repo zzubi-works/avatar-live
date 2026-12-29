@@ -1,5 +1,5 @@
 ---
-where: Output › Discord screen share
+where: Output › Discord
 icon: Output
 keywords: screen share game audio sound VB-CABLE go live Discord stream
 related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
@@ -10,7 +10,7 @@ Put your avatar over your game and show it with Discord screen share. The game s
 
 ## Share {#share}
 
-1. In the hotbar, open {icon:Output} Output and click “Discord screen share”.
+1. In the hotbar, open {icon:Output} Output and click “Discord”.
 
     ![The Discord setup window](img/g-102.png)
 
@@ -50,11 +50,12 @@ To send sound to Discord, your PC needs a virtual audio device. If there's a pro
 | It's set as a Windows default device | Click “Open Sound settings…” and set the headphones you normally use as the default device and default communication device. |
 | The selected device can't be found | Click “Auto”. |
 
-Also check that you turned on sound sharing in Discord. The virtual audio driver is VB-CABLE, made by another company. For its terms of use, see the [VB-CABLE notice](13-license.md#vb-cable).
+Also check that you turned on sound sharing in Discord. If you hear the sound before you see the picture, raise “Audio delay” under “Sound details” in Broadcast studio. The virtual audio driver is VB-CABLE, made by another company. For its terms of use, see the [VB-CABLE notice](13-license.md#vb-cable).
 
 ## If something goes wrong {#trouble}
 
 - It's not in Discord's list: Check that you clicked “Start sharing”, and look under Applications in Discord.
 - The screen is black: Set the game to borderless window mode. If you opened Avatar Live as administrator, close it and open it normally.
+- The game still isn't captured: In [Broadcast studio](46-broadcast-studio.md), click the game and change “Capture method”. If you change to the monitor, other windows on top of the game also show.
 - A movie or show appears black: Windows blocks protected video.
 - You closed and reopened the game: Leave it as it is, and it connects again.

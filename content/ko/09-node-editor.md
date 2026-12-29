@@ -3,7 +3,7 @@ where: 방송 › 인터랙션 › 노드 편집기
 icon: Nodes
 edition: pro
 keywords: 블루프린트 그래프 스크립트 웹소켓 WebSocket 자동화 고급 변수 조건 리액션 뿅망치 쓰다듬기
-related: 09-interactions, 54-roulette-and-dice, 94-ai
+related: 09-interactions, 56-scripts, 94-ai
 ---
 # 노드로 직접 만들기
 
@@ -65,6 +65,12 @@ related: 09-interactions, 54-roulette-and-dice, 94-ai
 3. 후원 노드의 EXIT를 「리액션 하기」의 ENTER에 잇습니다.
 
 > ℹ️ 이 노드는 리액션을 하나라도 산 PC에서만 목록에 나옵니다. 산 뒤에는 [주문번호를 등록](08-rooms.md#packs)하세요.
+
+## 앱을 느리게 하는 노드 찾기 {pro} {#cost}
+
+1. 오른쪽의 「시간」을 누르고 「실행 시간 측정」을 켭니다.
+2. 평소처럼 방송하거나 테스트를 누릅니다.
+3. 시간이 긴 그래프와 노드가 위에 나옵니다. 「매 프레임」에 있는 것부터 줄이세요. 쉬지 않고 도는 노드입니다.
 
 ## 간편 설정에서 이어서 고치기 {#from-rule}
 

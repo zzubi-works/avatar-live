@@ -1,5 +1,5 @@
 ---
-where: 输出 › Discord 屏幕共享
+where: 输出 › Discord
 icon: Output
 keywords: 屏幕共享 游戏声音 VB-CABLE Go Live Discord 开黑
 related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
@@ -10,7 +10,7 @@ related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
 
 ## 开始共享 {#share}
 
-1. 在快捷栏打开 {icon:Output} 输出，点按“Discord 屏幕共享”。
+1. 在快捷栏打开 {icon:Output} 输出，点按“Discord”。
 
     ![Discord 设置窗口](img/g-102.png)
 
@@ -50,11 +50,12 @@ HDR 显示器的画面也会以和普通画面相同的亮度传出。
 | 被设为 Windows 默认设备 | 点按“打开声音设置…”，把默认设备和默认通信设备改成平时听声音的耳机。 |
 | 已选音频设备不可用 | 点按“自动”。 |
 
-还要确认在 Discord 里打开了声音共享。虚拟音频驱动是其他公司的 VB-CABLE，使用条款见 [VB-CABLE 声明](13-license.md#vb-cable)。
+还要确认在 Discord 里打开了声音共享。如果声音比画面先到，在直播工作室的“声音详情”里调高“音频延迟”。虚拟音频驱动是其他公司的 VB-CABLE，使用条款见 [VB-CABLE 声明](13-license.md#vb-cable)。
 
 ## 出问题时 {#trouble}
 
 - Discord 列表里没有：确认点按过“开始共享”，再到 Discord 的应用程序一栏里找。
 - 画面是黑的：把游戏改成无边框窗口模式。如果 Avatar Live 是以管理员身份启动的，先关掉，再正常启动。
+- 还是抓不到游戏：在[直播工作室](46-broadcast-studio.md)里点按游戏，更改“捕获方式”。改成抓取显示器后，浮在游戏上面的其他窗口也会一起被看到。
 - 电影或电视剧显示为黑屏：受保护的视频会被 Windows 阻止。
 - 游戏关掉后又打开了：放着不管，会自动重新接上。

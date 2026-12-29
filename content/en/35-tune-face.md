@@ -34,6 +34,11 @@ Choose one under “Face style”. “Expressive” makes big expressions and �
 
 To set one eye differently, turn off “Edit left and right together”.
 
+If raising a value isn't enough, try changing these.
+
+- “Camera face tuning”: The standard the camera uses to read closed eyes and an open mouth. Adjust it when your eyes don't close all the way even though you shut them, or your mouth doesn't open enough.
+- “Shape key limits”: Sets a limit where an expression grows too large and squashes the face.
+
 ## Eyes and blinking {#eyes}
 
 | What you want to do | What to change |
@@ -43,6 +48,8 @@ To set one eye differently, turn off “Edit left and right together”.
 | When the eyes don't close all the way | Raise the “Blink” strength |
 | Always look at the camera | Under “Looks at”, choose “Look at a target” and pick a camera |
 | How far the pupils move | Horizontal and vertical under “Eye movement” |
+
+Turn on “Screen gaze” under “Look-at target”, and your avatar looks where you look on the screen. After you turn it on, look at the dots on the screen one by one to set it up. It's an experimental feature, so it may not be accurate, and it's off each time you start the app.
 
 ## Tongue and cheeks {#tongue}
 

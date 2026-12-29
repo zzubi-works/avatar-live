@@ -20,6 +20,8 @@ Open {icon:Motion} Motion in the hotbar to find “Tracking control”.
 
 Choose how far the head moves under “Head motion”. If the head shakes, change “Response” to “Smooth”. If it lags behind, change it to “Low latency”.
 
+If your head goes too far, open “Head motion limits”, turn it on, and narrow the range with the sliders. If your head leans to one side, click “Recenter head & springs” there. “Head idle motion” moves the head a little when you aren't being tracked.
+
 ## Body {#body}
 
 - “Body follow”: Choose how and which way the upper body moves with your head.
@@ -56,8 +58,18 @@ Choose what happens when your hands leave the camera.
 | “Hold pose” | Stop in the last pose. |
 | “Animation” | Follow the avatar's original animation. |
 | Gamepad, wheel, microphone, and more {pro} | [Hold an object](37-desk-and-held.md#held). |
+| “My pose” | Takes the pose you set yourself. |
 
 If the hands keep changing pose, raise “Wait”.
+
+### Set your own pose {#my-rest}
+
+1. Under “Pose when lost”, choose “My pose”.
+2. Put your hands where you want them, and click “Save the current pose as my pose” under “Hand default pose”.
+
+### Rest when you lower your hands {#lowered}
+
+If your avatar's hands keep moving because the camera can partly see yours, turn on “Lowered hands rest too”. When a hand goes below “Lowered from”, it takes the resting pose.
 
 ## If something goes wrong {#trouble}
 

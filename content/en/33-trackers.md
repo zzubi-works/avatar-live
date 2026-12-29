@@ -57,9 +57,25 @@ mocopi, Rokoko, OptiTrack (NatNet), and Xsens MVN connect without going through 
 3. Turn on “Drive the main avatar”.
 4. Stand in a T-pose and click “Capture T-pose”.
 
+If you turned on more than one device, drag the one to use first to the top under “Source order”. Turn on “Switch source when one stops” so that the next device takes over when the one above it drops out.
+
 ## Hand tracker (Ultraleap) {#ultraleap}
 
 In “Tracking sources”, set the arms, hands, or fingers to Ultraleap, and its settings appear below. Choose “Device mounting”, hold both hands over your keyboard with palms down, then click “Calibrate”.
+
+## Trackers on objects {pro} {#prop-tracker}
+
+Attach a tracker to a real object to move a prop in the room.
+
+1. Under “Objects” in {icon:Studio} Scene, [place a prop](63-objects.md#add).
+2. In the “Devices” window, open “6DoF Prop Tracker”. It lists the devices that SteamVR, Rokoko, OptiTrack, and Xsens found.
+3. Under “Prop bindings”, choose which device moves each prop.
+
+## Change expressions from another app (OSC) {#osc}
+
+Turn on “OSC input” under “External tracking”, and apps that send OSC can change your avatar's menu values. Set the port in the sending app to match the “Port” shown in the app. It starts at `9000`.
+
+If you run VRChat at the same time, the ports clash. In that case, change to another number.
 
 ## If something goes wrong {#trouble}
 

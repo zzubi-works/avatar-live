@@ -26,7 +26,27 @@ Right-click the avatar you want to move and click “Take control”. That avata
 
 ![Everyone follows](video/g-192.mp4)
 
-Avatars you don't control can hold a pose or rest still. Choose under “On hand-over”.
+Under “On hand-over”, choose what an avatar does after you move control to another one.
+
+### Each avatar on its own {#each}
+
+These buttons appear when you open an avatar.
+
+| Button | That avatar |
+|---|---|
+| “Hold” | Stops in its current pose. |
+| “Rest” | Takes a resting pose. |
+| “Own motion” | Plays the motion built into the avatar. |
+| “Hide” | Disappears from the screen. |
+| “Replace” | Changes to another avatar. |
+
+### A different voice for each avatar {#voice}
+
+Use this for a stream where two people talk. Open an avatar and, under “Lip sync input”, choose the sound that moves its mouth. It can be another microphone or the sound of a running app. After you choose, turn on “Listen”.
+
+### Different equipment for each avatar {#source}
+
+If a friend wearing trackers is next to you, set “Added avatars” to “Independent source” under “External tracking” in {icon:Input} Devices. Only that avatar follows the [motion received separately](33-trackers.md#vmc-more).
 
 ## Change clothes and expressions {#toggles}
 
