@@ -19,6 +19,8 @@ Let Avatar Live receive the donations, chat, and subscriptions from your stream.
 3. In the browser page that opens, log in with your streaming account and click Allow.
 4. Return to the app and check that it shows Connected.
 
+For YouTube, turn it on, click its name, and click “Sign in with Google”. When a code appears, click “Copy”, then “Open Google”, and paste the code into the page that opens.
+
 Once it shows Connected, you can make your avatar [react to donations and chat](09-interactions.md).
 
 > 🔒 CHZZK and SOOP logins go through the Avatar Live server and aren't kept on the server. Your login is saved on this PC. For Kick, your login token and channel information are stored on the Avatar Live server, and the token is encrypted. They're deleted once Kick is disconnected on every linked PC. [Privacy Policy](legal-privacy.md)

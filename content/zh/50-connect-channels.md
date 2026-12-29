@@ -19,6 +19,8 @@ related: 09-interactions, 51-discord-friends, 45-go-live
 3. 在浏览器打开的页面里，用直播账号登录并点按允许。
 4. 回到应用，确认显示已连接。
 
+YouTube 打开后，点按名称进入，再点按“使用 Google 登录”。出现验证码后，依次点按“复制”和“打开 Google”，把验证码粘贴到打开的页面里。
+
 显示已连接后，就可以设置[对打赏和聊天做出反应](09-interactions.md)。
 
 > 🔒 CHZZK 和 SOOP 的登录经由 Avatar Live 服务器完成连接，服务器上不保留。登录信息保存在这台电脑上。连接 Kick 后，登录令牌和频道信息会保存在 Avatar Live 服务器上，其中令牌会加密保存。在所有已连接的电脑上断开连接后，这些信息将被删除。[隐私政策](legal-privacy.md)
