@@ -341,9 +341,8 @@
   .lamp-words { display: contents; }
   .lamp { display: grid; }
   :is(.lamp, .street) .ch-head { order: 3; width: 100%; margin-top: 28px; }
-  .lamp .ch-head { order: 2; }
   .lamp-face { order: 1; width: 100vw; margin: 0 calc(50% - 50vw); }
-  .map { order: 3; margin: 32px auto 0; width: 280px; text-align: center; position: relative; }
+  .map { order: 2; margin: -24px auto 0; width: 280px; text-align: center; position: relative; }
   .map-in { max-width: 240px; margin: 10px auto; }
   .map-light, .map-beam { transform: rotate(calc(180deg - var(--a))) translateY(-92px); }
   .hero h1 span:first-child { margin-bottom: .55em; }
@@ -361,6 +360,7 @@
   .street :is(.map-light, .map-beam) { transform: rotate(calc(180deg - var(--a))) translateY(-78px); }
   :is(.ch-head, .under) + .shelf { margin-top: 40px; }
   .compare + .window { margin-top: 32px; }
+  .window.down { margin: 0 calc(50% - 50vw); }
   .shelf-in { gap: 14px; }
   .card { --h: 74vw; }
   .card:is(.wide, .whole-film) { width: 86vw; }
