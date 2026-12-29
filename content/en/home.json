@@ -6,7 +6,7 @@
   "hero": {
     "eyebrow": "AVATAR LIVE 5",
     "title": ["Tracking, outfits, photos, motion, live reactions.", "Why buy them separately? It’s all right here."],
-    "sub": "Your VRChat avatar, exactly as it is. No VRM conversion. One all-in-one studio, bought once with no subscription. Basic from ¥1,990.",
+    "sub": "Your VRChat avatar, exactly as it is. No VRM conversion. One all⁠-⁠in⁠-⁠one studio, bought once with no subscription. Basic from ¥1,990.",
     "primary": "Buy", "secondary": "Take a look",
     "alt": "An avatar looking into the camera on a dark stage"
   },
@@ -42,7 +42,7 @@
       "label": "Studio lights and cameras",
       "title": ["Good light makes the face.", "Just move it around the map."],
       "body": "Cameras cut from one to the next by themselves. Add bloom and depth of field, and **an ordinary room looks like a studio.**[^5]",
-      "map": "The light map, from above", "drag": "Drag the light", "alt": "An avatar’s face, its shading changing with the light’s direction", "film": "An avatar seen by several cameras in a room with beams of light"
+      "map": "The light map, from above", "drag": "Drag the light", "alt": "An avatar’s face, its shading changing with the light’s direction", "film": "An avatar in a room, seen by one camera after another"
     },
     "react": {
       "label": "Stream events and physical reactions",

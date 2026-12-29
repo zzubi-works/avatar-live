@@ -2,7 +2,7 @@
 import os
 import re
 
-from .common import BOOTH, ICON, T, app_icon, asset_version, esc, has, img, load, pick, rich, video
+from .common import BOOTH, ICON, T, app_icon, asset_version, esc, has, img, load, phrases, pick, rich, video
 from .frame import footer, head, header
 
 SHOP = "https://curiousbobby.booth.pm/"
@@ -19,8 +19,9 @@ def words(text):
 
 
 def lines(title):
-    """A large title: each part is a line of its own, and a line that is too long breaks between its sentences and phrases, never inside one."""
-    return "<br>".join("<span>%s</span>" % "".join("<i>%s</i>" % esc(u) for u in re.findall(r".+?(?:[.?!。？！、，*]+[”」’\"]?\s*|$)", x) if u) for x in title)
+    """A large title: each part is a line of its own, and a line that is too long breaks between its sentences and phrases, never inside one.
+    In the texts U+200B lets a long phrase break there too, and U+2060 after a comma keeps the two sides together."""
+    return "<br>".join("<span>%s</span>" % "".join("<i>%s</i>" % esc(u) for u in re.findall(r".+?(?:\u200b|[.?!。？！、，*]+[”」’\"]?(?!\u2060)\s*|$)", x) if u) for x in title)
 
 
 def marks(kinds, lang):
@@ -88,6 +89,9 @@ class Page:
 
     def output(self, c):
         over = self.pic("H-10-b", "", "60vw")
+        if not self.there("H-10-a"):
+            waiting.add("H-10-a")
+            return ""
         return '<div class="wide game">%s%s<span class="toast">%s%s</span></div>' % (self.film("H-10-a", c["alt"]), self.box("over", over), ICON["check"], esc(c["saved"]))
 
     def light(self, c):
@@ -102,7 +106,9 @@ class Page:
         return ring + self.box("wide", self.film("H-12", c["film"]))
 
     def react(self, c):
-        return self.box("wide", self.film("H-16", c["alt"])) + self.tiles([(n, alt, name) for n, (name, alt) in zip(("H-17", "H-18"), c["tiles"])]) + '<p class="platforms">%s</p>' % esc(c["platforms"].replace(" · ", "\u00a0· "))
+        two = [(n, alt, name) for n, (name, alt) in zip(("H-17", "H-18"), c["tiles"])]
+        small = self.tiles(two) if self.there("H-17", "H-18") else "".join(self.box("wide", self.film(n, alt)) for n, alt, _ in two)
+        return self.box("wide", self.film("H-16", c["alt"])) + small + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
 
     def photo(self, c):
         both = self.compare("H-24-a", "H-24-b", c) if self.there("H-24-a", "H-24-b") else self.blank("H-24", c["alt"])
@@ -168,7 +174,7 @@ class Page:
         lang, t, h, c = self.lang, self.t, self.t["hero"], self.t["cta"]
         hero = ('<section class="hero" id="top"><div class="hero-show">%s</div><div class="hero-text"><p class="eyebrow">%s</p><h1>%s</h1><p class="sub">%s</p>'
                 '<p class="hero-links"><a class="button white" href="%s">%s</a><a class="more" href="#features">%s%s</a></p></div></section>') % (
-            self.film("H-01", h["alt"], eager=True), esc(h["eyebrow"]), lines(h["title"]), esc(h["sub"]), BOOTH, esc(h["primary"]), esc(h["secondary"]), ICON["chev"])
+            self.film("H-01", h["alt"], eager=True), esc(h["eyebrow"]), lines(h["title"]), phrases(h["sub"]) if lang == "zh" else esc(h["sub"]), BOOTH, esc(h["primary"]), esc(h["secondary"]), ICON["chev"])
         faq = '<section class="faq" id="faq"><h2>%s</h2>%s</section>' % (esc(t["faq"]["title"]), "".join('<details><summary>%s%s</summary><p>%s</p></details>' % (esc(q), ICON["chev"], esc(a)) for q, a in t["faq"]["items"]))
         end = '<section class="end"><div class="hero-show">%s</div><div class="hero-text"><h2>%s</h2><p class="sub">%s</p><p class="hero-links"><a class="button white" href="%s">%s</a></p></div></section>' % (
             self.film("H-30", c["alt"]), lines([c["title"]]), esc(c["sub"]), BOOTH, esc(c["primary"]))

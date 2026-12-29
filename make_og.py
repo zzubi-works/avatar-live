@@ -34,6 +34,7 @@ def lines(text, lang):
 
 def og(lang, visual):
     title = json.load(open(os.path.join(ROOT, "content", lang, "home.json"), encoding="utf-8"))["hero"]["title"]
+    title = [x.replace("\u2060", "").replace("\u200b", "") for x in title]
     im = Image.new("RGB", (W, H))
     im.paste(visual, ((W - visual.width) // 2, 0))
     shade = Image.new("L", (1, H))
