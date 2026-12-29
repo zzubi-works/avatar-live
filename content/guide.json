@@ -1,0 +1,28 @@
+{
+  "groups": [
+    {"id": "start", "icon": "App",
+     "title": {"ko": "시작하기", "en": "Get started", "ja": "はじめに", "zh": "快速入门"},
+     "pages": ["01-getting-started"]},
+    {"id": "avatar", "icon": "Menu",
+     "title": {"ko": "아바타", "en": "Your avatar", "ja": "アバター", "zh": "角色"},
+     "pages": ["05-avatar-menu"]},
+    {"id": "tracking", "icon": "Input",
+     "title": {"ko": "얼굴과 몸 움직이기", "en": "Move your avatar", "ja": "顔と体を動かす", "zh": "让角色动起来"},
+     "pages": ["06-devices", "07-motion"]},
+    {"id": "studio", "icon": "Studio",
+     "title": {"ko": "스튜디오 꾸미기", "en": "Build your studio", "ja": "スタジオを作る", "zh": "布置演播室"},
+     "pages": ["08-scene"]},
+    {"id": "output", "icon": "Output",
+     "title": {"ko": "방송에 내보내기", "en": "Send it to your stream", "ja": "配信に映す", "zh": "输出到直播"},
+     "pages": ["09-output"]},
+    {"id": "viewers", "icon": "Broadcast",
+     "title": {"ko": "시청자에게 반응하기", "en": "React to your viewers", "ja": "視聴者に反応する", "zh": "回应观众"},
+     "pages": ["09-broadcast"]},
+    {"id": "settings", "icon": "Settings",
+     "title": {"ko": "설정", "en": "Settings", "ja": "設定", "zh": "设置"},
+     "pages": ["10-settings"]},
+    {"id": "help", "icon": "Help",
+     "title": {"ko": "도움말", "en": "Help", "ja": "ヘルプ", "zh": "帮助"},
+     "pages": ["12-troubleshooting", "13-license"]}
+  ]
+}
