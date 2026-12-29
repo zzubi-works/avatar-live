@@ -3,7 +3,7 @@ icon: App
 keywords: 指南 说明书 教程 使用方法 手册 新手 入门
 related: 02-install, 30-webcam, 41-obs
 ---
-# Avatar Live 使用手册
+# Avatar Live 使用指南
 
 从头教你载入角色、让它动起来、放进直播。第一次用的话，跟着下面五步做。
 
