@@ -13,7 +13,7 @@ Learn where everything is, and how to open and move windows.
 5.8,60 | Hotbar | Holds the icons that open windows.
 22.5,14 | Window | Opens when you click a hotbar icon. You can open several at once.
 50,90 | Camera bar | Shows the avatar larger or smaller.
-93,2.6 | App window buttons | Minimize or close the app.
+90,2.6 | App window buttons | Minimize or close the app.
 :::
 
 | Icon | What you do there |
@@ -35,7 +35,7 @@ Open windows that aren't in the hotbar from {icon:All} All Features. {icon:Avata
 
 Click the avatar picture at the top to [switch to another avatar](03-launcher-and-library.md#switch). Click {icon:Power} Quit at the bottom to close the app. Right-click Quit and click “Return to avatar selection” to go to the start screen without closing the app.
 
-The top right of the screen shows the current status. Click the fps to change the app's FPS, or click the name of the camera that's live to open the camera window. If a device's name appears there, something is wrong with that device.
+The top right of the screen shows the current status. Click the name of the camera that's live to open the camera window. If a device's name appears there, something is wrong with that device. To see the fps there too, turn on “Show performance on the view” under “Performance” in {icon:Settings} Settings. Click the fps to change the app's FPS.
 
 ## Work with windows {#windows}
 

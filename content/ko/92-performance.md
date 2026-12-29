@@ -10,7 +10,7 @@ related: 12-troubleshooting, 08-camera-effects, 09-output
 
 ## 차례로 해 보기 {#steps}
 
-1. 화면 위의 fps를 봅니다. 설정한 값보다 많이 낮으면 느린 것입니다.
+1. {icon:Settings} 설정의 「성능」에서 「화면에 성능 표시」를 켜고 화면 위의 fps를 봅니다. 설정한 값보다 많이 낮으면 느린 것입니다.
 2. {icon:Settings} 설정의 「성능」에서 「FPS 제한」을 60으로 둡니다. 30으로 낮추면 부담이 크게 줄어듭니다.
 3. {icon:Effects} 효과에서 흐림과 반사를 끕니다.
 4. {icon:Lights} 조명에서 그림자를 켠 조명을 줄입니다.
