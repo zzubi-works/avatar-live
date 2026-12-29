@@ -74,13 +74,13 @@
 <ol class="steps">
 <li>In the sending app, enter this PC's address and port <code>39539</code>. On the same PC, the address is <code>127.0.0.1</code>.</li>
 <li>
-<p>In the “Devices” window, open “External tracking” and turn on “VMC input”.</p>
-<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-057</b><small>VMC input</small></span></figure>
+<p>In the “Devices” window, click “External tracking” and turn on “VMC input”.</p>
+<figure class="fig tall"><a class="zoom" href="../assets/guide/g-057-en.webp?v=5a44dd24ec" aria-label="View larger: VMC input"><img src="../assets/guide/g-057-en.webp?v=5a44dd24ec" width="340" height="748" alt="VMC input" loading="lazy" decoding="async"></a></figure>
 </li>
 <li>
 <p>In “Tracking sources”, set the parts you want to move to VMC.</p>
 </li>
-<li>Look straight ahead and click “Align”. If the arms are off, stand in a T-pose and click “T-pose”.</li>
+<li>Open “VMC settings” under “VMC input”, look straight ahead, and click “Align”. If the arms are off, stand in a T-pose and click “T-pose”.</li>
 </ol>
 <h2 id="vmc-more">Receive from several devices</h2>
 <p>Use this to receive from two or more apps, for example trackers for your body and gloves for your fingers.</p>
@@ -94,7 +94,7 @@
 <p>mocopi, Rokoko, OptiTrack (NatNet), and Xsens MVN connect without going through another app.</p>
 <ol class="steps">
 <li>In the device's own program, set it to send to this PC.</li>
-<li>In the “Devices” window, open “Pro mocap” and turn on your device. The port must match the one on the device side.</li>
+<li>In the “Devices” window, click “Pro mocap” and turn on your device. The port must match the one on the device side.</li>
 <li>Turn on “Drive the main avatar”.</li>
 <li>Stand in a T-pose and click “Capture T-pose”.</li>
 </ol>
@@ -105,7 +105,7 @@
 <p>Attach a tracker to a real object to move a prop in the room.</p>
 <ol class="steps">
 <li>Under “Objects” in <img class="appicon in-text" src="../assets/icons/Studio.webp?v=e21d58d786" width="20" height="20" alt="" decoding="async"> Scene, <a href="63-objects.html#add">place a prop</a>.</li>
-<li>In the “Devices” window, open “6DoF Prop Tracker”. It lists the devices that SteamVR, Rokoko, OptiTrack, and Xsens found.</li>
+<li>In the “Devices” window, click “6DoF Prop Tracker”. It lists the devices that SteamVR, Rokoko, OptiTrack, and Xsens found.</li>
 <li>Under “Prop bindings”, choose which device moves each prop.</li>
 </ol>
 <h2 id="osc">Change expressions from another app (OSC)</h2>
@@ -114,7 +114,7 @@
 <h2 id="trouble">If something goes wrong</h2>
 <ul>
 <li>Data is coming in but nothing moves: In “Tracking sources”, check that the part is set to that device.</li>
-<li>Data from another device doesn't arrive: Turn on “Local network”, and if you see “Allow in firewall”, click it.</li>
+<li>VMC data from another device doesn't arrive: Turn on “Local network” in “VMC settings”, and if you see “Allow in firewall”, click it.</li>
 <li>The body is twisted: Calibrate again in a T-pose.</li>
 <li>You see “Start SteamVR?”: SteamVR isn't running. Start it and the app continues.</li>
 </ul>
@@ -125,7 +125,7 @@
   </main>
   <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#steamvr">VR gear and trackers (SteamVR)</a></li><li><a href="#vmc">Other motion capture apps (VMC)</a></li><li><a href="#vmc-more">Receive from several devices</a></li><li><a href="#mocap">Receive directly from motion capture gear</a></li><li><a href="#ultraleap">Hand tracker (Ultraleap)</a></li><li><a href="#prop-tracker">Trackers on objects Pro</a></li><li><a href="#osc">Change expressions from another app (OSC)</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "f46e9bb029"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "1b6e86a451"}</script>
 <footer class="foot">
   <div class="foot-in">
     

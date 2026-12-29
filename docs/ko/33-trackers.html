@@ -74,13 +74,13 @@
 <ol class="steps">
 <li>보내는 앱에서 이 PC의 주소와 포트 <code>39539</code>를 넣습니다. 같은 PC면 주소는 <code>127.0.0.1</code>입니다.</li>
 <li>
-<p>「장치」 창에서 「외부 트래킹」을 펼치고 「VMC 입력」을 켭니다.</p>
-<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-057</b><small>VMC 입력</small></span></figure>
+<p>「장치」 창에서 「외부 트래킹」을 누르고 「VMC 입력」을 켭니다.</p>
+<figure class="fig tall"><a class="zoom" href="../assets/guide/g-057-ko.webp?v=e63fd10cbc" aria-label="크게 보기: VMC 입력"><img src="../assets/guide/g-057-ko.webp?v=e63fd10cbc" width="340" height="634" alt="VMC 입력" loading="lazy" decoding="async"></a></figure>
 </li>
 <li>
 <p>「트래킹 소스」에서 움직일 부위를 VMC로 고릅니다.</p>
 </li>
-<li>정면을 보고 「정렬」을 누릅니다. 팔이 어긋나면 T자세로 서서 「T자세」를 누릅니다.</li>
+<li>「VMC 입력」 아래의 「VMC 설정」을 펼치고, 정면을 보며 「정렬」을 누릅니다. 팔이 어긋나면 T자세로 서서 「T자세」를 누릅니다.</li>
 </ol>
 <h2 id="vmc-more">장비 여러 개를 함께 받기</h2>
 <p>몸은 트래커, 손가락은 장갑처럼 두 개 이상의 앱에서 받을 때 씁니다.</p>
@@ -94,7 +94,7 @@
 <p>mocopi, Rokoko, OptiTrack(NatNet), Xsens MVN은 다른 앱을 거치지 않고 받습니다.</p>
 <ol class="steps">
 <li>장비의 프로그램에서 이 PC로 보내게 합니다.</li>
-<li>「장치」 창에서 「프로 모캡」을 펼치고 쓰는 장비를 켭니다. 포트가 장비 쪽과 같아야 합니다.</li>
+<li>「장치」 창에서 「프로 모캡」을 누르고 쓰는 장비를 켭니다. 포트가 장비 쪽과 같아야 합니다.</li>
 <li>「메인 아바타에 적용」을 켭니다.</li>
 <li>T자세로 서서 「T포즈 기준 잡기」를 누릅니다.</li>
 </ol>
@@ -105,7 +105,7 @@
 <p>실제 물건에 트래커를 달아 방 안의 소품을 움직입니다.</p>
 <ol class="steps">
 <li><img class="appicon in-text" src="../assets/icons/Studio.webp?v=e21d58d786" width="20" height="20" alt="" decoding="async"> 씬의 「오브젝트」에서 <a href="63-objects.html#add">소품을 놓습니다</a>.</li>
-<li>「장치」 창에서 「6DoF 소품 트래커」를 펼칩니다. SteamVR, Rokoko, OptiTrack, Xsens가 찾은 장치가 나옵니다.</li>
+<li>「장치」 창에서 「6DoF 소품 트래커」를 누릅니다. SteamVR, Rokoko, OptiTrack, Xsens가 찾은 장치가 나옵니다.</li>
 <li>「소품 연결」에서 소품마다 움직일 장치를 고릅니다.</li>
 </ol>
 <h2 id="osc">다른 앱에서 표정 바꾸기 (OSC)</h2>
@@ -114,7 +114,7 @@
 <h2 id="trouble">잘 안될 때</h2>
 <ul>
 <li>받고 있는데 안 움직입니다: 「트래킹 소스」에서 그 부위가 그 장비로 되어 있는지 봅니다.</li>
-<li>다른 기기에서 보내는데 안 들어옵니다: 「로컬 네트워크」를 켜고, 「방화벽에서 허용」이 보이면 누릅니다.</li>
+<li>다른 기기에서 VMC로 보내는데 안 들어옵니다: 「VMC 설정」에서 「로컬 네트워크」를 켜고, 「방화벽에서 허용」이 보이면 누릅니다.</li>
 <li>몸이 비틀어집니다: T자세로 다시 보정합니다.</li>
 <li>「SteamVR을 시작할까요?」가 나옵니다: SteamVR이 꺼져 있습니다. 켜면 이어집니다.</li>
 </ul>
@@ -125,7 +125,7 @@
   </main>
   <nav class="toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ul><li><a href="#steamvr">VR 기기와 트래커 (SteamVR)</a></li><li><a href="#vmc">다른 모션 캡처 앱 (VMC)</a></li><li><a href="#vmc-more">장비 여러 개를 함께 받기</a></li><li><a href="#mocap">모션 캡처 장비 바로 받기</a></li><li><a href="#ultraleap">손 추적기 (Ultraleap)</a></li><li><a href="#prop-tracker">물건에 단 트래커 Pro</a></li><li><a href="#osc">다른 앱에서 표정 바꾸기 (OSC)</a></li><li><a href="#trouble">잘 안될 때</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "f46e9bb029"}</script>
+<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "1b6e86a451"}</script>
 <footer class="foot">
   <div class="foot-in">
     
