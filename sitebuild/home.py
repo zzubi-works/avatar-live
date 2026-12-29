@@ -8,9 +8,9 @@ from .frame import footer, head, header
 SHOP = "https://curiousbobby.booth.pm/"
 # The chapters in the owner's order: the app's menu icon, and what the edition marks say.
 CHAPTERS = [("convert", "App", ()), ("outfit", "Avatar", ("pro", "beta")), ("tracking", "Input", ()), ("output", "Output", ()), ("light", "Lights", ("pro",)),
-            ("react", "Broadcast", ("pro", "beta")), ("photo", "PhotoEditor", ("pro", "soon")), ("motion", "Sequencer", ("pro",)), ("video", "VideoEditor", ("soon",)), ("ai", "Settings", ())]
+            ("react", "Broadcast", ("pro", "beta")), ("photo", "PhotoEditor", ("pro", "soon")), ("motion", "Sequencer", ("pro",)), ("video", "VideoEditor", ("pro", "soon")), ("ai", "Settings", ())]
 EDITORS = ("photo", "motion", "video")
-# "soon" on photo and video: both come with 5.1. When 5.1 is out, photo is ("pro",) again and video loses it too (footnotes 7 and 9 say the same).
+# "soon" on photo and video: both come with 5.1. When 5.1 is out, both are ("pro",) (footnotes 7 and 9 say the same).
 # What runs through a DLC card (assets/home/tiles/, made by tools/make_tiles.py from the products' own pictures): three rows, so that the number in the title can be seen.
 # The middle row runs the other way and shows its end first. Only what is sold: 28 of the 32 rooms (19 of the packs, 2 of the Christmas studio, 11 in 2D), all 17 reactions, all 46 frames.
 WALLS = {
