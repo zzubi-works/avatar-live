@@ -53,7 +53,7 @@ https://raw.githubusercontent.com/zzubi-works/avatar-exporter/main/index.json
 
 1. 在 Unity 顶部菜单点按 Curious Bobby → Prop Exporter。
 2. 把物件拖进对象或预制件栏。
-3. 设好文件名和保存文件夹，点按导出 .vprop。
+3. 设好文件名和输出文件夹，点按导出 .vprop。
 
 ## 出问题时 {#trouble}
 

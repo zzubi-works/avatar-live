@@ -27,7 +27,7 @@ related: 72-motion-start, 68-several-avatars, 81-record
 
 ## 一个按钮播放 {#hotkey}
 
-放到快捷栏，或在[快捷键](91-hotkeys.md)里设定“播放序列”。想收到打赏就跳舞，用[节点编辑器](09-node-editor.md)的播放动作序列。
+放到快捷栏，或在[快捷键](91-hotkeys.md)里设定“播放序列”。想让角色在收到打赏时跳舞，请使用[节点编辑器](09-node-editor.md)里的播放动作序列。
 
 ## 让角色在整场直播里动起来 {#layers}
 
