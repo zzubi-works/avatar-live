@@ -337,7 +337,7 @@
   .card-show { border-radius: 20px; }
   .dress > div > :is(img, .blank) { aspect-ratio: 4 / 5; object-fit: cover; }
   .dress-tools { inset: auto 12px 14px; flex-wrap: wrap; justify-content: center; }
-  .ask-words { right: 14px; top: 12%; max-width: 84%; font-size: 16px; }
+  .ask-words { right: 12px; top: 10px; max-width: 84%; padding: 7px 14px; font-size: 16px; } /* above the avatar's ears */
   .ask-sheet { width: 86%; }
   .value-in { display: flex; flex-direction: column; }
   .value-left { display: contents; }

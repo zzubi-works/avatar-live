@@ -2,6 +2,7 @@
 
     uv run --no-project --with pillow python tools/import_media.py <folder of originals> [H-05 G-012 ...]
     uv run --no-project --with pillow python tools/import_media.py --tall <original> home/<name> [lines, 900] [shape, 4/5]
+    uv run --no-project --with pillow python tools/import_media.py --lamp <folder with H-11-00.png to H-11-35.png>
     uv run --no-project --with pillow python tools/import_media.py --one <original> <home|guide>/<name> [start] [seconds] [still]
 
 H-* go to assets/home/, G-* to assets/guide/ (lower case, as the guide's text writes them). A picture becomes name.webp with name@640/@960/@1600.webp
@@ -63,10 +64,19 @@ def tall(src, target, lines="900", shape="4/5"):
     subprocess.run(base + ["-c:v", "av1_nvenc", "-cq", "41", "-maxrate", "1100k", "-bufsize", "2200k", stem + ".av1.mp4"], check=True)
 
 
+def lamp(folder):
+    """The light's 36 stills, cut to the avatar. The camera's film goes round clockwise; the page's map counts the other way (home.js), so the numbers are turned."""
+    for n in range(36):
+        with Image.open(os.path.join(folder, "H-11-%02d.png" % ((36 - n) % 36))) as im:
+            picture(im.convert("RGB").crop((609, 136, 1841, 1440)).resize((1133, 1200), Image.LANCZOS), os.path.join(ASSETS, "home", "H-11-%02d" % n), 1600)
+
+
 def main(args):
     sys.stdout.reconfigure(encoding="utf-8")
     if args[0] == "--tall":
         return tall(*args[1:])
+    if args[0] == "--lamp":
+        return lamp(args[1])
     if args[0] == "--one":
         return one(*args[1:])
     for f in sorted(os.listdir(args[0])):
