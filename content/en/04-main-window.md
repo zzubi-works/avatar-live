@@ -10,10 +10,10 @@ Learn where everything is, and how to open and move windows.
 ## What's on the screen {#parts}
 
 ::: parts img/g-001.png "The Avatar Live main screen"
-2,45 | Hotbar | Holds the icons that open windows.
-18,20 | Window | Opens when you click a hotbar icon. You can open several at once.
-50,95 | Camera bar | Shows the avatar larger or smaller.
-97,3 | App window buttons | Minimize or close the app.
+5.8,60 | Hotbar | Holds the icons that open windows.
+22.5,14 | Window | Opens when you click a hotbar icon. You can open several at once.
+50,90 | Camera bar | Shows the avatar larger or smaller.
+93,2.6 | App window buttons | Minimize or close the app.
 :::
 
 | Icon | What you do there |
