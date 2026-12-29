@@ -14,7 +14,7 @@ related: 41-obs, 44-discord-share, 45-go-live
 
 | 하고 싶은 일 | 고를 것 |
 |---|---|
-| OBS 화면에 아바타 넣기 | [「방송 프로그램」](41-obs.md) |
+| OBS 화면에 아바타 넣기 | [「Spout2」](41-obs.md) |
 | OBS 없이 치지직, SOOP, 유튜브, 트위치, Kick에서 방송하기 | [「바로 방송」](45-go-live.md) |
 | 디스코드 친구에게 게임과 아바타를 함께 보여 주기 | [「디스코드 화면 공유」](44-discord-share.md) |
 | 디스코드나 Zoom의 카메라로 쓰기 | [「가상 카메라」](43-virtual-camera.md) |
