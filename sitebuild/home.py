@@ -22,7 +22,7 @@ WALLS = {
                "2-05 6-09 1-02 4-07 3-02 5-03 6-03 1-06 2-08 4-03 6-06 1-10 2-02 3-04 2-09"),
 }
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
-ON_BLACK = {"H-07", "H-18", "H-30"}  # films of an avatar alone on black: they stand on the page itself. H-01 goes in here when its new film without a room comes
+ON_BLACK = {"H-01", "H-07", "H-18", "H-30"}  # films of an avatar alone on black: they stand on the page itself. H-01 is cut from its 4K original with crop=2560:1440:650:90, so that the face is large
 HERO = os.environ.get("SITE_HERO", "H-01")  # another film for the first screen, to put two versions side by side
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 
