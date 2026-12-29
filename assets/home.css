@@ -308,7 +308,8 @@
   .ch-head > .appicon { width: 52px; height: 52px; }
   .scene { border-radius: 20px; }
   .scene > :is(video, img):has([data-tall]), .scene.ask > img { aspect-ratio: 4 / 5; }
-  .ch-output .scene > :is(video, img) { aspect-ratio: 1; object-position: 0 100%; } /* the avatar stands at the lower left of the game */
+  :is(.ch-output, .ch-react) .scene > :is(video, img) { aspect-ratio: 1; } /* square, so that the avatar is large enough to see */
+  .ch-output .scene > :is(video, img) { object-position: 0 100%; } /* it stands at the lower left of the game */
   .scene + .ch-head { margin-top: 32px; }
   .row-of :is(video, img) { height: auto; } /* the whole film: no hand leaves it, and its button has a place of its own below */
   .row-of { padding-bottom: 46px; }
