@@ -36,6 +36,10 @@ class Page:
     def there(self, *names):
         return all(pick("home", n, self.lang, ".webp") for n in names)
 
+    def prose(self, text):
+        """Small print of a card: Chinese breaks between its phrases (Japanese is left to the browser's own phrases, see .prose in home.css)."""
+        return phrases(text) if self.lang == "zh" else esc(text)
+
     def blank(self, name, alt, ratio="16/9"):
         waiting.add(name)
         if not BLANKS:
@@ -100,15 +104,21 @@ class Page:
         return head + '<div class="bleed game">%s<div class="over">%s</div><span class="toast">%s%s</span></div>' % (self.film("H-10-a", c["alt"]), self.pic("H-10-b", "", "60vw"), ICON["check"], esc(c["saved"]))
 
     def light(self, c, head):
+        """H-12 is the owner's street, its cameras cutting by themselves; H-11 are 36 stills of it with the light going round. The still of the
+        chosen light comes over the film while the map is used. Without the film the stills stand on the black page."""
         frames = ["H-11-%02d" % i for i in range(36)]
-        room = self.box("bleed", self.film("H-12", c["film"]))
+        street = self.there("H-12")
         if not self.there(*frames):
             waiting.add("H-11")
-            return head + room
+            return head + self.box("bleed", self.film("H-12", c["film"]))
         srcs = " ".join("../assets/%s?v=%s" % (r, asset_version(r)) for r in (pick("home", f, self.lang, ".webp") for f in frames))
-        return ('<div class="lamp" data-lamp data-frames="%s"><div class="lamp-words">%s<div class="map"><p>%s</p><div class="map-in" role="slider" tabindex="0" aria-label="%s" aria-valuemin="0" aria-valuemax="350" aria-valuenow="40">'
-                '<i class="map-you"></i><i class="map-cam"></i><i class="map-beam"></i><i class="map-light"></i></div><small>%s</small></div></div><div class="lamp-face">%s</div></div>') % (
-            srcs, head, esc(c["map"]), esc(c["map"]), esc(c["drag"]), self.pic("H-11-04", c["alt"], "(max-width: 833px) 100vw, 760px")) + room
+        lit = self.pic("H-11-32", c["alt"], "100vw" if street else "(max-width: 833px) 100vw, 760px")
+        map_ = ('<div class="map"><p>%s</p><div class="map-in" role="slider" tabindex="0" aria-label="%s" aria-valuemin="0" aria-valuemax="350" aria-valuenow="40">'
+                '<i class="map-you"></i><i class="map-cam"></i><i class="map-beam"></i><i class="map-light"></i></div><small>%s</small></div>') % (esc(c["map"]), esc(c["map"]), esc(c["drag"]))
+        if street:
+            return '<div class="street" data-lamp data-street data-frames="%s"><div class="street-show">%s<div class="street-lit">%s</div></div><div class="street-words">%s%s</div></div>' % (srcs, self.film("H-12", c["film"]), lit, head, map_)
+        waiting.add("H-12")
+        return '<div class="lamp" data-lamp data-frames="%s"><div class="lamp-words">%s%s</div><div class="lamp-face">%s</div></div>' % (srcs, head, map_, lit)
 
     def react(self, c, head):
         water = self.box("bleed", self.film("H-16", c["alt"]))
@@ -166,7 +176,7 @@ class Page:
             else:
                 names = [n for n in ("%s-%d" % (stem, i) for i in range(1, 9)) if self.there(n)]
                 show = '<div class="turn" data-turn>%s</div>' % "".join('<div%s>%s</div>' % (" data-on" if i == 0 else "", self.pic(n, c["alt"] if i == 0 else "", "(max-width: 833px) 92vw, 760px")) for i, n in enumerate(names))
-            cards.append((show, '<p class="label">%s%s</p><h3>%s</h3><p>%s</p>' % (esc(c["name"]), marks(("dlc",), self.lang), esc(c["title"]), esc(c["body"])), kind))
+            cards.append((show, '<p class="label">%s%s</p><h3>%s</h3><p>%s</p>' % (esc(c["name"]), marks(("dlc",), self.lang), self.prose(c["title"]), self.prose(c["body"])), kind))
         return '<section class="dlc" id="dlc"><header class="ch-head"><h2>%s</h2><p class="body">%s</p><a class="more" href="%s">%s%s</a></header>%s</section>' % (
             lines([d["title"]]), esc(d["sub"]), SHOP, esc(d["more"]), ICON["right"], self.shelf(cards, d["title"]))
 
@@ -184,7 +194,7 @@ class Page:
     def editions(self):
         e = self.t["editions"]
         plans = "".join('<article class="plan%s"><h3>%s%s</h3><p class="price">%s</p><p class="for">%s</p><a class="button%s" href="%s">%s</a>%s</article>' % (
-            " pro" if i else "", esc(p["name"]), '<span class="mark mark-pick">%s</span>' % esc(e["pick"]) if i else "", esc(p["price"]), esc(p["for"]), "" if i else " line", BOOTH, esc(p["cta"]),
+            " pro" if i else "", esc(p["name"]), '<span class="mark mark-pick">%s</span>' % esc(e["pick"]) if i else "", esc(p["price"]), self.prose(p["for"]), "" if i else " line", BOOTH, esc(p["cta"]),
             "<small>%s</small>" % esc(p["small"]) if p.get("small") else "") for i, p in enumerate(e["plans"]))
 
         def cell(x):
