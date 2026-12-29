@@ -40,7 +40,6 @@ When you choose “Face + mic”, “Mixing” appears just below.
 - “Maximum”: Follows whichever opens the mouth wider.
 
 When you move the face with an iPhone, turn on “Mic moves iPhone mouth” to use your voice too.
-- “Mic → face”: Sets whether your voice also moves the mouth shapes made for face tracking. Usually, leave it on automatic.
 
 ## How much the mouth moves {#level}
 
@@ -48,6 +47,7 @@ In the hotbar, open {icon:Motion} Motion and open “Mouth · tongue · cheeks�
 
 - “Auto level”: When on, it adjusts to the volume of your voice. When off, you set “Sensitivity” yourself.
 - “Voice calibration”: Hold a vowel button while you make that sound, then click “Save voice profile” for more accurate mouth shapes.
+- “Mic → face”: Sets whether your voice also moves the mouth shapes made for face tracking. Usually, leave it on automatic.
 
 ## If something goes wrong {#trouble}
 

@@ -3,7 +3,7 @@ icon: App
 keywords: 가이드 설명서 사용법 매뉴얼 처음 입문 튜토리얼
 related: 02-install, 30-webcam, 41-obs
 ---
-# Avatar Live 사용 가이드
+# Avatar Live 사용 설명서
 
 아바타를 불러와 움직이고, 방송에 내보내는 방법을 처음부터 알려 드립니다. 처음이라면 아래 다섯 단계를 따라 하세요.
 

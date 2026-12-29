@@ -40,7 +40,7 @@ You can receive from any app that sends VMC. We have confirmed that ReboCap, HTC
 
 ## Receive from several devices {#vmc-more}
 
-Use this to receive from more than two apps, for example trackers for your body and gloves for your fingers.
+Use this to receive from two or more apps, for example trackers for your body and gloves for your fingers.
 
 1. Under “Additional VMC receivers” in “External tracking”, click “Add receiver”.
 2. Set a name and port. Each receiver needs a different port.
