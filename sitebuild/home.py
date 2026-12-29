@@ -16,6 +16,11 @@ def words(text):
     return re.sub(r"\[\^(\d+)\]", r'<sup><a href="#note-\1">\1</a></sup>', rich(text))
 
 
+def lines(title):
+    """A large title: each part is a line of its own, and a line that is too long breaks between its sentences and phrases, never inside one."""
+    return "<br>".join("<span>%s</span>" % "".join("<i>%s</i>" % esc(u) for u in re.findall(r".+?(?:[.?!。？！、，*]+[”」’\"]?\s*|$)", x) if u) for x in title)
+
+
 def marks(kinds, lang):
     return "".join('<span class="mark mark-%s">%s</span>' % (k, esc(T[lang][k])) for k in kinds)
 
@@ -106,7 +111,7 @@ class Page:
     def chapter(self, key, icon, kinds):
         c = self.t["chapters"][key]
         return ('<section class="ch ch-%s" id="%s"><header class="ch-head">%s<p class="label">%s%s</p><h2>%s</h2><p class="body">%s</p></header><div class="ch-show">%s</div></section>') % (
-            key, key, app_icon(icon, 64), esc(c["label"]), marks(kinds, self.lang), "<br>".join("<span>%s</span>" % esc(x) for x in c["title"]), words(c["body"]), getattr(self, key)(c))
+            key, key, app_icon(icon, 64), esc(c["label"]), marks(kinds, self.lang), lines(c["title"]), words(c["body"]), getattr(self, key)(c))
 
     def dlc(self):
         d = self.t["dlc"]
@@ -130,7 +135,7 @@ class Page:
         return ('<section class="value" id="value"><header class="ch-head"><h2>%s</h2><p class="body">%s</p></header><div class="value-in"><div class="value-list"><h3>%s</h3><ul>%s</ul>'
                 '<p class="value-sum"><span>%s</span><s>%s</s></p></div><div class="value-side"><div class="value-engines"><b>%s</b><h3>%s</h3><p>%s</p></div>'
                 '<div class="value-here"><h3>%s</h3><b>%s</b></div></div></div><p class="fine">%s</p></section>') % (
-            "<br>".join("<span>%s</span>" % esc(x) for x in v["title"]), words(v["body"]), esc(v["apart"]), rows, esc(v["apart"]), esc(v["sum"]), esc(big), esc(name), esc(text), esc(v["here"]), esc(v["price"]), esc(v["note"]))
+            lines(v["title"]), words(v["body"]), esc(v["apart"]), rows, esc(v["apart"]), esc(v["sum"]), esc(big), esc(name), esc(text), esc(v["here"]), esc(v["price"]), esc(v["note"]))
 
     def editions(self):
         e = self.t["editions"]
@@ -149,7 +154,7 @@ class Page:
         lang, t, h, c = self.lang, self.t, self.t["hero"], self.t["cta"]
         hero = ('<section class="hero" id="top"><div class="hero-show">%s</div><div class="hero-text"><p class="eyebrow">%s</p><h1>%s</h1><p class="sub">%s</p>'
                 '<p class="hero-links"><a class="button white" href="%s">%s</a><a class="more" href="#features">%s%s</a></p></div></section>') % (
-            self.film("H-01", h["alt"], eager=True), esc(h["eyebrow"]), "<br>".join("<span>%s</span>" % esc(x) for x in h["title"]), esc(h["sub"]), BOOTH, esc(h["primary"]), esc(h["secondary"]), ICON["chev"])
+            self.film("H-01", h["alt"], eager=True), esc(h["eyebrow"]), lines(h["title"]), esc(h["sub"]), BOOTH, esc(h["primary"]), esc(h["secondary"]), ICON["chev"])
         faq = '<section class="faq" id="faq"><h2>%s</h2>%s</section>' % (esc(t["faq"]["title"]), "".join('<details><summary>%s%s</summary><p>%s</p></details>' % (esc(q), ICON["chev"], esc(a)) for q, a in t["faq"]["items"]))
         end = '<section class="end"><div class="hero-show">%s</div><div class="hero-text"><h2>%s</h2><p class="sub">%s</p><p class="hero-links"><a class="button white" href="%s">%s</a></p></div></section>' % (
             self.film("H-30", c["alt"]), esc(c["title"]), esc(c["sub"]), BOOTH, esc(c["primary"]))

@@ -266,7 +266,7 @@ def guide_page(page, body, heads, names, updated):
   <div class="side-shade" data-side-close></div>
   <main id="main" class="page">
     <article class="text">
-      <header class="page-head">{where}<h1>{title}{tags}</h1></header>
+      <header class="page-head">{where}<h1 id="{top}">{title}{tags}</h1></header>
       {small_toc}{body}
     </article>
     {related}
@@ -277,7 +277,7 @@ def guide_page(page, body, heads, names, updated):
 </div>
 <script type="application/json" id="find-words">{words}</script>""".format(words=json.dumps({"search": t["search"], "hint": t["search_hint"], "none": t["search_none"], "close": t["close"], "v": SEARCH_VERSION}, ensure_ascii=False).replace("</", "<\\/"), list=ICON["list"], contents=esc(t["contents"]), guide=esc(t["guide"]), search=ICON["search"], search_t=esc(t["search"]), side=side(lang, page.name, names),
                  where='<p class="where" title="%s">%s<span>%s</span></p>' % (esc(t["where"]), marks, esc(where).replace(" › ", '<i>›</i>')) if where else "",
-                 title=esc(page.title), tags='<span class="tags">%s</span>' % tags if tags else "",
+                 title=esc(page.title), top=esc(slug(page.title)), tags='<span class="tags">%s</span>' % tags if tags else "",
                  small_toc='<details class="toc-small"><summary>%s%s</summary>%s</details>' % (esc(t["toc"]), ICON["chev"], list_) if list_ else "",
                  body=body, related='<nav class="related" aria-label="%s"><h2>%s</h2><ul>%s</ul></nav>' % (esc(t["related"]), esc(t["related"]), related) if related else "",
                  pager=pager, updated_t=esc(t["updated"]), updated=updated,
@@ -290,12 +290,12 @@ def legal_page(page, body, names):
     tabs = "".join('<a href="%s.html"%s>%s</a>' % (p, ' aria-current="page"' if p == page.name else "", esc(names[p].title)) for p in LEGAL if p in names)
     # The date a text begins with stands under its title.
     date = ""
-    m = re.match(r"\s*<p>([^<]{4,40}\d{4}[^<]{0,24})</p>", body)
+    m = re.match(r"\s*<p>([^<]{4,40}\d{4}[^<]{0,60})</p>", body)
     if m:
         date, body = '<p class="legal-date">%s</p>' % m.group(1), body[m.end():]
     return """<div class="guidebar legalbar"><div class="guidebar-in"><span class="guidebar-name">{name}</span><nav class="tabs" aria-label="{name}">{tabs}</nav></div></div>
-<main id="main" class="legal"><header class="legal-head"><h1>{title}</h1>{date}</header><article class="text">{body}</article></main>""".format(
-        name=esc(T[lang]["legal"]), tabs=tabs, title=esc(page.title), date=date, body=body)
+<main id="main" class="legal"><header class="legal-head"><h1 id="{top}">{title}</h1>{date}</header><article class="text">{body}</article></main>""".format(
+        name=esc(T[lang]["legal"]), tabs=tabs, title=esc(page.title), top=esc(slug(page.title)), date=date, body=body)
 
 
 def updates_page(page, body, heads):
@@ -309,9 +309,9 @@ def updates_page(page, body, heads):
         return '<h2 id="%s">%s</h2><p class="version-date">%s</p>' % (m.group(1), number, date) if number else m.group(0)
     body = re.sub(r'<h2 id="([^"]*)">(.*?)</h2>', version, body)
     items = "".join('<li><a href="#%s">%s</a></li>' % (esc(s), esc(w.partition(" — ")[2] or w)) for lv, s, w in heads if lv == 2)
-    return """<main id="main" class="updates"><header class="updates-head"><h1>{title}</h1><p class="lead">{lead}</p></header>
+    return """<main id="main" class="updates"><header class="updates-head"><h1 id="{top}">{title}</h1><p class="lead">{lead}</p></header>
 <div class="updates-in"><article class="text">{body}</article><nav class="toc" aria-label="{toc}"><p>{toc}</p><ul>{items}</ul></nav></div></main>""".format(
-        title=esc(page.title), lead=lead, body=body, toc=esc(t["toc"]), items=items)
+        title=esc(page.title), top=esc(slug(page.title)), lead=lead, body=body, toc=esc(t["toc"]), items=items)
 
 
 def search_index(lang, names, found):

@@ -30,7 +30,7 @@
 .hero h1 { margin-top: 12px; font-size: clamp(30px, 5vw, 68px); line-height: 1.12; }
 .hero h1 span:first-child { display: inline-block; font-size: .62em; font-weight: 600; line-height: 1.3; color: #d2d2d7; }
 .end h2 { font-size: clamp(40px, 6.4vw, 88px); line-height: 1.08; }
-.sub { margin: 20px auto 0; max-width: 780px; color: #d2d2d7; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.5; }
+.sub { text-wrap: balance; margin: 20px auto 0; max-width: 780px; color: #d2d2d7; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.5; }
 .hero-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 28px; margin-top: 28px; }
 
 /* ------------------------------------------------------------ chapters ---- */
@@ -39,7 +39,7 @@
 .ch-head { max-width: 1060px; margin: 0 auto; text-align: center; }
 .ch-head > .appicon { margin: 0 auto 18px; }
 .ch-head h2 { margin-top: 14px; font-size: clamp(30px, 4.6vw, 60px); line-height: 1.14; }
-.ch-head h2 span { text-wrap: balance; }
+.home :is(h1, h2) i { display: inline-block; max-width: 100%; font-style: normal; white-space: pre-wrap; text-wrap: balance; }
 .body { max-width: 760px; margin: 24px auto 0; color: #a1a1a6; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.5; letter-spacing: -.014em; text-wrap: balance; }
 .body b { color: #f5f5f7; font-weight: 600; }
 .ch-head .more { margin-top: 20px; font-size: 19px; }
