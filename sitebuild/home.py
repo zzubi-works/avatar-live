@@ -22,7 +22,7 @@ WALLS = {
                "2-05 6-09 1-02 4-07 3-02 5-03 6-03 1-06 2-08 4-03 6-06 1-10 2-02 3-04 2-09"),
 }
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
-ON_BLACK = {"H-07", "H-18", "H-30"}  # films of an avatar alone on the black stage; the others are the owner's scenes and fill the window. Take a name out when its new film comes in
+ON_BLACK = {"H-07", "H-18", "H-30"}  # films of an avatar alone on black: they stand on the page itself. A film with a room or a game behind it goes into a round frame (.scene). H-01 goes in here when its new film without a room comes
 HERO = os.environ.get("SITE_HERO", "H-01")  # another film for the first screen, to put two versions side by side
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 
@@ -79,8 +79,12 @@ class Page:
     def box(self, kind, inside):
         return '<div class="%s">%s</div>' % (kind, inside) if inside else ""
 
+    def scene(self, name, alt):
+        """A film with a room, a street or a game behind the avatar: in a round frame as wide as the texts, as Apple shows scenes on a black page."""
+        return self.box("scene", self.film(name, alt))
+
     def shelf(self, cards, label):
-        """Cards of different widths that are leafed through sideways, [(picture, words, kind)]; the last one runs out of the page. The one place where round boxes stand."""
+        """Cards of different widths that are leafed through sideways, [(picture, words, kind)]; the last one runs out of the page."""
         cards = [c for c in cards if c[0]]
         if not cards:
             return ""
@@ -112,12 +116,12 @@ class Page:
 
     def tracking(self, c, head):
         cards = [(self.film(n, alt, "black" if n in ON_BLACK else "", r), '<h3>%s</h3>' % esc(name), kind) for (n, kind, r), (name, alt) in zip((("H-07", "wide", "16/9"), ("H-08", "slim", "4/5"), ("H-06", "wide", "16/9")), c["tiles"])]
-        pad, small = self.box("bleed", self.film("H-05", c["alt"])), self.shelf(cards, c["label"])
+        pad, small = self.scene("H-05", c["alt"]), self.shelf(cards, c["label"])
         return pad + head + small if pad else small + head
 
     def output(self, c, head):
         """H-10 is one recording: a game with the avatar over it."""
-        return self.box("bleed game", self.film("H-10", c["alt"])) + head
+        return self.scene("H-10", c["alt"]) + head
 
     def light(self, c, head):
         """H-12 is the owner's street, its cameras cutting by themselves; H-11 are 36 stills of it with the light going round. The still of the
@@ -127,28 +131,27 @@ class Page:
         if not self.there(*frames):
             waiting.add("H-11")
             if street:  # the film alone, without the map
-                return '<div class="street"><div class="street-show">%s</div><div class="street-words">%s</div></div>' % (self.film("H-12", c["film"]), head)
+                return self.scene("H-12", c["film"]) + head
             return head
         srcs = " ".join("../assets/%s?v=%s" % (r, asset_version(r)) for r in (pick("home", f, self.lang, ".webp") for f in frames))
-        lit = self.pic("H-11-32", c["alt"], "100vw" if street else "(max-width: 833px) 100vw, 760px")
+        lit = self.pic("H-11-32", c["alt"], "(max-width: 1100px) 92vw, 1260px" if street else "(max-width: 833px) 100vw, 760px")
         map_ = ('<div class="map"><p>%s</p><div class="map-in" role="slider" tabindex="0" aria-label="%s" aria-valuemin="0" aria-valuemax="350" aria-valuenow="40">'
                 '<i class="map-you"></i><i class="map-cam"></i><i class="map-beam"></i><i class="map-light"></i></div><small>%s</small></div>') % (esc(c["map"]), esc(c["map"]), esc(c["drag"]))
         if street:
-            return '<div class="street" data-lamp data-street data-frames="%s"><div class="street-show">%s<div class="street-lit">%s</div></div><div class="street-words">%s%s</div></div>' % (srcs, self.film("H-12", c["film"]), lit, head, map_)
+            return '<div class="street" data-lamp data-street data-frames="%s"><div class="scene">%s<div class="street-lit">%s</div></div>%s</div>%s' % (srcs, self.film("H-12", c["film"]), lit, map_, head)
         waiting.add("H-12")
         return '<div class="lamp" data-lamp data-frames="%s"><div class="lamp-words">%s%s</div><div class="lamp-face">%s</div></div>' % (srcs, head, map_, lit)
 
     def react(self, c, head):
-        """H-16 is the owner's street: it fills the window and the words begin at its lower end. H-18, once filmed in a room with a floor, fills the window too."""
-        water = self.film("H-16", c["alt"])
+        water = self.scene("H-16", c["alt"])
         cards = [(self.film(n, alt, "black" if n in ON_BLACK else ""), '<h3>%s</h3>' % esc(name), kind) for n, kind, (name, alt) in zip(("H-17", "H-18"), ("wide", "wide"), c["tiles"])]
         shown = [x for x in cards if x[0]]
         if water:
-            top = '<div class="under"><div class="under-show">%s</div>%s</div>' % (water, head) + (self.shelf(cards, c["label"]) if shown else "")
+            top = water + head + (self.shelf(cards, c["label"]) if shown else "")
         elif len(shown) > 1:
             top = self.shelf(cards, c["label"]) + head
         else:
-            top = (self.box("stage floor" if "H-18" in ON_BLACK else "bleed", shown[0][0]) if shown else "") + head
+            top = (self.box("stage floor" if "H-18" in ON_BLACK else "scene", shown[0][0]) if shown else "") + head
         return top + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
 
     def photo(self, c, head):
@@ -166,9 +169,9 @@ class Page:
         if not self.there("H-32-a", "H-32-b"):
             waiting.update(("H-32-a", "H-32-b", "H-31"))
             return head
-        return ('<div class="bleed ask" data-ask>%s<div class="ask-after">%s</div><p class="ask-words">%s</p>%s'
+        return ('<div class="scene ask" data-ask>%s<div class="ask-after">%s</div><p class="ask-words">%s</p>%s'
                        '<button class="pill" type="button" data-apply data-apply-text="%s" data-again-text="%s">%s</button></div>') % (
-            self.pic("H-32-a", c["alt"], "100vw"), self.pic("H-32-b", "", "100vw"), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"])) + head
+            self.pic("H-32-a", c["alt"]), self.pic("H-32-b", ""), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"])) + head
 
     # ------------------------------------------------------ the sections ----
 
@@ -199,7 +202,7 @@ class Page:
 
     def dlc(self):
         d = self.t["dlc"]
-        cards = []
+        cards, empty = [], []  # a card whose picture is still to come stands last
         for c, kind in zip(d["cards"], ("wide",) * 4):
             stem = "dlc-" + c["id"]
             if c["id"] in WALLS:
@@ -211,9 +214,9 @@ class Page:
                 if not names:
                     waiting.add(stem)  # the card keeps its words over an empty box
                 show = '<div class="turn" data-turn>%s</div>' % "".join('<div%s>%s</div>' % (" data-on" if i == 0 else "", self.pic(n, c["alt"] if i == 0 else "", "(max-width: 833px) 92vw, 760px")) for i, n in enumerate(names))
-            cards.append((show, '<p class="label">%s%s</p><h3>%s</h3><p>%s</p>' % (esc(c["name"]), marks(("dlc",), self.lang), self.prose(c["title"]), self.prose(c["body"])), kind))
+            (cards if "<" in show.replace('<div class="turn" data-turn></div>', "") else empty).append((show, '<p class="label">%s%s</p><h3>%s</h3><p>%s</p>' % (esc(c["name"]), marks(("dlc",), self.lang), self.prose(c["title"]), self.prose(c["body"])), kind))
         return '<section class="dlc" id="dlc"><header class="ch-head"><h2>%s</h2><p class="body">%s</p><a class="more" href="%s">%s%s</a></header>%s</section>' % (
-            lines([d["title"]]), esc(d["sub"]), SHOP, esc(d["more"]), ICON["right"], self.shelf(cards, d["title"]))
+            lines([d["title"]]), esc(d["sub"]), SHOP, esc(d["more"]), ICON["right"], self.shelf(cards + empty, d["title"]))
 
     def value(self):
         """The price list as a strip of paper that comes out of a printer line by line (home.js). It is no receipt of a purchase: no shop, no number, no code."""
