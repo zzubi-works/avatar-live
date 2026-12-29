@@ -29,7 +29,7 @@ related: 02-install, 30-webcam, 41-obs
 
     OBS, 디스코드, 치지직처럼 원하는 곳으로 보냅니다.
 
-![Avatar Live의 메인 화면](img/g-003.png)
+![Avatar Live의 메인 화면](img/g-008.png)
 
 ## 하려는 일 찾기 {#topics}
 
