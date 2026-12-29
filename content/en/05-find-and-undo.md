@@ -10,7 +10,7 @@ Find the setting you want by name, and undo changes you didn't mean to make.
 ## Find by name {#search}
 
 1. Press [[Ctrl+F]].
-2. Type what you're looking for. For example, type `recenter` or `transparent`.
+2. Type what you're looking for. For example, type `transparent`.
 3. Click a result. Its window opens and the line is highlighted for a moment.
 
 ![Searching menus and settings](img/g-007.png)
