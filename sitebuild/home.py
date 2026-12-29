@@ -192,7 +192,7 @@ class Page:
             if c["id"] in WALLS:
                 show = self.wall(c["id"], c["alt"])
             elif pick("home", stem, self.lang, ".mp4"):
-                show = self.film(stem, c["alt"])
+                show = self.film(stem, c["alt"], "black whole")  # the avatar alone on black, down to the sticker on its chest: crop=3400:2000:134:70 of the 4K film
             else:
                 names = [n for n in ("%s-%d" % (stem, i) for i in range(1, 9)) if self.there(n)]
                 if not names:

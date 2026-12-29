@@ -79,7 +79,7 @@
     "sub": "DLC is sold separately. It works with both Basic and Pro.",
     "more": "See it on BOOTH",
     "cards": [
-      {"id": "deco", "name": "Live Deco", "title": "Doodle right on your avatar. Slap on stickers. And yes, it goes out live.", "body": "Draw on the screen or on the character itself, with stickers, 21 particles, photo cards, and photo strip frames.", "alt": "An avatar with a crown sticker on its head and a neon heart and stars drawn around it"},
+      {"id": "deco", "name": "Live Deco", "title": "Doodle right on your avatar. Slap on stickers. And yes, it goes out live.", "body": "Draw on the screen or on the character itself, with stickers, 21 particles, photo cards, and photo strip frames.", "alt": "An avatar with hearts drawn on its cheek and shoulder and a star sticker on its chest"},
       {"id": "rooms", "name": "Rooms", "title": "Tired of building rooms? From a classroom to a Christmas living room, take your pick of 32.", "body": "3D room packs, the Christmas Studio, and eleven 2D rooms.", "alt": "Twenty-eight rooms, among them a classroom, a Christmas living room, a cherry blossom tatami room and a night club"},
       {"id": "reactions", "name": "Live Reactions", "title": "Pat it, freeze it, bonk it with a toy hammer. Seventeen toys for your viewers.", "body": "Buy them one by one. Setting them off with donations or chat requires Pro.", "alt": "An avatar in each of the seventeen live reactions, among them patting, freezing and a toy hammer"},
       {"id": "frames", "name": "Frames", "title": "Put one on, and your stream screen is done. 46 moving frames.", "body": "Choose from six packs. No Live Deco needed, and they work on both Basic and Pro.", "alt": "A stream screen in each of the 46 moving frames"}

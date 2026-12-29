@@ -141,6 +141,7 @@
 .card-show { position: relative; height: var(--h); overflow: hidden; border-radius: 28px; background: linear-gradient(#1a1a1d, #0a0a0b); }
 .card-show :is(img, video, .film, .turn, .turn > div) { width: 100%; height: 100%; object-fit: cover; }
 .card-show video.black { mix-blend-mode: lighten; -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent); }
+.card-show video.whole { -webkit-mask-image: none; mask-image: none; }
 .card.slim video { object-position: 50% 0; }
 /* A card whose pictures run past in three rows (site.js adds .running and .seen). A row goes from one end to the other and back, so no picture is there twice. */
 .wall { --gap: 8px; --tile: calc((var(--h) - 2 * var(--gap)) / 3); display: grid; align-content: center; gap: var(--gap); height: 100%; container-type: inline-size; background: #000; }
