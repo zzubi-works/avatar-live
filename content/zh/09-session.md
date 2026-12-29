@@ -13,7 +13,7 @@ related: 68-several-avatars, 51-discord-friends, 13-license
 
 ## 开房间 {#host}
 
-1. 在快捷栏打开 {icon:Broadcast} 直播，展开“连接”最下面的“会话”。
+1. 在快捷栏打开 {icon:Broadcast} 直播，点按“连接”最下面的“会话”。
 2. 在“开启服务器”里设定“密码”和“最多人数”。
 3. 打开“服务器”。第一次需阅读说明并同意，然后点按“进入”。
 4. 把地址和密码告诉好友。

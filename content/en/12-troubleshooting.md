@@ -150,7 +150,7 @@ Check the steps in [If there's no sound](44-discord-share.md#sound) one by one. 
 
 <details markdown="1"><summary>Discord tells my friends the app is off</summary>
 
-Avatar Live needs to be open and the Discord switch needs to be on. Also check that the channel is a [linked channel](51-discord-friends.md#connect).
+Avatar Live needs to be open and “Discord” under “Connections” needs to be on. Also check that the channel is a [linked channel](51-discord-friends.md#connect).
 
 </details>
 

@@ -10,7 +10,7 @@ related: 08-rooms, 64-lights, 09-output
 
 ## 배경 고르기 {#choose}
 
-1. 핫바에서 {icon:Studio} 씬을 열고 「배경」을 펼칩니다.
+1. 핫바에서 {icon:Studio} 씬을 열고 「배경」을 누릅니다.
 2. 그림을 누르면 바로 바뀝니다.
 
     ![배경](img/g-162.png#3x4)

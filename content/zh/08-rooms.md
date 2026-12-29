@@ -12,7 +12,7 @@ related: 63-objects, 64-lights, 39-walk
 
 ## 选择房间 {#choose}
 
-1. 在快捷栏打开 {icon:Studio} 场景，展开“房间”。
+1. 在快捷栏打开 {icon:Studio} 场景，点按“房间”。
 2. 在“素材包”里选择一组。
 3. 点按房间的图片。
 
@@ -22,7 +22,7 @@ related: 63-objects, 64-lights, 39-walk
 
 ## 登记购买的房间包 {#packs}
 
-1. 打开 {icon:Settings} 设置，展开“许可证”。
+1. 打开 {icon:Settings} 设置，点按“许可证”。
 2. 点按“输入其他代码”，输入 BOOTH 订单号。
 3. 出现已解锁的提示后，回到“房间”[下载房间](#download)。
 

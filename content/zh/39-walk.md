@@ -11,7 +11,7 @@ related: 08-rooms, 65-camera, 37-desk-and-held
 
 ## 走动 {#walk}
 
-1. 在快捷栏打开 {icon:Motion} 动作，展开身体的“走动”。
+1. 在快捷栏打开 {icon:Motion} 动作，点按身体的“走动”。
 2. 打开“四处走动”。
 3. 点一下角色画面，然后按键。
 

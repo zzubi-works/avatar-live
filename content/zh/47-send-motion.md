@@ -11,7 +11,7 @@ related: 34-vr-face, 33-trackers, 09-output
 ## 让 VRChat 角色动起来 {#osc}
 
 1. 在 VRChat 里打开动作菜单，开启 Options → OSC → Enabled。
-2. 在 Avatar Live 的快捷栏打开 {icon:Output} 输出，展开“仅发送动作”。
+2. 在 Avatar Live 的快捷栏打开 {icon:Output} 输出，点按“仅发送动作”。
 3. 打开“VRChat OSC”。
 
     ![仅发送动作](img/g-110.png#3x4)

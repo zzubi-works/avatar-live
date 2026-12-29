@@ -12,11 +12,12 @@ Let Avatar Live receive the donations, chat, and subscriptions from your stream.
 ## Log in {#connect}
 
 1. In the hotbar, open {icon:Broadcast} Broadcast and click “Connections”.
-2. Turn on the switch for the platform you stream on.
-3. In the browser page that opens, log in with your streaming account and click Allow.
-4. Return to the app and check that it shows Connected.
+2. Click the round icon of the platform you stream on to turn it on. Click its name to open its settings.
 
     ![The Connections tab](img/g-130.png#3x4)
+
+3. In the browser page that opens, log in with your streaming account and click Allow.
+4. Return to the app and check that it shows Connected.
 
 Once it shows Connected, you can make your avatar [react to donations and chat](09-interactions.md).
 
@@ -48,7 +49,7 @@ Connecting streaming accounts and reacting work in {pro}. With {basic}, you can 
 
 ## If something goes wrong {#trouble}
 
-- You're asked to log in again: Turn the switch off and on, then log in.
+- You're asked to log in again: Turn that platform off and on, then log in.
 - SOOP says the stream isn't on: Start your stream, and it connects by itself after a moment.
 - “Receive whispers” on Twitch won't change: You can change it only before you log in.
 - It says another program is using the port: Restart your PC and open Avatar Live first.

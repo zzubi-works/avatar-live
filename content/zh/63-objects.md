@@ -11,7 +11,7 @@ related: 08-rooms, 53-donation-goal, 37-desk-and-held
 
 ## 放置 {#add}
 
-1. 在快捷栏打开 {icon:Studio} 场景，展开“物体”。
+1. 在快捷栏打开 {icon:Studio} 场景，点按“物体”。
 2. 点按“添加物体”并选择。
 
     ![添加物体](img/g-168.png#3x4)

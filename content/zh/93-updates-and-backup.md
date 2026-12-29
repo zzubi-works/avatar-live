@@ -14,7 +14,7 @@ related: 13-license, 12-troubleshooting, 10-settings
 
 想马上安装，这样做。
 
-1. 在 {icon:Settings} 设置的最下方展开“更新”。
+1. 在 {icon:Settings} 设置的最下方点按“更新”。
 2. 点按“立即检查”。
 3. 点按“重新启动并安装”。
 

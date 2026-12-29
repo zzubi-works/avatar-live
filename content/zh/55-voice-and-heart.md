@@ -21,7 +21,7 @@ related: 09-interactions, 31-microphone, 54-roulette-and-dice
 
 ## 显示心率 {pro} {#heart}
 
-1. 在“连接”里打开“心率”。
+1. 在“连接”里点按“心率”的圆形图标把它打开，再点按名称进入。
 2. 选择“连接方式”。
     - “蓝牙”：使用胸带式心率传感器，或支持心率广播的手表。
     - “Pulsoid”：填入 Pulsoid 的“令牌”。需要 Pulsoid 的付费套餐。
@@ -35,7 +35,7 @@ related: 09-interactions, 31-microphone, 54-roulette-and-dice
 
 ## 朗读打赏和聊天 {#tts}
 
-1. 在“连接”里打开“语音合成”。
+1. 在“连接”里点按“语音合成”的圆形图标把它打开，再点按名称进入。
 2. 选择“引擎”。Windows 的语音可直接用，VoiceVox 和 OpenAI 需要另行准备。
 3. 用“测试”试听。
 4. 在“自动朗读”里打开“自动朗读打赏”或“自动朗读聊天”。{pro}

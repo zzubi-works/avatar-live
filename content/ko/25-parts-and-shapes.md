@@ -10,7 +10,7 @@ related: 24-outfits-and-colors, 23-my-expressions, 05-avatar-menu
 
 ## 부품 끄고 켜기 {#parts}
 
-1. 핫바에서 {icon:Menu} 메뉴를 열고 「메시」를 펼칩니다.
+1. 핫바에서 {icon:Menu} 메뉴를 열고 「메시」를 누릅니다.
 2. 「메시 검색」에 이름을 적습니다. 예를 들어 `hair`나 `ear`를 적습니다.
 3. 이름 옆의 체크를 끄면 그 부품이 사라집니다.
 
@@ -34,7 +34,7 @@ related: 24-outfits-and-colors, 23-my-expressions, 05-avatar-menu
 
 머리를 크게 하거나 귀여운 비율로 만듭니다.
 
-1. 핫바에서 {icon:Studio} 씬을 열고 「아바타」를 펼칩니다.
+1. 핫바에서 {icon:Studio} 씬을 열고 「아바타」를 누릅니다.
 2. 「몸 비율 변형」을 켭니다.
 3. 「변형 모양」의 막대를 올립니다.
 

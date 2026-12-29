@@ -14,7 +14,7 @@ related: 13-license, 12-troubleshooting, 10-settings
 
 바로 설치하려면 이렇게 하세요.
 
-1. {icon:Settings} 설정의 맨 아래 「업데이트」를 펼칩니다.
+1. {icon:Settings} 설정의 맨 아래 「업데이트」를 누릅니다.
 2. 「지금 확인」을 누릅니다.
 3. 「다시 시작해서 설치」를 누릅니다.
 

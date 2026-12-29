@@ -21,7 +21,7 @@ Very short phrases can be missed. Phrases longer than three syllables work best.
 
 ## Show your heart rate {pro} {#heart}
 
-1. Under “Connections”, turn on “Heart rate”.
+1. Under “Connections”, click the round icon of “Heart rate” to turn it on. Then click its name to open it.
 2. Choose how to “Connect with”.
     - “Bluetooth”: Use a heart rate chest strap, or a watch that can broadcast your heart rate.
     - “Pulsoid”: Enter your Pulsoid “Token”. You need a paid Pulsoid plan.
@@ -35,7 +35,7 @@ To react when your heart rate goes over a number, turn on “Heart rate rises”
 
 ## Read donations and chat aloud {#tts}
 
-1. Under “Connections”, turn on “Text to speech”.
+1. Under “Connections”, click the round icon of “Text to speech” to turn it on. Then click its name to open it.
 2. Choose an “Engine”. Windows voices work right away. VoiceVox and OpenAI need to be set up separately.
 3. Click “Test” to listen.
 4. Under “Auto-read”, turn on “Read donations aloud” or “Read chat aloud”. {pro}

@@ -150,7 +150,7 @@ related: 05-find-and-undo, 93-updates-and-backup, 13-license
 
 <details markdown="1"><summary>Discord 里好友看到应用已关闭的提示</summary>
 
-Avatar Live 要处于运行状态，Discord 开关也要打开。还要确认那个频道是[已连接的频道](51-discord-friends.md#connect)。
+Avatar Live 要处于运行状态，“连接”里的“Discord”也要打开。还要确认那个频道是[已连接的频道](51-discord-friends.md#connect)。
 
 </details>
 
@@ -181,7 +181,7 @@ Avatar Live 要处于运行状态，Discord 开关也要打开。还要确认那
 
 ## 还是不行，请告诉我们 {#report}
 
-1. 问题刚发生后，展开 {icon:Settings} 设置的“诊断”，点按“发送错误报告”。
+1. 问题刚发生后，点按 {icon:Settings} 设置的“诊断”，再点按“发送错误报告”。
 2. 写下当时在做什么、结果怎样。写上使用的设备和角色类型，能更快找到原因。
 3. 想收到回复就写上联系方式，然后发送。
 

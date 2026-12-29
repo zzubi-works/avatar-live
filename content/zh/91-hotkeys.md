@@ -10,7 +10,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 
 ## 设置快捷键 {#hotkeys}
 
-1. 在快捷栏打开 {icon:Settings} 设置，展开“快捷键 · 快捷栏”。
+1. 在快捷栏打开 {icon:Settings} 设置，点按“快捷键 · 快捷栏”。
 2. 点按“添加快捷键”，选择要做的事。
 3. 点按“设置按键…”，按下要用的键。
 

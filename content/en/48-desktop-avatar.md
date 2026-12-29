@@ -15,7 +15,7 @@ Keep your avatar at one side of the screen while you work or play. Only you can 
     ![An avatar on the desktop](img/g-111.png)
 
 2. Open the card and set “Monitor”, “Avatar size”, “Position X”, and “Position Y”.
-3. To turn it off, turn off the switch or press [[Ctrl+Alt+F12]].
+3. To hide it, turn off “Desktop avatar” or press [[Ctrl+Alt+F12]].
 
 Clicking on the avatar clicks the window behind it. When you capture or share your screen, this avatar usually isn't included. On PCs where it is, the card shows “Visible in screen captures”.
 
