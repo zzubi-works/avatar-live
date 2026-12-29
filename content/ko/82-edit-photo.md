@@ -12,7 +12,7 @@ related: 83-edit-photo-mask, 80-take-photo, 08-camera-effects
 
 ## 설치하고 열기 {#open}
 
-1. 핫바나 {icon:All} 모든 기능에서 `+`가 붙은 {icon:PhotoEditor} 사진 편집을 누릅니다. 내려받기가 시작됩니다.
+1. {icon:All} 모든 기능에서 `+`가 붙은 {icon:PhotoEditor} 사진 편집을 누릅니다. 내려받기가 시작됩니다.
 2. 끝나면 다시 누릅니다. 가장 최근에 찍은 사진이 열립니다. 찍은 사진이 없으면 촬영 창이 열립니다.
 
     ![사진 편집](img/g-225.png)

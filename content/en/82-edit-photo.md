@@ -12,7 +12,7 @@ Adjust the light and color of the photos you took, crop them, and remove blemish
 
 ## Install and open {#open}
 
-1. In the hotbar or {icon:All} All Features, click {icon:PhotoEditor} Photo editor with the `+` on it. The download starts.
+1. In {icon:All} All Features, click {icon:PhotoEditor} Photo editor with the `+` on it. The download starts.
 2. When it finishes, click it again. Your most recent photo opens. If you haven't taken any photos, the Capture window opens.
 
     ![The Photo editor](img/g-225.png)

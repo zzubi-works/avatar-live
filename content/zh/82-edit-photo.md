@@ -12,7 +12,7 @@ related: 83-edit-photo-mask, 80-take-photo, 08-camera-effects
 
 ## 安装并打开 {#open}
 
-1. 在快捷栏或 {icon:All} 全部功能里点按带 `+` 的 {icon:PhotoEditor} 照片编辑。开始下载。
+1. 在 {icon:All} 全部功能里点按带 `+` 的 {icon:PhotoEditor} 照片编辑。开始下载。
 2. 下载完后再点按一次。会打开最近拍的照片。还没拍过照片时，打开拍摄窗口。
 
     ![照片编辑](img/g-225.png)
