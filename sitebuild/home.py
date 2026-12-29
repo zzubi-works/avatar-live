@@ -22,7 +22,7 @@ WALLS = {
                "2-05 6-09 1-02 4-07 3-02 5-03 6-03 1-06 2-08 4-03 6-06 1-10 2-02 3-04 2-09"),
 }
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
-ON_BLACK = {"H-07", "H-16", "H-17", "H-18", "H-30"}  # films of an avatar alone on black: they stand on the page itself. H-01 goes in here when its new film without a room comes
+ON_BLACK = {"H-07", "H-18", "H-30"}  # films of an avatar alone on black: they stand on the page itself. H-01 goes in here when its new film without a room comes
 HERO = os.environ.get("SITE_HERO", "H-01")  # another film for the first screen, to put two versions side by side
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 
@@ -131,15 +131,8 @@ class Page:
         return '<div class="lamp" data-lamp data-frames="%s"><div class="lamp-words">%s%s</div><div class="lamp-face">%s</div></div>' % (srcs, head, map_, self.pic("H-11-32", c["alt"], "(max-width: 833px) 100vw, 760px"))
 
     def react(self, c, head):
-        water = self.box("stage floor", self.film("H-16", c["alt"]))
-        cards = [(self.film(n, alt, "black" if n in ON_BLACK else ""), '<h3>%s</h3>' % esc(name), kind) for n, kind, (name, alt) in zip(("H-17", "H-18"), ("wide", "wide"), c["tiles"])]
-        shown = [x for x in cards if x[0]]
-        if water:
-            top = water + head + (self.shelf(cards, c["label"]) if shown else "")
-        elif len(shown) > 1:
-            top = self.shelf(cards, c["label"]) + head
-        else:
-            top = (self.box("stage floor", shown[0][0]) if shown else "") + head
+        """H-18 is one film: a donation comes in and the avatar is hit. The old one stands on black; the new one is in a room, so take H-18 out of ON_BLACK with it."""
+        top = self.box("stage floor" if "H-18" in ON_BLACK else "scene", self.film("H-18", c["alt"])) + head
         return top + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
 
     # Each editor's column begins with one small picture of the app, all of the same size.

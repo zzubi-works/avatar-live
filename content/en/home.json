@@ -46,8 +46,7 @@
       "label": "Stream events and physical reactions",
       "title": ["A donation, and all you get is a sticker?", "Here you really get soaked and knocked flat."],
       "body": "Water runs down the body, things fly in and hit, and **your avatar goes down and gets back up.** It reacts to your heart rate, your voice, and the buttons your Discord friends press, too.[^6]",
-      "alt": "Drops of water running down an avatar’s head and shoulders",
-      "tiles": [["Thrown things hit", "An avatar hit by a thrown object"], ["Down, then up again", "An avatar falling over and getting up"]],
+      "alt": "An avatar falling over and getting up",
       "platforms": "Twitch · CHZZK · SOOP · Kick · Toonation · YouTube (beta) · Bilibili (beta) · Discord"
     },
     "photo": {
