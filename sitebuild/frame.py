@@ -70,13 +70,13 @@ def header(lang, page, pages_of, home=False):
     <nav class="nav-links" aria-label="Avatar Live">{links}</nav>
     <div class="nav-tools">
       {langs}{theme}
-      <button class="nav-btn nav-more" type="button" aria-label="{menu}" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle>{chev}</button>
+      <button class="nav-btn nav-more" type="button" aria-label="{menu}" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle>{burger}</button>
       <a class="nav-buy" href="{booth}">{buy}</a>
     </div>
   </div>
   <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in">{links}</div></div>
 </header>""".format(skip=esc(t["skip"]), top="#top" if home else "index.html", icon=app_icon("App", 28), links=links, langs=language_menu(lang, page, pages_of), theme=theme,
-                    menu=esc(t["menu"]), chev=ICON["chev"], booth=BOOTH, buy=esc(t["buy"]))
+                    menu=esc(t["menu"]), burger=ICON["menu"], booth=BOOTH, buy=esc(t["buy"]))
 
 
 def footer(lang, page, titles, pages_of, crumbs=(), notes=""):
@@ -138,7 +138,7 @@ def missing_page(prefix=BASE_PATH):
         parts.append('<section data-lang="%s" lang="%s"%s><h1>%s</h1><p>%s</p><p class="missing-links"><a class="more" href="%s/%s/index.html">%s</a><a class="more" href="%s/%s/01-getting-started.html">%s</a></p></section>' % (
             k, v["html"], "" if k == "en" else " hidden", esc(t["missing_title"]).replace("\n", "<br>"), esc(t["missing_body"]), prefix, k, esc(t["missing_home"]), prefix, k, esc(t["missing_guide"])))
     langs = "".join('<a href="%s/%s/index.html" lang="%s">%s</a>' % (prefix, k, v["html"], v["name"]) for k, v in LANGS.items())
-    body = '<main class="missing"><a class="missing-icon" href="%s/">%s</a>%s</main><footer class="pick-foot">%s</footer>' % (prefix, app_icon("App", 64, up=prefix + "/"), "".join(parts), langs)
+    body = '<header class="nav"><div class="nav-in"><a class="nav-name" href="%s/">%s<span>Avatar Live</span></a></div></header><main class="missing">%s</main><footer class="pick-foot">%s</footer>' % (prefix, app_icon("App", 28, up=prefix + "/"), "".join(parts), langs)
     script = ("<script>%svar m=location.pathname.match(/\\/(ko|en|ja|zh)(\\/|$)/);if(m)t=m[1];document.addEventListener('DOMContentLoaded',function(){"
               "document.documentElement.lang=t==='zh'?'zh-Hans':t;document.querySelectorAll('[data-lang]').forEach(function(s){s.hidden=s.dataset.lang!==t})})</script>" % PICK)
     return small("404 — Avatar Live", body, prefix + "/assets/", more='<meta name="robots" content="noindex">', script=script)
