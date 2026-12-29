@@ -26,7 +26,7 @@ iPhone 上需要有 iFacialMocap 或 FaceMotion3D 应用。它们是其他公司
 
 ## 使用 VTube Studio 或 MeowFace {#vtube-studio}
 
-1. 在“设备”窗口展开“外部追踪”，打开“VTube Studio / MeowFace”。
+1. 在“设备”窗口点按“外部追踪”，打开“VTube Studio / MeowFace”。
 2. 把手机应用上显示的地址填入“手机 IP”。
 3. 看向正前方，点按“重置头部中心”。
 

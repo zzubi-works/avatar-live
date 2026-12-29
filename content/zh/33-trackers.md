@@ -31,7 +31,7 @@ related: 34-vr-face, 36-tune-body, 47-send-motion
 只要是用 VMC 发送的应用，都能接收。已确认 ReboCap、HTC VIVE Tracker、Tundra Tracker 可以使用。
 
 1. 在发送端应用里填入这台电脑的地址和端口 `39539`。如果是同一台电脑，地址是 `127.0.0.1`。
-2. 在“设备”窗口展开“外部追踪”，打开“VMC 输入”。
+2. 在“设备”窗口点按“外部追踪”，打开“VMC 输入”。
 
     ![VMC 输入](img/g-057.png#3x4)
 
@@ -53,7 +53,7 @@ related: 34-vr-face, 36-tune-body, 47-send-motion
 mocopi、Rokoko、OptiTrack (NatNet)、Xsens MVN 无需经过其他应用即可接收。
 
 1. 在设备自带的软件里，设置为发送到这台电脑。
-2. 在“设备”窗口展开“专业动捕”，打开你用的设备。端口要和设备端一致。
+2. 在“设备”窗口点按“专业动捕”，打开你用的设备。端口要和设备端一致。
 3. 打开“应用到主角色”。
 4. 摆出 T 姿势站好，点按“采集 T 姿势基准”。
 
@@ -68,7 +68,7 @@ mocopi、Rokoko、OptiTrack (NatNet)、Xsens MVN 无需经过其他应用即可�
 把追踪器装到实物上，让房间里的道具跟着动。
 
 1. 在 {icon:Studio} 场景的“物体”里[放置道具](63-objects.md#add)。
-2. 在“设备”窗口展开“6DoF 道具追踪器”。这里会列出 SteamVR、Rokoko、OptiTrack、Xsens 找到的设备。
+2. 在“设备”窗口点按“6DoF 道具追踪器”。这里会列出 SteamVR、Rokoko、OptiTrack、Xsens 找到的设备。
 3. 在“道具绑定”里为每个道具选择驱动它的设备。
 
 ## 从其他应用切换表情（OSC） {#osc}

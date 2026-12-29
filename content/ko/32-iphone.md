@@ -26,7 +26,7 @@ iPhone에 iFacialMocap이나 FaceMotion3D 앱이 있어야 합니다. Avatar Liv
 
 ## VTube Studio나 MeowFace 쓰기 {#vtube-studio}
 
-1. 「장치」 창에서 「외부 트래킹」을 펼치고 「VTube Studio / MeowFace」를 켭니다.
+1. 「장치」 창에서 「외부 트래킹」을 누르고 「VTube Studio / MeowFace」를 켭니다.
 2. 휴대폰 앱에 나오는 주소를 「휴대폰 IP」에 넣습니다.
 3. 정면을 보고 「머리 중앙 맞추기」를 누릅니다.
 

@@ -31,7 +31,7 @@ If you have a device that reads your fingers, such as Index controllers, turn on
 You can receive from any app that sends VMC. We have confirmed that ReboCap, HTC VIVE Tracker, and Tundra Tracker work.
 
 1. In the sending app, enter this PC's address and port `39539`. On the same PC, the address is `127.0.0.1`.
-2. In the “Devices” window, open “External tracking” and turn on “VMC input”.
+2. In the “Devices” window, click “External tracking” and turn on “VMC input”.
 
     ![VMC input](img/g-057.png#3x4)
 
@@ -53,7 +53,7 @@ If two places send the same part, the one with the higher “Priority” wins. A
 mocopi, Rokoko, OptiTrack (NatNet), and Xsens MVN connect without going through another app.
 
 1. In the device's own program, set it to send to this PC.
-2. In the “Devices” window, open “Pro mocap” and turn on your device. The port must match the one on the device side.
+2. In the “Devices” window, click “Pro mocap” and turn on your device. The port must match the one on the device side.
 3. Turn on “Drive the main avatar”.
 4. Stand in a T-pose and click “Capture T-pose”.
 
@@ -68,7 +68,7 @@ In “Tracking sources”, set the arms, hands, or fingers to Ultraleap, and its
 Attach a tracker to a real object to move a prop in the room.
 
 1. Under “Objects” in {icon:Studio} Scene, [place a prop](63-objects.md#add).
-2. In the “Devices” window, open “6DoF Prop Tracker”. It lists the devices that SteamVR, Rokoko, OptiTrack, and Xsens found.
+2. In the “Devices” window, click “6DoF Prop Tracker”. It lists the devices that SteamVR, Rokoko, OptiTrack, and Xsens found.
 3. Under “Prop bindings”, choose which device moves each prop.
 
 ## Change expressions from another app (OSC) {#osc}

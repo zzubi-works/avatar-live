@@ -26,7 +26,7 @@ If you turn on “Webcam takes over if it drops”, the webcam moves the face wh
 
 ## Use VTube Studio or MeowFace {#vtube-studio}
 
-1. In the “Devices” window, open “External tracking” and turn on “VTube Studio / MeowFace”.
+1. In the “Devices” window, click “External tracking” and turn on “VTube Studio / MeowFace”.
 2. Enter the address shown in the phone app in “Phone IP”.
 3. Look straight ahead and click “Recenter head”.
 

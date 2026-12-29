@@ -14,9 +14,9 @@ You need VRCFaceTracking. It's a free program made by others, and you can get it
 
 1. Close VRChat. If it's running, VRChat takes the face data.
 2. Open VRCFaceTracking and check that there's a module for your headset.
-3. In the hotbar, open {icon:Input} Devices, and under “Face engine” in “Tracking sources”, choose “VR headset (experimental)”.
+3. In the hotbar, open {icon:Input} Devices, and under “Face engine” in “Tracking sources”, choose “VRCFT”. It has “VR headset (experimental)” beside it.
 
-    ![Choosing VR headset under Face engine](img/g-058.png#3x4)
+    ![Choosing VRCFT under Face engine](img/g-058.png#3x4)
 
 4. For your head and hands, choose [SteamVR](33-trackers.md#steamvr).
 5. Look straight ahead and click “Recenter”.

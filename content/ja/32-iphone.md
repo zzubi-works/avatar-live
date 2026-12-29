@@ -26,7 +26,7 @@ iPhoneに、iFacialMocapかFaceMotion3Dのアプリが必要です。どちら�
 
 ## VTube StudioやMeowFaceを使う {#vtube-studio}
 
-1. 「デバイス」ウィンドウで「外部トラッキング」を開き、「VTube Studio / MeowFace」をオンにします。
+1. 「デバイス」ウィンドウで「外部トラッキング」をクリックし、「VTube Studio / MeowFace」をオンにします。
 2. スマホのアプリに表示されるアドレスを、「スマホ IP」に入力します。
 3. 正面を向いて、「頭の位置をリセット」をクリックします。
 
