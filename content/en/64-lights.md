@@ -39,7 +39,7 @@ Raise “Avatar brightness” under “Avatar lights”. If only the room is dar
 
     ![Add light](img/g-174.png)
 
-Lights such as photo lights, stage beams, neon, and lasers are used in {pro}.
+Lights such as photo lights, stage beams, neon, and lasers need {pro}.
 
 ## Move and aim a light {#aim}
 
@@ -64,7 +64,7 @@ Click a light's row and open “Aim and follow”. Turn on “Follow position”
 
 ### Group lights {#group}
 
-In `⋯`, click “Make a group” and drag lights into it. You can change their brightness and direction all at once.
+In `⋯`, click “New group” and drag lights into it. You can change their brightness and direction all at once.
 
 ## Make moving lights {pro} {#animate}
 

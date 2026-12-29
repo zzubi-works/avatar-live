@@ -32,7 +32,7 @@ To stop, click “Discard”. If you discarded by mistake, press [[Ctrl+Z]] righ
 | Turn the camera | Drag with the right button |
 | Undo | [[Ctrl+Z]] |
 
-Blue dots are parts that are moving with your camera right now, so you can't select them.
+Blue dots are parts that are following your webcam right now, so you can't select them.
 
 ## Shape the hands {#hands}
 

@@ -28,5 +28,5 @@ Turn off “Camera follows” to keep the camera where it is. Set the walking pa
 
 ## If something goes wrong {#trouble}
 
-- Pressing keys doesn't walk: The keyboard works only while the Avatar Live window is in front. It also doesn't walk while you're typing text.
+- Your avatar doesn't walk when you press keys: The keyboard works only while the Avatar Live window is in front. It also doesn't work while you're typing text.
 - “This avatar's legs can't be moved for walking.”: This avatar's leg bones are different from a person's.

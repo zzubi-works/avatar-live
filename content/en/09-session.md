@@ -32,7 +32,7 @@ To leave, turn off “Connect”.
 
 ## See each other's avatars {#place}
 
-- Turn on “Share data” to see each other's avatars as they are. With it off, you're shown as a different avatar.
+- Turn on “Share data” to see each other's avatars as they are. With it off, you see stand-in avatars for each other.
 - Turn on “Layout sync” to stand where the host set.
 - Turn on “Share the host's scene” to make the room and lights match too. A room bought separately must also be owned by the person receiving it.
 - Under “People”, move each person or choose an avatar to show in their place. Places you move yourself change only on your screen.

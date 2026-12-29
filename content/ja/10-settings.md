@@ -13,7 +13,7 @@ related: 04-main-window, 91-hotkeys, 92-performance
 1. ホットバーで{icon:Settings} 設定を開きます。
 2. 「言語」で選びます。すぐに切り替わります。
 
-韓国語、English、日本語、简体中文、繁體中文があります。
+한국어、English、日本語、简体中文、繁體中文があります。
 
 ## 色と大きさを変える {#theme}
 

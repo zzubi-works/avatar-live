@@ -53,7 +53,7 @@ related: 05-find-and-undo, 93-updates-and-backup, 13-license
 
 </details>
 
-<details markdown="1"><summary>开了却不动</summary>
+<details markdown="1"><summary>已经开启，角色却不动</summary>
 
 在 {icon:Input} 设备的“追踪来源”里，确认不动的部位选的是自己连接的设备。如果正在摆姿势，先[解除姿势](05-avatar-menu.md#poses)。
 
@@ -67,7 +67,7 @@ related: 05-find-and-undo, 93-updates-and-backup, 13-license
 
 <details markdown="1"><summary>无法眨单眼，或眼睛闭不严</summary>
 
-在 {icon:Motion} 动作的面部里，把“眨眼”方式改为“智能”。如果闭得不够，做一次[“自动面部设置”](35-tune-face.md#auto)。
+在 {icon:Motion} 动作的面部里，把“眨眼”的模式改为“智能”。如果闭得不够，做一次[“自动面部设置”](35-tune-face.md#auto)。
 
 </details>
 

@@ -27,10 +27,10 @@ related: 09-interactions, 51-discord-friends, 45-go-live
 | 平台 | 接收内容 |
 |---|---|
 | CHZZK | 聊天、打赏、订阅 |
-| SOOP | 聊天、星气球、AD 气球、视频气球、贴纸、订阅、赠礼、挑战任务 |
-| Twitch | 聊天、频道积分、订阅、Bits、关注、突袭、人气列车、悄悄话 |
+| SOOP | 聊天、星气球、广告气球、视频气球、贴纸、订阅、礼物、挑战任务 |
+| Twitch | 聊天、频道积分、订阅、Bits、关注、突袭、热度列车、悄悄话 |
 | Kick | 订阅、订阅赠送、频道积分、KICKs。不接收聊天。 |
-| YouTube {beta} | 聊天、醒目留言、会员 |
+| YouTube {beta} | 聊天、超级留言、会员 |
 | Bilibili {beta} | 弹幕聊天、礼物、醒目留言、舰长 |
 | Toonation | 打赏 |
 
@@ -39,7 +39,7 @@ Douyin 暂时还不能使用。
 ## 不登录而填密钥的地方 {#keys}
 
 - Toonation：从 Toonation 提醒框挂件的地址里复制密钥，填到“提醒密钥”，点按“保存”。
-- YouTube：如果“使用 Google 登录”不行，可以填“API 密钥”使用。“视频”里填正在直播的视频地址。YouTube 每天可查询的量有限，长时间直播可能会停止。
+- YouTube：如果“使用 Google 登录”不行，可以填“API 密钥”使用。“视频”里填正在直播的视频地址。YouTube 每天可查询的量有限，直播时间长了，可能会停止接收聊天和打赏。
 - Bilibili：选择网页弹幕，填入直播间号或地址。
 
 ## 各版本支持的功能 {#editions}

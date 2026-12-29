@@ -16,13 +16,13 @@ Set up several cameras and switch between them while you stream. They can switch
 
     ![Cameras set up for dancing](video/g-183.mp4)
 
-Matching cameras are made and go on air right away. Click it again to return to your own view.
+Matching cameras are made and go on air right away. Click it again to return to My view.
 
 ## Switch yourself {#director}
 
 Click “Put on air” on a camera's picture to switch the stream to that camera. The camera on air shows “On air”.
 
-Moving your own view doesn't change the stream. So you can set up the next shot while you're live. Turn on “Small on-air picture” under View on the camera bar to see what's going out in a corner.
+Moving My view doesn't change the stream. So you can set up the next shot while you're live. Turn on “Small on-air picture” under View on the camera bar to see what's going out in a corner.
 
 ### Set how it changes {#blend}
 

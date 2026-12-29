@@ -19,7 +19,7 @@ To see a row for each part of the body, click “Advanced” at the top right.
 | Select several | Drag a box from an empty spot |
 | Copy, paste | [[Ctrl+C]], [[Ctrl+V]] |
 | Paste with left and right swapped | [[Ctrl+Shift+V]] |
-| Stretch or shrink the spacing | Press [[S]] and move the mouse |
+| Stretch or shrink the spacing | Press [[S]] once, then move the mouse |
 | Delete | [[Delete]] |
 | Zoom the timeline | Hold [[Ctrl]] and roll the wheel |
 
@@ -30,7 +30,7 @@ Turn on loop in the play bar, and drag both ends of the loop range on the ruler 
 ## Make it move smoothly {#curves}
 
 1. Select a key.
-2. Under “To the next key” in “Properties”, choose smooth or elastic.
+2. Under “To the next key” in “Properties”, choose “Smooth” or “Spring”.
 3. To change it in more detail, switch the timeline to “Curves” and drag the handles.
 
     ![Editing curves](video/g-205.mp4)
@@ -59,7 +59,7 @@ If feet sink into the floor, turn on “Keep feet above the floor”.
 
 1. Choose sound under “Add” on the timeline and open a music file.
 2. To match the beat, find the beats in the sound's “Properties”. Keys snap to the beats.
-3. To move the mouth, click “Make the mouth speak it” under “Talk” in the face row.
+3. To move the mouth, click “Make the mouth speak it” under “Speech” in the face row.
 
 A file with only the voice works better than a song mixed with backing music.
 
@@ -78,7 +78,7 @@ You can also load an MMD camera `.vmd` file.
 
 ## Move lights and props {#lights}
 
-Choose a light or prop under “Add” to change its brightness, color, or place over time. Light tracks are used in {pro}.
+Choose a light or prop under “Add” to change its brightness, color, or place over time. Light tracks need {pro}.
 
 To keep the room as well, turn on “Save the room too” when you save.
 
@@ -88,7 +88,7 @@ With two avatars, choose holding hands or a hug from contacts under “Add”. S
 
 ## Record your own movement {#record}
 
-Choose face and body recording under “Add” and click “Record new take”. What you do in front of the camera is kept as is, and you can turn it into keys and polish it.
+Choose “Record face and body” under “Add” and click “Record new take”. What you do in front of the camera is kept as is, and you can turn it into keys and polish it.
 
 ## Shortcuts {#shortcuts}
 

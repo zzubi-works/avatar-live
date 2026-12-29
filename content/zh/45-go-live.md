@@ -46,7 +46,7 @@ related: 46-broadcast-studio, 50-connect-channels, 81-record
 
 ## 延迟播出 {#delay}
 
-想防止有人看着游戏画面来捣乱时使用。
+想防止有人通过直播看着游戏画面来捣乱时使用。
 
 1. 开播前打开[直播工作室](46-broadcast-studio.md)。
 2. 在状态栏的“直播延迟”里，从 5 秒到 15 分钟中选择。

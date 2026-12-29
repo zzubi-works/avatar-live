@@ -68,7 +68,7 @@ Set this under “Triggers”. One rule can include several platforms.
 - Chat: Type the words that must be included.
 - Channel points: Type the reward's title.
 - Discord: Choose the button a friend clicks and its value, or a mini-game result.
-- “Me”: Reacts when you make an expression, blow, [say a chosen phrase](55-voice-and-heart.md#voice), or [your heart rate rises](55-voice-and-heart.md#heart).
+- “Me”: Reacts when you make an expression, blow, or [say a chosen phrase](55-voice-and-heart.md#voice), or when [your heart rate rises](55-voice-and-heart.md#heart).
 
 ### What to do {#actions}
 
@@ -113,7 +113,7 @@ Choose which light to change, and its color, brightness, or preset. You can also
 
 ### Keep it from happening too often {#cooldown}
 
-Turn on the per-viewer cooldown so the same person has to wait the set time before the reaction happens again. Always turn it on for rules that react to chat. “Cooldown” lets it happen only once during the set time, no matter who sent it.
+Turn on “Wait for each viewer” so the same person has to wait the set time before the reaction happens again. Always turn it on for rules that react to chat. “Cooldown” lets it happen only once during the set time, no matter who sent it.
 
 ## Fall down and get up {#fall}
 

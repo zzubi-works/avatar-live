@@ -14,7 +14,7 @@ related: 05-avatar-menu, 25-parts-and-shapes, 02-avatar-exporter
 
 1. 在 {icon:All} 全部功能里打开 {icon:Avatar} 编辑角色。
 2. 把衣服文件拖到窗口上。从 BOOTH 下载的 `.unitypackage` 或 `.zip` 直接拖进去就行。
-3. 在“衣服”里点按图片就穿上，再点按一次脱下。
+3. 在“服装”里点按图片就穿上，再点按一次脱下。
 
     ![编辑角色](img/g-028.png)
 

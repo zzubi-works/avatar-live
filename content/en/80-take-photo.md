@@ -11,7 +11,7 @@ Take a large photo of your avatar. Menus are left out, and you can make the back
 ## Take one {#take}
 
 1. In the hotbar, open {icon:Photo} Capture.
-2. Under “Photo”, choose the shape and resolution.
+2. Under “Photo”, choose the aspect ratio and resolution.
 3. Click “Take photo”.
 4. Click “Open folder” to find your photo.
 

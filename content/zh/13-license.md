@@ -5,7 +5,7 @@ related: 02-install, 08-rooms, 93-updates-and-backup
 ---
 # 版本与许可证
 
-Avatar Live 的软件使用权、第三方外部程序的使用权，以及角色与道具素材的权利归属彼此独立。
+Avatar Live 的使用权、外部程序的使用权，以及角色与道具的使用权各不相同。
 
 ## 版本 {#editions}
 
@@ -24,7 +24,7 @@ Avatar Live 的软件使用权、第三方外部程序的使用权，以及角�
 | 换装 · 颜色 · 体型（测试版） | — | 支持 |
 | 物体 · 额外共享来源（含图片与文字） | — | 支持 |
 | 多个角色 · 演播室摄像机 | — | 支持 |
-| 远程联播 · MP4 录制 · 截取共享画面 | — | 支持 |
+| 远程会话 · MP4 录制 · 截取共享画面 | — | 支持 |
 | 进阶画面效果 | — | 支持 |
 | 直播联动 · 简易设置（测试版） | — | 支持 |
 | 节点编辑器（测试版） | 仅查看 | 支持 |
@@ -33,7 +33,7 @@ Avatar Live 的软件使用权、第三方外部程序的使用权，以及角�
 
 具体价格与销售条款以 BOOTH 商品页面标示为准。
 
-OBS 与相机输出涵盖 Spout2、NDI 与虚拟摄像头。基础画面效果指后期处理，进阶画面效果指后期效果与环境光遮蔽。Basic 版本也可连接 MCP，但 Pro 专属功能（节点图编辑、Pro 灯光等）需在 Pro 版本下使用。
+OBS 与摄像头输出涵盖 Spout2、NDI 与虚拟摄像头。基础画面效果指后期处理，进阶画面效果指后期效果与环境光遮蔽。Basic 版本也可连接 MCP，但 Pro 专属功能（节点图编辑、Pro 灯光等）需在 Pro 版本下使用。
 
 ## 激活与升级 {#activation}
 
@@ -88,7 +88,7 @@ NDI® 是 Vizrt NDI AB 的注册商标。[NDI 官方网站](https://ndi.video/)
 |---|---|
 | 直播与公开发布视频 | 确认原作者是否允许用于直播或商业用途。 |
 | 修改与格式转换 | 确认原作者关于改造与转换的条件。 |
-| 远程联播传输 | 确认是否允许将数据传输至他人电脑并临时保存。 |
+| 远程会话传输 | 确认是否允许将数据传输至他人电脑并临时保存。 |
 | 提供给他人 | 确认是否允许再分发或向第三方提供。 |
 
 使用任何角色或道具前，请务必确认原作者的权利与使用规约；取得必要授权并遵守规约的责任由使用者自行承担。
@@ -99,7 +99,7 @@ NDI® 是 Vizrt NDI AB 的注册商标。[NDI 官方网站](https://ndi.video/)
 
 Avatar Live 不内置也不再分发商业付费版 NiloToon Pro。为支持在 URP 环境下无需另购商业着色器授权即可渲染 NiloToon 系列角色，Avatar Live 提供了基于 MIT 开源示例 [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) 独立分支并实现的兼容着色器。
 
-- 部分渲染表现、特殊参数与功能可能与官方付费 NiloToon Pro 及原应用存在差异，且与原作者无官方合作或授权关系。
+- 部分渲染表现、特殊参数与功能可能与官方付费 NiloToon Pro 及原应用存在差异，且与原作者无官方合作或认可关系。
 - 后续计划替换并切换为自研原创着色器 BobbyToon。
 - `.meligo`、`.vsfavatar`、`.warudo`、`.vrm`、`.glb`/`.gltf` 格式及 PotaToon 兼容功能均为面向互操作性的独立实现。所有商标与产品名称权利均归各自所有者所有，部分着色器、物理与组件表现可能与原应用不同。
 - 版权声明：`Copyright (c) 2020 ColinLeung-NiloCat`（MIT License）。许可证全文可在应用发行包内的 `THIRD_PARTY_NOTICES.md` 中查看。
@@ -108,7 +108,7 @@ Avatar Live 不内置也不再分发商业付费版 NiloToon Pro。为支持在 
 
 软件内集成的开源组件各自遵循其对应许可证，请查阅程序与 Exporter 附带的声明。
 
-Avatar Live 与 Avatar Exporter 是 Curious Bobby Co. 的独立产品，不分发 VRChat SDK、NDMF、Modular Avatar 或 VRCFury，亦非相关开发商的官方或授权产品，且不会访问 VRChat 账号与服务器。
+Avatar Live 与 Avatar Exporter 是 Curious Bobby Co. 的独立产品，不分发 VRChat SDK、NDMF、Modular Avatar 或 VRCFury，亦非相关开发商的官方产品或经其认可的产品，且不会访问 VRChat 账号与服务器。
 
 ## 实验性功能 {#experimental}
 

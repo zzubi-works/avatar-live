@@ -7,7 +7,7 @@ related: 80-take-photo, 45-go-live, 74-motion-play
 ---
 # Record videos and animations
 
-Record your avatar right away without OBS. You can make vertical videos and animated pictures too.
+Record your avatar directly, without OBS. You can make vertical videos and animated pictures too.
 
 ## Record {#record}
 
@@ -26,7 +26,7 @@ Turn on your microphone and app sound under “Recording sound”. Set this befo
 ## Record vertically {#vertical}
 
 1. Turn on “Camera screen”.
-2. Choose 9:16 as the shape.
+2. Choose 9:16 as the ratio.
 3. Under “Look”, choose a frame such as a phone or camcorder. It's optional.
 
     ![A vertical video](video/g-223.mp4#3x4)
@@ -43,7 +43,7 @@ Choose GIF or APNG as the format in “Studio recording”. You can record up to
 
     ![Lyrics on screen](video/g-224.mp4)
 
-If the lyrics are late or early, adjust the sync.
+If the lyrics are late or early, adjust “Offset”.
 
 ## If something goes wrong {#trouble}
 

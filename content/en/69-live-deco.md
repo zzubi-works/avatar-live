@@ -54,6 +54,6 @@ Use the button at the top of the window to choose whether it shows in the stream
 
 ## If something goes wrong {#trouble}
 
-- It doesn't show in the stream: Check that the button at the top of the window isn't set to your screen only.
+- It doesn't show in the stream: Check that the button at the top of the window isn't set to “Only in My view”.
 - The pictures are blank: They haven't been downloaded yet. Get them under “Add-ons” in {icon:Settings} Settings.
 - You want to clear everything at once: Hide everything from the menu of “Decorations”.

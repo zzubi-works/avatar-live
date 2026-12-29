@@ -26,7 +26,7 @@ To use it inside OBS, copy the “Address” into a custom browser dock in OBS. 
 
     ![MIDI controller](img/g-251.png#3x4)
 
-Knobs work well for things that change bit by bit, like light brightness. Pads work well for expressions and views.
+Knobs work well for things that change bit by bit, like light brightness. Pads work well for expressions and framings.
 
 ## If something goes wrong {#trouble}
 

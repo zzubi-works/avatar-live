@@ -158,7 +158,7 @@ Avatar Live needs to be open and the Discord switch needs to be on. Also check t
 
 <details markdown="1"><summary>I can't join my friend's room</summary>
 
-Check that the person who made the room turned on the server, and that the address, port, and password are right. If your friend is outside your home network, follow [If you can't connect](09-session.md#trouble).
+Check that the person who made the room turned on the server, and that the address, port, and password are right. If your friend is outside your home network, follow [When it won't connect](09-session.md#trouble).
 
 </details>
 

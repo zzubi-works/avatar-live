@@ -16,14 +16,14 @@ Change expressions and cameras with one key, even while you play a game.
 
     ![Adding a hotkey](img/g-243.png#3x4)
 
-There's a faster way too. Right-click what you want to use, such as an expression or a view, and click “Set hotkey…”.
+There's a faster way too. Right-click what you want to use, such as an expression or a framing, and click “Set hotkey…”.
 
 ## On only while you hold it {#hold}
 
 For expressions, choose this under “Key”.
 
 - While held: It goes back when you let go.
-- Until pressed again: Press once to turn it on, and press again to turn it off.
+- “Press to switch”: Press once to turn it on, and press again to turn it off.
 
 ## Use them during a game {#global}
 
@@ -51,7 +51,7 @@ These work while Avatar Live is in front.
 | [[F1]] | Hide or show the hotbar and windows |
 | [[Ctrl+F]] | Search for a feature |
 | [[Ctrl+1]] [[Ctrl+2]] [[Ctrl+3]] | Face, upper body, full body |
-| [[Ctrl+4]] to [[Ctrl+9]] | Saved views |
+| [[Ctrl+4]] to [[Ctrl+9]] | Saved framings |
 | [[Ctrl+S]] | Save the scene |
 | [[Ctrl+Z]] / [[Ctrl+Y]] | Undo, redo |
 | [[Ctrl+W]] | Close the window in front |

@@ -1,7 +1,7 @@
 ---
 where: 菜单
 icon: Menu
-keywords: 形态键 BlendShape 网格 物体 隐藏 层级 耳朵 尾巴 身体比例 键 晶格 大头
+keywords: 形态键 BlendShape 网格 物体 隐藏 层级 耳朵 尾巴 身体比例 身高 晶格 大头
 related: 24-outfits-and-colors, 23-my-expressions, 05-avatar-menu
 ---
 # 调整部件和形态键

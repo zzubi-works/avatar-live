@@ -53,7 +53,7 @@ For the rules on moving your license to another PC, see [Activation and upgrades
 
 ## Get add-ons {#add-ons}
 
-Large files such as the photo editor, rooms, and skies are downloaded separately. Get, refresh, and delete them under “Add-ons”. You can download anything you deleted again at any time.
+Large files such as the photo editor, rooms, and skies are downloaded separately. Get, update, and delete them under “Add-ons”. You can download anything you deleted again at any time.
 
 ## Report a problem {#report}
 

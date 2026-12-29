@@ -59,7 +59,7 @@ To have it appear with that avatar in other scenes too, change “Belongs to” 
 
 ![A screen placed in the room](img/g-170.png)
 
-Under “Shape”, you can curve the screen or round its corners.
+Under “Look”, you can curve the screen or round its corners.
 
 ## If something goes wrong {#trouble}
 

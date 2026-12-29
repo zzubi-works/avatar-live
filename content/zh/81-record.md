@@ -43,7 +43,7 @@ related: 80-take-photo, 45-go-live, 74-motion-play
 
     ![显示歌词的画面](video/g-224.mp4)
 
-歌词偏慢或偏快时调整同步。
+歌词偏慢或偏快时用“时间偏移”调整。
 
 ## 出问题时 {#trouble}
 

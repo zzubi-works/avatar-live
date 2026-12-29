@@ -46,7 +46,7 @@ Open “Quality” to change it. It starts at 1080p, 60 FPS, and 6000.
 
 ## Delay your stream {#delay}
 
-Use this when you don't want people to watch your game screen and use it to get in your way.
+Use this when you don't want people to follow your game through the stream and get in your way.
 
 1. Before you go live, open the [Broadcast studio](46-broadcast-studio.md).
 2. Under “Stream delay” in the status area, choose from 5 seconds to 15 minutes.

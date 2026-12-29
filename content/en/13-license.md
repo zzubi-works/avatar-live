@@ -44,7 +44,7 @@ OBS and camera output include Spout2, NDI, and Virtual camera. Basic screen effe
 - Buying during a trial: Enter your license code under Settings › License › Enter another code.
 - DLC room packs: Enter your BOOTH order number in the same Enter another code field. Your license stays unchanged and that PC gains download access to the room pack. Transfer to another PC is available once.
 
-Redistributing, renting, sharing, modifying, or circumventing protection on the software or license codes is prohibited. See the [Terms of Use](legal-terms.md) for full details.
+Redistributing, renting, sharing, or modifying the software or license codes, or circumventing their protection, is prohibited. See the [Terms of Use](legal-terms.md) for full details.
 
 ## NDI {#ndi}
 
@@ -65,7 +65,7 @@ An external technology for sharing video frames between applications on the same
 
 - [KlakSpout](https://github.com/keijiro/KlakSpout), used for Avatar Live's Spout2 integration, is released under the Unlicense. See the third-party notices bundled with the app for the full text.
 - The [OBS Spout2 Capture plugin](https://github.com/Off-World-Live/obs-spout2-plugin) is installed separately and is governed by the GPL v2 license.
-- Purchasing Avatar Live does not transfer copyrights or separate rights to the OBS plugin.
+- Purchasing Avatar Live does not transfer the copyright in the OBS plugin or any separate rights to it.
 
 [How to connect Spout2](41-obs.md)
 
@@ -93,7 +93,7 @@ Before using any asset in a broadcast or video, verify each creator's terms on t
 
 Always check each original creator's rights and license terms before using avatars or props. You are responsible for obtaining any required permissions and complying with those terms.
 
-Purchasing or using Avatar Live does not substitute for permission to use third-party content. Avatar Live and its developers accept no liability for copyright infringement or disputes arising from your use, modification, transmission, or distribution of content.
+Purchasing or using Avatar Live does not substitute for permission to use third-party content. Avatar Live and its developers accept no liability for any infringement of rights or disputes arising from your use, modification, transmission, or distribution of content.
 
 ## NiloToon compatible shader (independent implementation based on MIT open source) {#nilotoon}
 
@@ -112,7 +112,7 @@ Avatar Live and Avatar Exporter are independent products of Curious Bobby Co. Th
 
 ## Experimental features {#experimental}
 
-Features marked experimental in the app may behave differently depending on your hardware and environment. Review hardware requirements and [Supported Scope](12-troubleshooting.md#support) before purchasing.
+Features marked experimental in the app may behave differently depending on your hardware and environment. Review hardware requirements and [What's supported](12-troubleshooting.md#support) before purchasing.
 
 ## Related documents {#documents}
 

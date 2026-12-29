@@ -32,7 +32,7 @@ If the height or distance of the hands is off, adjust “Desk height” and “H
 | Arcade stick | Lever, leverless buttons, side with the lever |
 | Flight stick | Holding hand, throttle |
 | Pen tablet | 1 type (choose pen tablet or pen display), pen hand and other hand, pen size |
-| Rhythm game controller | Keys and turntable, knobs and buttons, side with the turntable |
+| Rhythm pad | Keys and turntable, knobs and buttons, side with the turntable |
 | Microphone | Holding hand |
 
 A controller plugged into a game console can't be read by your PC.

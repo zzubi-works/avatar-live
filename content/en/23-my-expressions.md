@@ -28,7 +28,7 @@ Right-click the name to add it to the hotbar, set a hotkey, duplicate it, or del
 
 Use expressions saved as `.anim` files as they are. Click “Import .anim” and choose files or a folder. You can pick several at once.
 
-To move an expression you made to another avatar, right-click it, save it with “Export .anim…”, and import it on the other avatar. If the two avatars use different names for face parts, some may not move. The setting that turns off blinking isn't saved in the file, so turn it on again after you import.
+To move an expression you made to another avatar, right-click it, save it with “Export .anim…”, and import it on the other avatar. If the two avatars have different blendshape names, some may not move. The setting that turns off blinking isn't saved in the file, so turn it on again after you import.
 
 ## Change expression when you smile {#auto}
 
