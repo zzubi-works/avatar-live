@@ -63,7 +63,25 @@
     show(); v.parentNode.insertBefore(b, v.nextSibling);
   }
   var films = all("video.loop");
-  films.forEach(function (v) { if (still) v.dataset.stopped = "1"; if (!v.closest("[data-one-button]") || v.closest("[data-one-button]").querySelector("video.loop") === v) button(v); });
+  films.forEach(function (v) { if (still) v.dataset.stopped = "1"; var one = v.closest("[data-one-button]"); if (!one || !one.querySelector(".wall") && one.querySelector("video.loop") === v) button(v); });
+
+  // Cards whose pictures run past: they run while they are seen, and one button beside the arrows stops everything in the shelf.
+  all(".shelf").forEach(function (shelf) {
+    var walls = all(".wall", shelf), nav = shelf.querySelector(".shelf-nav"), on = !still, words = document.querySelector("video.loop");
+    if (!walls.length || !nav || !words) return;
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "shelf-stop"; nav.insertBefore(b, nav.firstChild);
+    function show() { b.innerHTML = ICONS[on ? "pause" : "play"]; b.setAttribute("aria-label", words.dataset[on ? "pause" : "play"]); shelf.classList.toggle("running", on); }
+    b.addEventListener("click", function () {
+      on = !on; show();
+      all("video.loop", shelf).forEach(function (v) { if (on) { delete v.dataset.stopped; play(v); } else { v.dataset.stopped = "1"; v.pause(); } });
+    });
+    show();
+    if (!("IntersectionObserver" in window)) return;
+    new IntersectionObserver(function (l, o) { if (l[0].isIntersecting) { o.disconnect(); all(".wall img", shelf).forEach(function (i) { i.loading = "eager"; }); } }, { rootMargin: "60% 0px" }).observe(shelf);
+    var seen = new IntersectionObserver(function (l) { l.forEach(function (e) { e.target.classList.toggle("seen", e.isIntersecting); }); }, { threshold: .15 });
+    walls.forEach(function (w) { seen.observe(w); });
+  });
   if (films.length && "IntersectionObserver" in window) {
     var near = new IntersectionObserver(function (list) { list.forEach(function (e) { if (e.isIntersecting && !still) { fetchFilm(e.target); near.unobserve(e.target); } }); }, { rootMargin: "60% 0px" });
     var seen = new IntersectionObserver(function (list) { list.forEach(function (e) { var v = e.target; if (e.isIntersecting && !v.dataset.stopped) play(v); else v.pause(); }); }, { threshold: .15 });
