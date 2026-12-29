@@ -23,7 +23,7 @@
      "pages": ["70-pose", "71-pose-library", "72-motion-start", "73-motion-edit", "74-motion-play"]},
     {"id": "photo-video", "icon": "Photo",
      "title": {"ko": "사진과 영상", "en": "Photos and videos", "ja": "写真と動画", "zh": "照片与视频"},
-     "pages": ["80-take-photo", "81-record", "82-edit-photo", "83-edit-photo-mask", "84-edit-video", "85-cut-video", "86-finish-video"]},
+     "pages": ["80-take-photo", "81-record", "82-edit-photo", "83-edit-photo-mask"]},
     {"id": "settings", "icon": "Settings",
      "title": {"ko": "설정", "en": "Settings", "ja": "設定", "zh": "设置"},
      "pages": ["10-settings", "91-hotkeys", "92-performance", "93-updates-and-backup", "94-ai", "95-web-companion"]},
