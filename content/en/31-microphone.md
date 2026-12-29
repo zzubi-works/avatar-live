@@ -18,8 +18,8 @@ Your avatar's mouth moves as you speak. You don't need a webcam, and using both 
 
 ## Keep noise from moving the mouth {#gate}
 
-1. Without speaking, click “Measure” for “Background noise”. It listens for 3 seconds.
-2. Turn on “Noise gate”. Quiet sounds no longer move the mouth.
+1. Check that “Noise gate” is on. While it is on, quiet sounds don't move the mouth.
+2. Without speaking, click “Measure” for “Background noise”. It listens for 3 seconds.
 
 If keyboard sounds still move the mouth, drag the line on the “Input” bar to the right. If the mouth doesn't open for a quiet voice, drag it to the left.
 

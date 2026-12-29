@@ -40,11 +40,12 @@ If you've already bought it, don't wait for the trial to end. Enter your order n
 The first time you open an avatar, the “Quick Setup Guide” appears. Answer its questions and it sets things up for you.
 
 1. Choose what you'll mainly do: streaming, video calls, or recording.
+
+    ![The Quick Setup Guide](img/g-003.png)
+
 2. Choose where to send your avatar picture. If you use OBS, choose “Broadcast program (Spout2)”.
 3. Choose your equipment. If you only have a webcam, choose “Webcam face + upper body”.
 4. Click “Apply & Finish”.
-
-    ![The Quick Setup Guide](img/g-003.png)
 
 It's fine to click “Skip”. To open the guide again, go to {icon:Settings} Settings and click “Run setup again” under “General”.
 
