@@ -35,6 +35,13 @@
 .sub { text-wrap: balance; margin: 20px auto 0; max-width: 780px; color: #d2d2d7; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.5; }
 .hero-links { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 28px; margin-top: 28px; }
 
+/* the first screen with an avatar alone: the film takes the room the words leave and the words begin where it fades, however many lines they take */
+.hero:not(.full) { display: flex; flex-direction: column; align-items: stretch; max-height: none; }
+.hero:not(.full) .hero-show { position: relative; flex: 1 1 0; height: auto; min-height: min(62vw, 46vh); }
+.hero:not(.full) .hero-show :is(video, img) { position: absolute; inset: 0; object-fit: contain; }
+.hero:not(.full) .hero-show::after { height: 26%; background: linear-gradient(transparent, #000 92%); }
+.hero:not(.full) .hero-text { width: 100%; }
+
 /* a scene of the owner's in place of the black stage: it fills the whole screen and only its lower end goes dark for the words */
 .full .hero-show { height: 100% !important; }
 .full .hero-show .film, .full .hero-show :is(video, img) { object-fit: cover; object-position: 50% 30%; }
@@ -44,8 +51,7 @@
 .end.full .hero-show { -webkit-mask-image: linear-gradient(transparent, #000 14%); mask-image: linear-gradient(transparent, #000 14%); }
 
 /* ------------------------------------------------------------ chapters ---- */
-/* No two neighbours have the same shape: a picture stands on the black page itself, runs to both edges of the window, or sits beside the words.
-   Round boxes are only where several things are leafed through (.shelf). */
+/* An avatar alone stands on the black page itself. A picture with a room, a street or a game in it has a round frame as wide as the texts (.scene, .compare, .feet), or is a card (.shelf). */
 
 /* A thin line between the sections, at the same distance everywhere: a picture under it belongs to the words below, never to those above. */
 .ch, .editors, .dlc, .value, .editions, .faq { --above: 88px; --below: 56px; position: relative; margin-top: var(--above); padding: var(--below) var(--gutter) 0; }
@@ -65,14 +71,13 @@
 .ch-outfit .body, .ch-tracking .body, .ch-output .body, .ch-light .body, .editors .body, .ch-photo .body, .ch-video .body, .dlc .body { margin-left: 0; text-wrap: pretty; }
 
 /* the picture stands above its own words, close to them; the wide gap is between the sections */
-.bleed, .stage { position: relative; width: 100vw; margin: 0 calc(50% - 50vw); overflow: hidden; }
-.bleed + .ch-head { position: relative; margin-top: -40px; }
-.bleed .film-btn { bottom: 84px; } /* in the scene, above where the words begin */
-:is(.stage, .window, .feet, .compare) + .ch-head { margin-top: 28px; }
+.stage { position: relative; width: 100vw; margin: 0 calc(50% - 50vw); overflow: hidden; }
+.scene { position: relative; overflow: hidden; max-width: var(--page); margin: 0 auto; border-radius: 28px; background: #0a0a0b; }
+.scene > :is(video, img, .blank) { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+:is(.stage, .window) + .ch-head { margin-top: 28px; }
+:is(.scene, .street, .feet, .compare) + .ch-head { margin-top: 44px; }
 .shelf + .ch-head { margin-top: 56px; } /* the cards have names of their own */
-.bleed :is(video, img, .blank), .stage :is(video, img, .blank) { display: block; width: 100%; }
-.bleed :is(video, img) { height: clamp(420px, 56.25vw, 92vh); object-fit: cover; }
-.bleed { -webkit-mask-image: linear-gradient(transparent, #000 12%, #000 80%, transparent); mask-image: linear-gradient(transparent, #000 12%, #000 80%, transparent); }
+.stage :is(video, img, .blank) { display: block; width: 100%; }
 .row-of { margin-top: -6vw; } /* the film is empty above the heads */
 .row-of :is(video, img) { height: clamp(360px, 43vw, 88vh); object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(#000 58%, transparent 97%); mask-image: linear-gradient(#000 58%, transparent 97%); }
 .floor { margin-top: -3vw; } /* empty while the avatar lies */
@@ -91,7 +96,7 @@
 .ch-tracking .ch-head, .dlc .ch-head { max-width: var(--page); }
 
 /* live: a statement at the left, its detail at the right */
-.ch-output .ch-head { max-width: var(--page); }
+:is(.ch-output, .ch-light) .ch-head { max-width: var(--page); }
 
 .lamp { max-width: var(--page); margin: 0 auto; }
 .lamp-face img { width: 100%; -webkit-mask-image: linear-gradient(#000 70%, transparent 97%); mask-image: linear-gradient(#000 70%, transparent 97%); }
@@ -107,29 +112,16 @@
 .map-light { width: 30px; height: 30px; margin: -15px; border-radius: 50%; background: #ffd60a; box-shadow: 0 0 0 4px rgba(255, 214, 10, .24), 0 0 34px rgba(255, 214, 10, .7); }
 .map-beam { width: 96px; height: 92px; margin: 0 -48px; transform-origin: 48px 0; background: linear-gradient(rgba(255, 214, 10, .42), transparent); clip-path: polygon(44% 0, 56% 0, 100% 100%, 0 100%); }
 
-/* the light once its street is filmed: the picture fills the window, the words and the map lie on it at the left */
-.street { position: relative; width: 100vw; margin: 0 calc(50% - 50vw); }
-.street-show { position: relative; }
-.street-show :is(video, img) { width: 100%; height: clamp(600px, 56.25vw, 100vh); object-fit: cover; }
+/* the light once its street is filmed: the map lies on the scene, the words come under it */
+.street { position: relative; max-width: var(--page); margin: 0 auto; }
 .street-lit { position: absolute; inset: 0; opacity: 0; transition: opacity .5s var(--ease); }
+.street-lit img { width: 100%; height: 100%; object-fit: cover; }
 .lit .street-lit { opacity: 1; }
-.street-show::after { content: ""; position: absolute; inset: 0 0 -1px; background: linear-gradient(#000, transparent 16%, transparent 84%, #000), linear-gradient(90deg, rgba(0, 0, 0, .82), rgba(0, 0, 0, .5) 34%, transparent 58%); pointer-events: none; }
-.street .body { color: #e8e8ed; }
-.street .map { width: fit-content; padding: 18px 22px 16px; border-radius: 28px; background: rgba(28, 28, 30, .5); -webkit-backdrop-filter: saturate(180%) blur(24px); backdrop-filter: saturate(180%) blur(24px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); text-align: center; }
+.street .map { position: absolute; left: 28px; bottom: 28px; margin: 0; padding: 18px 22px 16px; border-radius: 28px; background: rgba(28, 28, 30, .5); -webkit-backdrop-filter: saturate(180%) blur(24px); backdrop-filter: saturate(180%) blur(24px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); text-align: center; }
 .street .map small { color: #d2d2d7; }
 .street .map-in { width: 220px; }
 .street :is(.map-light, .map-beam) { transform: rotate(calc(180deg - var(--a))) translateY(-86px); }
 .street .map-beam { height: 72px; }
-.street .film-btn { z-index: 3; }
-
-/* the reactions: the scene fills the window, the words begin where its lower end goes dark, so that they never lie on the face */
-.under { position: relative; width: 100vw; margin: 0 calc(50% - 50vw); }
-.under-show { position: relative; }
-.under-show :is(video, img) { width: 100%; height: clamp(600px, 56.25vw, 100vh); object-fit: cover; }
-.under-show::after { content: ""; position: absolute; inset: 0 0 -1px; background: linear-gradient(#000, transparent 14%, transparent 68%, #000 97%); pointer-events: none; }
-.under .film-btn { z-index: 3; bottom: 116px; }
-.under .ch-head { position: relative; z-index: 2; margin-top: -72px; padding: 0 var(--gutter); }
-.under .body { color: #e8e8ed; }
 
 /* the editors: columns with a thin line between until their windows are there, then a window that runs out of the page */
 .editors { display: grid; max-width: calc(var(--page) + 2 * var(--gutter)); margin-inline: auto; }
@@ -139,9 +131,9 @@
 .editors .body { font-size: 17px; }
 .window img { width: 100%; border-radius: 14px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .14), 0 40px 120px rgba(60, 80, 180, .22); }
 .window.down { max-width: var(--page); margin: 0 auto; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
-.feet { display: grid; width: 100vw; margin: 48px calc(50% - 50vw) 0; grid-template-columns: 1fr 1fr; gap: 2px; }
+.feet { display: grid; max-width: var(--page); margin: 48px auto 0; grid-template-columns: 1fr 1fr; gap: 20px; }
 .feet figure { position: relative; }
-.feet video { width: 100%; }
+.feet video { width: 100%; border-radius: 28px; }
 .feet .film-btn { bottom: 56px; }
 .feet figcaption { margin-top: 14px; text-align: center; color: #a1a1a6; font-size: 17px; }
 
@@ -178,10 +170,10 @@
 .shelf-nav button:disabled { opacity: .35; cursor: default; background: #2c2c2e; }
 .shelf.whole .shelf-nav { display: none; }
 
-.compare { position: relative; overflow: hidden; width: 100vw; margin: 0 calc(50% - 50vw); cursor: ew-resize; touch-action: pan-y; }
+.compare { position: relative; overflow: hidden; width: 100%; max-width: var(--page); margin: 0 auto; border-radius: 28px; cursor: ew-resize; touch-action: pan-y; }
 .compare img, .compare .blank { width: 100%; }
 .compare-top { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
-:is(.ch-head, .under) + .shelf { margin-top: 56px; }
+.ch-head + .shelf { margin-top: 56px; }
 .compare + .row-of { margin-top: 0; }
 .compare input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
 .compare-line { position: absolute; inset: 0 auto; left: var(--at); width: 2px; margin-left: -1px; background: #fff; pointer-events: none; }
@@ -208,14 +200,13 @@
 
 
 .ask-after { position: absolute; inset: 0; opacity: 0; transition: opacity 1.4s var(--ease); }
+.ask-after img { width: 100%; height: 100%; object-fit: cover; }
 .ask.done .ask-after { opacity: 1; }
 .ask-words { position: absolute; right: 28px; top: 13%; max-width: 70%; padding: 12px 20px; border-radius: 22px 22px 6px 22px; background: var(--blue); font-size: 19px; }
 .ask-sheet { position: absolute; left: 50%; top: 52%; width: min(420px, 60%); transform: translate(-50%, -50%); transition: opacity .5s var(--ease), transform .5s var(--ease); border-radius: 22px; overflow: hidden; box-shadow: 0 30px 90px rgba(0, 0, 0, .5); }
 .ask .ask-sheet img { height: auto; }
 .ask.done .ask-sheet { opacity: 0; transform: translate(-50%, -50%) scale(.94); }
 .ask .pill { position: absolute; left: 50%; bottom: 8%; transform: translateX(-50%); }
-.ask { -webkit-mask-image: linear-gradient(transparent, #000 12%, #000 93%, transparent); mask-image: linear-gradient(transparent, #000 12%, #000 93%, transparent); } /* its button stays clear */
-.ask + .ch-head { margin-top: 28px; }
 
 /* ---------------------------------------------------------- DLC, price ---- */
 
@@ -315,14 +306,8 @@
   .ch-output .ch-head h2 { font-size: clamp(30px, 4.9vw, 68px); }
   .editors { grid-template-columns: repeat(3, 1fr); }
   .editors .ch { padding: 8px 36px; border-top: 0; border-left: 1px solid #424245; }
-  .editors .ch:first-child { padding-left: 0; border-left: 0; }
+  .editors .ch:first-child { padding: 8px 36px 8px 0; border-left: 0; }
   .editors .ch:last-child { padding-right: 0; }
-  .street { display: grid; }
-  .street > div { grid-area: 1 / 1; }
-  .street-show { min-height: clamp(600px, 56.25vw, 100vh); }
-  .street-show :is(video, img) { position: absolute; inset: 0; height: 100%; }
-  .street-words { position: relative; z-index: 2; align-self: center; width: min(500px, 42vw); margin-left: max(var(--gutter), calc(50vw - var(--page) / 2)); padding: 104px 0 72px; } /* a low window grows with the words */
-  .street .ch-head h2 { font-size: clamp(30px, 3.4vw, 48px); }
   .shelf-in:has(> .card:nth-child(2):last-child) .card { --h: calc((min(var(--page), 100vw - 2 * var(--gutter)) - 20px) / 2.65); } /* two cards fill the page */
   .ch-photo:not(.bare), .ch-video:not(.bare) { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); align-items: center; gap: 56px; }
   .ch-photo:not(.bare) { padding-left: max(var(--gutter), calc(50vw - var(--page) / 2)); padding-right: 0; }
@@ -332,16 +317,20 @@
   .ch-photo:not(.bare) .window { grid-area: 2 / 2; }
   .window.right img { width: 118%; max-width: none; }
   .window.left img { width: 118%; max-width: none; margin-left: -18%; }
-  .ch-photo .compare { grid-column: 1 / -1; margin-left: calc(-1 * max(var(--gutter), 50vw - var(--page) / 2)); }
+  .ch-photo .compare { grid-column: 1 / -1; margin-left: 0; }
 }
 @media (max-width: 833px) {
   .hero-show, .end .hero-show { height: 66%; }
   .hero.full .hero-show :is(video, img) { object-position: 62% 0; } /* the held-out hand stays inside */
   .hero.full .hero-show::after { height: 78%; background: linear-gradient(transparent, rgba(0, 0, 0, .6) 34%, rgba(0, 0, 0, .8) 66%, #000); }
-  .hero-show .film, .hero-show :is(video, img, .blank) { object-fit: cover; }
+  .hero-show .film, .hero-show :is(video, img, .blank), .hero:not(.full) .hero-show :is(video, img) { object-fit: cover; }
+  .hero:not(.full) .hero-show { min-height: 82vw; }
   .label { font-size: 17px; }
   .ch-head > .appicon { width: 52px; height: 52px; }
-  .bleed :is(video, img) { height: 118vw; }
+  .scene, .compare, .feet video { border-radius: 20px; }
+  .scene > :is(video, img):has([data-tall]), .street .scene > :is(video, img), .scene.ask > img { aspect-ratio: 4 / 5; }
+  .street .film-btn { top: 14px; bottom: auto; } /* clear of the map */
+  :is(.scene, .street, .feet, .compare) + .ch-head { margin-top: 32px; }
   .row-of :is(video, img) { height: auto; } /* the whole film: no hand leaves it, and its button has a place of its own below */
   .row-of { padding-bottom: 46px; }
   .row-of .film-btn { bottom: 0; }
@@ -350,25 +339,16 @@
   .figure { order: -1; width: 100vw; margin: 0 calc(50% - 50vw) 24px; }
   .lamp-words { display: contents; }
   .lamp { display: grid; }
-  :is(.lamp, .street) .ch-head { order: 3; width: 100%; margin-top: 28px; }
+  .lamp .ch-head { order: 3; width: 100%; margin-top: 28px; }
   .lamp-face { order: 1; width: 100vw; margin: 0 calc(50% - 50vw); }
   .map { order: 2; margin: -24px auto 0; width: 280px; text-align: center; position: relative; }
   .map-in { max-width: 240px; margin: 10px auto; }
   .map-light, .map-beam { transform: rotate(calc(180deg - var(--a))) translateY(-92px); }
   .hero h1 span:first-child { margin-bottom: .55em; }
-  .under-show :is(video, img) { height: 125vw; }
-  .under .ch-head { margin-top: -44px; }
-  .under .film-btn { bottom: 88px; }
-  .street { display: grid; }
-  .street-words { display: contents; }
-  .street .ch-head { padding: 0 var(--gutter); }
-  .street-show { order: 1; }
-  .street-show :is(video, img) { height: 125vw; }
-  .street-show::after { background: linear-gradient(#000, transparent 14%, transparent 80%, #000); }
-  .street .map { order: 2; margin: -120px auto 0; padding: 14px 18px 12px; }
+  .street .map { position: relative; left: auto; bottom: auto; margin: -120px auto 0; padding: 14px 18px 12px; }
   .street .map-in { width: 200px; }
   .street :is(.map-light, .map-beam) { transform: rotate(calc(180deg - var(--a))) translateY(-78px); }
-  :is(.ch-head, .under) + .shelf { margin-top: 40px; }
+  .ch-head + .shelf { margin-top: 40px; }
   .compare + .window { margin-top: 32px; }
   .window.down { margin: 0 calc(50% - 50vw); }
   .shelf-in { gap: 14px; }
