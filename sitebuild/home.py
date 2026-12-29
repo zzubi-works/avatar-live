@@ -135,19 +135,22 @@ class Page:
         top = self.box("stage floor" if "H-18" in ON_BLACK else "scene", self.film("H-18", c["alt"])) + head
         return top + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
 
-    # Each editor's column begins with one small picture of the app, all of the same size.
+    # Each editor's column begins with one small picture of the app, all of the same size. They come in together: one empty column looks broken.
+
+    def app(self, head, inside, kind="app"):
+        shown = ("H-24-a", "H-24-b", "H-21-a", "H-21-b", "H-26")
+        missing = [n for n in shown if not self.there(n)]
+        waiting.update(missing)
+        return head if missing else '<div class="%s" data-one-button>%s</div>%s' % (kind, inside(), head)
 
     def photo(self, c, head):
-        both = self.compare("H-24-a", "H-24-b", c) if self.there("H-24-a", "H-24-b") else self.pic("H-23", c["screen"], "(max-width: 833px) 92vw, 372px")
-        return self.box("app", both) + head
+        return self.app(head, lambda: self.compare("H-24-a", "H-24-b", c))
 
     def motion(self, c, head):
-        if not self.there("H-21-a", "H-21-b"):
-            return self.box("app", self.pic("H-20", c["screen"], "(max-width: 833px) 92vw, 372px")) + head
-        return '<div class="app pair" data-one-button>%s%s<span class="tag tag-a">%s</span><span class="tag tag-b">%s</span></div>' % (self.film("H-21-a", c["alt"]), self.film("H-21-b", ""), esc(c["before"]), esc(c["after"])) + head
+        return self.app(head, lambda: '%s%s<span class="tag tag-a">%s</span><span class="tag tag-b">%s</span>' % (self.film("H-21-a", c["alt"]), self.film("H-21-b", ""), esc(c["before"]), esc(c["after"])), "app pair")
 
     def video(self, c, head):
-        return self.box("app", self.pic("H-26", c["screen"], "(max-width: 833px) 92vw, 372px")) + head
+        return self.app(head, lambda: self.film("H-26", c["screen"]))
 
     def ai(self, c, head):
         if not self.there("H-32-a", "H-32-b"):
