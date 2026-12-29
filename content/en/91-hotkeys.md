@@ -11,7 +11,7 @@ Change expressions and cameras with one key, even while you play a game.
 ## Set a hotkey {#hotkeys}
 
 1. Open {icon:Settings} Settings in the hotbar and open “Hotkeys · Hotbar”.
-2. Click “Add a hotkey” and choose what it should do.
+2. Under “Everywhere”, click “Add a hotkey” and choose what it should do.
 3. Click “Set the key…” and press the key you want to use.
 
     ![Adding a hotkey](img/g-243.png#3x4)

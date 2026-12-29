@@ -21,7 +21,7 @@ Change these under “UI” in Settings.
 
 ![Choosing a theme](img/g-240.png#3x4)
 
-- “Theme”: Light, dark, or a color you choose.
+- “Theme”: Light, Dark, White, or Black. With “Custom”, you choose the colors yourself.
 - “Size”: The size of text and buttons. You can also change it with [[Ctrl+=]] and [[Ctrl+-]].
 - “Hotbar position”: Left, bottom, or right.
 - “Transparency effects”: Turn this off so nothing shows through windows.
