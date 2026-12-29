@@ -71,7 +71,7 @@
       "label": "Directing with AI (MCP)",
       "title": ["Can’t find the menu? Just say it.", "“Give me a room at sunset.”"],
       "body": "Connect the AI app you already use, and change the room, the lights, and the cameras by just saying so. It shows you the change first. **Press Apply,** and it’s done.[^10]",
-      "prompt": "Give me a room at sunset.", "apply": "Try Apply", "again": "Start over", "alt": "An avatar standing in a living room, which turns the color of sunset when you press the button", "screen": "The app’s window asking whether to apply the AI’s change"
+      "prompt": "Give me a room at sunset.", "apply": "Apply it", "again": "Start over", "alt": "An avatar standing in a living room, which turns the color of sunset when you press the button", "screen": "The app’s window asking whether to apply the AI’s change"
     }
   },
   "dlc": {
