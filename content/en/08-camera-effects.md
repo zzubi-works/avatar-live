@@ -86,11 +86,11 @@ If you know the name or what you want to do, type a word from the tables below i
 
 ## Avatar only or background only {pro} {#target}
 
-For effects such as drawing styles and outlines, choose all, avatar, or background in the target beside it. Under “More” in “Adjust”, you can change color with “Avatar and background apart”.
+For effects such as drawing styles and outlines, choose All, Avatars, or Background under “Target”, next to the effect. Under “More” in “Adjust”, you can change color with “Avatar and background apart”.
 
 ## Smooth jagged edges {#quality}
 
-Choose under “Anti-aliasing” at the bottom of “Effects”. From Off, FXAA, SMAA, to TAA, each is smoother than the one before, but a little blurrier.
+Choose under “Anti-aliasing” at the bottom of “Effects”. The options are Off, FXAA, SMAA, and TAA. Each one is smoother than the one before it, but also a little blurrier.
 
 If it looks blurry, open “Sharpen & upscale” and raise “Sharpen” ({pro}).
 

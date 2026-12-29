@@ -65,7 +65,7 @@ Move the values you set up for an earlier avatar to the current one.
 
 1. In the avatar list, right-click the avatar whose settings you want.
 2. Click “Copy settings to the avatar in use”.
-3. Keep only what you want to bring over, out of face tracking, hands and desk, mouse hand, motion, graphs, and hotkeys.
+3. From face tracking, hands and desk, mouse hand, motion, graphs, and hotkeys, keep only the ones you want to copy.
 4. Click “Copy settings”.
 
 > ⚠️ This changes the current avatar's settings, and you can't undo it.

@@ -29,7 +29,7 @@ To put it large on another monitor, click “Move out of the app”.
 
     ![Before editing](img/g-226.png) ![After editing](img/g-227.png)
 
-When the whole photo fits on screen, hold down on it to see how it was before. Click the compare icon on the bar below the photo to see them split in half.
+When the whole photo fits on screen, hold down on it to see how it was before. Click the compare icon on the bar below the photo to see before and after in a split view.
 
 ## Use presets {#presets}
 
@@ -46,7 +46,7 @@ Click “Crop”, choose a shape, and drag a corner. Drag outside the frame to r
 
     ![Removing](video/g-228.mp4)
 
-The spot is filled with what another part of the photo looks like. If it looks odd, click “Other source”.
+The spot is filled in using another part of the photo. If it looks odd, click “Other source”.
 
 ## Blur the background {#blur}
 

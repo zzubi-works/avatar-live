@@ -92,9 +92,9 @@ In `⋯`, click “New group” and drag lights into it. You can change their br
 
 ## Make moving lights {pro} {#animate}
 
-Click a light's row and add pulse, flicker, or color cycle under “Movement and pattern”. Choose sound reaction to make the light change with music.
+Click a light's row and add pulse, flicker, or color cycle under “Movement and pattern”. Choose “Sound reaction” to make the light change with the music.
 
-> ⚠️ Fast flashing light can trigger photosensitive seizures. At first, it's limited to three flashes a second.
+> ⚠️ Fast flashing light can trigger photosensitive seizures. By default, flashing is limited to three times a second.
 
 ## Catch light from your game {pro} {#game}
 
