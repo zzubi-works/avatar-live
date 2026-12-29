@@ -23,7 +23,7 @@ uv run --no-project --with markdown --with pillow python build.py --preview  # .
 | `content/<lang>/<page>.md` | the guide, the updates, the terms |
 | `content/<lang>/redirects.json` | old addresses and old anchors, and what opens for them now |
 | `sitebuild/common.py` | the words of the frame (menus, search, footer) in four languages |
-| `assets/home/`, `assets/guide/`, `assets/shots/` | pictures and films of the homepage and the guide |
+| `assets/home/`, `assets/guide/` | pictures and films of the homepage and the guide |
 
 `sitebuild/` holds the builder: `frame.py` (head, bar, footer, small pages), `home.py`, `guide.py`. The looks are `assets/site.css`
 (every page), `home.css` and `docs.css`. GitHub Pages serves `main:/docs`.

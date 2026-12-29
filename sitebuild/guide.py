@@ -6,7 +6,7 @@ import re
 
 import markdown
 
-from .common import CONTENT, ICON, LANGS, LEGAL, T, app_icon, asset_version, esc, has, img, phrases, pick, size_of, slug, video
+from .common import CONTENT, ICON, LANGS, LEGAL, T, app_icon, asset_version, esc, img, phrases, pick, size_of, slug, video
 
 LINE_ICONS = {"Help": '<circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/>',
               "License": '<path d="M7 3.5h7l4 4v13H7zM14 3.5v4h4M10 12h5M10 15.5h5"/>'}
@@ -89,14 +89,13 @@ def parts_block(m, lang):
 
 
 def find(src, lang, page):
-    """A picture of the text: assets/guide/ (a name of the filming list), or assets/shots/ (the pictures from before)."""
+    """A picture of the text: assets/guide/ (a name of the filming list)."""
     m = re.match(r"(img|video)/(common/)?([\w\-]+)\.(png|mp4)$", src)
     if not m:
         raise SystemExit("%s/%s: bad picture address %s" % (lang, page, src))
     if m.group(1) == "video":
         return "video", pick("guide", m.group(3), lang, ".mp4")
-    old = "shots/%s/%s.webp" % ("common" if m.group(2) else lang, m.group(3))
-    return "img", pick("guide", m.group(3), lang, ".webp") or (old if has(old) else None)
+    return "img", pick("guide", m.group(3), lang, ".webp")
 
 
 def picture(src, alt, lang, page=""):

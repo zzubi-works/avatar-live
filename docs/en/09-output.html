@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Output — Avatar Live User Guide</title>
-<meta name="description" content="Send your avatar feed to OBS, Discord, Zoom, or VRChat, or set up Screen share.">
+<title>Choose where to send your avatar — Avatar Live User Guide</title>
+<meta name="description" content="Send your avatar to places like OBS, Discord, or CHZZK. Here you choose where it goes and set the quality and background.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/09-output.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/09-output.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/09-output.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/09-output.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/09-output.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
-<meta property="og:title" content="Output — Avatar Live User Guide">
-<meta property="og:description" content="Send your avatar feed to OBS, Discord, Zoom, or VRChat, or set up Screen share.">
+<meta property="og:title" content="Choose where to send your avatar — Avatar Live User Guide">
+<meta property="og:description" content="Send your avatar to places like OBS, Discord, or CHZZK. Here you choose where it goes and set the quality and background.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/09-output.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,9 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
 <script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"output": "09-output.html", "which-method-should-you-use": "09-output.html#choose", "stream": "09-output.html", "output-image": "09-output.html#picture", "spout2": "41-obs.html#connect", "ndi": "42-another-pc.html#connect", "virtual-camera": "43-virtual-camera.html#connect", "vrchat-osc": "47-send-motion.html#osc", "screen-share": "44-discord-share.html#share", "layout-editor-workspace-and-presets": "46-broadcast-studio.html", "if-shared-audio-does-not-play": "44-discord-share.html#sound", "troubleshooting": "12-troubleshooting.html#output"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="doc p-guide">
@@ -45,231 +46,132 @@
   <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>Search this guide</span><kbd>Ctrl K</kbd></button>
 </div></div>
 <div class="guide">
-  <aside class="side" id="side"><nav aria-label="Table of Contents"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>Get started</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Getting Started</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>Your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">Avatar Menu</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>Move your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">Devices</a></li><li><a href="07-motion.html">Motion</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>Build your studio</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">Studio</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>Send it to your stream</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html" aria-current="page">Output</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>React to your viewers</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">Broadcast</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>Settings</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">Settings</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>Help</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul></details></nav></aside>
+  <aside class="side" id="side"><nav aria-label="Table of Contents"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>Get started</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live user guide</a></li><li><a href="02-install.html">Install and open the app</a></li><li><a href="04-main-window.html">Get to know the screen</a></li><li><a href="05-find-and-undo.html">Find and undo settings</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>Your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">Make an avatar file</a></li><li><a href="03-launcher-and-library.html">Open and switch avatars</a></li><li><a href="05-avatar-menu.html">Change outfits and expressions</a></li><li><a href="23-my-expressions.html">Make your own expressions</a></li><li><a href="24-outfits-and-colors.html">Change clothes and colors</a></li><li><a href="25-parts-and-shapes.html">Work with parts and shape keys</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>Move your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">Move with your webcam</a></li><li><a href="31-microphone.html">Move the mouth with your voice</a></li><li><a href="32-iphone.html">Move the face with an iPhone</a></li><li><a href="33-trackers.html">Connect trackers and motion capture</a></li><li><a href="34-vr-face.html">Move the face with a VR headset</a></li><li><a href="35-tune-face.html">Tune expressions and gaze</a></li><li><a href="36-tune-body.html">Tune body and hand movement</a></li><li><a href="37-desk-and-held.html">Desk and held objects</a></li><li><a href="38-hair-tail-ears.html">Move hair, tail, and ears</a></li><li><a href="39-walk.html">Walk around the room</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>Send it to your stream</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html" aria-current="page">Choose where to send your avatar</a></li><li><a href="41-obs.html">Put your avatar in OBS</a></li><li><a href="42-another-pc.html">Send to another PC</a></li><li><a href="43-virtual-camera.html">Use as a camera in Discord and Zoom</a></li><li><a href="44-discord-share.html">Show your game and avatar on Discord</a></li><li><a href="45-go-live.html">Go live without OBS</a></li><li><a href="46-broadcast-studio.html">Design your stream screen</a></li><li><a href="47-send-motion.html">Send movement to VRChat and other apps</a></li><li><a href="48-desktop-avatar.html">Show your avatar on the desktop</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>React to your viewers</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">Connect your streaming accounts</a></li><li><a href="51-discord-friends.html">React to your Discord friends</a></li><li><a href="09-interactions.html">React to donations and chat</a></li><li><a href="53-donation-goal.html">Show donations and chat on screen</a></li><li><a href="54-roulette-and-dice.html">Roulette and dice</a></li><li><a href="55-voice-and-heart.html">React to your voice and heart rate</a></li><li><a href="09-node-editor.html">Build your own with nodes</a></li><li><a href="09-session.html">Stream with a faraway friend on one screen</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>Build your studio</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">Save and switch scenes</a></li><li><a href="61-background.html">Change the background</a></li><li><a href="08-rooms.html">Step into a room</a></li><li><a href="63-objects.html">Place things, text, and screens</a></li><li><a href="64-lights.html">Change the lighting</a></li><li><a href="65-camera.html">Move the camera</a></li><li><a href="66-many-cameras.html">Stream with several cameras</a></li><li><a href="08-camera-effects.html">Add screen effects</a></li><li><a href="68-several-avatars.html">Stand several avatars together</a></li><li><a href="69-live-deco.html">Decorate the screen</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>Poses and motion</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">Make a pose</a></li><li><a href="71-pose-library.html">Import and use pose files</a></li><li><a href="72-motion-start.html">Start making dances and motions</a></li><li><a href="73-motion-edit.html">Polish your motion</a></li><li><a href="74-motion-play.html">Play and export motions</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>Photos and videos</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">Take a photo</a></li><li><a href="81-record.html">Record videos and animations</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>Settings</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">Change the language and look</a></li><li><a href="91-hotkeys.html">Hotkeys and Stream Deck</a></li><li><a href="92-performance.html">Keep things light when it&#x27;s slow</a></li><li><a href="93-updates-and-backup.html">Update and back up</a></li><li><a href="94-ai.html">Ask your AI to do it</a></li><li><a href="95-web-companion.html">Control with a browser or MIDI</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>Help</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></details></nav></aside>
   <div class="side-shade" data-side-close></div>
   <main id="main" class="page">
     <article class="text">
-      <header class="page-head"><h1 id="output">Output</h1></header>
-      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#which-method-should-you-use">Which Method Should You Use?</a></li><li><a href="#stream">Stream</a></li><li class="sub"><a href="#output-image">Output Image</a></li><li class="sub"><a href="#spout2">Spout2</a></li><li class="sub"><a href="#ndi">NDI</a></li><li class="sub"><a href="#virtual-camera">Virtual Camera</a></li><li class="sub"><a href="#vrchat-osc">VRChat OSC</a></li><li><a href="#screen-share">Screen Share</a></li><li class="sub"><a href="#layout-editor-workspace-and-presets">Layout Editor Workspace and Presets</a></li><li class="sub"><a href="#if-shared-audio-does-not-play">If Shared Audio Does Not Play</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ul></details><p>Send your avatar feed to OBS, Discord, Zoom, or VRChat, or set up Screen share.</p>
-<h2 id="which-method-should-you-use">Which Method Should You Use?</h2>
+      <header class="page-head"><p class="where" title="Where to find it"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>Output</span></p><h1 id="choose-where-to-send-your-avatar">Choose where to send your avatar</h1></header>
+      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#choose">Where do you want to send it?</a></li><li><a href="#what-is-sent">See what&#x27;s being sent</a></li><li><a href="#picture">Set the size and quality</a></li><li><a href="#background">Make the background transparent</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Send your avatar to places like OBS, Discord, or CHZZK. Here you choose where it goes and set the quality and background.</p>
+<h2 id="choose">Where do you want to send it?</h2>
+<p>Click <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> Output in the hotbar to see “Send to”. Choose what fits what you want to do.</p>
 <div class="table two"><table>
 <thead>
 <tr>
 <th>What you want to do</th>
-<th>Feature to use</th>
+<th>What to choose</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Add a transparent avatar to OBS on this PC</td>
-<td>Spout2</td>
+<td>Put your avatar in your OBS screen</td>
+<td><a href="41-obs.html">“Broadcast program”</a></td>
 </tr>
 <tr>
-<td>Send video to another PC over the network</td>
-<td>NDI®</td>
+<td>Stream to CHZZK, SOOP, YouTube, Twitch, or Kick without OBS</td>
+<td><a href="45-go-live.html">“Go live”</a></td>
 </tr>
 <tr>
-<td>Use your avatar as a camera in video calls</td>
-<td>Virtual camera</td>
+<td>Show your game and avatar together to Discord friends</td>
+<td><a href="44-discord-share.html">“Discord screen share”</a></td>
 </tr>
 <tr>
-<td>Send avatar arms and expressions to VRChat</td>
-<td>VRChat OSC</td>
+<td>Use it as a camera in Discord or Zoom</td>
+<td><a href="43-virtual-camera.html">“Virtual camera”</a></td>
 </tr>
 <tr>
-<td>Share a game and your avatar together</td>
-<td>Screen share</td>
+<td>Send the picture to another PC</td>
+<td><a href="42-another-pc.html">“NDI®”</a></td>
 </tr>
 <tr>
-<td>Stream with a friend's avatar in one scene</td>
-<td><a href="09-broadcast.html#remote-collaboration">Remote Collaboration</a> (Broadcast → Connections)</td>
-</tr>
-<tr>
-<td>Save photos or MP4 recordings</td>
-<td><a href="08-scene.html#photo--recording">Photo &amp; Recording</a> (Studio → Photo &amp; Recording)</td>
+<td>Keep your stream screen as a video</td>
+<td><a href="81-record.html">“Broadcast recording”</a> <span class="badge badge-pro">Pro</span></td>
 </tr>
 </tbody>
 </table></div>
-<p>NDI® is a registered trademark of Vizrt NDI AB. <a href="https://ndi.video/" rel="noopener">Official NDI website</a></p>
-<h2 id="stream">Stream</h2>
-<h3 id="output-image">Output Image</h3>
-<figure class="fig square"><a class="zoom" href="../assets/shots/en/guide-output-image.webp?v=8021565c1d" aria-label="View larger: Output resolution and frame-rate settings"><img src="../assets/shots/en/guide-output-image.webp?v=8021565c1d" width="499" height="507" alt="Output resolution and frame-rate settings" loading="lazy" decoding="async"></a><figcaption>Output resolution and frame-rate settings</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Setting</th>
-<th>What it changes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Resolution</td>
-<td>Pick from 720p, 1080p, 1440p, 4K, vertical, 21:9, or a custom size. Higher resolutions look sharper but demand more GPU power.</td>
-</tr>
-<tr>
-<td>FPS</td>
-<td>Controls the app's rendering frame rate. Spout2 and NDI output at this FPS; Virtual camera is fixed at 30fps; Screen share sets its own FPS on the Screen share tab.</td>
-</tr>
-<tr>
-<td>Output target</td>
-<td>Chooses whether to send your workspace Scene view or a specific studio camera.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Basic outputs up to 1080p with a watermark; Pro outputs up to 4K with no watermark.</p>
-<h3 id="spout2">Spout2</h3>
-<p>Sends video directly from Avatar Live to OBS on the same Windows PC.</p>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/en/guide-spout.webp?v=ccab278a9d" aria-label="View larger: Spout2 Capture settings"><img src="../assets/shots/en/guide-spout.webp?v=ccab278a9d" width="499" height="310" alt="Spout2 Capture settings" loading="lazy" decoding="async"></a><figcaption>Spout2 Capture settings</figcaption></figure>
-<ol class="steps">
-<li>Close OBS and install the <a href="https://github.com/Off-World-Live/obs-spout2-plugin/releases" rel="noopener">OBS Spout2 plugin</a>.</li>
-<li>Reopen OBS.</li>
-<li>In Avatar Live, enable Output → Stream → Spout2 Capture.</li>
-<li>In OBS, open Sources → <code>+</code> → Spout2 Capture and pick Avatar Live.</li>
-<li>For a transparent background, set Studio → Background → Transparent, and enable Composite with alpha in OBS.</li>
-</ol>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Control</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Spout2 switch</td>
-<td>Starts or stops Spout2 output.</td>
-</tr>
-<tr>
-<td>Sender name</td>
-<td>Sets the source name shown in OBS.</td>
-</tr>
-<tr>
-<td>Send transparency</td>
-<td>Includes background alpha transparency in the feed.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Licensing terms for Spout2 and the OBS plugin are listed in the <a href="13-license.html#spout2">Spout2 Notice</a>.</p>
-<h3 id="ndi">NDI</h3>
-<p>Streams video over your network to OBS or another app on a second PC. Supported on both Basic and Pro.</p>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/en/guide-ndi.webp?v=2229d8e8bb" aria-label="View larger: NDI output settings"><img src="../assets/shots/en/guide-ndi.webp?v=2229d8e8bb" width="499" height="300" alt="NDI output settings" loading="lazy" decoding="async"></a><figcaption>NDI output settings</figcaption></figure>
-<ol class="steps">
-<li>Close OBS on the receiving PC.</li>
-<li>Install <a href="https://github.com/DistroAV/DistroAV/releases" rel="noopener">DistroAV</a> and the matching NDI Runtime version it requires.</li>
-<li>In Avatar Live, turn on Output → Stream → NDI®.</li>
-<li>On the receiving PC's OBS, open Sources → <code>+</code> → NDI Source and choose Avatar Live.</li>
-</ol>
-<p>To preview without OBS, use <a href="https://ndi.video/tools/" rel="noopener">Studio Monitor from NDI Tools</a>. Both PCs must be able to reach each other on the network.</p>
-<p>Review license terms for NDI Runtime, NDI Tools, and DistroAV in the <a href="13-license.html#ndi">NDI Notice</a>.</p>
-<h3 id="virtual-camera">Virtual Camera</h3>
-<p>Exposes your avatar as a standard webcam inside apps such as Discord and Zoom.</p>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/en/guide-virtual-camera.webp?v=66f5c11d00" aria-label="View larger: Virtual camera installation and output controls"><img src="../assets/shots/en/guide-virtual-camera.webp?v=66f5c11d00" width="499" height="370" alt="Virtual camera installation and output controls" loading="lazy" decoding="async"></a><figcaption>Virtual camera installation and output controls</figcaption></figure>
-<ol class="steps">
-<li>Click Install the virtual camera… to register the device (requires Windows administrator approval).</li>
-<li>Turn on the Virtual camera switch.</li>
-<li>Choose Avatar Live Camera from the camera list in your call app.</li>
-</ol>
-<p>Virtual camera outputs steadily at up to 1920×1080, 30fps, without background transparency. If you moved the app folder or your folder path contains non-ASCII characters and apps cannot open the camera, click Register again as 'Avatar Live Camera'… on the card once, then completely quit the receiving app from the system tray and reopen it.</p>
-<h3 id="vrchat-osc">VRChat OSC</h3>
-<p>Send the selected avatar's arms, upper body, and facial expressions to VRChat from Output → Stream → External output. Supported on both Basic and Pro.</p>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/en/guide-vrchat-osc.webp?v=a8bed1e550" aria-label="View larger: VRChat OSC and VMC output settings in External output"><img src="../assets/shots/en/guide-vrchat-osc.webp?v=a8bed1e550" width="499" height="824" alt="VRChat OSC and VMC output settings in External output" loading="lazy" decoding="async"></a><figcaption>VRChat OSC and VMC output settings in External output</figcaption></figure>
-<ol class="steps">
-<li>Turn on the VRChat OSC switch under Output → Stream → External output.</li>
-<li>Confirm the address (<code>127.0.0.1</code>) and port (<code>9000</code>).</li>
-<li>Enable OSC inside VRChat to receive motion from Avatar Live.</li>
-</ol>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Option</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Use with VRChat Selfie Expression</td>
-<td>When on, reveals Upper body, head and pelvis so Avatar Live works alongside VRChat Selfie Expression. When off, choose Arms and wrists and Packed arms, head and fingers.</td>
-</tr>
-<tr>
-<td>Face expressions</td>
-<td>Sends your avatar's facial expression parameters.</td>
-</tr>
-<tr>
-<td>VRCFaceTracking (FT/v2)</td>
-<td>Sends face parameters in VRCFaceTracking (FT/v2) format.</td>
-</tr>
-<tr>
-<td>Fast updates (60 Hz)</td>
-<td>Sends updates at 60 Hz when on, or 30 Hz when off.</td>
-</tr>
-</tbody>
-</table></div>
-<p>VRChat listens on port 9000. If Avatar Live's OSC input or <a href="06-devices.html#vr-headset-face-tracking-vrcft">VRCFT face input</a> is using port 9000, turn it off or change its input port to 9002. In the same External output card, you can also enable VMC output (default port 39540) to send bones and blendshapes to other apps.</p>
-<h2 id="screen-share">Screen Share</h2>
-<p>Overlay your avatar, images, and text on top of a game or window to share in Discord and other apps. HDR displays are automatically tone-mapped to SDR brightness.</p>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/en/guide-share.webp?v=4e3eaa76fb" aria-label="View larger: Share status, sources, audio, and layout presets in Screen share"><img src="../assets/shots/en/guide-share.webp?v=4e3eaa76fb" width="499" height="983" alt="Share status, sources, audio, and layout presets in Screen share" loading="lazy" decoding="async"></a><figcaption>Share status, sources, audio, and layout presets in Screen share</figcaption></figure>
-<ol class="steps">
-<li>Open Output → Screen share.</li>
-<li>Under Share status, pick your resolution, FPS (30 or 60), and the game or display to capture.</li>
-<li>Arrange your avatar and sources under Sources and layout, then turn on the share switch.</li>
-<li>In Discord's Screen Share → Applications tab, select Avatar Live Share Output.</li>
-</ol>
-<h3 id="layout-editor-workspace-and-presets">Layout Editor Workspace and Presets</h3>
-<p>Click the expand button at the top right of the Sources and layout preview (Edit the layout in a large view) to open the full Share layout workspace for sources, audio, precise placement, and layout presets.</p>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/en/guide-share-workspace.webp?v=6945ac876e" aria-label="View larger: Share layout editor workspace"><img src="../assets/shots/en/guide-share-workspace.webp?v=6945ac876e" srcset="../assets/shots/en/guide-share-workspace@960.webp?v=86eec9cc70 960w, ../assets/shots/en/guide-share-workspace.webp?v=6945ac876e 1920w" sizes="(max-width: 780px) 92vw, 740px" width="1920" height="1080" alt="Share layout editor workspace" loading="lazy" decoding="async"></a><figcaption>Share layout editor workspace</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Feature</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Sources · Add source (Pro)</td>
-<td>Drag the base screen, avatar, and extra sources (windows, displays, Image…, Text — up to 8 total) within one list to change layer order. Higher items appear in front.</td>
-</tr>
-<tr>
-<td>Lock / Unlock</td>
-<td>Click a row's lock icon or right-click and choose Lock so you do not accidentally drag or resize it in the preview. You can still adjust locked sources via numeric fields and alignment buttons.</td>
-</tr>
-<tr>
-<td>Precise placement</td>
-<td>In the large editor, set an Anchor point (3×3 grid) and enter exact <code>X</code>, <code>Y</code>, <code>W</code>, and <code>H</code> coordinates in output pixels.</td>
-</tr>
-<tr>
-<td>Layout presets</td>
-<td>Click <code>+ New preset</code> to save and recall avatar/source layouts and lock states in one click. Enable Include capture sources to save the source list as well.</td>
-</tr>
-<tr>
-<td>Audio · Avatar Live sound</td>
-<td>Mix game, desktop, or selected app audio together with Avatar Live sound (throws, liquid splashes, sound nodes, etc.) and adjust volume from 0% to 200%.</td>
-</tr>
-</tbody>
-</table></div>
-<p>To record the shared screen as an MP4 or capture it as a PNG, use Broadcast recording and Capture shared screen (Pro) under <a href="08-scene.html#photo--recording">Studio › Photo &amp; Recording</a>.</p>
-<h3 id="if-shared-audio-does-not-play">If Shared Audio Does Not Play</h3>
-<p>Shared audio cannot reach Discord if a virtual audio device is set as Windows' default playback or default communication device. When this happens, Avatar Live alerts you upon starting Screen share and displays the conflicting device name along with an Open Sound settings… button at the top of Output → Screen share. In Windows Sound settings, right-click your everyday headphones or speakers and set them as both Default Device and Default Communication Device.</p>
-<p>If you see a prompt that no virtual audio device is installed, click Install virtual audio driver to install VB-Audio's VB-CABLE. VB-CABLE is third-party donationware; see the <a href="13-license.html#vb-cable">VB-CABLE Notice</a> for licensing terms.</p>
-<h2 id="troubleshooting">Troubleshooting</h2>
+
 <ul>
-<li><a href="12-troubleshooting.html#obs-and-video-output">Source missing in OBS or output looks black</a></li>
-<li><a href="12-troubleshooting.html#screen-share">Shared game screen is black or has no audio</a></li>
-<li><a href="09-broadcast.html#troubleshooting-connections">Cannot connect to a remote collaboration session</a></li>
+<li>Click a name to open a setup window that takes you through it step by step.</li>
+<li>Once a place is set up, turn it on and off with the circle on its left.</li>
+<li>You can turn on more than one at a time.</li>
+</ul>
+<p>To move your VRChat avatar along with this one, use <a href="47-send-motion.html">“Movement only”</a> near the bottom of the same window.</p>
+<div class="callout note" role="note"><span class="callout-i" aria-label="Note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>You need <span class="badge badge-pro">Pro</span> to stream or publish videos. <span class="badge badge-basic">Basic</span> is the edition for personal, private use.</p>
+</div></div>
+<h2 id="what-is-sent">See what's being sent</h2>
+<p>While your picture is being sent somewhere, a red dot and the name of the place appear at the top of the app. Click it to see the outgoing picture. You can click “Stop” for each place.</p>
+
+<p>There are two kinds of outgoing picture.</p>
+<div class="table many" tabindex="0"><table>
+<thead>
+<tr>
+<th>Picture</th>
+<th>What it shows</th>
+<th>Used by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-name="
+
+Picture">“My view”</td>
+<td data-name="What it shows">The avatar and room you see in the app</td>
+<td data-name="Used by">Broadcast program, Virtual camera, NDI®</td>
+</tr>
+<tr>
+<td data-name="
+
+Picture">“Broadcast picture”</td>
+<td data-name="What it shows">Your avatar, text, and pictures placed over a game</td>
+<td data-name="Used by">Discord screen share, Go live, Broadcast recording</td>
+</tr>
+</tbody>
+</table></div>
+<p>You can also choose “Broadcast picture” in the setup windows for Broadcast program, Virtual camera, and NDI®. Design it in the <a href="46-broadcast-studio.html">Broadcast studio</a>.</p>
+<div class="callout note" role="note"><span class="callout-i" aria-label="Note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>If you've placed several cameras and use them on your stream, the picture from the <a href="66-many-cameras.html">camera on air</a> is sent instead of My view.</p>
+</div></div>
+<h2 id="picture">Set the size and quality</h2>
+<ol class="steps">
+<li>In the “Output” window, open “Quality”.</li>
+<li>Choose the “Resolution” for “My view” and for “Broadcast picture”. You set each one separately.</li>
+<li>
+<p>Choose the “FPS”. If you're not sure, leave it at 60.</p>
+
+</li>
+</ol>
+<p>It starts at 1080p. You need <span class="badge badge-pro">Pro</span> to send larger than 1080p, and the <span class="badge badge-basic">Basic</span> picture has a watermark. See <a href="13-license.html#editions">Editions and licenses</a> for what each edition can do.</p>
+<h2 id="background">Make the background transparent</h2>
+<ol class="steps">
+<li>In the “Output” window, open “Background”.</li>
+<li>
+<p>Choose “Avatar only”. The room disappears and only the avatar is sent.</p>
+
+</li>
+<li>
+<p>Under “Keep with the avatar”, turn on what you still want to show, such as objects, pictures, and effects.</p>
+</li>
+</ol>
+<p>Turn on “Show the room in My view” to send a transparent picture while you still see the room in the app. To send the room again, choose “With the room”.</p>
+<div class="callout warn" role="note"><span class="callout-i" aria-label="Important"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2l8.8 15.3H3.2zM12 10.2v4.3M12 17v.1"/></svg></span><div><p>A change here also changes your other outputs. To leave out the room only in Discord screen share and Go live, select the avatar in the <a href="46-broadcast-studio.html">Broadcast studio</a> and change “Background” to “Avatar only”.</p>
+</div></div>
+<h2 id="trouble">If something goes wrong</h2>
+<ul>
+<li>If the indicator at the top says “Check”, click it. It shows what's wrong and gives you a button to start again.</li>
+<li>If the picture stutters, lower the “Resolution” by one step.</li>
+<li>If that doesn't help, see <a href="12-troubleshooting.html#output">Stream and recording problems</a>.</li>
 </ul>
     </article>
-    
-    <nav class="pager" aria-label="Table of Contents"><a class="prev" href="08-scene.html"><small>Previous</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Studio</span></a><a class="next" href="09-broadcast.html"><small>Next</small><span>Broadcast<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <nav class="related" aria-label="See also"><h2>See also</h2><ul><li><a href="41-obs.html">Put your avatar in OBS</a></li><li><a href="44-discord-share.html">Show your game and avatar on Discord</a></li><li><a href="45-go-live.html">Go live without OBS</a></li></ul></nav>
+    <nav class="pager" aria-label="Table of Contents"><a class="prev" href="39-walk.html"><small>Previous</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Walk around the room</span></a><a class="next" href="41-obs.html"><small>Next</small><span>Put your avatar in OBS<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">Last updated: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#which-method-should-you-use">Which Method Should You Use?</a></li><li><a href="#stream">Stream</a></li><li class="sub"><a href="#output-image">Output Image</a></li><li class="sub"><a href="#spout2">Spout2</a></li><li class="sub"><a href="#ndi">NDI</a></li><li class="sub"><a href="#virtual-camera">Virtual Camera</a></li><li class="sub"><a href="#vrchat-osc">VRChat OSC</a></li><li><a href="#screen-share">Screen Share</a></li><li class="sub"><a href="#layout-editor-workspace-and-presets">Layout Editor Workspace and Presets</a></li><li class="sub"><a href="#if-shared-audio-does-not-play">If Shared Audio Does Not Play</a></li><li><a href="#troubleshooting">Troubleshooting</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#choose">Where do you want to send it?</a></li><li><a href="#what-is-sent">See what&#x27;s being sent</a></li><li><a href="#picture">Set the size and quality</a></li><li><a href="#background">Make the background transparent</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "3eff8754a8"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "af6d0d06f8"}</script>
 <footer class="foot">
   <div class="foot-in">
     
-    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">User Guide</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>Send it to your stream</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>Output</span></nav>
-    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#editions">Editions</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">Updates</a></li></ul></details><details class="foot-col" open><summary>User Guide<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul></details><details class="foot-col" open><summary>Terms and Policies<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul></details><details class="foot-col" open><summary>News and Contact<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">User Guide</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>Send it to your stream</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>Choose where to send your avatar</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#editions">Editions</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">Updates</a></li></ul></details><details class="foot-col" open><summary>User Guide<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live user guide</a></li><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></details><details class="foot-col" open><summary>Terms and Policies<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul></details><details class="foot-col" open><summary>News and Contact<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
     <div class="foot-fine"><p>AVATAR LIVE is not an official product of VRChat Inc. and is not affiliated with VRChat Inc. VRChat is a trademark of VRChat Inc.</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/09-output.html" lang="ko">한국어</a><a href="../en/09-output.html" lang="en" aria-current="true">English</a><a href="../ja/09-output.html" lang="ja">日本語</a><a href="../zh/09-output.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
 </footer>

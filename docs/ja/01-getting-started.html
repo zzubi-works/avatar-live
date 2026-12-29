@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>はじめに — Avatar Live ユーザガイド</title>
-<meta name="description" content="アバターを読み込み、動きを接続して、配信画面を出力する流れで始めます。">
+<title>Avatar Live ユーザガイド — Avatar Live ユーザガイド</title>
+<meta name="description" content="アバターを読み込んで動かし、配信に出すまでを最初から説明します。はじめての方は、下の5つのステップを順に進めてください。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/01-getting-started.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/01-getting-started.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/01-getting-started.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/01-getting-started.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/01-getting-started.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
-<meta property="og:title" content="はじめに — Avatar Live ユーザガイド">
-<meta property="og:description" content="アバターを読み込み、動きを接続して、配信画面を出力する流れで始めます。">
+<meta property="og:title" content="Avatar Live ユーザガイド — Avatar Live ユーザガイド">
+<meta property="og:description" content="アバターを読み込んで動かし、配信に出すまでを最初から説明します。はじめての方は、下の5つのステップを順に進めてください。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ja/01-getting-started.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ja.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,9 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
 <script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"はじめに": "01-getting-started.html", "インストールして起動する": "02-install.html#install", "アバターをエクスポート": "02-avatar-exporter.html", "exporter-のインストール": "02-avatar-exporter.html#install", "アバターファイルを作成する": "02-avatar-exporter.html#export", "アバターを修正したとき": "02-avatar-exporter.html#again", "エクスポートできないとき": "02-avatar-exporter.html#trouble", "1-アバターを開く": "03-launcher-and-library.html#open", "2-動きを接続する": "30-webcam.html#connect", "3-背景と構図を決める": "01-getting-started.html#steps", "4-配信ソフトに接続する": "09-output.html#choose", "アバターライブラリ": "03-launcher-and-library.html", "開始画面": "03-launcher-and-library.html#start-screen", "開始するデバイスを選ぶ": "03-launcher-and-library.html#start-devices", "次回起動時に使用するアバター": "03-launcher-and-library.html#next-start", "起動中に切り替える": "03-launcher-and-library.html#switch", "起動がうまくいかないとき": "02-install.html#safe-start", "メイン画面": "04-main-window.html", "左側メニュー": "04-main-window.html#hotbar", "設定パネルの使い方": "04-main-window.html#windows", "カメラツールバー": "65-camera.html#bar", "風重力physbone": "38-hair-tail-ears.html#wind", "作業画面と配信画面": "09-output.html#what-is-sent", "よく使う操作": "05-find-and-undo.html#shortcuts", "エディションと終了": "13-license.html#editions"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="doc p-guide">
@@ -45,478 +46,53 @@
   <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>ガイドを検索</span><kbd>Ctrl K</kbd></button>
 </div></div>
 <div class="guide">
-  <aside class="side" id="side"><nav aria-label="目次"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>はじめに</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html" aria-current="page">はじめに</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>アバター</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">アバターメニュー</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>顔と体を動かす</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">デバイス</a></li><li><a href="07-motion.html">動き</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>スタジオを作る</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">スタジオ</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>配信に映す</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">出力</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>視聴者に反応する</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">配信</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>設定</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">設定</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>ヘルプ</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details></nav></aside>
+  <aside class="side" id="side"><nav aria-label="目次"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>はじめに</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html" aria-current="page">Avatar Live ユーザガイド</a></li><li><a href="02-install.html">インストールして起動する</a></li><li><a href="04-main-window.html">画面の見方を知る</a></li><li><a href="05-find-and-undo.html">設定を探す・元に戻す</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>アバター</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">アバターファイルを作成する</a></li><li><a href="03-launcher-and-library.html">アバターを開く・切り替える</a></li><li><a href="05-avatar-menu.html">衣装と表情を変える</a></li><li><a href="23-my-expressions.html">自分の表情を作る</a></li><li><a href="24-outfits-and-colors.html">服を着せて色を変える</a></li><li><a href="25-parts-and-shapes.html">パーツとシェイプキーを操作する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>顔と体を動かす</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">Web カメラで動かす</a></li><li><a href="31-microphone.html">声で口を動かす</a></li><li><a href="32-iphone.html">iPhoneで顔を動かす</a></li><li><a href="33-trackers.html">トラッカーとモーションキャプチャを接続する</a></li><li><a href="34-vr-face.html">VRヘッドセットで顔を動かす</a></li><li><a href="35-tune-face.html">表情と視線を合わせる</a></li><li><a href="36-tune-body.html">体と手の動きを調整する</a></li><li><a href="37-desk-and-held.html">机と手に持つ物を使う</a></li><li><a href="38-hair-tail-ears.html">髪、しっぽ、耳を動かす</a></li><li><a href="39-walk.html">部屋の中を歩き回る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>配信に映す</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">送り先を選ぶ</a></li><li><a href="41-obs.html">OBSにアバターを入れる</a></li><li><a href="42-another-pc.html">別のPCへ送る</a></li><li><a href="43-virtual-camera.html">DiscordやZoomのカメラとして使う</a></li><li><a href="44-discord-share.html">Discordでゲームとアバターを見せる</a></li><li><a href="45-go-live.html">OBSなしでそのまま配信する</a></li><li><a href="46-broadcast-studio.html">配信画面を作る</a></li><li><a href="47-send-motion.html">VRChatやほかのアプリへ動きを送る</a></li><li><a href="48-desktop-avatar.html">デスクトップにアバターを表示する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>視聴者に反応する</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">配信アカウントを接続する</a></li><li><a href="51-discord-friends.html">Discordの友達に反応する</a></li><li><a href="09-interactions.html">投げ銭とチャットに反応する</a></li><li><a href="53-donation-goal.html">投げ銭とチャットを画面に表示する</a></li><li><a href="54-roulette-and-dice.html">ルーレットとサイコロを使う</a></li><li><a href="55-voice-and-heart.html">声と心拍数で反応する</a></li><li><a href="09-node-editor.html">ノードで自分で作る</a></li><li><a href="09-session.html">離れた友達と同じ画面で配信する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>スタジオを作る</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">シーンを保存して切り替える</a></li><li><a href="61-background.html">背景を変える</a></li><li><a href="08-rooms.html">部屋に入る</a></li><li><a href="63-objects.html">物や文字、スクリーンを置く</a></li><li><a href="64-lights.html">照明を変える</a></li><li><a href="65-camera.html">カメラを動かす</a></li><li><a href="66-many-cameras.html">複数のカメラで配信する</a></li><li><a href="08-camera-effects.html">画面にエフェクトをかける</a></li><li><a href="68-several-avatars.html">複数のアバターを並べる</a></li><li><a href="69-live-deco.html">画面を飾る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>ポーズとモーション</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">ポーズを作る</a></li><li><a href="71-pose-library.html">ポーズファイルを読み込んで使う</a></li><li><a href="72-motion-start.html">ダンスと動きを作り始める</a></li><li><a href="73-motion-edit.html">動きを整える</a></li><li><a href="74-motion-play.html">動きを再生して書き出す</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>写真と動画</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">写真を撮る</a></li><li><a href="81-record.html">動画とGIFを撮る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>設定</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">言語と見た目を変える</a></li><li><a href="91-hotkeys.html">ショートカットキーとStream Deckを使う</a></li><li><a href="92-performance.html">重いときに軽くする</a></li><li><a href="93-updates-and-backup.html">アップデートとバックアップをする</a></li><li><a href="94-ai.html">自分のAIに任せる</a></li><li><a href="95-web-companion.html">ブラウザとMIDIで操作する</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>ヘルプ</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">困ったときに解決する</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details></nav></aside>
   <div class="side-shade" data-side-close></div>
   <main id="main" class="page">
     <article class="text">
-      <header class="page-head"><h1 id="はじめに">はじめに</h1></header>
-      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#インストールして起動する">インストールして起動する</a></li><li><a href="#アバターをエクスポート">アバターをエクスポート</a></li><li class="sub"><a href="#exporter-のインストール">Exporter のインストール</a></li><li class="sub"><a href="#アバターファイルを作成する">アバターファイルを作成する</a></li><li class="sub"><a href="#アバターを修正したとき">アバターを修正したとき</a></li><li class="sub"><a href="#エクスポートできないとき">エクスポートできないとき</a></li><li><a href="#1-アバターを開く">1. アバターを開く</a></li><li><a href="#2-動きを接続する">2. 動きを接続する</a></li><li><a href="#3-背景と構図を決める">3. 背景と構図を決める</a></li><li><a href="#4-配信ソフトに接続する">4. 配信ソフトに接続する</a></li><li><a href="#アバターライブラリ">アバターライブラリ</a></li><li class="sub"><a href="#開始画面">開始画面</a></li><li class="sub"><a href="#開始するデバイスを選ぶ">開始するデバイスを選ぶ</a></li><li class="sub"><a href="#次回起動時に使用するアバター">次回起動時に使用するアバター</a></li><li class="sub"><a href="#起動中に切り替える">起動中に切り替える</a></li><li class="sub"><a href="#起動がうまくいかないとき">起動がうまくいかないとき</a></li><li><a href="#メイン画面">メイン画面</a></li><li class="sub"><a href="#左側メニュー">左側メニュー</a></li><li class="sub"><a href="#設定パネルの使い方">設定パネルの使い方</a></li><li class="sub"><a href="#カメラツールバー">カメラツールバー</a></li><li class="sub"><a href="#作業画面と配信画面">作業画面と配信画面</a></li><li class="sub"><a href="#よく使う操作">よく使う操作</a></li><li><a href="#エディションと終了">エディションと終了</a></li></ul></details><p>アバターを読み込み、動きを接続して、配信画面を出力する流れで始めます。</p>
-<h2 id="インストールして起動する">インストールして起動する</h2>
+      <header class="page-head"><h1 id="avatar-live-ユーザガイド">Avatar Live ユーザガイド</h1></header>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#steps">5つのステップで始める</a></li><li><a href="#topics">やりたいことを探す</a></li></ul></details><p>アバターを読み込んで動かし、配信に出すまでを最初から説明します。はじめての方は、下の5つのステップを順に進めてください。</p>
+<h2 id="steps">5つのステップで始める</h2>
 <ol class="steps">
-<li>BOOTH の購入履歴から Avatar Live の ZIP ファイルをダウンロードします。</li>
-<li>お好みのフォルダーにすべて展開します。</li>
-<li>フォルダー内の <code>AvatarLive.exe</code> を起動します。</li>
-<li>アクティベーション画面で購入時に案内されたコードを入力し、有効化を押します。</li>
+<li>
+<p><a href="02-install.html">インストールして起動する</a></p>
+<p>BOOTHで受け取ったファイルを展開し、注文番号を入力します。</p>
+</li>
+<li>
+<p><a href="03-launcher-and-library.html">自分のアバターを開く</a></p>
+<p><code>.vavatar</code>か<code>.vrm</code>のファイルをウィンドウにドラッグします。Unityプロジェクトしかない場合は、先に<a href="02-avatar-exporter.html">アバターファイルを作成してください</a>。</p>
+</li>
+<li>
+<p><a href="30-webcam.html">Web カメラで動かす</a></p>
+<p>Web カメラをオンにして、正面を合わせます。</p>
+</li>
+<li>
+<p><a href="61-background.html">背景と照明を選ぶ</a></p>
+<p>部屋や背景を選び、<a href="64-lights.html">照明</a>で雰囲気を作ります。</p>
+</li>
+<li>
+<p><a href="09-output.html">配信に出す</a></p>
+<p>OBS、Discord、CHZZKなど、使いたい場所へ送ります。</p>
+</li>
 </ol>
-<p>Windows 10 / 11（64ビット）と DirectX 11 対応のグラフィックカードが必要です。顔と手をトラッキングするには Web カメラを、声で口を動かすにはマイクを用意してください。</p>
-<h2 id="アバターをエクスポート">アバターをエクスポート</h2>
-<p>Unity プロジェクトのアバターを Avatar Live 用の <code>.vavatar</code> ファイルとして書き出します。すでに <code>.vavatar</code> や <code>.vrm</code> ファイルがある場合は、<a href="#1-アバターを開く">1. アバターを開く</a> に進んでください。</p>
-<h3 id="exporter-のインストール">Exporter のインストール</h3>
-<ol class="steps">
-<li>下のボタンを押して、VCC または ALCOM にリポジトリを追加します。ウィンドウが開いたら追加を確定します。</li>
-<li>アバタープロジェクトに Curious Bobby - Avatar Exporter を追加します。</li>
-<li>Unity でそのプロジェクトを開きます。</li>
-</ol>
-<p><a class="btn btn-primary" href="vcc://vpm/addRepo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzzubi-works%2Favatar-exporter%2Fmain%2Findex.json">VCC・ALCOM にリポジトリを追加</a></p>
 
-<p>ボタンで開かない場合は、下のアドレスをコピーして Settings → Packages → Add Repository に貼り付けてください。</p>
-<div class="code"><pre><code class="language-text">https://raw.githubusercontent.com/zzubi-works/avatar-exporter/main/index.json
-</code></pre><button class="copy" type="button" data-copy data-done="コピーしました">コピー</button></div>
-<p><code>.unitypackage</code> で受け取った場合は、Unity の Assets → Import Package → Custom Package… からインポートします。</p>
-<h3 id="アバターファイルを作成する">アバターファイルを作成する</h3>
-<ol class="steps">
-<li>Unity 上部の Curious Bobby → Avatar Exporter を開きます。</li>
-<li>アバター欄に Hierarchy のアバターをドラッグ＆ドロップします。</li>
-<li>表示する名前と保存フォルダーを決めます。</li>
-<li>.vavatar をエクスポートを押します。</li>
-<li>完了したら、ファイルを見るを押して書き出されたファイルを確認します。</li>
-<li>Avatar Live のアバターを開く…からそのファイルを読み込みます。</li>
-</ol>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>項目</th>
-<th>役割</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>アバター</td>
-<td>書き出すキャラクターを選択します。</td>
-</tr>
-<tr>
-<td>表示する名前</td>
-<td>Avatar Live の一覧に表示される名前です。</td>
-</tr>
-<tr>
-<td>表情クリップ</td>
-<td>選択した表情アニメーションを一緒に含めます。未指定でも書き出せます。</td>
-</tr>
-<tr>
-<td>保存フォルダー</td>
-<td>書き出した <code>.vavatar</code> ファイルを保存するフォルダーです。</td>
-</tr>
-<tr>
-<td>.vavatar をエクスポート</td>
-<td>選択したアバターからファイルを作成します。</td>
-</tr>
-<tr>
-<td>ファイルを見る</td>
-<td>書き出したファイルがあるフォルダーを開きます。</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="アバターを修正したとき">アバターを修正したとき</h3>
-<p>Unity で衣装や髪などを修正したあと、同じアバターを書き出し直します。Avatar Live で新しいファイルを読み込むと、変更後の見た目がすぐに反映されます。</p>
-<h3 id="エクスポートできないとき">エクスポートできないとき</h3>
-<ul>
-<li>Unity でアバター自体にエラーが出ていないか確認します。</li>
-<li>使用中の制作ツールと Exporter のバージョンを確認し、もう一度書き出します。</li>
-<li>ファイルはできたのに一部がピンク色になったり表示されなかったりする場合は、元のプロジェクトのマテリアル・シェーダーと該当パーツの有効状態を確認します。</li>
-</ul>
-<p>アバター・衣装・小道具の配信や共有の許容範囲は、各制作者の利用規約に従います。詳しくは <a href="13-license.html#アバターと小道具">アバターと小道具</a> を確認してください。</p>
-<h2 id="1-アバターを開く">1. アバターを開く</h2>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-launcher.webp?v=f1aa7b2426" aria-label="拡大して見る: アバターと開始するデバイスを選ぶ開始画面"><img src="../assets/shots/ja/guide-launcher.webp?v=f1aa7b2426" srcset="../assets/shots/ja/guide-launcher@960.webp?v=fe2942bf3c 960w, ../assets/shots/ja/guide-launcher.webp?v=f1aa7b2426 1920w" sizes="(max-width: 780px) 92vw, 740px" width="1920" height="1080" alt="アバターと開始するデバイスを選ぶ開始画面" loading="lazy" decoding="async"></a><figcaption>アバターと開始するデバイスを選ぶ開始画面</figcaption></figure>
-<ol class="steps">
-<li>アバターを開く…を押すか、ファイルをウィンドウにドラッグ＆ドロップします。</li>
-<li>アバターの一覧から使用するキャラクターを選びます。</li>
-<li>Avatar Live を開始を押します。シーン一覧が表示されたら、開始するシーンを選びます。</li>
-</ol>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>手元のファイル</th>
-<th>開き方</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>.vavatar</code></td>
-<td>そのまま読み込みます。</td>
-</tr>
-<tr>
-<td><code>.vrm</code></td>
-<td>そのまま読み込みます。VRM 0.x と 1.0 に対応しています。</td>
-</tr>
-<tr>
-<td>Unity アバタープロジェクト</td>
-<td><a href="#アバターをエクスポート">アバターをエクスポート</a> で <code>.vavatar</code> を作成してから読み込みます。</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="2-動きを接続する">2. 動きを接続する</h2>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-devices.webp?v=7c2c754c1d" aria-label="拡大して見る: Web カメラとマイクをオンにするデバイス設定"><img src="../assets/shots/ja/guide-devices.webp?v=7c2c754c1d" width="499" height="918" alt="Web カメラとマイクをオンにするデバイス設定" loading="lazy" decoding="async"></a><figcaption>Web カメラとマイクをオンにするデバイス設定</figcaption></figure>
-<ol class="steps">
-<li>左側メニューでデバイスを押します。</li>
-<li>Web カメラの一覧から使用するカメラを選び、スイッチをオンにします。</li>
-<li>画面を正面から見ながら正面補正を押します。</li>
-<li>声で口を動かしたい場合は、マイクも選んでスイッチをオンにします。</li>
-</ol>
-<p>iPhone や外部トラッカーを使う場合は、<a href="06-devices.html">デバイス</a> で接続方法を確認してください。</p>
-<h2 id="3-背景と構図を決める">3. 背景と構図を決める</h2>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-main.webp?v=009193bddc" aria-label="拡大して見る: メニューとアバターが一緒に表示されるメイン画面"><img src="../assets/shots/ja/guide-main.webp?v=009193bddc" srcset="../assets/shots/ja/guide-main@960.webp?v=4a2640c3b4 960w, ../assets/shots/ja/guide-main.webp?v=009193bddc 1420w" sizes="(max-width: 780px) 92vw, 740px" width="1420" height="1080" alt="メニューとアバターが一緒に表示されるメイン画面" loading="lazy" decoding="async"></a><figcaption>メニューとアバターが一緒に表示されるメイン画面</figcaption></figure>
-<ul>
-<li>衣装・表情：左側のアバターメニューで選びます。</li>
-<li>顔・手の動き：動きで調整します。</li>
-<li>背景・ライティング：スタジオで選びます。</li>
-<li>構図：下部のカメラツールバーで顔・上半身・全身を選びます。</li>
-</ul>
-<p>F1 を押すとメニューを隠してアバターだけを表示できます。もう一度押すとメニューが戻ります。</p>
-<h2 id="4-配信ソフトに接続する">4. 配信ソフトに接続する</h2>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>用途</th>
-<th>開く場所</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>この PC の OBS にアバターを送る</td>
-<td><a href="09-output.html#spout2">Spout2</a></td>
-</tr>
-<tr>
-<td>別の PC の OBS に映像を送る</td>
-<td><a href="09-output.html#ndi">NDI</a></td>
-</tr>
-<tr>
-<td>Discord・Zoom のカメラとして使う</td>
-<td><a href="09-output.html#仮想カメラ">仮想カメラ</a></td>
-</tr>
-<tr>
-<td>VRChat にアバターの腕・表情を送る</td>
-<td><a href="09-output.html#vrchat-osc">VRChat OSC</a></td>
-</tr>
-<tr>
-<td>ゲームとアバターを一緒に共有する</td>
-<td><a href="09-output.html#画面共有">画面共有</a></td>
-</tr>
-<tr>
-<td>フレンドのアバターとコラボ配信する</td>
-<td><a href="09-broadcast.html#リモートコラボ配信">リモートコラボ配信</a></td>
-</tr>
-<tr>
-<td>視聴者のイベントにアバターを反応させる</td>
-<td><a href="09-broadcast.html">配信</a></td>
-</tr>
-</tbody>
-</table></div>
-<p>配信を始める前に、OBS や共有先の実際の画面を確認してください。自分の作業画面と配信カメラの構図が異なる場合があります。</p>
-<h2 id="アバターライブラリ">アバターライブラリ</h2>
-<p>アバターファイルを登録し、使用するキャラクターと開始シーンを選びます。</p>
-<h3 id="開始画面">開始画面</h3>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-launcher.webp?v=f1aa7b2426" aria-label="拡大して見る: アバター一覧と開始設定"><img src="../assets/shots/ja/guide-launcher.webp?v=f1aa7b2426" srcset="../assets/shots/ja/guide-launcher@960.webp?v=fe2942bf3c 960w, ../assets/shots/ja/guide-launcher.webp?v=f1aa7b2426 1920w" sizes="(max-width: 780px) 92vw, 740px" width="1920" height="1080" alt="アバター一覧と開始設定" loading="lazy" decoding="async"></a><figcaption>アバター一覧と開始設定</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>ボタン・項目</th>
-<th>役割</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>アバターを開く…</td>
-<td><code>.vavatar</code> または <code>.vrm</code> ファイルを一覧に追加します。ファイルをウィンドウにドラッグ＆ドロップしても追加できます。</td>
-</tr>
-<tr>
-<td>最近</td>
-<td>最近使ったアバターを表示します。</td>
-</tr>
-<tr>
-<td>フォルダー</td>
-<td>指定したアバターフォルダー内のファイルを表示します。</td>
-</tr>
-<tr>
-<td>読み込み済み</td>
-<td>ライブラリに読み込んだアバターを表示します。</td>
-</tr>
-<tr>
-<td>アバターのサムネイル</td>
-<td>開始するキャラクターを選択します。</td>
-</tr>
-<tr>
-<td>既定に設定</td>
-<td>既定のアバターで起動するときに使うキャラクターとして登録します。</td>
-</tr>
-<tr>
-<td>プレビュー</td>
-<td>選択したキャラクターの見た目を確認します。</td>
-</tr>
-<tr>
-<td>シーン一覧</td>
-<td>開始するスタジオシーンを選びます。</td>
-</tr>
-<tr>
-<td>Avatar Live を開始</td>
-<td>選択したアバターとシーンでメイン画面を開きます。</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="開始するデバイスを選ぶ">開始するデバイスを選ぶ</h3>
-<figure class="fig square"><a class="zoom" href="../assets/shots/ja/guide-launcher-start.webp?v=02610fedee" aria-label="拡大して見る: 開始するカメラ・マイクと開始ボタン"><img src="../assets/shots/ja/guide-launcher-start.webp?v=02610fedee" width="915" height="990" alt="開始するカメラ・マイクと開始ボタン" loading="lazy" decoding="async"></a><figcaption>開始するカメラ・マイクと開始ボタン</figcaption></figure>
-<ul>
-<li>カメラ：スイッチをオンにすると、起動時に選択した Web カメラを自動で開始します。</li>
-<li>マイク：オンにすると、起動時に選択したマイクでリップシンクを開始します。</li>
-<li>顔・手：各部位をトラッキングする方式を選びます。起動後にデバイス画面から変更することもできます。</li>
-</ul>
-<h3 id="次回起動時に使用するアバター">次回起動時に使用するアバター</h3>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>開始設定</th>
-<th>次回起動時</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>毎回確認</td>
-<td>開始画面でアバターを自分で選びます。</td>
-</tr>
-<tr>
-<td>前回のアバター</td>
-<td>直前に使ったアバターですぐに開始します。</td>
-</tr>
-<tr>
-<td>既定のアバター</td>
-<td>既定に設定したアバターですぐに開始します。</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="起動中に切り替える">起動中に切り替える</h3>
-<figure class="fig square"><a class="zoom" href="../assets/shots/ja/guide-avatar-library.webp?v=d4bf70eb13" aria-label="拡大して見る: メイン画面で開いたアバターライブラリ"><img src="../assets/shots/ja/guide-avatar-library.webp?v=d4bf70eb13" width="895" height="800" alt="メイン画面で開いたアバターライブラリ" loading="lazy" decoding="async"></a><figcaption>メイン画面で開いたアバターライブラリ</figcaption></figure>
-<ol class="steps">
-<li>左上のアバター名を押します。</li>
-<li>一覧から切り替えたいアバターを選びます。</li>
-<li>新しいファイルはアバターファイルを追加…から読み込みます。</li>
-</ol>
-<p>現在表示中のアバターを差し替えるときにこの一覧を使います。1つのシーンにキャラクターを追加して並べるには、<a href="08-scene.html#複数アバター-pro">スタジオ › 複数アバター (Pro)</a> を使います。</p>
-<h3 id="起動がうまくいかないとき">起動がうまくいかないとき</h3>
-<p>Shift キーを押しながら起動すると、Web カメラとマイクを起動しないセーフスタートが開きます。デバイスの状態を確認したあと、デバイスメニューで1つずつオンにして試してください。</p>
-<h2 id="メイン画面">メイン画面</h2>
-<p>左側で設定を選び、中央でアバターを見ながら調整します。</p>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-main.webp?v=009193bddc" aria-label="拡大して見る: メイン画面"><img src="../assets/shots/ja/guide-main.webp?v=009193bddc" srcset="../assets/shots/ja/guide-main@960.webp?v=4a2640c3b4 960w, ../assets/shots/ja/guide-main.webp?v=009193bddc 1420w" sizes="(max-width: 780px) 92vw, 740px" width="1420" height="1080" alt="メイン画面" loading="lazy" decoding="async"></a><figcaption>メイン画面</figcaption></figure>
-<h3 id="左側メニュー">左側メニュー</h3>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>メニュー</th>
-<th>ここでできること</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="05-avatar-menu.html">アバターメニュー</a></td>
-<td>衣装・表情・手のジェスチャーや保存したポーズを適用します。</td>
-</tr>
-<tr>
-<td><a href="06-devices.html">デバイス</a></td>
-<td>Web カメラ・マイク・iPhone・トラッカーを接続します。</td>
-</tr>
-<tr>
-<td><a href="07-motion.html">動き</a></td>
-<td>顔・体・手の動きや手に持つポーズを調整します。</td>
-</tr>
-<tr>
-<td><a href="08-scene.html">スタジオ</a></td>
-<td>背景・ライティング・部屋・オブジェクト・アバター・撮影カメラを配置し、写真撮影と録画を行います。</td>
-</tr>
-<tr>
-<td><a href="09-output.html">出力</a></td>
-<td>OBS・仮想カメラ・VRChat OSC・画面共有を設定します。</td>
-</tr>
-<tr>
-<td><a href="09-broadcast.html">配信</a></td>
-<td>Twitch・CHZZK・SOOP・Discord のイベント反応とリモートコラボ配信セッションを管理します。</td>
-</tr>
-<tr>
-<td><a href="10-settings.html">設定</a></td>
-<td>ウィンドウ・パフォーマンス・言語・ショートカット・Stream Deck・MCP・アップデートを管理します。</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="設定パネルの使い方">設定パネルの使い方</h3>
-<ul>
-<li>カードタイトル：クリックして詳細設定を開閉します。</li>
-<li>スイッチ：機能のオン・オフを切り替えます。タイトルの開閉とは独立しています。</li>
-<li>ピン：パネルの外をクリックしても設定パネルが閉じないように固定します。</li>
-<li>パネル幅の調整：パネルの外側の端をドラッグして幅を変更します。ダブルクリックすると既定の幅に戻ります。</li>
-<li>項目ごとのリセット（<code>↺</code>）：スライダー・スイッチ・選択欄の横にある <code>↺</code> ボタン（この値だけを既定値に戻す）で、その項目だけを既定値に戻します。</li>
-<li>数値入力：数値を直接入力するか、横のスライダーで調整します。</li>
-<li>カードタイトルのドラッグ：よく使うカードを上に並べ替えます。</li>
-<li>上部の虫眼鏡（<code>Ctrl+F</code>）：メニュー・設定を検索を開き、検索結果をクリックしてすぐ移動します。</li>
-</ul>
-<h3 id="カメラツールバー">カメラツールバー</h3>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-camera-toolbar.webp?v=1554278c10" aria-label="拡大して見る: 下部カメラツールバーと構図設定"><img src="../assets/shots/ja/guide-camera-toolbar.webp?v=1554278c10" width="520" height="1080" alt="下部カメラツールバーと構図設定" loading="lazy" decoding="async"></a><figcaption>下部カメラツールバーと構図設定</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>項目</th>
-<th>変わること</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>顔・上半身・全身</td>
-<td>選択中のアバターをそれぞれのサイズで画面に収めます。</td>
-</tr>
-<tr>
-<td>保存したビュー</td>
-<td>保存しておいたカメラの位置と向きに戻ります。</td>
-</tr>
-<tr>
-<td>今のビューを保存</td>
-<td>いま見ている構図を保存します。</td>
-</tr>
-<tr>
-<td>カメラをロック</td>
-<td>マウス操作で構図が変わらないように固定します。アバターはそのまま動き続けます。</td>
-</tr>
-<tr>
-<td>視野角</td>
-<td>下げるとアバターが大きく、上げると周囲が広く映ります。</td>
-</tr>
-<tr>
-<td>固定・フリールック・軌道</td>
-<td>マウスで作業画面の視点を動かす方式を切り替えます。</td>
-</tr>
-</tbody>
-</table></div>
-<p>設定パネルの上でマウスホイールを回すと設定一覧がスクロールし、アバター表示エリアの上で回すとカメラの距離が変わります。<code>Alt + 右ドラッグ</code> を使うとホイールの刻みなしになめらかに拡大・縮小できます（右・下へドラッグで拡大、左・上へドラッグで縮小）。</p>
-<h4 id="風重力physbone">風・重力（PhysBone）</h4>
-<p>下部カメラツールバーのカメラ設定の中に風・重力（PhysBone）があります。写真撮影や動画録画のときに髪や衣装の裾へ柔らかな風を当てたり、立ち上がった髪を自然に下へなびかせたりできます。初期設定はオフです。</p>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-pb-wind.webp?v=a3acb8a9af" aria-label="拡大して見る: カメラ設定の風・重力（PhysBone）"><img src="../assets/shots/ja/guide-pb-wind.webp?v=a3acb8a9af" width="520" height="1080" alt="カメラ設定の風・重力（PhysBone）" loading="lazy" decoding="async"></a><figcaption>カメラ設定の風・重力（PhysBone）</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>項目</th>
-<th>変わること</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>風の強さ</td>
-<td>上げるほど PhysBone が風向きに強く傾きます。0% で無風になります。</td>
-</tr>
-<tr>
-<td>風向き</td>
-<td>アバター基準で風が吹いていく方向です（0° 後方、90° 左、180° 前方、270° 右）。</td>
-</tr>
-<tr>
-<td>風の傾き</td>
-<td>風が上下に吹く角度を変えます。</td>
-</tr>
-<tr>
-<td>揺らぎ・揺らぎの速さ</td>
-<td>0% では一定に傾き、上げると風が波のように強弱をつけて揺れます。</td>
-</tr>
-<tr>
-<td>追加の重力</td>
-<td>各 PhysBone 自身の重力に加えて下方向へ引きます。</td>
-</tr>
-<tr>
-<td>ビューで PhysBone を選ぶ</td>
-<td>アバター上に PhysBone を線で表示し、風を受ける部位だけを直接選べます。</td>
-</tr>
-<tr>
-<td>風を受ける PhysBone</td>
-<td>一覧から名前ごとに風・重力のオン・オフを切り替え、すべてオンで一括復元できます。</td>
-</tr>
-</tbody>
-</table></div>
-<p>ビューで PhysBone を選ぶをオンにすると、風を受ける PhysBone はシアン、オフの PhysBone はコーラルで表示されます。クリックで1つずつ切り替えたり、押したままドラッグして複数をまとめて切り替えたりしたあと、完了または <code>Esc</code> で終了します。胸や耳のように風で押されると不自然な部位だけオフにしておけ、選んだ内容は自動保存されます。マウスでつまんでいる PhysBone やポーズ固定中の PhysBone には風はかかりません。</p>
-<h3 id="作業画面と配信画面">作業画面と配信画面</h3>
-<div class="table many" tabindex="0"><table>
-<thead>
-<tr>
-<th>画面</th>
-<th>見る人</th>
-<th>動かすと</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-name="
+<h2 id="topics">やりたいことを探す</h2>
+<div class="topics"><section class="topic"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="48" height="48" alt="" decoding="async"><h2>はじめに</h2><ul><li><a href="02-install.html">インストールして起動する</a></li><li><a href="04-main-window.html">画面の見方を知る</a></li><li><a href="05-find-and-undo.html">設定を探す・元に戻す</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="48" height="48" alt="" decoding="async"><h2>アバター</h2><ul><li><a href="02-avatar-exporter.html">アバターファイルを作成する</a></li><li><a href="03-launcher-and-library.html">アバターを開く・切り替える</a></li><li><a href="05-avatar-menu.html">衣装と表情を変える</a></li><li><a href="23-my-expressions.html">自分の表情を作る</a></li><li><a href="24-outfits-and-colors.html">服を着せて色を変える</a></li><li><a href="25-parts-and-shapes.html">パーツとシェイプキーを操作する</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="48" height="48" alt="" decoding="async"><h2>顔と体を動かす</h2><ul><li><a href="30-webcam.html">Web カメラで動かす</a></li><li><a href="31-microphone.html">声で口を動かす</a></li><li><a href="32-iphone.html">iPhoneで顔を動かす</a></li><li><a href="33-trackers.html">トラッカーとモーションキャプチャを接続する</a></li><li><a href="34-vr-face.html">VRヘッドセットで顔を動かす</a></li><li><a href="35-tune-face.html">表情と視線を合わせる</a></li><li><a href="36-tune-body.html">体と手の動きを調整する</a></li><li><a href="37-desk-and-held.html">机と手に持つ物を使う</a></li><li><a href="38-hair-tail-ears.html">髪、しっぽ、耳を動かす</a></li><li><a href="39-walk.html">部屋の中を歩き回る</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="48" height="48" alt="" decoding="async"><h2>配信に映す</h2><ul><li><a href="09-output.html">送り先を選ぶ</a></li><li><a href="41-obs.html">OBSにアバターを入れる</a></li><li><a href="42-another-pc.html">別のPCへ送る</a></li><li><a href="43-virtual-camera.html">DiscordやZoomのカメラとして使う</a></li><li><a href="44-discord-share.html">Discordでゲームとアバターを見せる</a></li><li><a href="45-go-live.html">OBSなしでそのまま配信する</a></li><li><a href="46-broadcast-studio.html">配信画面を作る</a></li><li><a href="47-send-motion.html">VRChatやほかのアプリへ動きを送る</a></li><li><a href="48-desktop-avatar.html">デスクトップにアバターを表示する</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="48" height="48" alt="" decoding="async"><h2>視聴者に反応する</h2><ul><li><a href="50-connect-channels.html">配信アカウントを接続する</a></li><li><a href="51-discord-friends.html">Discordの友達に反応する</a></li><li><a href="09-interactions.html">投げ銭とチャットに反応する</a></li><li><a href="53-donation-goal.html">投げ銭とチャットを画面に表示する</a></li><li><a href="54-roulette-and-dice.html">ルーレットとサイコロを使う</a></li><li><a href="55-voice-and-heart.html">声と心拍数で反応する</a></li><li><a href="09-node-editor.html">ノードで自分で作る</a></li><li><a href="09-session.html">離れた友達と同じ画面で配信する</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="48" height="48" alt="" decoding="async"><h2>スタジオを作る</h2><ul><li><a href="60-scenes.html">シーンを保存して切り替える</a></li><li><a href="61-background.html">背景を変える</a></li><li><a href="08-rooms.html">部屋に入る</a></li><li><a href="63-objects.html">物や文字、スクリーンを置く</a></li><li><a href="64-lights.html">照明を変える</a></li><li><a href="65-camera.html">カメラを動かす</a></li><li><a href="66-many-cameras.html">複数のカメラで配信する</a></li><li><a href="08-camera-effects.html">画面にエフェクトをかける</a></li><li><a href="68-several-avatars.html">複数のアバターを並べる</a></li><li><a href="69-live-deco.html">画面を飾る</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="48" height="48" alt="" decoding="async"><h2>ポーズとモーション</h2><ul><li><a href="70-pose.html">ポーズを作る</a></li><li><a href="71-pose-library.html">ポーズファイルを読み込んで使う</a></li><li><a href="72-motion-start.html">ダンスと動きを作り始める</a></li><li><a href="73-motion-edit.html">動きを整える</a></li><li><a href="74-motion-play.html">動きを再生して書き出す</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="48" height="48" alt="" decoding="async"><h2>写真と動画</h2><ul><li><a href="80-take-photo.html">写真を撮る</a></li><li><a href="81-record.html">動画とGIFを撮る</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="48" height="48" alt="" decoding="async"><h2>設定</h2><ul><li><a href="10-settings.html">言語と見た目を変える</a></li><li><a href="91-hotkeys.html">ショートカットキーとStream Deckを使う</a></li><li><a href="92-performance.html">重いときに軽くする</a></li><li><a href="93-updates-and-backup.html">アップデートとバックアップをする</a></li><li><a href="94-ai.html">自分のAIに任せる</a></li><li><a href="95-web-companion.html">ブラウザとMIDIで操作する</a></li></ul></section><section class="topic"><span class="appicon lineicon" style="width:48px;height:48px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><h2>ヘルプ</h2><ul><li><a href="12-troubleshooting.html">困ったときに解決する</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></section></div>
 
-画面">シーンビュー</td>
-<td data-name="見る人">自分が編集する作業画面</td>
-<td data-name="動かすと">作業視点が変わります。シーンビューを送出している場合は配信画面も一緒に変わります。</td>
-</tr>
-<tr>
-<td data-name="
-
-画面">スタジオカメラ</td>
-<td data-name="見る人">選んだ撮影カメラの視聴者画面</td>
-<td data-name="動かすと">そのカメラの設定どおりに構図が変わります。</td>
-</tr>
-</tbody>
-</table></div>
-<p>配信の構図を保ったままライティングや小道具を編集したい場合は、<a href="08-scene.html#カメラ-pro">スタジオカメラ</a> を送出対象に選んでください。</p>
-<h3 id="よく使う操作">よく使う操作</h3>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>操作</th>
-<th>結果</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>F1</td>
-<td>メニューを非表示にします。もう一度押すと再表示します。</td>
-</tr>
-<tr>
-<td>Alt + 右ドラッグ</td>
-<td>カメラを段差なくなめらかに拡大・縮小します。</td>
-</tr>
-<tr>
-<td>Ctrl+S</td>
-<td>現在のシーンを保存します。</td>
-</tr>
-<tr>
-<td>Ctrl+Z・Ctrl+Y</td>
-<td>ポージング・配置・ライティング・エフェクトなど対応する編集を取り消す・やり直します。</td>
-</tr>
-<tr>
-<td>Ctrl+F</td>
-<td>メニュー・設定を検索を開きます。</td>
-</tr>
-<tr>
-<td>上部のリセット</td>
-<td>トラッキング・手の姿勢・物理挙動を初期状態に戻します。</td>
-</tr>
-<tr>
-<td>左下の電源</td>
-<td>アプリを終了します。</td>
-</tr>
-</tbody>
-</table></div>
-<p>衣装や位置まで初期状態に戻す「すべてリセット」は対象範囲がより広くなります。髪が少し絡まった程度であれば、まずは通常のリセットを使ってください。</p>
-<h2 id="エディションと終了">エディションと終了</h2>
-<p>Basic は個人・非公開での利用、Pro は配信・動画公開・商用利用のためのエディションです。違いの詳細は <a href="13-license.html">エディションとライセンス</a> を確認してください。</p>
-<p>アプリを終了するときは左下の電源ボタンを押します。ウィンドウの閉じるボタン（X）がトレイに隠す設定になっている場合、ウィンドウを閉じても送出は続きます。X ボタンの動作は設定 → ウィンドウで変更できます。</p>
+<p>見つからないときは、上の検索にボタンの名前や症状を入力してみてください。うまく動かないときの対処は<a href="12-troubleshooting.html">トラブル解決</a>にまとめています。</p>
     </article>
-    
-    <nav class="pager" aria-label="目次"><i></i><a class="next" href="05-avatar-menu.html"><small>次へ</small><span>アバターメニュー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <nav class="related" aria-label="関連項目"><h2>関連項目</h2><ul><li><a href="02-install.html">インストールして起動する</a></li><li><a href="30-webcam.html">Web カメラで動かす</a></li><li><a href="41-obs.html">OBSにアバターを入れる</a></li></ul></nav>
+    <nav class="pager" aria-label="目次"><i></i><a class="next" href="02-install.html"><small>次へ</small><span>インストールして起動する<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最終更新: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#インストールして起動する">インストールして起動する</a></li><li><a href="#アバターをエクスポート">アバターをエクスポート</a></li><li class="sub"><a href="#exporter-のインストール">Exporter のインストール</a></li><li class="sub"><a href="#アバターファイルを作成する">アバターファイルを作成する</a></li><li class="sub"><a href="#アバターを修正したとき">アバターを修正したとき</a></li><li class="sub"><a href="#エクスポートできないとき">エクスポートできないとき</a></li><li><a href="#1-アバターを開く">1. アバターを開く</a></li><li><a href="#2-動きを接続する">2. 動きを接続する</a></li><li><a href="#3-背景と構図を決める">3. 背景と構図を決める</a></li><li><a href="#4-配信ソフトに接続する">4. 配信ソフトに接続する</a></li><li><a href="#アバターライブラリ">アバターライブラリ</a></li><li class="sub"><a href="#開始画面">開始画面</a></li><li class="sub"><a href="#開始するデバイスを選ぶ">開始するデバイスを選ぶ</a></li><li class="sub"><a href="#次回起動時に使用するアバター">次回起動時に使用するアバター</a></li><li class="sub"><a href="#起動中に切り替える">起動中に切り替える</a></li><li class="sub"><a href="#起動がうまくいかないとき">起動がうまくいかないとき</a></li><li><a href="#メイン画面">メイン画面</a></li><li class="sub"><a href="#左側メニュー">左側メニュー</a></li><li class="sub"><a href="#設定パネルの使い方">設定パネルの使い方</a></li><li class="sub"><a href="#カメラツールバー">カメラツールバー</a></li><li class="sub"><a href="#作業画面と配信画面">作業画面と配信画面</a></li><li class="sub"><a href="#よく使う操作">よく使う操作</a></li><li><a href="#エディションと終了">エディションと終了</a></li></ul></nav>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#steps">5つのステップで始める</a></li><li><a href="#topics">やりたいことを探す</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "3eff8754a8"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "af6d0d06f8"}</script>
 <footer class="foot">
   <div class="foot-in">
     
     <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">ユーザガイド</a></nav>
-    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">アップデート</a></li></ul></details><details class="foot-col" open><summary>ユーザガイド<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details><details class="foot-col" open><summary>規約とポリシー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></details><details class="foot-col" open><summary>お知らせとお問い合わせ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">アップデート</a></li></ul></details><details class="foot-col" open><summary>ユーザガイド<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live ユーザガイド</a></li><li><a href="12-troubleshooting.html">困ったときに解決する</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details><details class="foot-col" open><summary>規約とポリシー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></details><details class="foot-col" open><summary>お知らせとお問い合わせ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
     <div class="foot-fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/01-getting-started.html" lang="ko">한국어</a><a href="../en/01-getting-started.html" lang="en">English</a><a href="../ja/01-getting-started.html" lang="ja" aria-current="true">日本語</a><a href="../zh/01-getting-started.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
 </footer>

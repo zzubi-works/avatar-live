@@ -74,13 +74,10 @@ for lang in LANGS[1:]:
         problems.append("%s: only in %s" % (name, lang if name in ours else "ko"))
     for name in sorted(ours & korean):
         a, b = pages["ko/" + name], pages[lang + "/" + name]
-        for what, count in (("headings", r"<h([1-4])[ >]"), ("steps", r"<li[ >]"), ("pictures", r"<img [^>]*assets/(?:guide|shots|home)/"), ("films", r"<video ")):
+        for what, count in (("headings", r"<h([1-4])[ >]"), ("steps", r"<li[ >]"), ("pictures", r"<img [^>]*assets/(?:guide|home)/"), ("films", r"<video ")):
             x, y = len(re.findall(count, a)), len(re.findall(count, b))
             if x != y and not name.startswith("updates") and not (what == "steps" and name.startswith("legal")):  # the terms are not ours to change
                 problems.append("%s/%s: %d %s, Korean has %d" % (lang, name, y, what, x))
-    used = {m for p in ours for m in re.findall(r"assets/shots/(\w+)/", pages[lang + "/" + p])} - {lang, "common"}
-    if used:
-        problems.append("%s: app pictures of another language: %s" % (lang, sorted(used)))
 
 # The public site, as it is now.
 names = subprocess.run(["git", "-C", ROOT, "ls-tree", "-r", "--name-only", "origin/main", "docs/"], capture_output=True, text=True, encoding="utf-8").stdout.split("\n")

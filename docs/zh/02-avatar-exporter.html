@@ -1,5 +1,116 @@
-<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><title>开始使用 — Avatar Live</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="robots" content="noindex"><link rel="canonical" href="https://zzubi-works.github.io/avatar-live/zh/01-getting-started.html"><meta http-equiv="refresh" content="0; url=01-getting-started.html#导出角色">
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>制作角色文件 — Avatar Live 使用指南</title>
+<meta name="description" content="把 Unity 里的 VRChat 角色做成能在 Avatar Live 打开的文件。服装、表情菜单和摆动效果都原样保留。">
+<link rel="canonical" href="https://zzubi-works.github.io/avatar-live/zh/02-avatar-exporter.html">
+<link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/02-avatar-exporter.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/02-avatar-exporter.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/02-avatar-exporter.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/02-avatar-exporter.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="制作角色文件 — Avatar Live 使用指南">
+<meta property="og:description" content="把 Unity 里的 VRChat 角色做成能在 Avatar Live 打开的文件。服装、表情菜单和摆动效果都原样保留。">
+<meta property="og:url" content="https://zzubi-works.github.io/avatar-live/zh/02-avatar-exporter.html">
+<meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-zh.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e">
-<script>var m={"安装-exporter": "01-getting-started.html#安装-exporter", "创建角色文件": "01-getting-started.html#创建角色文件", "修改角色时": "01-getting-started.html#修改角色后", "导出失败时": "01-getting-started.html#无法导出时"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}location.replace(m[h]||"01-getting-started.html#导出角色")</script></head><body class="small"><main class="missing moved"><span class="missing-icon"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="64" height="64" alt="" decoding="async"></span><h1>页面已移动。</h1><p class="missing-links"><a class="more" href="01-getting-started.html#导出角色">开始使用</a></p></main></body></html>
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"安装-exporter": "02-avatar-exporter.html#install", "创建角色文件": "02-avatar-exporter.html#export", "修改角色时": "02-avatar-exporter.html#again", "导出失败时": "02-avatar-exporter.html#trouble"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body class="doc p-guide">
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">功能</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">使用指南</a><a href="updates.html">更新</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="语言"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/02-avatar-exporter.html" lang="ko" hreflang="ko">한국어</a><a href="../en/02-avatar-exporter.html" lang="en" hreflang="en">English</a><a href="../ja/02-avatar-exporter.html" lang="ja" hreflang="ja">日本語</a><a href="../zh/02-avatar-exporter.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="切换浅色和深色" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="菜单" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">购买</a>
+    </div>
+  </div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">功能</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">使用指南</a><a href="updates.html">更新</a></div></div>
+</header>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>目录</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live 使用指南</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>搜索指南</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="目录"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>快速入门</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 使用指南</a></li><li><a href="02-install.html">安装并启动</a></li><li><a href="04-main-window.html">认识画面</a></li><li><a href="05-find-and-undo.html">查找设置和撤销更改</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>角色</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html" aria-current="page">制作角色文件</a></li><li><a href="03-launcher-and-library.html">打开和更换角色</a></li><li><a href="05-avatar-menu.html">换服装和表情</a></li><li><a href="23-my-expressions.html">制作我的表情</a></li><li><a href="24-outfits-and-colors.html">换衣服和改颜色</a></li><li><a href="25-parts-and-shapes.html">调整部件和形态键</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>让角色动起来</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">用摄像头让角色动起来</a></li><li><a href="31-microphone.html">用声音让嘴动起来</a></li><li><a href="32-iphone.html">用 iPhone 驱动面部</a></li><li><a href="33-trackers.html">连接追踪器和动作捕捉</a></li><li><a href="34-vr-face.html">用 VR 头显驱动面部</a></li><li><a href="35-tune-face.html">调整表情和视线</a></li><li><a href="36-tune-body.html">调整身体和手的动作</a></li><li><a href="37-desk-and-held.html">使用桌面和手持物品</a></li><li><a href="38-hair-tail-ears.html">让头发、尾巴和耳朵动起来</a></li><li><a href="39-walk.html">在房间里走动</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>输出到直播</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">选择画面送到哪里</a></li><li><a href="41-obs.html">把角色放进 OBS</a></li><li><a href="42-another-pc.html">发送到另一台电脑</a></li><li><a href="43-virtual-camera.html">当作 Discord 和 Zoom 的摄像头</a></li><li><a href="44-discord-share.html">在 Discord 上展示游戏和角色</a></li><li><a href="45-go-live.html">不用 OBS 直接开播</a></li><li><a href="46-broadcast-studio.html">布置直播画面</a></li><li><a href="47-send-motion.html">把动作发送到 VRChat 和其他应用</a></li><li><a href="48-desktop-avatar.html">把角色放到桌面上</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>回应观众</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">连接直播账号</a></li><li><a href="51-discord-friends.html">对 Discord 好友做出反应</a></li><li><a href="09-interactions.html">对打赏和聊天做出反应</a></li><li><a href="53-donation-goal.html">把打赏和聊天显示在画面上</a></li><li><a href="54-roulette-and-dice.html">转盘和骰子</a></li><li><a href="55-voice-and-heart.html">用声音和心率触发反应</a></li><li><a href="09-node-editor.html">用节点自己制作</a></li><li><a href="09-session.html">和远方的好友同屏直播</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>布置演播室</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">保存和切换场景</a></li><li><a href="61-background.html">更换背景</a></li><li><a href="08-rooms.html">进入房间</a></li><li><a href="63-objects.html">放置物品、文字和屏幕</a></li><li><a href="64-lights.html">调整灯光</a></li><li><a href="65-camera.html">移动摄像机</a></li><li><a href="66-many-cameras.html">用多个摄像机直播</a></li><li><a href="08-camera-effects.html">添加画面效果</a></li><li><a href="68-several-avatars.html">放置多个角色</a></li><li><a href="69-live-deco.html">装饰画面</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>姿势与动作</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">制作姿势</a></li><li><a href="71-pose-library.html">导入并使用姿势文件</a></li><li><a href="72-motion-start.html">开始制作舞蹈和动作</a></li><li><a href="73-motion-edit.html">打磨动作</a></li><li><a href="74-motion-play.html">播放和导出动作</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>照片与视频</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">拍照</a></li><li><a href="81-record.html">拍视频和动图</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>设置</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">更改语言和界面外观</a></li><li><a href="91-hotkeys.html">设置快捷键和 Stream Deck</a></li><li><a href="92-performance.html">卡顿时让应用更轻快</a></li><li><a href="93-updates-and-backup.html">更新和备份</a></li><li><a href="94-ai.html">交给自己的 AI</a></li><li><a href="95-web-companion.html">用浏览器和 MIDI 操作</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>帮助</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">解决问题</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><h1 id="制作角色文件">制作角色文件</h1></header>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#install">安装导出器</a></li><li><a href="#export">做成文件</a></li><li><a href="#again">改过角色之后</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>把 Unity 里的 VRChat 角色做成能在 Avatar Live 打开的文件。服装、表情菜单和摆动效果都原样保留。</p>
+<p>如果已经有 <code>.vavatar</code> 或 <code>.vrm</code> 文件，跳过本页，<a href="03-launcher-and-library.html#open">直接打开</a>。</p>
+<h2 id="install">安装导出器</h2>
+<ol class="steps">
+<li>
+<p>点按下面的按钮，把仓库添加到 VCC 或 ALCOM。</p>
+<p><a class="button" href="vcc://vpm/addRepo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzzubi-works%2Favatar-exporter%2Fmain%2Findex.json">把仓库添加到 VCC · ALCOM</a></p>
+</li>
+<li>
+<p>在角色项目的包列表里添加 Curious Bobby - Avatar Exporter。</p>
+</li>
+<li>用 Unity 打开这个项目。</li>
+</ol>
+<p>如果按钮打不开，复制下面的地址，填到 VCC 的 Settings → Packages → Add Repository 里。</p>
+<div class="code"><pre><code class="language-text">https://raw.githubusercontent.com/zzubi-works/avatar-exporter/main/index.json
+</code></pre><button class="copy" type="button" data-copy data-done="已复制">复制</button></div>
+<p>如果下载的是 <code>.unitypackage</code>，用 Unity 的 Assets → Import Package → Custom Package… 导入。</p>
+<h2 id="export">做成文件</h2>
+<ol class="steps">
+<li>打开有角色的场景。</li>
+<li>
+<p>在 Unity 顶部菜单点按 Curious Bobby → Avatar Exporter。</p>
+
+</li>
+<li>
+<p>确认角色栏里是你的角色。如果是空的，点按查找角色，或从 Hierarchy 拖进来。</p>
+</li>
+<li>设置在 Avatar Live 中显示的名称和输出文件夹。</li>
+<li>点按导出 .vavatar。</li>
+<li>完成后点按显示文件，确认做好的文件。</li>
+<li>在 Avatar Live 里<a href="03-launcher-and-library.html#open">打开</a>这个文件。</li>
+</ol>
+<p>和上传到 VRChat 时一样，Modular Avatar 和 VRCFury 会一起处理，不用事先合并。菜单里没有的表情也想用的话，展开表情剪辑（可选）来添加。</p>
+<h2 id="again">改过角色之后</h2>
+<p>在 Unity 里换了衣服或发型后，用同样的方法重新导出，在 Avatar Live 里打开新文件。在应用里做过的设置可以保留。</p>
+<div class="callout tip" role="note"><span class="callout-i" aria-label="提示"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 17.6h5.6M10 20.6h4M12 3.2a6.2 6.2 0 0 0-3.7 11.2c.6.5.9 1.2.9 2v1.2h5.6v-1.2c0-.8.3-1.5.9-2A6.2 6.2 0 0 0 12 3.2z"/></svg></span><div><p>在 <img class="appicon in-text" src="../assets/icons/Settings.webp?v=3068df7f09" width="20" height="20" alt="" decoding="async"> 设置的“设置文件”里打开“自动重载导出文件”，每次重新导出，应用里的角色会自动更新。</p>
+</div></div>
+<h2 id="trouble">出问题时</h2>
+<ul>
+<li>导出按钮点不动：退出播放模式，等 Unity 读完脚本。控制台里有红色错误时，先修好。</li>
+<li>部分地方是粉色：确认那部分材质在 Unity 里显示正常，然后重新导出。</li>
+<li>衣服或饰品没出现：看看它在 Unity 里是否被关掉了。</li>
+<li>找不到原因：点按导出器的发送诊断，开发者可以帮你查看。角色文件会加密后一起发送。</li>
+</ul>
+<p>角色和服装能否用于直播，以制作者的使用规约为准。也请看<a href="13-license.html#avatars">角色与道具</a>。</p>
+    </article>
+    <nav class="related" aria-label="另请参阅"><h2>另请参阅</h2><ul><li><a href="03-launcher-and-library.html">打开和更换角色</a></li><li><a href="24-outfits-and-colors.html">换衣服和改颜色</a></li><li><a href="12-troubleshooting.html">解决问题</a></li></ul></nav>
+    <nav class="pager" aria-label="目录"><a class="prev" href="05-find-and-undo.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>查找设置和撤销更改</span></a><a class="next" href="03-launcher-and-library.html"><small>下一页</small><span>打开和更换角色<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">最后更新: 2026-12-29</p>
+  </main>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#install">安装导出器</a></li><li><a href="#export">做成文件</a></li><li><a href="#again">改过角色之后</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
+</div>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "af6d0d06f8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">使用指南</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>角色</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>制作角色文件</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">功能</a></li><li><a href="index.html#editions">版本</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新</a></li></ul></details><details class="foot-col" open><summary>使用指南<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 使用指南</a></li><li><a href="12-troubleshooting.html">解决问题</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details><details class="foot-col" open><summary>条款与政策<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul></details><details class="foot-col" open><summary>动态与联系<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE 不是 VRChat Inc. 的官方产品，与 VRChat Inc. 无关联。VRChat 是 VRChat Inc. 的商标。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/02-avatar-exporter.html" lang="ko">한국어</a><a href="../en/02-avatar-exporter.html" lang="en">English</a><a href="../ja/02-avatar-exporter.html" lang="ja">日本語</a><a href="../zh/02-avatar-exporter.html" lang="zh-Hans" aria-current="true">简体中文</a></span></p></div>
+  </div>
+</footer>
+</body>
+</html>

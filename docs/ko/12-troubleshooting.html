@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>문제 해결 — Avatar Live 사용 가이드</title>
-<meta name="description" content="증상에 맞는 항목부터 확인하세요. 설정을 찾기 어렵다면 상단 돋보기(Ctrl+F)에서 이름을 검색할 수 있습니다.">
+<meta name="description" content="증상을 골라 위에서부터 하나씩 해 보세요. 설정이 어디 있는지 모르겠으면 앱에서 Ctrl+F를 눌러 이름으로 찾습니다.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ko/12-troubleshooting.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/12-troubleshooting.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/12-troubleshooting.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/12-troubleshooting.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/12-troubleshooting.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
 <meta property="og:title" content="문제 해결 — Avatar Live 사용 가이드">
-<meta property="og:description" content="증상에 맞는 항목부터 확인하세요. 설정을 찾기 어렵다면 상단 돋보기(Ctrl+F)에서 이름을 검색할 수 있습니다.">
+<meta property="og:description" content="증상을 골라 위에서부터 하나씩 해 보세요. 설정이 어디 있는지 모르겠으면 앱에서 Ctrl+F를 눌러 이름으로 찾습니다.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ko/12-troubleshooting.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ko.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,9 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
 <script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"시작과-아바타": "12-troubleshooting.html#start", "얼굴과-손": "12-troubleshooting.html#tracking", "obs와-영상-출력": "12-troubleshooting.html#output", "화면-공유": "12-troubleshooting.html#share", "원격-합방": "12-troubleshooting.html#session", "방송-연동이-안-될-때": "12-troubleshooting.html#broadcast", "화면이-느리거나-흐릴-때": "12-troubleshooting.html#slow", "해결되지-않으면": "12-troubleshooting.html#report", "지원-범위": "12-troubleshooting.html#support"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="doc p-guide">
@@ -45,201 +46,185 @@
   <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>사용 가이드 검색</span><kbd>Ctrl K</kbd></button>
 </div></div>
 <div class="guide">
-  <aside class="side" id="side"><nav aria-label="목차"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>시작하기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">시작하기</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>아바타</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">아바타 메뉴</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>얼굴과 몸 움직이기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">장치</a></li><li><a href="07-motion.html">동작</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>스튜디오 꾸미기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">스튜디오</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>방송에 내보내기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">출력</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>시청자에게 반응하기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">방송</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>설정</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">설정</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>도움말</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html" aria-current="page">문제 해결</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul></details></nav></aside>
+  <aside class="side" id="side"><nav aria-label="목차"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>시작하기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 사용 가이드</a></li><li><a href="02-install.html">설치하고 켜기</a></li><li><a href="04-main-window.html">화면 둘러보기</a></li><li><a href="05-find-and-undo.html">설정 찾기와 되돌리기</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>아바타</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">아바타 파일 만들기</a></li><li><a href="03-launcher-and-library.html">아바타 열고 바꾸기</a></li><li><a href="05-avatar-menu.html">의상과 표정 바꾸기</a></li><li><a href="23-my-expressions.html">내 표정 만들기</a></li><li><a href="24-outfits-and-colors.html">옷 입히고 색 바꾸기</a></li><li><a href="25-parts-and-shapes.html">부품과 쉐이프키 다루기</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>얼굴과 몸 움직이기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">웹캠으로 움직이기</a></li><li><a href="31-microphone.html">목소리로 입 움직이기</a></li><li><a href="32-iphone.html">iPhone으로 얼굴 움직이기</a></li><li><a href="33-trackers.html">트래커와 모션 캡처 연결하기</a></li><li><a href="34-vr-face.html">VR 헤드셋으로 얼굴 움직이기</a></li><li><a href="35-tune-face.html">표정과 시선 맞추기</a></li><li><a href="36-tune-body.html">몸과 손의 움직임 맞추기</a></li><li><a href="37-desk-and-held.html">책상과 손에 든 물건</a></li><li><a href="38-hair-tail-ears.html">머리카락, 꼬리, 귀 움직이기</a></li><li><a href="39-walk.html">방 안을 걸어 다니기</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>방송에 내보내기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">내보낼 곳 고르기</a></li><li><a href="41-obs.html">OBS에 아바타 넣기</a></li><li><a href="42-another-pc.html">다른 PC로 보내기</a></li><li><a href="43-virtual-camera.html">디스코드와 Zoom의 카메라로 쓰기</a></li><li><a href="44-discord-share.html">디스코드에 게임과 아바타 보여 주기</a></li><li><a href="45-go-live.html">OBS 없이 바로 방송하기</a></li><li><a href="46-broadcast-studio.html">방송 화면 꾸미기</a></li><li><a href="47-send-motion.html">VRChat과 다른 앱으로 움직임 보내기</a></li><li><a href="48-desktop-avatar.html">바탕화면에 아바타 띄우기</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>시청자에게 반응하기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">방송 계정 연결하기</a></li><li><a href="51-discord-friends.html">디스코드 친구에게 반응하기</a></li><li><a href="09-interactions.html">후원과 채팅에 반응하기</a></li><li><a href="53-donation-goal.html">후원과 채팅을 화면에 띄우기</a></li><li><a href="54-roulette-and-dice.html">룰렛과 주사위</a></li><li><a href="55-voice-and-heart.html">목소리와 심박수로 반응하기</a></li><li><a href="09-node-editor.html">노드로 직접 만들기</a></li><li><a href="09-session.html">멀리 있는 친구와 한 화면에서 방송하기</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>스튜디오 꾸미기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">씬 저장하고 바꾸기</a></li><li><a href="61-background.html">배경 바꾸기</a></li><li><a href="08-rooms.html">방에 들어가기</a></li><li><a href="63-objects.html">물건, 글자, 화면 놓기</a></li><li><a href="64-lights.html">조명 바꾸기</a></li><li><a href="65-camera.html">카메라 움직이기</a></li><li><a href="66-many-cameras.html">여러 카메라로 방송하기</a></li><li><a href="08-camera-effects.html">화면 효과 넣기</a></li><li><a href="68-several-avatars.html">아바타 여럿 세우기</a></li><li><a href="69-live-deco.html">화면 꾸미기</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>포즈와 모션</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">포즈 만들기</a></li><li><a href="71-pose-library.html">포즈 파일 가져와 쓰기</a></li><li><a href="72-motion-start.html">춤과 동작 만들기 시작하기</a></li><li><a href="73-motion-edit.html">동작 다듬기</a></li><li><a href="74-motion-play.html">동작 재생하고 내보내기</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>사진과 영상</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">사진 찍기</a></li><li><a href="81-record.html">영상과 움짤 찍기</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>설정</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">언어와 화면 모습 바꾸기</a></li><li><a href="91-hotkeys.html">단축키와 Stream Deck</a></li><li><a href="92-performance.html">느릴 때 가볍게 하기</a></li><li><a href="93-updates-and-backup.html">업데이트하고 백업하기</a></li><li><a href="94-ai.html">내 AI에게 맡기기</a></li><li><a href="95-web-companion.html">브라우저와 MIDI로 조작하기</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>도움말</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html" aria-current="page">문제 해결</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul></details></nav></aside>
   <div class="side-shade" data-side-close></div>
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><h1 id="문제-해결">문제 해결</h1></header>
-      <details class="toc-small"><summary>이 페이지에서<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#시작과-아바타">시작과 아바타</a></li><li><a href="#얼굴과-손">얼굴과 손</a></li><li><a href="#obs와-영상-출력">OBS와 영상 출력</a></li><li><a href="#화면-공유">화면 공유</a></li><li><a href="#원격-합방">원격 합방</a></li><li><a href="#방송-연동이-안-될-때">방송 연동이 안 될 때</a></li><li><a href="#화면이-느리거나-흐릴-때">화면이 느리거나 흐릴 때</a></li><li><a href="#해결되지-않으면">해결되지 않으면</a></li><li><a href="#지원-범위">지원 범위</a></li></ul></details><p>증상에 맞는 항목부터 확인하세요. 설정을 찾기 어렵다면 상단 돋보기(<code>Ctrl+F</code>)에서 이름을 검색할 수 있습니다.</p>
-<h2 id="시작과-아바타">시작과 아바타</h2>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>증상</th>
-<th>먼저 해 볼 일</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>시작이 잘 안 됩니다</td>
-<td>Shift를 누른 채 실행해 웹캠·마이크 없는 안전 시작을 사용합니다.</td>
-</tr>
-<tr>
-<td>파일이 변경되었다고 합니다</td>
-<td>구매처에서 받은 원본 ZIP을 새 폴더에 풀어 실행합니다. 4.0.0에서 처음 실행한 뒤 매번 뜨면 설치 폴더의 <code>AvatarLive_Data\Plugins\x86_64\VuplexWebViewChromium\log-chromium.txt</code>를 지우고 실행한 뒤 앱 안 업데이트로 4.0.1을 받습니다(4.0.1에서 고침).</td>
-</tr>
-<tr>
-<td>아바타가 보이지 않습니다</td>
-<td>얼굴·상반신·전신 구도로 다시 맞춥니다.</td>
-</tr>
-<tr>
-<td>일부가 분홍색입니다</td>
-<td>원본 Unity 프로젝트의 재질·셰이더를 확인한 뒤 다시 내보냅니다.</td>
-</tr>
-<tr>
-<td>머리카락이 엉켰습니다</td>
-<td>상단 초기화를 누릅니다.</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="얼굴과-손">얼굴과 손</h2>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>증상</th>
-<th>먼저 해 볼 일</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>웹캠이 켜지지 않습니다</td>
-<td>다른 앱이 카메라를 사용 중인지 확인합니다. 다른 앱과 함께 쓰려면 장치 › 웹캠의 다른 앱에서도 웹캠 쓰기를 켭니다.</td>
-</tr>
-<tr>
-<td>Avatar Live Webcam이 다른 앱에 안 보입니다</td>
-<td>출력 › 송출 › 가상 카메라에서 가상 카메라를 한 번 더 설치한 뒤 받는 앱을 완전히 재시작합니다.</td>
-</tr>
-<tr>
-<td>아바타가 움직이지 않습니다</td>
-<td>장치 → 트래킹 소스에서 각 부위가 실제 연결한 장치를 쓰는지 확인합니다.</td>
-</tr>
-<tr>
-<td>얼굴 방향이 틀어집니다</td>
-<td>정면을 보고 정면 보정을 누릅니다.</td>
-</tr>
-<tr>
-<td>윙크가 안 됩니다</td>
-<td>깜빡임 방식을 따로로 바꿉니다.</td>
-</tr>
-<tr>
-<td>표정이 너무 크거나 작습니다</td>
-<td>자동 얼굴 설정을 하거나 얼굴 조정의 민감도를 맞춥니다.</td>
-</tr>
-<tr>
-<td>손가락이 떨립니다</td>
-<td>손 떨림 보정을 조금 높입니다.</td>
-</tr>
-<tr>
-<td>손을 뻗으면 팔이 뒤틀립니다</td>
-<td>실험적 손 깊이 추정을 끄고 이전 팔 방식과 비교합니다.</td>
-</tr>
-<tr>
-<td>대기 자세로 바뀌지 않습니다</td>
-<td>대기 자세를 지정하고 아바타 메뉴 → 기본·AFK 자세의 기다리는 시간을 확인합니다.</td>
-</tr>
-<tr>
-<td>iPhone·VMC 연결됨인데 데이터가 안 들어옵니다</td>
-<td>카드에 방화벽에서 허용 버튼이 보이면 눌러 허용합니다. "들어오는 연결 모두 차단"이 켜져 있으면 Windows 보안에서 끕니다.</td>
-</tr>
-<tr>
-<td>VR 헤드셋 얼굴 추적(VRCFT)이 안 됩니다</td>
-<td>VRChat이 켜져 있지 않은지 확인하고, VRChat을 끈 뒤 VRCFaceTracking을 다시 시작합니다. 포트 9000 충돌(OSC 입력·VRChat OSC 출력)도 확인합니다.</td>
-</tr>
-<tr>
-<td>VMC 자세가 어긋납니다</td>
-<td>입력 상태를 확인하고 T자세·정렬로 맞춥니다.</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="obs와-영상-출력">OBS와 영상 출력</h2>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>증상</th>
-<th>먼저 해 볼 일</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Spout2 Capture가 없습니다</td>
-<td>OBS용 Spout2 플러그인을 설치한 뒤 OBS를 다시 실행합니다.</td>
-</tr>
-<tr>
-<td>NDI Source가 없습니다</td>
-<td>DistroAV와 해당 버전이 요구하는 NDI Runtime을 설치합니다.</td>
-</tr>
-<tr>
-<td>배경이 검게 나옵니다</td>
-<td>Avatar Live 배경을 투명으로, OBS 소스는 알파 합성으로 맞춥니다.</td>
-</tr>
-<tr>
-<td>송신 이름을 바꾼 뒤 안 나옵니다</td>
-<td>OBS 소스에서 새 이름을 다시 선택합니다.</td>
-</tr>
-<tr>
-<td>가상 카메라가 목록에 없거나 열리지 않습니다</td>
-<td>출력 › 송출 › 가상 카메라에서 설치 또는 다시 등록을 한 번 누른 뒤 받는 앱을 트레이에서 완전히 종료했다가 다시 엽니다.</td>
-</tr>
-<tr>
-<td>내 화면과 방송 구도가 다릅니다</td>
-<td>송출 대상이 씬 뷰인지 스튜디오 카메라인지 확인합니다.</td>
-</tr>
-</tbody>
-</table></div>
-<p>자세한 설치 순서는 <a href="09-output.html">출력</a>을 확인하세요.</p>
-<h2 id="화면-공유">화면 공유</h2>
-<ul>
-<li>Discord 목록에 없음: 화면 공유를 켜고 애플리케이션 탭에서 Avatar Live Share Output을 찾습니다.</li>
-<li>게임 화면이 검음: 게임을 테두리 없는 창 모드로 바꿔 봅니다.</li>
-<li>공유 소리 없음: 가상 오디오 장치가 Windows 기본 장치나 기본 통신 장치로 되어 있으면 출력 → 화면 공유 상단에 안내와 소리 설정 열기… 버튼이 뜹니다. 평소 쓰는 헤드폰·스피커를 기본 장치와 기본 통신 장치로 모두 지정하세요. 가상 오디오 장치 안내가 있으면 <a href="13-license.html#vb-cable">VB-CABLE 안내</a>를 확인합니다.</li>
-<li>통화 소리가 다시 들림: 공유할 앱에 Discord가 포함되어 있는지 확인합니다.</li>
-</ul>
-<h2 id="원격-합방">원격 합방</h2>
-<p>합방 세션은 방송 → 연결 맨 아래에 있습니다. 방장이 서버를 켰는지, 참가 주소·포트·비밀번호가 맞는지부터 확인합니다. 외부 친구가 접속되지 않으면 <a href="09-broadcast.html#연결이-안-될-때">연결이 안 될 때</a>의 포트포워딩·방화벽 안내를 펼쳐 보세요.</p>
-<p>상대가 대체 아바타로 보이면 아바타 보기와 데이터 전송 동의를 확인합니다. 전송이 허용되지 않는 모델은 대체 아바타로 사용하세요.</p>
-<h2 id="방송-연동이-안-될-때">방송 연동이 안 될 때</h2>
-<p>방송 연동은 베타입니다. 이벤트가 와도 아바타가 반응하지 않으면 차례로 확인합니다.</p>
+      <details class="toc-small"><summary>이 페이지에서<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#start">켜기와 아바타</a></li><li><a href="#tracking">얼굴과 손</a></li><li><a href="#output">방송과 녹화</a></li><li><a href="#share">디스코드 화면 공유</a></li><li><a href="#broadcast">후원과 채팅 반응</a></li><li><a href="#session">함께 방송하기</a></li><li><a href="#slow">느리거나 흐릴 때</a></li><li><a href="#report">그래도 안 되면 알려 주세요</a></li><li><a href="#support">되는 것과 안 되는 것</a></li></ul></details><p>증상을 골라 위에서부터 하나씩 해 보세요. 설정이 어디 있는지 모르겠으면 앱에서 <kbd>Ctrl</kbd><span class="plus">+</span><kbd>F</kbd>를 눌러 이름으로 찾습니다.</p>
+<h2 id="start">켜기와 아바타</h2>
+<details>
+<summary>앱이 켜지다가 멈춥니다</summary>
 <ol class="steps">
-<li>방송 → 연결에서 그 플랫폼의 카드가 연결됨인지 봅니다. 로그인이 풀렸으면 스위치를 껐다 켜서 다시 로그인합니다.</li>
-<li>방송 → 인터랙션에서 그 규칙의 스위치가 켜져 있는지, 트리거의 최소 금액·보상 제목이 맞는지 봅니다.</li>
-<li>규칙의 <code>▶</code> 테스트로 반응이 나오는지 봅니다. 테스트도 안 되면 동작 설정(물건·그림이 비었는지)을 확인합니다.</li>
-<li>쿨다운 안에 같은 이벤트가 다시 오면 실행되지 않습니다.</li>
-<li>디스코드는 앱이 켜져 있고 채널이 연결된 채널 목록에 있어야 합니다. 친구에게 "꺼져 있어요"가 보이면 앱이나 디스코드 스위치가 꺼진 상태입니다.</li>
+<li><kbd>Shift</kbd>를 누른 채 앱을 켭니다. 웹캠과 마이크 없이 시작합니다.</li>
+<li>켜지면 <img class="appicon in-text" src="../assets/icons/Input.webp?v=05f451d83c" width="20" height="20" alt="" decoding="async"> 장치에서 하나씩 켜 보며 무엇이 문제인지 찾습니다.</li>
+<li>그래도 멈추면 다른 아바타로 시작해 봅니다.</li>
 </ol>
-<p>그래도 안 되면 문제가 생긴 직후 설정 → 진단 → 오류 리포트 보내기로 알려 주세요. 보고서에 다음이 들어가 원인을 따라갈 수 있습니다.</p>
-<ul>
-<li>플랫폼·디스코드 연결별 상태 기록(끊긴 이유와 코드), 로그인 권한, 구독 응답, 실패한 요청</li>
-<li>최근 이벤트 16개와, 간편 설정 규칙·그래프가 각 이벤트에 무엇을 했는지 또는 왜 하지 않았는지</li>
-</ul>
-<div class="callout privacy" role="note"><span class="callout-i" aria-label="개인정보"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>진단 자료에서는 토큰·인증 헤더·쿠키·코드·세션 키·주문번호·이메일·파일 경로가 가려집니다. 보고서는 사용자가 보내기를 고를 때만 전송됩니다.</p>
+</details>
+<details>
+<summary>파일이 변경되었다고 나옵니다</summary>
+<p>BOOTH 구매 내역에서 ZIP을 다시 받아 새 폴더에 풀고 켭니다. 백신이 파일을 지웠다면 그 폴더를 검사에서 빼 주세요. 아바타와 설정은 그대로 남습니다.</p>
+</details>
+<details>
+<summary>아바타가 화면에 없습니다</summary>
+<p><kbd>Ctrl</kbd><span class="plus">+</span><kbd>3</kbd>을 눌러 온몸이 보이게 맞춥니다. 그래도 없으면 <img class="appicon in-text" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="20" height="20" alt="" decoding="async"> 메뉴 창의 <code>⋯</code>에서 「카메라 시작 뷰로」를 누릅니다. 마지막으로 같은 곳의 「모두 초기화」를 누릅니다. 의상, 표정, 자리, 크기도 처음으로 돌아갑니다.</p>
+</details>
+<details>
+<summary>일부가 분홍색이거나 보이지 않습니다</summary>
+<p>Unity 프로젝트에서 그 부분의 재질과 셰이더를 확인한 뒤 <a href="02-avatar-exporter.html#again">다시 만듭니다</a>. 특정 셰이더는 <img class="appicon in-text" src="../assets/icons/Settings.webp?v=3068df7f09" width="20" height="20" alt="" decoding="async"> 설정의 「성능」에서 「렌더 모드」를 바꾸면 보이기도 합니다.</p>
+</details>
+<details>
+<summary>머리카락이나 옷이 엉켰습니다</summary>
+<p><img class="appicon in-text" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="20" height="20" alt="" decoding="async"> 메뉴 창의 <code>⋯</code>에서 「초기화」를 누릅니다.</p>
+</details>
+<h2 id="tracking">얼굴과 손</h2>
+<details>
+<summary>웹캠이 켜지지 않습니다</summary>
+<ol class="steps">
+<li>디스코드, Zoom, OBS처럼 카메라를 쓰는 앱을 끕니다.</li>
+<li>Windows 설정에서 앱이 카메라를 쓸 수 있게 되어 있는지 봅니다.</li>
+<li>카메라를 다시 꽂고 <img class="appicon in-text" src="../assets/icons/Input.webp?v=05f451d83c" width="20" height="20" alt="" decoding="async"> 장치의 「웹캠」에서 다시 고릅니다.</li>
+</ol>
+<p>다른 앱과 같이 쓰려면 <a href="30-webcam.html#share">「웹캠 공유」</a>를 켭니다.</p>
+</details>
+<details>
+<summary>켰는데 아바타가 움직이지 않습니다</summary>
+<p><img class="appicon in-text" src="../assets/icons/Input.webp?v=05f451d83c" width="20" height="20" alt="" decoding="async"> 장치의 「트래킹 소스」에서 움직이지 않는 부위가 내가 연결한 장비로 되어 있는지 봅니다. 자세가 걸려 있으면 <a href="05-avatar-menu.html#poses">자세를 풉니다</a>.</p>
+</details>
+<details>
+<summary>얼굴이 옆을 보고 있습니다</summary>
+<p>정면을 보고 「웹캠」의 「정면 보정」을 누릅니다.</p>
+</details>
+<details>
+<summary>윙크가 안 되거나 눈이 덜 감깁니다</summary>
+<p><img class="appicon in-text" src="../assets/icons/Motion.webp?v=71652a1b76" width="20" height="20" alt="" decoding="async"> 동작의 얼굴에서 「깜빡임」의 방식을 「스마트」로 바꿉니다. 덜 감기면 <a href="35-tune-face.html#auto">「자동 얼굴 설정」</a>을 합니다.</p>
+</details>
+<details>
+<summary>손이 떨리거나 팔이 뒤틀립니다</summary>
+<p>「트래킹 소스」의 「손 떨림 보정」을 높입니다. 팔이 뒤틀리면 <a href="36-tune-body.html#arms">「거리 보정」</a>을 다시 합니다.</p>
+</details>
+<details>
+<summary>iPhone이나 다른 앱의 움직임이 안 들어옵니다</summary>
+<ol class="steps">
+<li>두 기기가 같은 Wi-Fi에 있는지 봅니다.</li>
+<li>「방화벽에서 허용」이 보이면 누릅니다.</li>
+<li>안 보이면 Windows 보안의 방화벽에서 들어오는 연결을 모두 막아 두었는지 보고, 막혀 있으면 풉니다.</li>
+</ol>
+</details>
+<h2 id="output">방송과 녹화</h2>
+<details>
+<summary>OBS에 Spout2 Capture가 없습니다</summary>
+<p><a href="41-obs.html#connect">OBS용 플러그인</a>을 설치하고 OBS를 껐다 켭니다.</p>
+</details>
+<details>
+<summary>OBS에서 아바타 뒤가 검습니다</summary>
+<p>보낼 화면을 「아바타만」으로 바꾸고, OBS의 Spout2 Capture에서 알파를 쓰는 합성 방식을 고릅니다. 순서는 <a href="41-obs.html#alpha">투명하게 겹치기</a>에 있습니다.</p>
+</details>
+<details>
+<summary>디스코드나 Zoom에 카메라가 안 나옵니다</summary>
+<p>그 프로그램을 트레이에서 완전히 끈 뒤 다시 켭니다. 그래도 없으면 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 출력의 「가상 카메라」를 열고 설치하거나 다시 등록하는 단추를 누릅니다.</p>
+</details>
+<details>
+<summary>방송에 나가는 모습이 내 화면과 다릅니다</summary>
+<p>카메라를 여러 대 쓰면 방송 중인 카메라의 화면이 나갑니다. 앱 위쪽의 방송 표시를 눌러 <a href="09-output.html#what-is-sent">지금 나가는 화면</a>을 확인하세요.</p>
+</details>
+<details>
+<summary>녹화가 안 되거나 멈춥니다</summary>
+<p>저장할 드라이브에 빈 곳이 있는지 봅니다. 그래픽 드라이버를 새것으로 바꾸고, <code>동영상\Avatar Live</code> 폴더에 파일을 만들 수 있는지도 확인하세요. Windows N 버전이라면 미디어 기능 팩을 설치해야 합니다.</p>
+</details>
+<h2 id="share">디스코드 화면 공유</h2>
+<details>
+<summary>목록에 Avatar Live가 없습니다</summary>
+<p><img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 출력의 「디스코드 화면 공유」에서 「공유 켜기」를 누른 뒤, 디스코드의 애플리케이션 칸에서 Avatar Live Share Output을 찾습니다.</p>
+</details>
+<details>
+<summary>게임 화면이 검게 나옵니다</summary>
+<p>게임을 테두리 없는 창 모드로 바꿉니다. Avatar Live를 관리자 권한으로 켰다면 보통으로 다시 켭니다.</p>
+</details>
+<details>
+<summary>소리가 안 나가거나 통화 소리가 되돌아옵니다</summary>
+<p><a href="44-discord-share.html#sound">소리가 안 날 때</a>를 차례로 확인합니다. 되돌아오면 Windows의 기본 장치가 평소 듣는 헤드폰인지 봅니다.</p>
+</details>
+<h2 id="broadcast">후원과 채팅 반응</h2>
+<details>
+<summary>후원이 와도 아바타가 반응하지 않습니다</summary>
+<ol class="steps">
+<li><img class="appicon in-text" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="20" height="20" alt="" decoding="async"> 방송 창의 「연결」에서 그 플랫폼이 연결되어 있는지 봅니다. 로그인이 풀렸으면 다시 로그인합니다.</li>
+<li>「인터랙션」에서 그 반응이 켜져 있는지, 최소 금액이 맞는지 봅니다.</li>
+<li>반응의 <code>▶</code>를 눌러 봅니다. 여기서도 안 나오면 물건이나 그림이 비어 있는지 봅니다.</li>
+<li>방금 나온 반응은 정해 둔 시간이 지나야 다시 나옵니다.</li>
+</ol>
+</details>
+<details>
+<summary>디스코드에서 친구에게 앱이 꺼져 있다고 나옵니다</summary>
+<p>Avatar Live가 켜져 있고 디스코드 스위치가 켜져 있어야 합니다. 그 채널이 <a href="51-discord-friends.html#connect">연결된 채널</a>인지도 확인하세요.</p>
+</details>
+<h2 id="session">함께 방송하기</h2>
+<details>
+<summary>친구의 방에 들어가지지 않습니다</summary>
+<p>방을 연 사람이 서버를 켰는지, 주소와 포트, 비밀번호가 맞는지 봅니다. 집 밖의 친구라면 <a href="09-session.html#trouble">연결이 안 될 때</a>의 안내를 따라 하세요.</p>
+</details>
+<details>
+<summary>상대가 다른 아바타로 보입니다</summary>
+<p>상대가 아바타를 보내는 데 동의했는지 봅니다. 보내는 것이 허락되지 않은 아바타는 대신하는 아바타로 보입니다.</p>
+</details>
+<h2 id="slow">느리거나 흐릴 때</h2>
+<p>위에서부터 하나씩 해 보고, 나아지면 멈춥니다.</p>
+<ol class="steps">
+<li><img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 출력의 「화질」에서 해상도를 한 단계 낮춥니다.</li>
+<li><img class="appicon in-text" src="../assets/icons/Effects.webp?v=b3aadb13b4" width="20" height="20" alt="" decoding="async"> 효과에서 켜진 것을 하나씩 꺼 봅니다.</li>
+<li>카메라마다 따로 보내는 것을 끕니다.</li>
+<li><img class="appicon in-text" src="../assets/icons/Input.webp?v=05f451d83c" width="20" height="20" alt="" decoding="async"> 장치의 「트래킹 품질」을 「균형」이나 「절약」으로 바꿉니다.</li>
+</ol>
+<p>화면이 뿌옇다면 <img class="appicon in-text" src="../assets/icons/Effects.webp?v=b3aadb13b4" width="20" height="20" alt="" decoding="async"> 효과에서 빛이 번지는 효과와 흐림을 약하게 합니다. 더 자세한 것은 <a href="92-performance.html">가볍게 쓰기</a>에 있습니다.</p>
+<h2 id="report">그래도 안 되면 알려 주세요</h2>
+<ol class="steps">
+<li>문제가 생긴 바로 뒤에 <img class="appicon in-text" src="../assets/icons/Settings.webp?v=3068df7f09" width="20" height="20" alt="" decoding="async"> 설정의 「진단」을 펼치고 「오류 리포트 보내기」를 누릅니다.</li>
+<li>무엇을 하다가 어떻게 되었는지 적습니다. 쓰는 장비와 아바타 종류도 적으면 더 빨리 찾습니다.</li>
+<li>
+<p>답을 받고 싶으면 연락처를 적고 보냅니다.</p>
+
+</li>
+</ol>
+<div class="callout privacy" role="note"><span class="callout-i" aria-label="개인정보"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>오류 리포트는 보내기를 누를 때만 전송됩니다. 적은 글과 함께 진단 정보가 전송됩니다.</p>
 </div></div>
-<h2 id="화면이-느리거나-흐릴-때">화면이 느리거나 흐릴 때</h2>
-<ol class="steps">
-<li>출력 해상도와 FPS를 낮춰 봅니다.</li>
-<li>멀티뷰의 갱신률과 칸 수를 줄입니다.</li>
-<li>사용하지 않는 카메라별 Spout2 출력을 끕니다.</li>
-<li>환경 광 차폐·피사계 심도·볼류메트릭 조명 등 효과를 하나씩 꺼 봅니다.</li>
-<li>전체가 뿌옇다면 블룸 세기·임계값과 블러를 확인합니다.</li>
-</ol>
-<h2 id="해결되지-않으면">해결되지 않으면</h2>
-<p>설정 → 진단 → 오류 리포트 보내기에서 다음 내용을 적습니다.</p>
-<ul>
-<li>어떤 버튼을 누르거나 설정을 바꿨는지</li>
-<li>무엇이 이상하게 보였는지</li>
-<li>사용하는 장치와 아바타 종류</li>
-<li>다시 같은 문제가 생기는 순서</li>
-</ul>
-<h2 id="지원-범위">지원 범위</h2>
-<ul>
-<li><code>.vavatar</code>와 VRM 0.x·1.0 아바타</li>
-<li>아바타의 표정 메뉴·애니메이터·PhysBone 등 지원된 기능</li>
-<li>아바타에 포함된 얼굴 추적 설정과 표정</li>
-<li>웹캠(60/120fps)·마이크·iPhone·VMC·SteamVR·Ultraleap·컨트롤러(Pro)·VR 헤드셋 얼굴 추적(VRCFT · 실험적)</li>
-</ul>
-<p>일부 VRM 0.x의 특수 셰이더는 지원되지 않을 수 있습니다. 앱에서 실험적으로 표시한 기능은 장치와 환경에 따라 결과가 다를 수 있습니다.</p>
+<h2 id="support">되는 것과 안 되는 것</h2>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>종류</th>
+<th>되는 것</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>아바타</td>
+<td><code>.vavatar</code>, <code>.vrm</code>(0.x와 1.0), <code>.warudo</code>, <code>.vsfavatar</code>, <code>.meligo</code></td>
+</tr>
+<tr>
+<td>아바타의 기능</td>
+<td>표정 메뉴, 애니메이터, PhysBone, 얼굴 추적 표정</td>
+</tr>
+<tr>
+<td>장비</td>
+<td>웹캠, 마이크, iPhone, VMC, SteamVR, Ultraleap, 게임 컨트롤러 <span class="badge badge-pro">Pro</span>, VR 헤드셋 얼굴 추적(실험적)</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>.warudo</code>, <code>.vsfavatar</code>, <code>.meligo</code> 파일과 VRM 0.x의 특수한 셰이더는 원래 앱과 다르게 보일 수 있습니다. 앱에 실험적이라고 적힌 기능은 장비와 환경에 따라 결과가 다를 수 있습니다.</p>
     </article>
-    
-    <nav class="pager" aria-label="목차"><a class="prev" href="10-settings.html"><small>이전</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>설정</span></a><a class="next" href="13-license.html"><small>다음</small><span>에디션과 라이선스<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <nav class="related" aria-label="함께 보기"><h2>함께 보기</h2><ul><li><a href="05-find-and-undo.html">설정 찾기와 되돌리기</a></li><li><a href="93-updates-and-backup.html">업데이트하고 백업하기</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul></nav>
+    <nav class="pager" aria-label="목차"><a class="prev" href="95-web-companion.html"><small>이전</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>브라우저와 MIDI로 조작하기</span></a><a class="next" href="13-license.html"><small>다음</small><span>에디션과 라이선스<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">최종 업데이트: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ul><li><a href="#시작과-아바타">시작과 아바타</a></li><li><a href="#얼굴과-손">얼굴과 손</a></li><li><a href="#obs와-영상-출력">OBS와 영상 출력</a></li><li><a href="#화면-공유">화면 공유</a></li><li><a href="#원격-합방">원격 합방</a></li><li><a href="#방송-연동이-안-될-때">방송 연동이 안 될 때</a></li><li><a href="#화면이-느리거나-흐릴-때">화면이 느리거나 흐릴 때</a></li><li><a href="#해결되지-않으면">해결되지 않으면</a></li><li><a href="#지원-범위">지원 범위</a></li></ul></nav>
+  <nav class="toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ul><li><a href="#start">켜기와 아바타</a></li><li><a href="#tracking">얼굴과 손</a></li><li><a href="#output">방송과 녹화</a></li><li><a href="#share">디스코드 화면 공유</a></li><li><a href="#broadcast">후원과 채팅 반응</a></li><li><a href="#session">함께 방송하기</a></li><li><a href="#slow">느리거나 흐릴 때</a></li><li><a href="#report">그래도 안 되면 알려 주세요</a></li><li><a href="#support">되는 것과 안 되는 것</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "3eff8754a8"}</script>
+<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "af6d0d06f8"}</script>
 <footer class="foot">
   <div class="foot-in">
     
     <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">사용 가이드</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>도움말</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>문제 해결</span></nav>
-    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">기능</a></li><li><a href="index.html#editions">에디션</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">업데이트</a></li></ul></details><details class="foot-col" open><summary>사용 가이드<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">시작하기</a></li><li><a href="12-troubleshooting.html">문제 해결</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul></details><details class="foot-col" open><summary>약관 및 정책<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 이용약관</a></li><li><a href="legal-privacy.html">개인정보처리방침</a></li><li><a href="legal-refund.html">환불 정책</a></li><li><a href="legal-seller.html">판매자 정보</a></li></ul></details><details class="foot-col" open><summary>소식과 문의<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">기능</a></li><li><a href="index.html#editions">에디션</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">업데이트</a></li></ul></details><details class="foot-col" open><summary>사용 가이드<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 사용 가이드</a></li><li><a href="12-troubleshooting.html">문제 해결</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul></details><details class="foot-col" open><summary>약관 및 정책<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 이용약관</a></li><li><a href="legal-privacy.html">개인정보처리방침</a></li><li><a href="legal-refund.html">환불 정책</a></li><li><a href="legal-seller.html">판매자 정보</a></li></ul></details><details class="foot-col" open><summary>소식과 문의<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
     <div class="foot-fine"><p>AVATAR LIVE는 VRChat Inc.의 공식 제품이 아니며, VRChat Inc.와 제휴 관계가 없습니다. VRChat은 VRChat Inc.의 상표입니다.</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/12-troubleshooting.html" lang="ko" aria-current="true">한국어</a><a href="../en/12-troubleshooting.html" lang="en">English</a><a href="../ja/12-troubleshooting.html" lang="ja">日本語</a><a href="../zh/12-troubleshooting.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
 </footer>

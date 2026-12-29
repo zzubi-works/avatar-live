@@ -1,5 +1,241 @@
-<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>スタジオ — Avatar Live</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="robots" content="noindex"><link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/08-scene.html"><meta http-equiv="refresh" content="0; url=08-scene.html#エフェクト">
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>画面にエフェクトをかける — Avatar Live ユーザガイド</title>
+<meta name="description" content="配信画面全体に、色合い、光のにじみ、背景のぼかしを加えます。録画や配信にもそのまま反映されます。">
+<link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/08-camera-effects.html">
+<link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/08-camera-effects.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/08-camera-effects.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/08-camera-effects.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/08-camera-effects.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="画面にエフェクトをかける — Avatar Live ユーザガイド">
+<meta property="og:description" content="配信画面全体に、色合い、光のにじみ、背景のぼかしを加えます。録画や配信にもそのまま反映されます。">
+<meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ja/08-camera-effects.html">
+<meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css"><link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e">
-<script>var m={"ポストプロセッシング": "08-scene.html#ポストプロセッシング", "アンチエイリアシング": "08-scene.html#アンチエイリアシング", "ブルーム": "08-scene.html#ブルーム", "色補正": "08-scene.html#色補正", "ビネット": "08-scene.html#ビネット", "フィルムグレイン": "08-scene.html#フィルムグレイン", "色収差": "08-scene.html#色収差", "被写界深度": "08-scene.html#被写界深度", "モーションブラー": "08-scene.html#モーションブラー", "追加ポストエフェクト-pro": "08-scene.html#ポストエフェクト-pro", "色トーン": "08-scene.html#色トーン", "シャープディザ": "08-scene.html#シャープディザ", "ブルーム-1": "08-scene.html#ブルーム-1", "アナモフィックフレア": "08-scene.html#アナモフィックフレア", "被写界深度-1": "08-scene.html#被写界深度-1", "色収差-1": "08-scene.html#色収差-1", "レンズ汚れ": "08-scene.html#レンズ汚れ", "ビネット-1": "08-scene.html#ビネット-1", "ナイトビジョン": "08-scene.html#ナイトビジョン", "ブラー": "08-scene.html#ブラー", "ピクセル化": "08-scene.html#ピクセル化", "環境遮蔽-pro": "08-scene.html#環境光遮蔽-pro", "適用前後を比較": "08-scene.html#適用前後を比較"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}location.replace(m[h]||"08-scene.html#エフェクト")</script></head><body class="small"><main class="missing moved"><span class="missing-icon"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="64" height="64" alt="" decoding="async"></span><h1>ページは移動しました。</h1><p class="missing-links"><a class="more" href="08-scene.html#エフェクト">スタジオ</a></p></main></body></html>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"ポストプロセッシング": "08-camera-effects.html#add", "アンチエイリアシング": "08-camera-effects.html#quality", "ブルーム": "08-camera-effects.html#light", "色補正": "08-camera-effects.html#grading", "ビネット": "08-camera-effects.html#film", "フィルムグレイン": "08-camera-effects.html#film", "色収差": "08-camera-effects.html#film", "被写界深度": "08-camera-effects.html#blur", "モーションブラー": "08-camera-effects.html#blur", "追加ポストエフェクト-pro": "08-camera-effects.html#add", "色トーン": "08-camera-effects.html#grading", "シャープディザ": "08-camera-effects.html#quality", "ブルーム-1": "08-camera-effects.html#light", "アナモフィックフレア": "08-camera-effects.html#light", "被写界深度-1": "08-camera-effects.html#blur", "色収差-1": "08-camera-effects.html#film", "レンズ汚れ": "08-camera-effects.html#light", "ビネット-1": "08-camera-effects.html#film", "ナイトビジョン": "08-camera-effects.html#film", "ブラー": "08-camera-effects.html#blur", "ピクセル化": "08-camera-effects.html#art", "環境遮蔽-pro": "08-camera-effects.html#light", "適用前後を比較": "08-camera-effects.html#add"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body class="doc p-guide">
+<a class="skip" href="#main">本文へスキップ</a>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">機能</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ユーザガイド</a><a href="updates.html">アップデート</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="言語"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/08-camera-effects.html" lang="ko" hreflang="ko">한국어</a><a href="../en/08-camera-effects.html" lang="en" hreflang="en">English</a><a href="../ja/08-camera-effects.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../zh/08-camera-effects.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="ライトとダークを切り替える" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">購入する</a>
+    </div>
+  </div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">機能</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ユーザガイド</a><a href="updates.html">アップデート</a></div></div>
+</header>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>目次</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live ユーザガイド</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>ガイドを検索</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="目次"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>はじめに</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live ユーザガイド</a></li><li><a href="02-install.html">インストールして起動する</a></li><li><a href="04-main-window.html">画面の見方を知る</a></li><li><a href="05-find-and-undo.html">設定を探す・元に戻す</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>アバター</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">アバターファイルを作成する</a></li><li><a href="03-launcher-and-library.html">アバターを開く・切り替える</a></li><li><a href="05-avatar-menu.html">衣装と表情を変える</a></li><li><a href="23-my-expressions.html">自分の表情を作る</a></li><li><a href="24-outfits-and-colors.html">服を着せて色を変える</a></li><li><a href="25-parts-and-shapes.html">パーツとシェイプキーを操作する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>顔と体を動かす</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">Web カメラで動かす</a></li><li><a href="31-microphone.html">声で口を動かす</a></li><li><a href="32-iphone.html">iPhoneで顔を動かす</a></li><li><a href="33-trackers.html">トラッカーとモーションキャプチャを接続する</a></li><li><a href="34-vr-face.html">VRヘッドセットで顔を動かす</a></li><li><a href="35-tune-face.html">表情と視線を合わせる</a></li><li><a href="36-tune-body.html">体と手の動きを調整する</a></li><li><a href="37-desk-and-held.html">机と手に持つ物を使う</a></li><li><a href="38-hair-tail-ears.html">髪、しっぽ、耳を動かす</a></li><li><a href="39-walk.html">部屋の中を歩き回る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>配信に映す</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">送り先を選ぶ</a></li><li><a href="41-obs.html">OBSにアバターを入れる</a></li><li><a href="42-another-pc.html">別のPCへ送る</a></li><li><a href="43-virtual-camera.html">DiscordやZoomのカメラとして使う</a></li><li><a href="44-discord-share.html">Discordでゲームとアバターを見せる</a></li><li><a href="45-go-live.html">OBSなしでそのまま配信する</a></li><li><a href="46-broadcast-studio.html">配信画面を作る</a></li><li><a href="47-send-motion.html">VRChatやほかのアプリへ動きを送る</a></li><li><a href="48-desktop-avatar.html">デスクトップにアバターを表示する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>視聴者に反応する</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">配信アカウントを接続する</a></li><li><a href="51-discord-friends.html">Discordの友達に反応する</a></li><li><a href="09-interactions.html">投げ銭とチャットに反応する</a></li><li><a href="53-donation-goal.html">投げ銭とチャットを画面に表示する</a></li><li><a href="54-roulette-and-dice.html">ルーレットとサイコロを使う</a></li><li><a href="55-voice-and-heart.html">声と心拍数で反応する</a></li><li><a href="09-node-editor.html">ノードで自分で作る</a></li><li><a href="09-session.html">離れた友達と同じ画面で配信する</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>スタジオを作る</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">シーンを保存して切り替える</a></li><li><a href="61-background.html">背景を変える</a></li><li><a href="08-rooms.html">部屋に入る</a></li><li><a href="63-objects.html">物や文字、スクリーンを置く</a></li><li><a href="64-lights.html">照明を変える</a></li><li><a href="65-camera.html">カメラを動かす</a></li><li><a href="66-many-cameras.html">複数のカメラで配信する</a></li><li><a href="08-camera-effects.html" aria-current="page">画面にエフェクトをかける</a></li><li><a href="68-several-avatars.html">複数のアバターを並べる</a></li><li><a href="69-live-deco.html">画面を飾る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>ポーズとモーション</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">ポーズを作る</a></li><li><a href="71-pose-library.html">ポーズファイルを読み込んで使う</a></li><li><a href="72-motion-start.html">ダンスと動きを作り始める</a></li><li><a href="73-motion-edit.html">動きを整える</a></li><li><a href="74-motion-play.html">動きを再生して書き出す</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>写真と動画</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">写真を撮る</a></li><li><a href="81-record.html">動画とGIFを撮る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>設定</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">言語と見た目を変える</a></li><li><a href="91-hotkeys.html">ショートカットキーとStream Deckを使う</a></li><li><a href="92-performance.html">重いときに軽くする</a></li><li><a href="93-updates-and-backup.html">アップデートとバックアップをする</a></li><li><a href="94-ai.html">自分のAIに任せる</a></li><li><a href="95-web-companion.html">ブラウザとMIDIで操作する</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>ヘルプ</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">困ったときに解決する</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><p class="where" title="開く場所"><img class="appicon" src="../assets/icons/Effects.webp?v=b3aadb13b4" width="24" height="24" alt="" decoding="async"><span>エフェクト</span></p><h1 id="画面にエフェクトをかける">画面にエフェクトをかける</h1></header>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#presets">色合いを選ぶ</a></li><li><a href="#grading">明るさと色を調整する</a></li><li><a href="#add">エフェクトを追加する</a></li><li class="sub"><a href="#light">光</a></li><li class="sub"><a href="#blur">ぼかし</a></li><li class="sub"><a href="#film">色とフィルム</a></li><li class="sub"><a href="#art">絵のように Pro</a></li><li><a href="#target">アバターだけ、背景だけにかける Pro</a></li><li><a href="#quality">ギザギザした縁を整える</a></li><li><a href="#reset">最初の状態に戻す</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>配信画面全体に、色合い、光のにじみ、背景のぼかしを加えます。録画や配信にもそのまま反映されます。</p>
+<h2 id="presets">色合いを選ぶ</h2>
+<ol class="steps">
+<li>ホットバーで<img class="appicon in-text" src="../assets/icons/Effects.webp?v=b3aadb13b4" width="20" height="20" alt="" decoding="async"> エフェクトを開きます。</li>
+<li>プリセットの画像にマウスを乗せて試し、クリックします。</li>
+<li>
+<p>濃すぎる場合は、「プリセットの強さ」を下げます。</p>
+
+</li>
+</ol>
+<p>エフェクトをすべて消すには、先頭の「元のまま」をクリックします。</p>
+
+<h2 id="grading">明るさと色を調整する</h2>
+<p>「調整」のスライダーで、明るさ、コントラスト、色の濃さ、暖かさを合わせます。「詳しく」をクリックすると、カラーホイールとカラーファイル（LUT）が表示されます。<code>.cube</code>ファイルを使えます。</p>
+<h2 id="add">エフェクトを追加する</h2>
+<ol class="steps">
+<li>「エフェクトを追加」をクリックします。</li>
+<li>検索欄に下の言葉を入力します。</li>
+<li>
+<p>エフェクトをクリックするとオンになり、横に強さが表示されます。</p>
+
+</li>
+</ol>
+<p>もう一度クリックするか、スイッチをオフにすると消えます。調整した値は残ります。</p>
+<h3 id="light">光</h3>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>検索する言葉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>明るい部分をふんわり光らせる <span class="badge badge-basic">Basic</span></td>
+<td>ブルーム</td>
+</tr>
+<tr>
+<td>光から横に長い光の筋を出す <span class="badge badge-pro">Pro</span></td>
+<td>フレア</td>
+</tr>
+<tr>
+<td>窓から差し込む光の筋 <span class="badge badge-pro">Pro</span></td>
+<td>ゴッドレイ</td>
+</tr>
+<tr>
+<td>霧 <span class="badge badge-pro">Pro</span></td>
+<td>霧</td>
+</tr>
+<tr>
+<td>隅に自然な影を付ける <span class="badge badge-pro">Pro</span></td>
+<td>遮蔽</td>
+</tr>
+<tr>
+<td>床への映り込み <span class="badge badge-pro">Pro</span></td>
+<td>映り込み</td>
+</tr>
+<tr>
+<td>レンズに付いた汚れ <span class="badge badge-pro">Pro</span></td>
+<td>汚れ</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="blur">ぼかし</h3>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>検索する言葉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>顔はくっきり、後ろはぼかす <span class="badge badge-basic">Basic</span></td>
+<td>被写界深度</td>
+</tr>
+<tr>
+<td>後ろの明かりを丸くする <span class="badge badge-pro">Pro</span></td>
+<td>ボケ</td>
+</tr>
+<tr>
+<td>速く動いたときの残像 <span class="badge badge-basic">Basic</span></td>
+<td>モーションブラー</td>
+</tr>
+<tr>
+<td>おもちゃのように見せる <span class="badge badge-pro">Pro</span></td>
+<td>ミニチュア</td>
+</tr>
+<tr>
+<td>画面全体をぼかす <span class="badge badge-pro">Pro</span></td>
+<td>ブラー</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3 id="film">色とフィルム</h3>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>検索する言葉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>端を暗くする <span class="badge badge-basic">Basic</span></td>
+<td>ビネット</td>
+</tr>
+<tr>
+<td>フィルムのような粗い粒子 <span class="badge badge-basic">Basic</span></td>
+<td>粒子</td>
+</tr>
+<tr>
+<td>色が少しずれた感じ <span class="badge badge-basic">Basic</span></td>
+<td>色ずれ</td>
+</tr>
+<tr>
+<td>フィルムカメラの色 <span class="badge badge-pro">Pro</span></td>
+<td>フィルム風</td>
+</tr>
+<tr>
+<td>明るい部分と暗い部分を別の色にする <span class="badge badge-pro">Pro</span></td>
+<td>2色</td>
+</tr>
+<tr>
+<td>夜に撮った緑色の画面 <span class="badge badge-pro">Pro</span></td>
+<td>暗視</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="art">絵のように <span class="badge badge-pro">Pro</span></h3>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>やりたいこと</th>
+<th>検索する言葉</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>水彩画、油絵、スケッチ</td>
+<td>画風</td>
+</tr>
+<tr>
+<td>アバターに輪郭線</td>
+<td>輪郭線</td>
+</tr>
+<tr>
+<td>漫画の点々模様</td>
+<td>網点</td>
+</tr>
+<tr>
+<td>四角いピクセル</td>
+<td>ピクセル</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="target">アバターだけ、背景だけにかける <span class="badge badge-pro">Pro</span></h2>
+<p>画風や輪郭線などのエフェクトは、横に表示される対象で、全体、アバター、背景から選びます。「調整」の「詳しく」では、「アバターと背景を別々に」色を変えられます。</p>
+<h2 id="quality">ギザギザした縁を整える</h2>
+<p>ウィンドウのいちばん下の画質で、ジャギー軽減を選びます。オフ、FXAA、SMAA、TAAの順に後ろほどなめらかになりますが、少しぼやけます。シャープを上げると、くっきりします（<span class="badge badge-pro">Pro</span>）。</p>
+<p>空や暗い壁に色の帯が見える場合は、同じ「画質」で「ディザ」を上げます（<span class="badge badge-pro">Pro</span>）。</p>
+<h2 id="reset">最初の状態に戻す</h2>
+<p>エフェクト1つは、右クリックして「初期の値に戻す」を選びます。すべては、ウィンドウの上の<code>⋯</code>で「エフェクトをリセット…」をクリックします。保存したプリセットは残ります。</p>
+<h2 id="trouble">うまくいかないとき</h2>
+<ul>
+<li>背景が透明だと一部のエフェクトが出ない: 透明な背景にはかけられないエフェクトがあります。エフェクトの横の警告を確認してください。</li>
+<li>重くなった: ぼかしと反射は負荷が大きいです。1つずつオフにしてみてください。<a href="92-performance.html">重いとき</a>もご覧ください。</li>
+<li>顔までぼやける: 被写界深度のピントを顔に変えます。</li>
+</ul>
+    </article>
+    <nav class="related" aria-label="関連項目"><h2>関連項目</h2><ul><li><a href="64-lights.html">照明を変える</a></li><li><a href="65-camera.html">カメラを動かす</a></li><li><a href="80-take-photo.html">写真を撮る</a></li></ul></nav>
+    <nav class="pager" aria-label="目次"><a class="prev" href="66-many-cameras.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>複数のカメラで配信する</span></a><a class="next" href="68-several-avatars.html"><small>次へ</small><span>複数のアバターを並べる<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">最終更新: 2026-12-29</p>
+  </main>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#presets">色合いを選ぶ</a></li><li><a href="#grading">明るさと色を調整する</a></li><li><a href="#add">エフェクトを追加する</a></li><li class="sub"><a href="#light">光</a></li><li class="sub"><a href="#blur">ぼかし</a></li><li class="sub"><a href="#film">色とフィルム</a></li><li class="sub"><a href="#art">絵のように Pro</a></li><li><a href="#target">アバターだけ、背景だけにかける Pro</a></li><li><a href="#quality">ギザギザした縁を整える</a></li><li><a href="#reset">最初の状態に戻す</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
+</div>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "af6d0d06f8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">ユーザガイド</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>スタジオを作る</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>画面にエフェクトをかける</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">アップデート</a></li></ul></details><details class="foot-col" open><summary>ユーザガイド<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live ユーザガイド</a></li><li><a href="12-troubleshooting.html">困ったときに解決する</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details><details class="foot-col" open><summary>規約とポリシー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></details><details class="foot-col" open><summary>お知らせとお問い合わせ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/08-camera-effects.html" lang="ko">한국어</a><a href="../en/08-camera-effects.html" lang="en">English</a><a href="../ja/08-camera-effects.html" lang="ja" aria-current="true">日本語</a><a href="../zh/08-camera-effects.html" lang="zh-Hans">简体中文</a></span></p></div>
+  </div>
+</footer>
+</body>
+</html>

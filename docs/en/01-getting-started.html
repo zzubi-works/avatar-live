@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Getting Started — Avatar Live User Guide</title>
-<meta name="description" content="Get up and running by loading your avatar, connecting your tracking devices, and sending your video to a streaming or call app.">
+<title>Avatar Live user guide — Avatar Live User Guide</title>
+<meta name="description" content="Learn how to open your avatar, make it move, and show it on your stream, from the very beginning. New here? Follow the five steps below.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/01-getting-started.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/01-getting-started.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/01-getting-started.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/01-getting-started.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/01-getting-started.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
-<meta property="og:title" content="Getting Started — Avatar Live User Guide">
-<meta property="og:description" content="Get up and running by loading your avatar, connecting your tracking devices, and sending your video to a streaming or call app.">
+<meta property="og:title" content="Avatar Live user guide — Avatar Live User Guide">
+<meta property="og:description" content="Learn how to open your avatar, make it move, and show it on your stream, from the very beginning. New here? Follow the five steps below.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/01-getting-started.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,9 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
 <script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"getting-started": "01-getting-started.html", "installing-and-running": "02-install.html#install", "export-avatar": "02-avatar-exporter.html", "install-the-exporter": "02-avatar-exporter.html#install", "create-an-avatar-file": "02-avatar-exporter.html#export", "updating-your-avatar": "02-avatar-exporter.html#again", "if-exporting-fails": "02-avatar-exporter.html#trouble", "1-open-your-avatar": "03-launcher-and-library.html#open", "2-connect-your-tracking": "30-webcam.html#connect", "3-set-the-background-and-framing": "01-getting-started.html#steps", "4-connect-to-streaming-apps": "09-output.html#choose", "avatar-library": "03-launcher-and-library.html", "start-screen": "03-launcher-and-library.html#start-screen", "choose-startup-devices": "03-launcher-and-library.html#start-devices", "avatar-for-next-launch": "03-launcher-and-library.html#next-start", "switching-avatars-while-running": "03-launcher-and-library.html#switch", "if-startup-fails": "02-install.html#safe-start", "main-screen": "04-main-window.html", "left-menu": "04-main-window.html#hotbar", "using-the-settings-panel": "04-main-window.html#windows", "camera-toolbar": "65-camera.html#bar", "wind-and-gravity-physbones": "38-hair-tail-ears.html#wind", "work-view-and-output-view": "09-output.html#what-is-sent", "common-controls": "05-find-and-undo.html#shortcuts", "editions-and-exiting": "13-license.html#editions"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="doc p-guide">
@@ -45,478 +46,53 @@
   <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>Search this guide</span><kbd>Ctrl K</kbd></button>
 </div></div>
 <div class="guide">
-  <aside class="side" id="side"><nav aria-label="Table of Contents"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>Get started</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html" aria-current="page">Getting Started</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>Your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">Avatar Menu</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>Move your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">Devices</a></li><li><a href="07-motion.html">Motion</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>Build your studio</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">Studio</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>Send it to your stream</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">Output</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>React to your viewers</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">Broadcast</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>Settings</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">Settings</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>Help</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul></details></nav></aside>
+  <aside class="side" id="side"><nav aria-label="Table of Contents"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>Get started</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html" aria-current="page">Avatar Live user guide</a></li><li><a href="02-install.html">Install and open the app</a></li><li><a href="04-main-window.html">Get to know the screen</a></li><li><a href="05-find-and-undo.html">Find and undo settings</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>Your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">Make an avatar file</a></li><li><a href="03-launcher-and-library.html">Open and switch avatars</a></li><li><a href="05-avatar-menu.html">Change outfits and expressions</a></li><li><a href="23-my-expressions.html">Make your own expressions</a></li><li><a href="24-outfits-and-colors.html">Change clothes and colors</a></li><li><a href="25-parts-and-shapes.html">Work with parts and shape keys</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>Move your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">Move with your webcam</a></li><li><a href="31-microphone.html">Move the mouth with your voice</a></li><li><a href="32-iphone.html">Move the face with an iPhone</a></li><li><a href="33-trackers.html">Connect trackers and motion capture</a></li><li><a href="34-vr-face.html">Move the face with a VR headset</a></li><li><a href="35-tune-face.html">Tune expressions and gaze</a></li><li><a href="36-tune-body.html">Tune body and hand movement</a></li><li><a href="37-desk-and-held.html">Desk and held objects</a></li><li><a href="38-hair-tail-ears.html">Move hair, tail, and ears</a></li><li><a href="39-walk.html">Walk around the room</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>Send it to your stream</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">Choose where to send your avatar</a></li><li><a href="41-obs.html">Put your avatar in OBS</a></li><li><a href="42-another-pc.html">Send to another PC</a></li><li><a href="43-virtual-camera.html">Use as a camera in Discord and Zoom</a></li><li><a href="44-discord-share.html">Show your game and avatar on Discord</a></li><li><a href="45-go-live.html">Go live without OBS</a></li><li><a href="46-broadcast-studio.html">Design your stream screen</a></li><li><a href="47-send-motion.html">Send movement to VRChat and other apps</a></li><li><a href="48-desktop-avatar.html">Show your avatar on the desktop</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>React to your viewers</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">Connect your streaming accounts</a></li><li><a href="51-discord-friends.html">React to your Discord friends</a></li><li><a href="09-interactions.html">React to donations and chat</a></li><li><a href="53-donation-goal.html">Show donations and chat on screen</a></li><li><a href="54-roulette-and-dice.html">Roulette and dice</a></li><li><a href="55-voice-and-heart.html">React to your voice and heart rate</a></li><li><a href="09-node-editor.html">Build your own with nodes</a></li><li><a href="09-session.html">Stream with a faraway friend on one screen</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>Build your studio</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">Save and switch scenes</a></li><li><a href="61-background.html">Change the background</a></li><li><a href="08-rooms.html">Step into a room</a></li><li><a href="63-objects.html">Place things, text, and screens</a></li><li><a href="64-lights.html">Change the lighting</a></li><li><a href="65-camera.html">Move the camera</a></li><li><a href="66-many-cameras.html">Stream with several cameras</a></li><li><a href="08-camera-effects.html">Add screen effects</a></li><li><a href="68-several-avatars.html">Stand several avatars together</a></li><li><a href="69-live-deco.html">Decorate the screen</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>Poses and motion</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">Make a pose</a></li><li><a href="71-pose-library.html">Import and use pose files</a></li><li><a href="72-motion-start.html">Start making dances and motions</a></li><li><a href="73-motion-edit.html">Polish your motion</a></li><li><a href="74-motion-play.html">Play and export motions</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>Photos and videos</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">Take a photo</a></li><li><a href="81-record.html">Record videos and animations</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>Settings</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">Change the language and look</a></li><li><a href="91-hotkeys.html">Hotkeys and Stream Deck</a></li><li><a href="92-performance.html">Keep things light when it&#x27;s slow</a></li><li><a href="93-updates-and-backup.html">Update and back up</a></li><li><a href="94-ai.html">Ask your AI to do it</a></li><li><a href="95-web-companion.html">Control with a browser or MIDI</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>Help</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></details></nav></aside>
   <div class="side-shade" data-side-close></div>
   <main id="main" class="page">
     <article class="text">
-      <header class="page-head"><h1 id="getting-started">Getting Started</h1></header>
-      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#installing-and-running">Installing and Running</a></li><li><a href="#export-avatar">Export Avatar</a></li><li class="sub"><a href="#install-the-exporter">Install the Exporter</a></li><li class="sub"><a href="#create-an-avatar-file">Create an Avatar File</a></li><li class="sub"><a href="#updating-your-avatar">Updating Your Avatar</a></li><li class="sub"><a href="#if-exporting-fails">If Exporting Fails</a></li><li><a href="#1-open-your-avatar">1. Open Your Avatar</a></li><li><a href="#2-connect-your-tracking">2. Connect Your Tracking</a></li><li><a href="#3-set-the-background-and-framing">3. Set the Background and Framing</a></li><li><a href="#4-connect-to-streaming-apps">4. Connect to Streaming Apps</a></li><li><a href="#avatar-library">Avatar Library</a></li><li class="sub"><a href="#start-screen">Start Screen</a></li><li class="sub"><a href="#choose-startup-devices">Choose Startup Devices</a></li><li class="sub"><a href="#avatar-for-next-launch">Avatar for Next Launch</a></li><li class="sub"><a href="#switching-avatars-while-running">Switching Avatars While Running</a></li><li class="sub"><a href="#if-startup-fails">If Startup Fails</a></li><li><a href="#main-screen">Main Screen</a></li><li class="sub"><a href="#left-menu">Left Menu</a></li><li class="sub"><a href="#using-the-settings-panel">Using the Settings Panel</a></li><li class="sub"><a href="#camera-toolbar">Camera Toolbar</a></li><li class="sub"><a href="#work-view-and-output-view">Work View and Output View</a></li><li class="sub"><a href="#common-controls">Common Controls</a></li><li><a href="#editions-and-exiting">Editions and Exiting</a></li></ul></details><p>Get up and running by loading your avatar, connecting your tracking devices, and sending your video to a streaming or call app.</p>
-<h2 id="installing-and-running">Installing and Running</h2>
+      <header class="page-head"><h1 id="avatar-live-user-guide">Avatar Live user guide</h1></header>
+      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#steps">Start in five steps</a></li><li><a href="#topics">Find what you want to do</a></li></ul></details><p>Learn how to open your avatar, make it move, and show it on your stream, from the very beginning. New here? Follow the five steps below.</p>
+<h2 id="steps">Start in five steps</h2>
 <ol class="steps">
-<li>Download the Avatar Live ZIP file from your BOOTH purchase history.</li>
-<li>Extract all files to a folder of your choice.</li>
-<li>Run <code>AvatarLive.exe</code> inside that folder.</li>
-<li>On the activation screen, enter the code provided with your purchase and click Activate.</li>
+<li>
+<p><a href="02-install.html">Install and open the app</a></p>
+<p>Unzip the file you got from BOOTH and enter your order number.</p>
+</li>
+<li>
+<p><a href="03-launcher-and-library.html">Open your avatar</a></p>
+<p>Drag a <code>.vavatar</code> or <code>.vrm</code> file onto the window. If you only have a Unity project, <a href="02-avatar-exporter.html">make an avatar file</a> first.</p>
+</li>
+<li>
+<p><a href="30-webcam.html">Move it with your webcam</a></p>
+<p>Turn on your webcam and recenter the avatar.</p>
+</li>
+<li>
+<p><a href="61-background.html">Choose a background and lights</a></p>
+<p>Pick a room or a background, then set the mood with <a href="64-lights.html">lights</a>.</p>
+</li>
+<li>
+<p><a href="09-output.html">Show it on your stream</a></p>
+<p>Send it where you want, such as OBS, Discord, or CHZZK.</p>
+</li>
 </ol>
-<p>Windows 10 or 11 (64-bit) and a DirectX 11-compatible graphics card are required. Prepare a webcam to track your face and hands, and a microphone if you want your voice to move the avatar's mouth.</p>
-<h2 id="export-avatar">Export Avatar</h2>
-<p>Convert an avatar from your Unity project into a <code>.vavatar</code> file for Avatar Live. If you already have a <code>.vavatar</code> or <code>.vrm</code> file, skip ahead to <a href="#1-open-your-avatar">1. Open Your Avatar</a>.</p>
-<h3 id="install-the-exporter">Install the Exporter</h3>
-<ol class="steps">
-<li>Click the button below to add the repository to VCC or ALCOM, then confirm when the prompt appears.</li>
-<li>Add Curious Bobby - Avatar Exporter to your avatar project.</li>
-<li>Open that project in Unity.</li>
-</ol>
-<p><a class="btn btn-primary" href="vcc://vpm/addRepo?url=https%3A%2F%2Fraw.githubusercontent.com%2Fzzubi-works%2Favatar-exporter%2Fmain%2Findex.json">Add to VCC · ALCOM</a></p>
 
-<p>If the button does not open VCC, copy the URL below and paste it under Settings → Packages → Add Repository.</p>
-<div class="code"><pre><code class="language-text">https://raw.githubusercontent.com/zzubi-works/avatar-exporter/main/index.json
-</code></pre><button class="copy" type="button" data-copy data-done="Copied">Copy</button></div>
-<p>If you downloaded a <code>.unitypackage</code> instead, import it in Unity via Assets → Import Package → Custom Package….</p>
-<h3 id="create-an-avatar-file">Create an Avatar File</h3>
-<ol class="steps">
-<li>In Unity's top menu bar, open Curious Bobby → Avatar Exporter.</li>
-<li>Drag your avatar from the Hierarchy into the Avatar field.</li>
-<li>Set the display name and output folder.</li>
-<li>Click Export .vavatar.</li>
-<li>When the export finishes, click Show File to open the folder containing the exported file.</li>
-<li>Load that file via Open Avatar… in Avatar Live.</li>
-</ol>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Field</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Avatar</td>
-<td>Chooses the character to export.</td>
-</tr>
-<tr>
-<td>Display name</td>
-<td>Sets the name shown in Avatar Live's avatar list.</td>
-</tr>
-<tr>
-<td>Expression clips</td>
-<td>Includes selected expression animations. You can still export without any.</td>
-</tr>
-<tr>
-<td>Output folder</td>
-<td>Chooses where the exported <code>.vavatar</code> file is saved.</td>
-</tr>
-<tr>
-<td>Export .vavatar</td>
-<td>Builds the <code>.vavatar</code> file from the selected avatar.</td>
-</tr>
-<tr>
-<td>Show File</td>
-<td>Opens the folder containing the exported file.</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="updating-your-avatar">Updating Your Avatar</h3>
-<p>After changing outfits, hair, or other parts in Unity, export the same avatar again. Load the new file in Avatar Live to apply your updated look right away.</p>
-<h3 id="if-exporting-fails">If Exporting Fails</h3>
-<ul>
-<li>Make sure the avatar itself has no errors in Unity.</li>
-<li>Check that your authoring tools and Avatar Exporter are up to date, then export again.</li>
-<li>If the file exports but parts appear pink or missing, check the materials, shaders, and active state of those parts in the original Unity project.</li>
-</ul>
-<p>Permitted streaming and sharing uses for avatars, outfits, and props follow each creator's terms. See <a href="13-license.html#avatars-and-props">Avatars and Props</a> for details.</p>
-<h2 id="1-open-your-avatar">1. Open Your Avatar</h2>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/en/guide-launcher.webp?v=f59c701a79" aria-label="View larger: Start screen for choosing an avatar and startup devices"><img src="../assets/shots/en/guide-launcher.webp?v=f59c701a79" srcset="../assets/shots/en/guide-launcher@960.webp?v=b1cdc69783 960w, ../assets/shots/en/guide-launcher.webp?v=f59c701a79 1920w" sizes="(max-width: 780px) 92vw, 740px" width="1920" height="1080" alt="Start screen for choosing an avatar and startup devices" loading="lazy" decoding="async"></a><figcaption>Start screen for choosing an avatar and startup devices</figcaption></figure>
-<ol class="steps">
-<li>Click Open Avatar… or drag and drop your avatar file onto the window.</li>
-<li>Select the character you want to use from the avatar list.</li>
-<li>Click Start Avatar Live. If a scene list appears, pick the scene you want to start in.</li>
-</ol>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>File type</th>
-<th>How to open it</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>.vavatar</code></td>
-<td>Open directly.</td>
-</tr>
-<tr>
-<td><code>.vrm</code></td>
-<td>Open directly. Both VRM 0.x and 1.0 are supported.</td>
-</tr>
-<tr>
-<td>Unity avatar project</td>
-<td>Export a <code>.vavatar</code> file with <a href="#export-avatar">Export Avatar</a>, then open it.</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="2-connect-your-tracking">2. Connect Your Tracking</h2>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/en/guide-devices.webp?v=76f9a728c5" aria-label="View larger: Devices panel for enabling your webcam and microphone"><img src="../assets/shots/en/guide-devices.webp?v=76f9a728c5" width="499" height="918" alt="Devices panel for enabling your webcam and microphone" loading="lazy" decoding="async"></a><figcaption>Devices panel for enabling your webcam and microphone</figcaption></figure>
-<ol class="steps">
-<li>Open Devices from the left menu.</li>
-<li>Pick your camera from the webcam list and turn on its switch.</li>
-<li>Look straight at the screen and click Recenter.</li>
-<li>To move the mouth with your voice, pick a microphone and turn on its switch as well.</li>
-</ol>
-<p>For iPhone or external trackers, see <a href="06-devices.html">Devices</a>.</p>
-<h2 id="3-set-the-background-and-framing">3. Set the Background and Framing</h2>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/en/guide-main.webp?v=c64515d261" aria-label="View larger: Main screen showing the sidebar menu and avatar together"><img src="../assets/shots/en/guide-main.webp?v=c64515d261" srcset="../assets/shots/en/guide-main@960.webp?v=1dfb61b008 960w, ../assets/shots/en/guide-main.webp?v=c64515d261 1420w" sizes="(max-width: 780px) 92vw, 740px" width="1420" height="1080" alt="Main screen showing the sidebar menu and avatar together" loading="lazy" decoding="async"></a><figcaption>Main screen showing the sidebar menu and avatar together</figcaption></figure>
-<ul>
-<li>Outfits and expressions: Pick them in Avatar Menu on the left.</li>
-<li>Face and hand movement: Fine-tune them in Motion.</li>
-<li>Background and lighting: Configure them in Studio.</li>
-<li>Framing: Pick Face, Upper Body, or Full Body on the bottom camera toolbar.</li>
-</ul>
-<p>Press F1 to hide the menus and view only the avatar. Press F1 again to bring them back.</p>
-<h2 id="4-connect-to-streaming-apps">4. Connect to Streaming Apps</h2>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>What you want to do</th>
-<th>Where to open</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Add your avatar to OBS on this PC</td>
-<td><a href="09-output.html#spout2">Spout2</a></td>
-</tr>
-<tr>
-<td>Send video to OBS on another PC</td>
-<td><a href="09-output.html#ndi">NDI</a></td>
-</tr>
-<tr>
-<td>Use your avatar as a camera in Discord or Zoom</td>
-<td><a href="09-output.html#virtual-camera">Virtual Camera</a></td>
-</tr>
-<tr>
-<td>Send avatar arms and expressions to VRChat</td>
-<td><a href="09-output.html#vrchat-osc">VRChat OSC</a></td>
-</tr>
-<tr>
-<td>Share a game and your avatar together</td>
-<td><a href="09-output.html#screen-share">Screen Share</a></td>
-</tr>
-<tr>
-<td>Stream together with a friend's avatar</td>
-<td><a href="09-broadcast.html#remote-collaboration">Remote Collaboration</a></td>
-</tr>
-<tr>
-<td>Make your avatar react to viewer events</td>
-<td><a href="09-broadcast.html">Broadcast</a></td>
-</tr>
-</tbody>
-</table></div>
-<p>Before going live, check the actual feed in OBS or on the receiving app. Your working view and your output camera framing can differ.</p>
-<h2 id="avatar-library">Avatar Library</h2>
-<p>Manage your avatar files, pick a character, and choose your starting scene.</p>
-<h3 id="start-screen">Start Screen</h3>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/en/guide-launcher.webp?v=f59c701a79" aria-label="View larger: Avatar list and startup options on the start screen"><img src="../assets/shots/en/guide-launcher.webp?v=f59c701a79" srcset="../assets/shots/en/guide-launcher@960.webp?v=b1cdc69783 960w, ../assets/shots/en/guide-launcher.webp?v=f59c701a79 1920w" sizes="(max-width: 780px) 92vw, 740px" width="1920" height="1080" alt="Avatar list and startup options on the start screen" loading="lazy" decoding="async"></a><figcaption>Avatar list and startup options on the start screen</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Button or item</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Open Avatar…</td>
-<td>Adds a <code>.vavatar</code> or <code>.vrm</code> file to the list. You can also drag and drop files onto the window.</td>
-</tr>
-<tr>
-<td>Recent</td>
-<td>Shows recently used avatars.</td>
-</tr>
-<tr>
-<td>Folder</td>
-<td>Shows avatar files in your chosen avatar folder.</td>
-</tr>
-<tr>
-<td>Imported</td>
-<td>Shows avatars imported into the library.</td>
-</tr>
-<tr>
-<td>Avatar thumbnail</td>
-<td>Selects the character to launch with.</td>
-</tr>
-<tr>
-<td>Set as default</td>
-<td>Marks the character to load when starting with the default avatar.</td>
-</tr>
-<tr>
-<td>Preview</td>
-<td>Lets you inspect the selected character before launching.</td>
-</tr>
-<tr>
-<td>Scene list</td>
-<td>Chooses which Studio scene to load on startup.</td>
-</tr>
-<tr>
-<td>Start Avatar Live</td>
-<td>Opens the main screen with the chosen avatar and scene.</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="choose-startup-devices">Choose Startup Devices</h3>
-<figure class="fig square"><a class="zoom" href="../assets/shots/en/guide-launcher-start.webp?v=6d915ea08b" aria-label="View larger: Camera, microphone, and launch controls on the start screen"><img src="../assets/shots/en/guide-launcher-start.webp?v=6d915ea08b" width="915" height="990" alt="Camera, microphone, and launch controls on the start screen" loading="lazy" decoding="async"></a><figcaption>Camera, microphone, and launch controls on the start screen</figcaption></figure>
-<ul>
-<li>Camera: Turn on the switch to start the selected webcam automatically on launch.</li>
-<li>Microphone: Turn on to begin microphone lip sync automatically on launch.</li>
-<li>Face and hands: Pick the tracking method for each body part. You can change these later in Devices.</li>
-</ul>
-<h3 id="avatar-for-next-launch">Avatar for Next Launch</h3>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Startup option</th>
-<th>Behavior on next launch</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Ask every time</td>
-<td>Opens the start screen so you can pick an avatar.</td>
-</tr>
-<tr>
-<td>Last used</td>
-<td>Launches directly with the last avatar you used.</td>
-</tr>
-<tr>
-<td>Default avatar</td>
-<td>Launches directly with the avatar marked as default.</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="switching-avatars-while-running">Switching Avatars While Running</h3>
-<figure class="fig square"><a class="zoom" href="../assets/shots/en/guide-avatar-library.webp?v=8fa602b287" aria-label="View larger: Avatar library opened from the main screen"><img src="../assets/shots/en/guide-avatar-library.webp?v=8fa602b287" width="895" height="800" alt="Avatar library opened from the main screen" loading="lazy" decoding="async"></a><figcaption>Avatar library opened from the main screen</figcaption></figure>
-<ol class="steps">
-<li>Click your avatar's name in the top-left corner.</li>
-<li>Select the avatar you want to switch to from the list.</li>
-<li>Click Add an avatar file… to import a new file.</li>
-</ol>
-<p>Use this list to swap out the active avatar. To place multiple characters in the same scene, use <a href="08-scene.html#multiple-avatars-pro">Studio › Multiple Avatars (Pro)</a>.</p>
-<h3 id="if-startup-fails">If Startup Fails</h3>
-<p>Hold Shift while launching Avatar Live to open Safe Start, which leaves your webcam and microphone off. Once you have checked for device conflicts, turn them back on one by one in Devices.</p>
-<h2 id="main-screen">Main Screen</h2>
-<p>Pick settings from the panel on the left and watch your avatar update in the center view.</p>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/en/guide-main.webp?v=c64515d261" aria-label="View larger: Main screen layout"><img src="../assets/shots/en/guide-main.webp?v=c64515d261" srcset="../assets/shots/en/guide-main@960.webp?v=1dfb61b008 960w, ../assets/shots/en/guide-main.webp?v=c64515d261 1420w" sizes="(max-width: 780px) 92vw, 740px" width="1420" height="1080" alt="Main screen layout" loading="lazy" decoding="async"></a><figcaption>Main screen layout</figcaption></figure>
-<h3 id="left-menu">Left Menu</h3>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Menu</th>
-<th>What you can do</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><a href="05-avatar-menu.html">Avatar Menu</a></td>
-<td>Toggle outfits, expressions, hand gestures, and saved poses.</td>
-</tr>
-<tr>
-<td><a href="06-devices.html">Devices</a></td>
-<td>Connect webcams, microphones, iPhones, and trackers.</td>
-</tr>
-<tr>
-<td><a href="07-motion.html">Motion</a></td>
-<td>Adjust face, body, hand, and held-controller movement.</td>
-</tr>
-<tr>
-<td><a href="08-scene.html">Studio</a></td>
-<td>Set up backgrounds, lighting, rooms, objects, avatars, studio cameras, photos, and recordings.</td>
-</tr>
-<tr>
-<td><a href="09-output.html">Output</a></td>
-<td>Configure OBS output, Virtual camera, VRChat OSC, and Screen share.</td>
-</tr>
-<tr>
-<td><a href="09-broadcast.html">Broadcast</a></td>
-<td>Set up Twitch, CHZZK, SOOP, and Discord reactions, plus remote collaboration sessions.</td>
-</tr>
-<tr>
-<td><a href="10-settings.html">Settings</a></td>
-<td>Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, and Updates.</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="using-the-settings-panel">Using the Settings Panel</h3>
-<ul>
-<li>Card title: Click to expand or collapse detailed controls.</li>
-<li>Switch: Turns a feature on or off independently of expanding its card.</li>
-<li>Pin: Keeps the settings panel open even when you click outside it.</li>
-<li>Drawer width: Drag the outer edge of the panel to resize it, or double-click the edge to restore the default width.</li>
-<li>Reset this value to its default (<code>↺</code>): Click the <code>↺</code> button beside a slider, switch, or dropdown to reset that single value.</li>
-<li>Number fields: Type an exact value or drag the slider next to it.</li>
-<li>Drag card titles: Reorder cards to keep the ones you use most at the top.</li>
-<li>Top magnifying glass (<code>Ctrl+F</code>): Opens Find settings so you can search by name and jump straight to a setting.</li>
-</ul>
-<h3 id="camera-toolbar">Camera Toolbar</h3>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/en/guide-camera-toolbar.webp?v=e35e0a67bc" aria-label="View larger: Bottom camera toolbar and framing controls"><img src="../assets/shots/en/guide-camera-toolbar.webp?v=e35e0a67bc" width="520" height="1080" alt="Bottom camera toolbar and framing controls" loading="lazy" decoding="async"></a><figcaption>Bottom camera toolbar and framing controls</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Control</th>
-<th>What it changes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Face, Upper Body, Full Body</td>
-<td>Frames the selected avatar at the chosen shot size.</td>
-</tr>
-<tr>
-<td>Saved views</td>
-<td>Returns the camera to a saved position and angle.</td>
-</tr>
-<tr>
-<td>Save current view</td>
-<td>Saves the current camera framing.</td>
-</tr>
-<tr>
-<td>Lock the camera</td>
-<td>Prevents mouse input from moving the camera while the avatar keeps moving.</td>
-</tr>
-<tr>
-<td>Field of view</td>
-<td>Lower values zoom in tightly on the avatar; higher values show more of the surroundings.</td>
-</tr>
-<tr>
-<td>Fixed, Free, Orbit</td>
-<td>Changes how the mouse moves the camera in the work view.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Scrolling the mouse wheel over the settings panel scrolls the controls; scrolling over the avatar view changes the camera distance. Hold <code>Alt + right-drag</code> to zoom smoothly without scroll-wheel steps (drag right or down to zoom in; drag left or up to zoom out).</p>
-<h4 id="wind-and-gravity-physbones">Wind and Gravity (PhysBones)</h4>
-<p>Open the camera settings on the bottom camera toolbar to find Wind and gravity (PhysBones). Use it to add a gentle breeze to hair and clothing for photos or videos, or add extra downward pull so upright hair drapes naturally. It is off by default.</p>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/en/guide-pb-wind.webp?v=32806b4347" aria-label="View larger: Wind and gravity (PhysBones) in camera settings"><img src="../assets/shots/en/guide-pb-wind.webp?v=32806b4347" width="520" height="1080" alt="Wind and gravity (PhysBones) in camera settings" loading="lazy" decoding="async"></a><figcaption>Wind and gravity (PhysBones) in camera settings</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Control</th>
-<th>What it changes</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Wind strength</td>
-<td>Higher values push PhysBones further in the wind direction. 0% means no wind.</td>
-</tr>
-<tr>
-<td>Wind direction</td>
-<td>Direction the wind blows relative to the avatar (0° back, 90° left, 180° front, 270° right).</td>
-</tr>
-<tr>
-<td>Wind slope</td>
-<td>Tilts the wind direction upward or downward.</td>
-</tr>
-<tr>
-<td>Gusts · Gust speed</td>
-<td>At 0%, wind pressure stays steady; higher values make it swell and ebb in waves.</td>
-</tr>
-<tr>
-<td>Extra gravity</td>
-<td>Pulls PhysBones further downward on top of their built-in gravity.</td>
-</tr>
-<tr>
-<td>Pick PhysBones in the view</td>
-<td>Overlays PhysBone lines on the avatar so you can pick directly which parts react to wind.</td>
-</tr>
-<tr>
-<td>PhysBones in the wind</td>
-<td>Toggle wind and gravity on or off by name, or click All on to restore every bone.</td>
-</tr>
-</tbody>
-</table></div>
-<p>When Pick PhysBones in the view is active, bones affected by wind appear in cyan and excluded bones appear in coral. Click a bone to toggle it, or click and drag across multiple bones to toggle them together, then press <code>Done</code> or <code>Esc</code> to finish. You can exclude parts such as chests or ears where wind looks unnatural, and your selections save automatically. Wind does not affect PhysBones you are grabbing with the mouse or holding in a fixed pose.</p>
-<h3 id="work-view-and-output-view">Work View and Output View</h3>
-<div class="table many" tabindex="0"><table>
-<thead>
-<tr>
-<th>View</th>
-<th>Who sees it</th>
-<th>What happens when you move it</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-name="
+<h2 id="topics">Find what you want to do</h2>
+<div class="topics"><section class="topic"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="48" height="48" alt="" decoding="async"><h2>Get started</h2><ul><li><a href="02-install.html">Install and open the app</a></li><li><a href="04-main-window.html">Get to know the screen</a></li><li><a href="05-find-and-undo.html">Find and undo settings</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="48" height="48" alt="" decoding="async"><h2>Your avatar</h2><ul><li><a href="02-avatar-exporter.html">Make an avatar file</a></li><li><a href="03-launcher-and-library.html">Open and switch avatars</a></li><li><a href="05-avatar-menu.html">Change outfits and expressions</a></li><li><a href="23-my-expressions.html">Make your own expressions</a></li><li><a href="24-outfits-and-colors.html">Change clothes and colors</a></li><li><a href="25-parts-and-shapes.html">Work with parts and shape keys</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="48" height="48" alt="" decoding="async"><h2>Move your avatar</h2><ul><li><a href="30-webcam.html">Move with your webcam</a></li><li><a href="31-microphone.html">Move the mouth with your voice</a></li><li><a href="32-iphone.html">Move the face with an iPhone</a></li><li><a href="33-trackers.html">Connect trackers and motion capture</a></li><li><a href="34-vr-face.html">Move the face with a VR headset</a></li><li><a href="35-tune-face.html">Tune expressions and gaze</a></li><li><a href="36-tune-body.html">Tune body and hand movement</a></li><li><a href="37-desk-and-held.html">Desk and held objects</a></li><li><a href="38-hair-tail-ears.html">Move hair, tail, and ears</a></li><li><a href="39-walk.html">Walk around the room</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="48" height="48" alt="" decoding="async"><h2>Send it to your stream</h2><ul><li><a href="09-output.html">Choose where to send your avatar</a></li><li><a href="41-obs.html">Put your avatar in OBS</a></li><li><a href="42-another-pc.html">Send to another PC</a></li><li><a href="43-virtual-camera.html">Use as a camera in Discord and Zoom</a></li><li><a href="44-discord-share.html">Show your game and avatar on Discord</a></li><li><a href="45-go-live.html">Go live without OBS</a></li><li><a href="46-broadcast-studio.html">Design your stream screen</a></li><li><a href="47-send-motion.html">Send movement to VRChat and other apps</a></li><li><a href="48-desktop-avatar.html">Show your avatar on the desktop</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="48" height="48" alt="" decoding="async"><h2>React to your viewers</h2><ul><li><a href="50-connect-channels.html">Connect your streaming accounts</a></li><li><a href="51-discord-friends.html">React to your Discord friends</a></li><li><a href="09-interactions.html">React to donations and chat</a></li><li><a href="53-donation-goal.html">Show donations and chat on screen</a></li><li><a href="54-roulette-and-dice.html">Roulette and dice</a></li><li><a href="55-voice-and-heart.html">React to your voice and heart rate</a></li><li><a href="09-node-editor.html">Build your own with nodes</a></li><li><a href="09-session.html">Stream with a faraway friend on one screen</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="48" height="48" alt="" decoding="async"><h2>Build your studio</h2><ul><li><a href="60-scenes.html">Save and switch scenes</a></li><li><a href="61-background.html">Change the background</a></li><li><a href="08-rooms.html">Step into a room</a></li><li><a href="63-objects.html">Place things, text, and screens</a></li><li><a href="64-lights.html">Change the lighting</a></li><li><a href="65-camera.html">Move the camera</a></li><li><a href="66-many-cameras.html">Stream with several cameras</a></li><li><a href="08-camera-effects.html">Add screen effects</a></li><li><a href="68-several-avatars.html">Stand several avatars together</a></li><li><a href="69-live-deco.html">Decorate the screen</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="48" height="48" alt="" decoding="async"><h2>Poses and motion</h2><ul><li><a href="70-pose.html">Make a pose</a></li><li><a href="71-pose-library.html">Import and use pose files</a></li><li><a href="72-motion-start.html">Start making dances and motions</a></li><li><a href="73-motion-edit.html">Polish your motion</a></li><li><a href="74-motion-play.html">Play and export motions</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="48" height="48" alt="" decoding="async"><h2>Photos and videos</h2><ul><li><a href="80-take-photo.html">Take a photo</a></li><li><a href="81-record.html">Record videos and animations</a></li></ul></section><section class="topic"><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="48" height="48" alt="" decoding="async"><h2>Settings</h2><ul><li><a href="10-settings.html">Change the language and look</a></li><li><a href="91-hotkeys.html">Hotkeys and Stream Deck</a></li><li><a href="92-performance.html">Keep things light when it&#x27;s slow</a></li><li><a href="93-updates-and-backup.html">Update and back up</a></li><li><a href="94-ai.html">Ask your AI to do it</a></li><li><a href="95-web-companion.html">Control with a browser or MIDI</a></li></ul></section><section class="topic"><span class="appicon lineicon" style="width:48px;height:48px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><h2>Help</h2><ul><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></section></div>
 
-View">Scene view</td>
-<td data-name="Who sees it">Your workspace view while editing</td>
-<td data-name="What happens when you move it">Moves your editing viewpoint. If Scene view is selected as the output target, your stream view moves with it.</td>
-</tr>
-<tr>
-<td data-name="
-
-View">Studio camera</td>
-<td data-name="Who sees it">Viewers watching the chosen output camera</td>
-<td data-name="What happens when you move it">Framing follows that studio camera's own settings.</td>
-</tr>
-</tbody>
-</table></div>
-<p>To edit lighting or props without disturbing your live framing, set a <a href="08-scene.html#camera-pro">Studio camera</a> as your output target.</p>
-<h3 id="common-controls">Common Controls</h3>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Control</th>
-<th>Result</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>F1</td>
-<td>Hides the UI menus. Press again to show them.</td>
-</tr>
-<tr>
-<td>Alt + right-drag</td>
-<td>Zooms the camera smoothly without wheel steps.</td>
-</tr>
-<tr>
-<td>Ctrl+S</td>
-<td>Saves the current scene.</td>
-</tr>
-<tr>
-<td>Ctrl+Z · Ctrl+Y</td>
-<td>Undoes or redoes supported edits across posing, placement, lighting, and effects.</td>
-</tr>
-<tr>
-<td>Ctrl+F</td>
-<td>Opens Find settings to search menus and controls.</td>
-</tr>
-<tr>
-<td>Top Reset button</td>
-<td>Resets tracking, hand poses, and physics.</td>
-</tr>
-<tr>
-<td>Bottom-left power button</td>
-<td>Exits Avatar Live.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Reset all affects a wider range of settings, including outfits and avatar position. If your hair simply got tangled, try the regular Reset button first.</p>
-<h2 id="editions-and-exiting">Editions and Exiting</h2>
-<p>Basic is for personal, private use, while Pro is for streaming, publishing videos, and commercial use. See <a href="13-license.html">Editions and Licenses</a> to compare editions.</p>
-<p>Use the power button at the bottom left to quit the app. If the window's Close button (<code>X</code>) is set to hide to the system tray, closing the window leaves your output running in the background. You can change the <code>X</code> button behavior in Settings → Window.</p>
+<p>If you don't see what you need, type a button name or a symptom in the search box at the top. When something isn't working, see <a href="12-troubleshooting.html">Troubleshooting</a>.</p>
     </article>
-    
-    <nav class="pager" aria-label="Table of Contents"><i></i><a class="next" href="05-avatar-menu.html"><small>Next</small><span>Avatar Menu<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <nav class="related" aria-label="See also"><h2>See also</h2><ul><li><a href="02-install.html">Install and open the app</a></li><li><a href="30-webcam.html">Move with your webcam</a></li><li><a href="41-obs.html">Put your avatar in OBS</a></li></ul></nav>
+    <nav class="pager" aria-label="Table of Contents"><i></i><a class="next" href="02-install.html"><small>Next</small><span>Install and open the app<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">Last updated: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#installing-and-running">Installing and Running</a></li><li><a href="#export-avatar">Export Avatar</a></li><li class="sub"><a href="#install-the-exporter">Install the Exporter</a></li><li class="sub"><a href="#create-an-avatar-file">Create an Avatar File</a></li><li class="sub"><a href="#updating-your-avatar">Updating Your Avatar</a></li><li class="sub"><a href="#if-exporting-fails">If Exporting Fails</a></li><li><a href="#1-open-your-avatar">1. Open Your Avatar</a></li><li><a href="#2-connect-your-tracking">2. Connect Your Tracking</a></li><li><a href="#3-set-the-background-and-framing">3. Set the Background and Framing</a></li><li><a href="#4-connect-to-streaming-apps">4. Connect to Streaming Apps</a></li><li><a href="#avatar-library">Avatar Library</a></li><li class="sub"><a href="#start-screen">Start Screen</a></li><li class="sub"><a href="#choose-startup-devices">Choose Startup Devices</a></li><li class="sub"><a href="#avatar-for-next-launch">Avatar for Next Launch</a></li><li class="sub"><a href="#switching-avatars-while-running">Switching Avatars While Running</a></li><li class="sub"><a href="#if-startup-fails">If Startup Fails</a></li><li><a href="#main-screen">Main Screen</a></li><li class="sub"><a href="#left-menu">Left Menu</a></li><li class="sub"><a href="#using-the-settings-panel">Using the Settings Panel</a></li><li class="sub"><a href="#camera-toolbar">Camera Toolbar</a></li><li class="sub"><a href="#work-view-and-output-view">Work View and Output View</a></li><li class="sub"><a href="#common-controls">Common Controls</a></li><li><a href="#editions-and-exiting">Editions and Exiting</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#steps">Start in five steps</a></li><li><a href="#topics">Find what you want to do</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "3eff8754a8"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "af6d0d06f8"}</script>
 <footer class="foot">
   <div class="foot-in">
     
     <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">User Guide</a></nav>
-    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#editions">Editions</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">Updates</a></li></ul></details><details class="foot-col" open><summary>User Guide<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul></details><details class="foot-col" open><summary>Terms and Policies<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul></details><details class="foot-col" open><summary>News and Contact<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#editions">Editions</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">Updates</a></li></ul></details><details class="foot-col" open><summary>User Guide<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live user guide</a></li><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></details><details class="foot-col" open><summary>Terms and Policies<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul></details><details class="foot-col" open><summary>News and Contact<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
     <div class="foot-fine"><p>AVATAR LIVE is not an official product of VRChat Inc. and is not affiliated with VRChat Inc. VRChat is a trademark of VRChat Inc.</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/01-getting-started.html" lang="ko">한국어</a><a href="../en/01-getting-started.html" lang="en" aria-current="true">English</a><a href="../ja/01-getting-started.html" lang="ja">日本語</a><a href="../zh/01-getting-started.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
 </footer>

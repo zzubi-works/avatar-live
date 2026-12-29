@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>問題解決 — Avatar Live ユーザガイド</title>
-<meta name="description" content="当てはまる症状から確認してください。設定が見つかりにくいときは、上部の虫眼鏡（Ctrl+F）から名前で検索できます。">
+<title>困ったときに解決する — Avatar Live ユーザガイド</title>
+<meta name="description" content="症状を選んで、上から順に試してください。設定の場所がわからないときは、アプリでCtrl+Fを押して名前で探します。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/12-troubleshooting.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/12-troubleshooting.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/12-troubleshooting.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/12-troubleshooting.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/12-troubleshooting.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
-<meta property="og:title" content="問題解決 — Avatar Live ユーザガイド">
-<meta property="og:description" content="当てはまる症状から確認してください。設定が見つかりにくいときは、上部の虫眼鏡（Ctrl+F）から名前で検索できます。">
+<meta property="og:title" content="困ったときに解決する — Avatar Live ユーザガイド">
+<meta property="og:description" content="症状を選んで、上から順に試してください。設定の場所がわからないときは、アプリでCtrl+Fを押して名前で探します。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ja/12-troubleshooting.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ja.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,9 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
 <script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"問題解決": "12-troubleshooting.html", "起動とアバター": "12-troubleshooting.html#start", "顔と手": "12-troubleshooting.html#tracking", "obsと映像出力": "12-troubleshooting.html#output", "画面共有": "12-troubleshooting.html#share", "リモートコラボ配信": "12-troubleshooting.html#session", "配信連携がうまくいかないとき": "12-troubleshooting.html#broadcast", "画面が重いぼやけるとき": "12-troubleshooting.html#slow", "解決しない場合": "12-troubleshooting.html#report", "サポート範囲": "12-troubleshooting.html#support"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="doc p-guide">
@@ -45,201 +46,185 @@
   <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>ガイドを検索</span><kbd>Ctrl K</kbd></button>
 </div></div>
 <div class="guide">
-  <aside class="side" id="side"><nav aria-label="目次"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>はじめに</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">はじめに</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>アバター</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">アバターメニュー</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>顔と体を動かす</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">デバイス</a></li><li><a href="07-motion.html">動き</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>スタジオを作る</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">スタジオ</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>配信に映す</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">出力</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>視聴者に反応する</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">配信</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>設定</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">設定</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>ヘルプ</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html" aria-current="page">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details></nav></aside>
+  <aside class="side" id="side"><nav aria-label="目次"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>はじめに</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live ユーザガイド</a></li><li><a href="02-install.html">インストールして起動する</a></li><li><a href="04-main-window.html">画面の見方を知る</a></li><li><a href="05-find-and-undo.html">設定を探す・元に戻す</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>アバター</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">アバターファイルを作成する</a></li><li><a href="03-launcher-and-library.html">アバターを開く・切り替える</a></li><li><a href="05-avatar-menu.html">衣装と表情を変える</a></li><li><a href="23-my-expressions.html">自分の表情を作る</a></li><li><a href="24-outfits-and-colors.html">服を着せて色を変える</a></li><li><a href="25-parts-and-shapes.html">パーツとシェイプキーを操作する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>顔と体を動かす</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">Web カメラで動かす</a></li><li><a href="31-microphone.html">声で口を動かす</a></li><li><a href="32-iphone.html">iPhoneで顔を動かす</a></li><li><a href="33-trackers.html">トラッカーとモーションキャプチャを接続する</a></li><li><a href="34-vr-face.html">VRヘッドセットで顔を動かす</a></li><li><a href="35-tune-face.html">表情と視線を合わせる</a></li><li><a href="36-tune-body.html">体と手の動きを調整する</a></li><li><a href="37-desk-and-held.html">机と手に持つ物を使う</a></li><li><a href="38-hair-tail-ears.html">髪、しっぽ、耳を動かす</a></li><li><a href="39-walk.html">部屋の中を歩き回る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>配信に映す</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">送り先を選ぶ</a></li><li><a href="41-obs.html">OBSにアバターを入れる</a></li><li><a href="42-another-pc.html">別のPCへ送る</a></li><li><a href="43-virtual-camera.html">DiscordやZoomのカメラとして使う</a></li><li><a href="44-discord-share.html">Discordでゲームとアバターを見せる</a></li><li><a href="45-go-live.html">OBSなしでそのまま配信する</a></li><li><a href="46-broadcast-studio.html">配信画面を作る</a></li><li><a href="47-send-motion.html">VRChatやほかのアプリへ動きを送る</a></li><li><a href="48-desktop-avatar.html">デスクトップにアバターを表示する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>視聴者に反応する</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">配信アカウントを接続する</a></li><li><a href="51-discord-friends.html">Discordの友達に反応する</a></li><li><a href="09-interactions.html">投げ銭とチャットに反応する</a></li><li><a href="53-donation-goal.html">投げ銭とチャットを画面に表示する</a></li><li><a href="54-roulette-and-dice.html">ルーレットとサイコロを使う</a></li><li><a href="55-voice-and-heart.html">声と心拍数で反応する</a></li><li><a href="09-node-editor.html">ノードで自分で作る</a></li><li><a href="09-session.html">離れた友達と同じ画面で配信する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>スタジオを作る</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">シーンを保存して切り替える</a></li><li><a href="61-background.html">背景を変える</a></li><li><a href="08-rooms.html">部屋に入る</a></li><li><a href="63-objects.html">物や文字、スクリーンを置く</a></li><li><a href="64-lights.html">照明を変える</a></li><li><a href="65-camera.html">カメラを動かす</a></li><li><a href="66-many-cameras.html">複数のカメラで配信する</a></li><li><a href="08-camera-effects.html">画面にエフェクトをかける</a></li><li><a href="68-several-avatars.html">複数のアバターを並べる</a></li><li><a href="69-live-deco.html">画面を飾る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>ポーズとモーション</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">ポーズを作る</a></li><li><a href="71-pose-library.html">ポーズファイルを読み込んで使う</a></li><li><a href="72-motion-start.html">ダンスと動きを作り始める</a></li><li><a href="73-motion-edit.html">動きを整える</a></li><li><a href="74-motion-play.html">動きを再生して書き出す</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>写真と動画</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">写真を撮る</a></li><li><a href="81-record.html">動画とGIFを撮る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>設定</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">言語と見た目を変える</a></li><li><a href="91-hotkeys.html">ショートカットキーとStream Deckを使う</a></li><li><a href="92-performance.html">重いときに軽くする</a></li><li><a href="93-updates-and-backup.html">アップデートとバックアップをする</a></li><li><a href="94-ai.html">自分のAIに任せる</a></li><li><a href="95-web-companion.html">ブラウザとMIDIで操作する</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>ヘルプ</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html" aria-current="page">困ったときに解決する</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details></nav></aside>
   <div class="side-shade" data-side-close></div>
   <main id="main" class="page">
     <article class="text">
-      <header class="page-head"><h1 id="問題解決">問題解決</h1></header>
-      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#起動とアバター">起動とアバター</a></li><li><a href="#顔と手">顔と手</a></li><li><a href="#obsと映像出力">OBSと映像出力</a></li><li><a href="#画面共有">画面共有</a></li><li><a href="#リモートコラボ配信">リモートコラボ配信</a></li><li><a href="#配信連携がうまくいかないとき">配信連携がうまくいかないとき</a></li><li><a href="#画面が重いぼやけるとき">画面が重い・ぼやけるとき</a></li><li><a href="#解決しない場合">解決しない場合</a></li><li><a href="#サポート範囲">サポート範囲</a></li></ul></details><p>当てはまる症状から確認してください。設定が見つかりにくいときは、上部の虫眼鏡（<code>Ctrl+F</code>）から名前で検索できます。</p>
-<h2 id="起動とアバター">起動とアバター</h2>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>症状</th>
-<th>まず試すこと</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>起動がうまくいきません</td>
-<td>Shift キーを押しながら起動し、Web カメラ・マイクを使わないセーフスタートを試します。</td>
-</tr>
-<tr>
-<td>ファイルが変更されたと表示されます</td>
-<td>購入先からダウンロードした元の ZIP を新しいフォルダーへ展開して起動します。4.0.0 で初回起動後に毎回表示される場合は、インストールフォルダの <code>AvatarLive_Data\Plugins\x86_64\VuplexWebViewChromium\log-chromium.txt</code> を削除して起動し、アプリ内アップデートで 4.0.1 に更新します（4.0.1 で修正）。</td>
-</tr>
-<tr>
-<td>アバターが見えません</td>
-<td>顔・上半身・全身の構図ボタンを押してカメラを合わせ直します。</td>
-</tr>
-<tr>
-<td>一部がピンク色になります</td>
-<td>元の Unity プロジェクトのマテリアル・シェーダーを確認してから書き出し直します。</td>
-</tr>
-<tr>
-<td>髪が絡まっています</td>
-<td>上部のリセットを押します。</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="顔と手">顔と手</h2>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>症状</th>
-<th>まず試すこと</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Web カメラがオンになりません</td>
-<td>ほかのアプリがカメラを使っていないか確認します。ほかのアプリと併用したい場合は、デバイス › Web カメラのほかのアプリでも Web カメラを使うをオンにします。</td>
-</tr>
-<tr>
-<td>Avatar Live Webcam がほかのアプリに表示されません</td>
-<td>出力 › 配信出力 › 仮想カメラから仮想カメラをもう一度インストールし、受け側のアプリを完全終了して再起動します。</td>
-</tr>
-<tr>
-<td>アバターが動きません</td>
-<td>デバイス → トラッキングソースで、各部位が実際に接続しているデバイスに設定されているか確認します。</td>
-</tr>
-<tr>
-<td>顔の向きがずれます</td>
-<td>正面を向いて正面補正を押します。</td>
-</tr>
-<tr>
-<td>ウインクができません</td>
-<td>まばたき方式を独立に変更します。</td>
-</tr>
-<tr>
-<td>表情が大きすぎる・小さすぎます</td>
-<td>顔を自動設定を実行するか、顔の調整で感度を合わせます。</td>
-</tr>
-<tr>
-<td>指が小刻みに震えます</td>
-<td>手ぶれ補正を少し上げます。</td>
-</tr>
-<tr>
-<td>手を伸ばすと腕がねじれます</td>
-<td>実験的な奥行きを推定をオフにし、従来方式と比較します。</td>
-</tr>
-<tr>
-<td>待機ポーズに切り替わりません</td>
-<td>AFK 姿勢を指定し、アバターメニュー → 基本・AFK ポーズの待ち時間を確認します。</td>
-</tr>
-<tr>
-<td>iPhone・VMC は接続済みなのにデータが届きません</td>
-<td>カードにファイアウォールで許可ボタンが出ている場合は押して許可します。「すべての着信接続をブロックする」がオンになっている場合は Windows セキュリティでオフにします。</td>
-</tr>
-<tr>
-<td>VR ヘッドセットの顔トラッキング（VRCFT）が動きません</td>
-<td>VRChat が起動していないか確認し、VRChat を終了してから VRCFaceTracking を再起動します。ポート 9000 の競合（OSC 入力・VRChat OSC 出力）も確認します。</td>
-</tr>
-<tr>
-<td>VMC の姿勢がずれます</td>
-<td>入力状態を確認し、Tポーズや整列で合わせます。</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="obsと映像出力">OBSと映像出力</h2>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>症状</th>
-<th>まず試すこと</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Spout2 Capture が見つかりません</td>
-<td>OBS 用 Spout2 プラグインをインストールしてから OBS を再起動します。</td>
-</tr>
-<tr>
-<td>NDI Source が見つかりません</td>
-<td>DistroAV と、そのバージョンで必要な NDI Runtime をインストールします。</td>
-</tr>
-<tr>
-<td>背景が黒くなります</td>
-<td>Avatar Live の背景を透明にし、OBS ソースでアルファ合成（Composite with alpha）をオンにします。</td>
-</tr>
-<tr>
-<td>送信名を変えたあと映らなくなりました</td>
-<td>OBS のソース設定で新しい名前を選び直します。</td>
-</tr>
-<tr>
-<td>仮想カメラが一覧にない・開けません</td>
-<td>出力 › 配信出力 › 仮想カメラでインストールまたは再登録を1回押してから、使うアプリをタスクトレイから完全終了して再起動します。</td>
-</tr>
-<tr>
-<td>作業画面と配信画面の構図が違います</td>
-<td>送出対象がシーンビューになっているかスタジオカメラになっているか確認します。</td>
-</tr>
-</tbody>
-</table></div>
-<p>詳しい導入手順は <a href="09-output.html">出力</a> を確認してください。</p>
-<h2 id="画面共有">画面共有</h2>
-<ul>
-<li>Discord の一覧に表示されない：画面共有をオンにし、アプリケーションタブから Avatar Live Share Output を探します。</li>
-<li>ゲーム画面が真っ暗になる：ゲームの画面モードをボーダーレス（枠なしウィンドウ）に切り替えてみてください。</li>
-<li>共有音が出ない：仮想オーディオデバイスが Windows の既定のデバイスや既定の通信デバイスになっていると、出力 → 画面共有の上部に案内とサウンド設定を開く…ボタンが表示されます。普段使っているヘッドホン・スピーカーを既定のデバイスと既定の通信デバイスの両方に設定してください。仮想オーディオデバイスの案内が出ている場合は <a href="13-license.html#vb-cable">VB-CABLE の案内</a> を確認してください。</li>
-<li>通話相手の声が二重に聞こえる：共有対象のアプリに Discord が含まれていないか確認します。</li>
-</ul>
-<h2 id="リモートコラボ配信">リモートコラボ配信</h2>
-<p>コラボセッションは配信 → 接続の一番下にあります。ホストのサーバーが起動しているか、接続先アドレス・ポート・パスワードが合っているかから確認してください。外部のフレンドが参加できない場合は <a href="09-broadcast.html#接続できない場合">接続できない場合</a> のポート開放・ファイアウォール案内を開いて確認してください。</p>
-<p>相手が代替アバターで表示される場合は、アバター表示とデータ送信の同意設定を確認してください。送信が許可されていないモデルは代替アバターのまま使ってください。</p>
-<h2 id="配信連携がうまくいかないとき">配信連携がうまくいかないとき</h2>
-<p>配信連携はベータ版です。イベントが届いてもアバターが反応しない場合は順に確認してください。</p>
+      <header class="page-head"><h1 id="困ったときに解決する">困ったときに解決する</h1></header>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#start">起動とアバター</a></li><li><a href="#tracking">顔と手</a></li><li><a href="#output">配信と録画</a></li><li><a href="#share">Discordの画面共有</a></li><li><a href="#broadcast">投げ銭とチャットの反応</a></li><li><a href="#session">一緒に配信する</a></li><li><a href="#slow">重いとき、ぼやけるとき</a></li><li><a href="#report">それでも解決しないときは知らせる</a></li><li><a href="#support">できることとできないこと</a></li></ul></details><p>症状を選んで、上から順に試してください。設定の場所がわからないときは、アプリで<kbd>Ctrl</kbd><span class="plus">+</span><kbd>F</kbd>を押して名前で探します。</p>
+<h2 id="start">起動とアバター</h2>
+<details>
+<summary>アプリが起動の途中で止まる</summary>
 <ol class="steps">
-<li>配信 → 接続で該当プラットフォームのカードが接続済みになっているか確認します。ログインが切れている場合はスイッチをオフにしてからオンにし、ログインし直します。</li>
-<li>配信 → インタラクションで該当ルールのスイッチがオンになっているか、トリガーの最小金額や報酬タイトルが一致しているか確認します。</li>
-<li>ルールの <code>▶</code> テストで反応するか確認します。テストでも動かない場合は、アクション設定（小道具や画像が空でないかなど）を確認します。</li>
-<li>クールダウン中に同じイベントが届いた場合は実行されません。</li>
-<li>Discord はアプリが起動しており、対象チャンネルが接続済みチャンネル一覧に入っている必要があります。フレンド側に「オフになっています」と出る場合は、アプリか Discord スイッチがオフになっています。</li>
+<li><kbd>Shift</kbd>を押しながらアプリを起動します。Web カメラとマイクなしで起動します。</li>
+<li>起動したら、<img class="appicon in-text" src="../assets/icons/Input.webp?v=05f451d83c" width="20" height="20" alt="" decoding="async"> デバイスで1つずつオンにして、原因を探します。</li>
+<li>それでも止まる場合は、別のアバターで起動してみます。</li>
 </ol>
-<p>それでも解決しない場合は、問題が起きた直後に設定 → 診断 → エラーレポートを送るからお知らせください。レポートには次の情報が含まれ、原因を特定しやすくなります。</p>
-<ul>
-<li>プラットフォーム・Discord 接続ごとの状態履歴（切断理由とコード）、ログイン権限、購読応答、失敗したリクエスト</li>
-<li>直近 16 件のイベントと、かんたん設定ルール・グラフが各イベントに対して何を実行したか（または実行しなかった理由）</li>
-</ul>
-<div class="callout privacy" role="note"><span class="callout-i" aria-label="プライバシー"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>診断データからはトークン・認証ヘッダー・Cookie・コード・セッションキー・注文番号・メールアドレス・ファイルパスが伏せられます。レポートはユーザーが送信を選んだときだけ送られます。</p>
+</details>
+<details>
+<summary>ファイルが変更されたと表示される</summary>
+<p>BOOTHの購入履歴からZIPをもう一度ダウンロードし、新しいフォルダーに展開して起動します。ウイルス対策ソフトがファイルを削除した場合は、そのフォルダーを検査の対象から外してください。アバターと設定はそのまま残ります。</p>
+</details>
+<details>
+<summary>アバターが画面に表示されない</summary>
+<p><kbd>Ctrl</kbd><span class="plus">+</span><kbd>3</kbd>を押して、全身が見えるように合わせます。それでも表示されない場合は、<img class="appicon in-text" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="20" height="20" alt="" decoding="async"> メニューウィンドウの<code>⋯</code>で「カメラを開始ビューへ」をクリックします。最後に、同じ場所の「すべてリセット」をクリックします。衣装、表情、位置、大きさも最初の状態に戻ります。</p>
+</details>
+<details>
+<summary>一部がピンク色になる、または表示されない</summary>
+<p>Unityプロジェクトでその部分のマテリアルとシェーダーを確認してから、<a href="02-avatar-exporter.html#again">もう一度作成します</a>。特定のシェーダーは、<img class="appicon in-text" src="../assets/icons/Settings.webp?v=3068df7f09" width="20" height="20" alt="" decoding="async"> 設定の「パフォーマンス」で「レンダーモード」を変えると表示されることもあります。</p>
+</details>
+<details>
+<summary>髪や服が絡まった</summary>
+<p><img class="appicon in-text" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="20" height="20" alt="" decoding="async"> メニューウィンドウの<code>⋯</code>で「リセット」をクリックします。</p>
+</details>
+<h2 id="tracking">顔と手</h2>
+<details>
+<summary>Web カメラがオンにならない</summary>
+<ol class="steps">
+<li>Discord、Zoom、OBSなど、カメラを使っているアプリを終了します。</li>
+<li>Windowsの設定で、アプリがカメラを使えるようになっているか確認します。</li>
+<li>カメラを接続し直し、<img class="appicon in-text" src="../assets/icons/Input.webp?v=05f451d83c" width="20" height="20" alt="" decoding="async"> デバイスの「Web カメラ」で選び直します。</li>
+</ol>
+<p>ほかのアプリと一緒に使うには、<a href="30-webcam.html#share">「Web カメラを共有」</a>をオンにします。</p>
+</details>
+<details>
+<summary>オンにしてもアバターが動かない</summary>
+<p><img class="appicon in-text" src="../assets/icons/Input.webp?v=05f451d83c" width="20" height="20" alt="" decoding="async"> デバイスの「トラッキングソース」で、動かない部位に自分が接続した機器が選ばれているか確認します。ポーズをとったままの場合は、<a href="05-avatar-menu.html#poses">ポーズを解除します</a>。</p>
+</details>
+<details>
+<summary>顔が横を向いている</summary>
+<p>正面を見て、「Web カメラ」の「正面補正」をクリックします。</p>
+</details>
+<details>
+<summary>ウインクができない、または目が閉じきらない</summary>
+<p><img class="appicon in-text" src="../assets/icons/Motion.webp?v=71652a1b76" width="20" height="20" alt="" decoding="async"> 動きの顔で、「まばたき」の方式を「スマート」に変えます。閉じきらない場合は、<a href="35-tune-face.html#auto">「顔を自動設定」</a>を行います。</p>
+</details>
+<details>
+<summary>手が震える、または腕がねじれる</summary>
+<p>「トラッキングソース」の「手ぶれ補正」を上げます。腕がねじれる場合は、<a href="36-tune-body.html#arms">「距離を校正」</a>をやり直します。</p>
+</details>
+<details>
+<summary>iPhoneやほかのアプリの動きが届かない</summary>
+<ol class="steps">
+<li>2つの機器が同じWi-Fiにあるか確認します。</li>
+<li>「ファイアウォールで許可」が表示されたらクリックします。</li>
+<li>表示されない場合は、Windows セキュリティのファイアウォールで受信接続をすべてブロックしていないか確認し、ブロックしていれば解除します。</li>
+</ol>
+</details>
+<h2 id="output">配信と録画</h2>
+<details>
+<summary>OBSにSpout2 Captureがない</summary>
+<p><a href="41-obs.html#connect">OBS用のプラグイン</a>をインストールして、OBSを起動し直します。</p>
+</details>
+<details>
+<summary>OBSでアバターの後ろが黒い</summary>
+<p>送る画面を「アバターのみ」に変え、OBSのSpout2 Captureでアルファを使う合成方法を選びます。手順は<a href="41-obs.html#alpha">透明のまま重ねる</a>にあります。</p>
+</details>
+<details>
+<summary>DiscordやZoomにカメラが表示されない</summary>
+<p>そのアプリをトレイから完全に終了して、起動し直します。それでも表示されない場合は、<img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 出力の「仮想カメラ」を開き、インストールまたは再登録するボタンをクリックします。</p>
+</details>
+<details>
+<summary>配信される映像が自分の画面と違う</summary>
+<p>複数のカメラを使っていると、配信中のカメラの画面が送られます。アプリの上の配信の表示をクリックして、<a href="09-output.html#what-is-sent">今送っている画面</a>を確認してください。</p>
+</details>
+<details>
+<summary>録画できない、または途中で止まる</summary>
+<p>保存先のドライブに空き容量があるか確認します。グラフィックドライバーを最新にして、<code>ビデオ\Avatar Live</code>フォルダーにファイルを作成できるかも確認してください。Windows Nエディションの場合は、Media Feature Packのインストールが必要です。</p>
+</details>
+<h2 id="share">Discordの画面共有</h2>
+<details>
+<summary>一覧にAvatar Liveがない</summary>
+<p><img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 出力の「Discordの画面共有」で「共有を開始」をクリックしてから、Discordのアプリケーション欄でAvatar Live Share Outputを探します。</p>
+</details>
+<details>
+<summary>ゲーム画面が黒くなる</summary>
+<p>ゲームをボーダーレスウィンドウモードにします。Avatar Liveを管理者として起動した場合は、通常の状態で起動し直します。</p>
+</details>
+<details>
+<summary>音が出ない、または通話の声が返ってくる</summary>
+<p><a href="44-discord-share.html#sound">音が出ないとき</a>を順に確認します。声が返ってくる場合は、Windowsの既定のデバイスがいつも使っているヘッドホンになっているか確認します。</p>
+</details>
+<h2 id="broadcast">投げ銭とチャットの反応</h2>
+<details>
+<summary>投げ銭が来てもアバターが反応しない</summary>
+<ol class="steps">
+<li><img class="appicon in-text" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="20" height="20" alt="" decoding="async"> 配信ウィンドウの「接続」で、そのプラットフォームが接続されているか確認します。ログインが切れていたら、ログインし直します。</li>
+<li>「インタラクション」で、その反応がオンになっているか、最小金額が合っているか確認します。</li>
+<li>反応の<code>▶</code>をクリックして試します。ここでも出ない場合は、小物や画像が空になっていないか確認します。</li>
+<li>出たばかりの反応は、設定した時間がたつまで次が出ません。</li>
+</ol>
+</details>
+<details>
+<summary>Discordで友達にアプリが起動していないと表示される</summary>
+<p>Avatar Liveが起動していて、Discordのスイッチがオンになっている必要があります。そのチャンネルが<a href="51-discord-friends.html#connect">接続されたチャンネル</a>かどうかも確認してください。</p>
+</details>
+<h2 id="session">一緒に配信する</h2>
+<details>
+<summary>友達の部屋に入れない</summary>
+<p>部屋を開いた人がサーバーをオンにしたか、アドレス、ポート、パスワードが合っているか確認します。家の外の友達の場合は、<a href="09-session.html#trouble">接続できないとき</a>の案内に沿って進めてください。</p>
+</details>
+<details>
+<summary>相手が別のアバターで表示される</summary>
+<p>相手がアバターの送信に同意したか確認します。送信が許可されていないアバターは、代わりのアバターで表示されます。</p>
+</details>
+<h2 id="slow">重いとき、ぼやけるとき</h2>
+<p>上から順に試して、改善したらそこで止めます。</p>
+<ol class="steps">
+<li><img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 出力の「画質」で、解像度を1段階下げます。</li>
+<li><img class="appicon in-text" src="../assets/icons/Effects.webp?v=b3aadb13b4" width="20" height="20" alt="" decoding="async"> エフェクトでオンになっているものを、1つずつオフにします。</li>
+<li>カメラごとに分けて送る機能をオフにします。</li>
+<li><img class="appicon in-text" src="../assets/icons/Input.webp?v=05f451d83c" width="20" height="20" alt="" decoding="async"> デバイスの「トラッキング品質」を「バランス」か「エコ」に変えます。</li>
+</ol>
+<p>画面が白っぽくかすむ場合は、<img class="appicon in-text" src="../assets/icons/Effects.webp?v=b3aadb13b4" width="20" height="20" alt="" decoding="async"> エフェクトで光がにじむ効果とぼかしを弱くします。詳しくは<a href="92-performance.html">軽くして使う</a>をご覧ください。</p>
+<h2 id="report">それでも解決しないときは知らせる</h2>
+<ol class="steps">
+<li>問題が起きた直後に、<img class="appicon in-text" src="../assets/icons/Settings.webp?v=3068df7f09" width="20" height="20" alt="" decoding="async"> 設定の「診断」を開いて「エラーレポートを送る」をクリックします。</li>
+<li>何をしていて、どうなったかを書きます。使っている機器とアバターの種類も書くと、原因がより早く見つかります。</li>
+<li>
+<p>返事がほしい場合は連絡先を書いて送ります。</p>
+
+</li>
+</ol>
+<div class="callout privacy" role="note"><span class="callout-i" aria-label="プライバシー"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>エラーレポートは、送信ボタンをクリックしたときだけ送られます。書いた文章と一緒に、診断情報が送信されます。</p>
 </div></div>
-<h2 id="画面が重いぼやけるとき">画面が重い・ぼやけるとき</h2>
-<ol class="steps">
-<li>出力解像度や FPS を下げてみます。</li>
-<li>マルチビューの同時更新数やグリッド数を減らします。</li>
-<li>使っていないカメラ別の Spout2 出力をオフにします。</li>
-<li>環境光遮蔽・被写界深度・ボリュメトリックライトなどのエフェクトを1つずつオフにしてみます。</li>
-<li>画面全体が白っぽく霞む場合は、ブルームの強さ・しきい値やブラーを確認します。</li>
-</ol>
-<h2 id="解決しない場合">解決しない場合</h2>
-<p>設定 → 診断 → エラーレポートを送るに次の内容を記入してお送りください。</p>
-<ul>
-<li>どのボタンを押したか、どの設定を変更したか</li>
-<li>何がどのように不自然だったか</li>
-<li>使用しているデバイスとアバターの種類</li>
-<li>同じ問題が再現する手順</li>
-</ul>
-<h2 id="サポート範囲">サポート範囲</h2>
-<ul>
-<li><code>.vavatar</code> と VRM 0.x・1.0 アバター</li>
-<li>アバターの Expression メニュー・アニメーター・PhysBone など対応機能</li>
-<li>アバターに含まれるフェイストラッキング設定と表情</li>
-<li>Web カメラ（60/120fps）・マイク・iPhone・VMC・SteamVR・Ultraleap・コントローラー (Pro)・VR ヘッドセット顔トラッキング（VRCFT・実験的）</li>
-</ul>
-<p>一部の VRM 0.x モデルの特殊シェーダーには対応できない場合があります。アプリ上で実験的と表示されている機能は、デバイスや環境によって結果が異なる場合があります。</p>
+<h2 id="support">できることとできないこと</h2>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>種類</th>
+<th>対応しているもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>アバター</td>
+<td><code>.vavatar</code>、<code>.vrm</code>（0.xと1.0）、<code>.warudo</code>、<code>.vsfavatar</code>、<code>.meligo</code></td>
+</tr>
+<tr>
+<td>アバターの機能</td>
+<td>表情メニュー、アニメーター、PhysBone、顔トラッキング用の表情</td>
+</tr>
+<tr>
+<td>機器</td>
+<td>Web カメラ、マイク、iPhone、VMC、SteamVR、Ultraleap、ゲームコントローラー <span class="badge badge-pro">Pro</span>、VRヘッドセットの顔トラッキング（実験的）</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>.warudo</code>、<code>.vsfavatar</code>、<code>.meligo</code>ファイルと、VRM 0.xの特殊なシェーダーは、元のアプリと見え方が異なる場合があります。アプリで実験的と書かれた機能は、機器や環境によって結果が異なる場合があります。</p>
     </article>
-    
-    <nav class="pager" aria-label="目次"><a class="prev" href="10-settings.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>設定</span></a><a class="next" href="13-license.html"><small>次へ</small><span>エディションとライセンス<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <nav class="related" aria-label="関連項目"><h2>関連項目</h2><ul><li><a href="05-find-and-undo.html">設定を探す・元に戻す</a></li><li><a href="93-updates-and-backup.html">アップデートとバックアップをする</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></nav>
+    <nav class="pager" aria-label="目次"><a class="prev" href="95-web-companion.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>ブラウザとMIDIで操作する</span></a><a class="next" href="13-license.html"><small>次へ</small><span>エディションとライセンス<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最終更新: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#起動とアバター">起動とアバター</a></li><li><a href="#顔と手">顔と手</a></li><li><a href="#obsと映像出力">OBSと映像出力</a></li><li><a href="#画面共有">画面共有</a></li><li><a href="#リモートコラボ配信">リモートコラボ配信</a></li><li><a href="#配信連携がうまくいかないとき">配信連携がうまくいかないとき</a></li><li><a href="#画面が重いぼやけるとき">画面が重い・ぼやけるとき</a></li><li><a href="#解決しない場合">解決しない場合</a></li><li><a href="#サポート範囲">サポート範囲</a></li></ul></nav>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#start">起動とアバター</a></li><li><a href="#tracking">顔と手</a></li><li><a href="#output">配信と録画</a></li><li><a href="#share">Discordの画面共有</a></li><li><a href="#broadcast">投げ銭とチャットの反応</a></li><li><a href="#session">一緒に配信する</a></li><li><a href="#slow">重いとき、ぼやけるとき</a></li><li><a href="#report">それでも解決しないときは知らせる</a></li><li><a href="#support">できることとできないこと</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "3eff8754a8"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "af6d0d06f8"}</script>
 <footer class="foot">
   <div class="foot-in">
     
-    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">ユーザガイド</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>ヘルプ</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>問題解決</span></nav>
-    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">アップデート</a></li></ul></details><details class="foot-col" open><summary>ユーザガイド<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details><details class="foot-col" open><summary>規約とポリシー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></details><details class="foot-col" open><summary>お知らせとお問い合わせ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">ユーザガイド</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>ヘルプ</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>困ったときに解決する</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">アップデート</a></li></ul></details><details class="foot-col" open><summary>ユーザガイド<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live ユーザガイド</a></li><li><a href="12-troubleshooting.html">困ったときに解決する</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details><details class="foot-col" open><summary>規約とポリシー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></details><details class="foot-col" open><summary>お知らせとお問い合わせ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
     <div class="foot-fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/12-troubleshooting.html" lang="ko">한국어</a><a href="../en/12-troubleshooting.html" lang="en">English</a><a href="../ja/12-troubleshooting.html" lang="ja" aria-current="true">日本語</a><a href="../zh/12-troubleshooting.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
 </footer>

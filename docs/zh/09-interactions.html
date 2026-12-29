@@ -1,5 +1,268 @@
-<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><title>直播 — Avatar Live</title>
-<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta name="robots" content="noindex"><link rel="canonical" href="https://zzubi-works.github.io/avatar-live/zh/09-broadcast.html"><meta http-equiv="refresh" content="0; url=09-broadcast.html#简易设置">
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>对打赏和聊天做出反应 — Avatar Live 使用指南</title>
+<meta name="description" content="收到打赏，物品会飞过来；有人订阅，水会泼下来。可以开启现成的组合，也可以按自己的想法设定。">
+<link rel="canonical" href="https://zzubi-works.github.io/avatar-live/zh/09-interactions.html">
+<link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/09-interactions.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/09-interactions.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/09-interactions.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/09-interactions.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="对打赏和聊天做出反应 — Avatar Live 使用指南">
+<meta property="og:description" content="收到打赏，物品会飞过来；有人订阅，水会泼下来。可以开启现成的组合，也可以按自己的想法设定。">
+<meta property="og:url" content="https://zzubi-works.github.io/avatar-live/zh/09-interactions.html">
+<meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-zh.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"><link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e">
-<script>var m={"创建新条目": "09-broadcast.html#创建新条目", "示例": "09-broadcast.html#示例", "展开条目": "09-broadcast.html#展开条目", "触发": "09-broadcast.html#触发", "动作": "09-broadcast.html#动作", "冷却与按观众限制": "09-broadcast.html#冷却与按观众限制", "测试与排查问题": "09-broadcast.html#测试与排查问题"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}location.replace(m[h]||"09-broadcast.html#简易设置")</script></head><body class="small"><main class="missing moved"><span class="missing-icon"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="64" height="64" alt="" decoding="async"></span><h1>页面已移动。</h1><p class="missing-links"><a class="more" href="09-broadcast.html#简易设置">直播</a></p></main></body></html>
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"创建新条目": "09-interactions.html#make", "示例": "09-interactions.html#examples", "展开条目": "09-interactions.html#rule", "触发": "09-interactions.html#triggers", "动作": "09-interactions.html#actions", "冷却与按观众限制": "09-interactions.html#cooldown", "测试与排查问题": "09-interactions.html#test"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body class="doc p-guide">
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">功能</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">使用指南</a><a href="updates.html">更新</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="语言"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/09-interactions.html" lang="ko" hreflang="ko">한국어</a><a href="../en/09-interactions.html" lang="en" hreflang="en">English</a><a href="../ja/09-interactions.html" lang="ja" hreflang="ja">日本語</a><a href="../zh/09-interactions.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="切换浅色和深色" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="菜单" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">购买</a>
+    </div>
+  </div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">功能</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">使用指南</a><a href="updates.html">更新</a></div></div>
+</header>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>目录</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live 使用指南</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>搜索指南</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="目录"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>快速入门</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 使用指南</a></li><li><a href="02-install.html">安装并启动</a></li><li><a href="04-main-window.html">认识画面</a></li><li><a href="05-find-and-undo.html">查找设置和撤销更改</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>角色</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">制作角色文件</a></li><li><a href="03-launcher-and-library.html">打开和更换角色</a></li><li><a href="05-avatar-menu.html">换服装和表情</a></li><li><a href="23-my-expressions.html">制作我的表情</a></li><li><a href="24-outfits-and-colors.html">换衣服和改颜色</a></li><li><a href="25-parts-and-shapes.html">调整部件和形态键</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>让角色动起来</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">用摄像头让角色动起来</a></li><li><a href="31-microphone.html">用声音让嘴动起来</a></li><li><a href="32-iphone.html">用 iPhone 驱动面部</a></li><li><a href="33-trackers.html">连接追踪器和动作捕捉</a></li><li><a href="34-vr-face.html">用 VR 头显驱动面部</a></li><li><a href="35-tune-face.html">调整表情和视线</a></li><li><a href="36-tune-body.html">调整身体和手的动作</a></li><li><a href="37-desk-and-held.html">使用桌面和手持物品</a></li><li><a href="38-hair-tail-ears.html">让头发、尾巴和耳朵动起来</a></li><li><a href="39-walk.html">在房间里走动</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>输出到直播</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">选择画面送到哪里</a></li><li><a href="41-obs.html">把角色放进 OBS</a></li><li><a href="42-another-pc.html">发送到另一台电脑</a></li><li><a href="43-virtual-camera.html">当作 Discord 和 Zoom 的摄像头</a></li><li><a href="44-discord-share.html">在 Discord 上展示游戏和角色</a></li><li><a href="45-go-live.html">不用 OBS 直接开播</a></li><li><a href="46-broadcast-studio.html">布置直播画面</a></li><li><a href="47-send-motion.html">把动作发送到 VRChat 和其他应用</a></li><li><a href="48-desktop-avatar.html">把角色放到桌面上</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>回应观众</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">连接直播账号</a></li><li><a href="51-discord-friends.html">对 Discord 好友做出反应</a></li><li><a href="09-interactions.html" aria-current="page">对打赏和聊天做出反应</a></li><li><a href="53-donation-goal.html">把打赏和聊天显示在画面上</a></li><li><a href="54-roulette-and-dice.html">转盘和骰子</a></li><li><a href="55-voice-and-heart.html">用声音和心率触发反应</a></li><li><a href="09-node-editor.html">用节点自己制作</a></li><li><a href="09-session.html">和远方的好友同屏直播</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>布置演播室</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">保存和切换场景</a></li><li><a href="61-background.html">更换背景</a></li><li><a href="08-rooms.html">进入房间</a></li><li><a href="63-objects.html">放置物品、文字和屏幕</a></li><li><a href="64-lights.html">调整灯光</a></li><li><a href="65-camera.html">移动摄像机</a></li><li><a href="66-many-cameras.html">用多个摄像机直播</a></li><li><a href="08-camera-effects.html">添加画面效果</a></li><li><a href="68-several-avatars.html">放置多个角色</a></li><li><a href="69-live-deco.html">装饰画面</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>姿势与动作</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">制作姿势</a></li><li><a href="71-pose-library.html">导入并使用姿势文件</a></li><li><a href="72-motion-start.html">开始制作舞蹈和动作</a></li><li><a href="73-motion-edit.html">打磨动作</a></li><li><a href="74-motion-play.html">播放和导出动作</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>照片与视频</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">拍照</a></li><li><a href="81-record.html">拍视频和动图</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>设置</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">更改语言和界面外观</a></li><li><a href="91-hotkeys.html">设置快捷键和 Stream Deck</a></li><li><a href="92-performance.html">卡顿时让应用更轻快</a></li><li><a href="93-updates-and-backup.html">更新和备份</a></li><li><a href="94-ai.html">交给自己的 AI</a></li><li><a href="95-web-companion.html">用浏览器和 MIDI 操作</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>帮助</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">解决问题</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="24" height="24" alt="" decoding="async"><span>直播<i>›</i>互动</span></p><h1 id="对打赏和聊天做出反应">对打赏和聊天做出反应<span class="tags"><span class="badge badge-pro">Pro</span></span></h1></header>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#ready">开启现成的反应</a></li><li><a href="#make">自己制作</a></li><li><a href="#reactions">使用单独购买的反应 DLC</a></li><li><a href="#examples">照着做做看</a></li><li><a href="#rule">修改规则</a></li><li class="sub"><a href="#triggers">什么时候反应</a></li><li class="sub"><a href="#actions">做什么</a></li><li class="sub"><a href="#throw">扔东西</a></li><li class="sub"><a href="#liquid">泼水</a></li><li class="sub"><a href="#sticker">贴贴纸</a></li><li class="sub"><a href="#light">改变灯光</a></li><li class="sub"><a href="#cooldown">不要出现得太频繁</a></li><li><a href="#fall">倒下再站起来</a></li><li><a href="#test">开播前先试一下</a></li><li class="sub"><a href="#test-card">不用规则直接试</a></li></ul></details><p>收到打赏，物品会飞过来；有人订阅，水会泼下来。可以开启现成的组合，也可以按自己的想法设定。</p>
+<h2 id="ready">开启现成的反应</h2>
+<p>这是最简单的方法。请先<a href="50-connect-channels.html">连接直播账号</a>。</p>
+<ol class="steps">
+<li>在快捷栏打开 <img class="appicon in-text" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="20" height="20" alt="" decoding="async"> 直播，点按“互动”。</li>
+<li>在“打赏互动”里打开喜欢的那一行的开关。</li>
+<li>
+<p>点按 <code>▶</code> 看看效果。</p>
+
+</li>
+</ol>
+<p>会对 1,000 韩元（KRW）以上的打赏做出反应。“金额越大越热闹”是小额打赏扔东西，大额打赏泼水或让头变大。</p>
+<h2 id="make">自己制作</h2>
+<ol class="steps">
+<li>点按“简易设置”旁边的 <code>+</code>。</li>
+<li>在左侧选择直播的平台。</li>
+<li>在“投掷物品”“贴贴纸”“泼液体”中打开要用的。</li>
+<li>点按要对哪件事做出反应。打赏再点按一次可以设定金额。</li>
+<li>
+<p>点按“创建”。列表里会出现一条规则。</p>
+
+</li>
+</ol>
+<h2 id="reactions">使用单独购买的反应 <span class="badge badge-dlc">DLC</span></h2>
+<p>充气锤、摸头这类单独出售的反应，<a href="08-rooms.html#packs">登记订单号</a>后就能使用。想用打赏或聊天来触发，需要 <span class="badge badge-pro">Pro</span>。</p>
+<ol class="steps">
+<li>点按“简易设置”旁边的 <code>+</code>，<a href="#make">创建规则</a>。</li>
+<li>展开创建好的规则，把“动作”改成“直播互动反应”。</li>
+<li>在“反应”里选择要用的，比如充气锤或摸头。</li>
+<li>点按 <code>▶</code> 试一试。</li>
+</ol>
+<p>想用节点来做，请看<a href="09-node-editor.html#reactions">在节点编辑器里使用反应</a>。</p>
+<p><span class="badge badge-basic">Basic</span> 可以用快捷键触发。在 <img class="appicon in-text" src="../assets/icons/Settings.webp?v=3068df7f09" width="20" height="20" alt="" decoding="async"> 设置的“快捷键 · 快捷栏”里点按“添加快捷键”，选择“播放互动反应”。</p>
+<h2 id="examples">照着做做看</h2>
+<div class="table many" tabindex="0"><table>
+<thead>
+<tr>
+<th>想做的事</th>
+<th>触发</th>
+<th>动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-name="
+
+想做的事">有人关注就扔东西</td>
+<td data-name="触发">Twitch 关注</td>
+<td data-name="动作">投掷</td>
+</tr>
+<tr>
+<td data-name="
+
+想做的事">超过 1 万韩元（KRW）就泼水</td>
+<td data-name="触发">CHZZK 打赏，最低 10000</td>
+<td data-name="动作">液体</td>
+</tr>
+<tr>
+<td data-name="
+
+想做的事">100 个星气球让头变大</td>
+<td data-name="触发">SOOP 星气球，最低 100</td>
+<td data-name="动作">体型</td>
+</tr>
+<tr>
+<td data-name="
+
+想做的事">用频道积分换灯光</td>
+<td data-name="触发">Twitch 奖励</td>
+<td data-name="动作">灯光</td>
+</tr>
+<tr>
+<td data-name="
+
+想做的事">聊天里打 <code>!跳舞</code> 就跳舞</td>
+<td data-name="触发">聊天，消息里有 <code>!跳舞</code></td>
+<td data-name="动作">角色</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="rule">修改规则</h2>
+<p>点按规则即可展开。用开关启用或停用，右键点按可以改名、复制、删除。</p>
+
+<h3 id="triggers">什么时候反应</h3>
+<p>在“触发”里设定。一条规则里可以同时放多个平台。</p>
+<ul>
+<li>打赏和星气球：设定最小和最大金额。</li>
+<li>聊天：写下消息里必须包含的话。</li>
+<li>频道积分：写下奖励的标题。</li>
+<li>Discord：选择好友按的按钮和它的数值，或小游戏的结果。</li>
+<li>“我”：当自己做出表情、吹气、<a href="55-voice-and-heart.html#voice">说出口令</a>或<a href="55-voice-and-heart.html#heart">心率上升</a>时反应。</li>
+</ul>
+<h3 id="actions">做什么</h3>
+<p>在“动作”里选择。</p>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>动作</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>投掷</td>
+<td>物品飞过来砸中角色。</td>
+</tr>
+<tr>
+<td>液体</td>
+<td>泼出水、果汁、蜂蜜之类。顺着身体流下并弄湿。</td>
+</tr>
+<tr>
+<td>贴纸</td>
+<td>把图片或观众的头像贴到角色上。</td>
+</tr>
+<tr>
+<td>灯光</td>
+<td>短暂改变颜色或亮度。</td>
+</tr>
+<tr>
+<td>角色</td>
+<td>跳舞或摆姿势。也可以暂时关闭追踪。</td>
+</tr>
+<tr>
+<td>体型</td>
+<td>头变大后再恢复。</td>
+</tr>
+<tr>
+<td>单次动画</td>
+<td>播放一次动画。</td>
+</tr>
+<tr>
+<td>快捷操作</td>
+<td>执行一个可以放到快捷栏上的功能。</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="throw">扔东西</h3>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>设定内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“物体”</td>
+<td>要扔的东西。选多个时，会飞出其中一个。</td>
+</tr>
+<tr>
+<td>“起点”和“终点”</td>
+<td>从哪里飞来、砸中哪个部位</td>
+</tr>
+<tr>
+<td>“数量”</td>
+<td>一次扔多少个。打开“按金额”后，打赏越多飞来越多。</td>
+</tr>
+<tr>
+<td>“声音”和“特效”</td>
+<td>命中时的声音，以及星星、爱心之类的特效。也可以用自己的声音文件。</td>
+</tr>
+<tr>
+<td>“被击中时的表情”</td>
+<td>被砸中期间做的表情</td>
+</tr>
+<tr>
+<td>“速度”</td>
+<td>飞来的快慢。重量和大小也能改。</td>
+</tr>
+<tr>
+<td>“更多”</td>
+<td>掉落的样子、停留时间、粘在命中处、身后拖出的尾迹</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="liquid">泼水</h3>
+<p>在“液体种类”里从水、果汁、牛奶、蜂蜜、史莱姆、墨水、黄金中选择。用“速度”和“流量”决定强度，“黏稠度”越高流得越慢。到了设定时间就停止，湿掉的衣服会自己变干。变干需要的时间在“湿润外观（所有液体）”里设定。</p>
+<p>声音默认开着“啪叽”。添加自己的声音后，两种会出其中一种，只想用自己的声音就关掉“啪叽”。</p>
+<h3 id="sticker">贴贴纸</h3>
+<p>在“图片”里从自己的图片、网址、观众的头像中选择。选文件夹时，会从里面出一张。还可以选择贴在脸颊、额头、鼻子等面部位置。动图（GIF、APNG、WebP）也可以。</p>
+<h3 id="light">改变灯光</h3>
+<p>选择要改的灯光，以及颜色、亮度、预设。也可以让灯光打开或关闭。到了设定时间就恢复原来的灯光。</p>
+<h3 id="cooldown">不要出现得太频繁</h3>
+<p>打开“每位观众单独冷却”后，同一个人要过了设定时间才会再次触发。对聊天做出反应的规则一定要打开它。“冷却”是不管谁发的，设定时间内只出现一次。</p>
+<h2 id="fall">倒下再站起来</h2>
+<p>在<a href="09-node-editor.html">节点编辑器</a>里使用让角色倒下，收到打赏时角色就会倒下。在“倒下与起身”里设定倒地时间、起身时间和“倒下力度”。不能倒下的角色，会在“测试”里给出提示。</p>
+<h2 id="test">开播前先试一下</h2>
+<p>点按规则的 <code>▶</code> 会发送一条模拟打赏。在“测试值”里可以改金额、昵称和消息。</p>
+<p>对真实打赏没有反应时，按顺序检查。</p>
+<ol class="steps">
+<li>“连接”里那个平台是否已连接</li>
+<li>规则的开关是否打开</li>
+<li>最低金额是否没有高于打赏金额</li>
+<li>是否因为冷却时间未过而被丢弃。会显示在“最近事件”里。</li>
+</ol>
+<h3 id="test-card">不用规则直接试</h3>
+<p>在最下面的“测试”里，可以直接试投掷、倒下、泼液体和贴纸。点按“还原”，贴上的和湿掉的都会消失。</p>
+    </article>
+    <nav class="related" aria-label="另请参阅"><h2>另请参阅</h2><ul><li><a href="50-connect-channels.html">连接直播账号</a></li><li><a href="53-donation-goal.html">把打赏和聊天显示在画面上</a></li><li><a href="09-node-editor.html">用节点自己制作</a></li></ul></nav>
+    <nav class="pager" aria-label="目录"><a class="prev" href="51-discord-friends.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>对 Discord 好友做出反应</span></a><a class="next" href="53-donation-goal.html"><small>下一页</small><span>把打赏和聊天显示在画面上<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">最后更新: 2026-12-29</p>
+  </main>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#ready">开启现成的反应</a></li><li><a href="#make">自己制作</a></li><li><a href="#reactions">使用单独购买的反应 DLC</a></li><li><a href="#examples">照着做做看</a></li><li><a href="#rule">修改规则</a></li><li class="sub"><a href="#triggers">什么时候反应</a></li><li class="sub"><a href="#actions">做什么</a></li><li class="sub"><a href="#throw">扔东西</a></li><li class="sub"><a href="#liquid">泼水</a></li><li class="sub"><a href="#sticker">贴贴纸</a></li><li class="sub"><a href="#light">改变灯光</a></li><li class="sub"><a href="#cooldown">不要出现得太频繁</a></li><li><a href="#fall">倒下再站起来</a></li><li><a href="#test">开播前先试一下</a></li><li class="sub"><a href="#test-card">不用规则直接试</a></li></ul></nav>
+</div>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "af6d0d06f8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">使用指南</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>回应观众</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>对打赏和聊天做出反应</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">功能</a></li><li><a href="index.html#editions">版本</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新</a></li></ul></details><details class="foot-col" open><summary>使用指南<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 使用指南</a></li><li><a href="12-troubleshooting.html">解决问题</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details><details class="foot-col" open><summary>条款与政策<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul></details><details class="foot-col" open><summary>动态与联系<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE 不是 VRChat Inc. 的官方产品，与 VRChat Inc. 无关联。VRChat 是 VRChat Inc. 的商标。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/09-interactions.html" lang="ko">한국어</a><a href="../en/09-interactions.html" lang="en">English</a><a href="../ja/09-interactions.html" lang="ja">日本語</a><a href="../zh/09-interactions.html" lang="zh-Hans" aria-current="true">简体中文</a></span></p></div>
+  </div>
+</footer>
+</body>
+</html>

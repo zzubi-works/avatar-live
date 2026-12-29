@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>设置 — Avatar Live 使用指南</title>
-<meta name="description" content="配置窗口、性能、语言、快捷键、Stream Deck、MCP 及程序管理选项。">
+<title>更改语言和界面外观 — Avatar Live 使用指南</title>
+<meta name="description" content="更改应用的语言、颜色、文字大小和窗口大小。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/zh/10-settings.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/10-settings.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/10-settings.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/10-settings.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/10-settings.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
-<meta property="og:title" content="设置 — Avatar Live 使用指南">
-<meta property="og:description" content="配置窗口、性能、语言、快捷键、Stream Deck、MCP 及程序管理选项。">
+<meta property="og:title" content="更改语言和界面外观 — Avatar Live 使用指南">
+<meta property="og:description" content="更改应用的语言、颜色、文字大小和窗口大小。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/zh/10-settings.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-zh.jpg">
 <meta property="og:image:width" content="1200">
@@ -21,8 +21,9 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
 <script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"设置": "10-settings.html", "常规": "10-settings.html", "语言与界面大小": "10-settings.html#language", "快捷键": "91-hotkeys.html#hotkeys", "stream-deck": "91-hotkeys.html#stream-deck", "设置搜索": "05-find-and-undo.html#search", "窗口--性能": "10-settings.html#window", "窗口": "10-settings.html#window", "性能": "92-performance.html", "文件--关于": "93-updates-and-backup.html", "mcp连接你的-ai": "94-ai.html", "许可证与诊断": "93-updates-and-backup.html#report", "关于": "10-settings.html#about", "更新": "93-updates-and-backup.html#update"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="doc p-guide">
@@ -45,141 +46,74 @@
   <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>搜索指南</span><kbd>Ctrl K</kbd></button>
 </div></div>
 <div class="guide">
-  <aside class="side" id="side"><nav aria-label="目录"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>快速入门</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">开始使用</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>角色</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">角色菜单</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>让角色动起来</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">设备</a></li><li><a href="07-motion.html">动作</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>布置演播室</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">演播室</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>输出到直播</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">输出</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>回应观众</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">直播</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>设置</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html" aria-current="page">设置</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>帮助</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">问题排查</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details></nav></aside>
+  <aside class="side" id="side"><nav aria-label="目录"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>快速入门</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 使用指南</a></li><li><a href="02-install.html">安装并启动</a></li><li><a href="04-main-window.html">认识画面</a></li><li><a href="05-find-and-undo.html">查找设置和撤销更改</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>角色</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">制作角色文件</a></li><li><a href="03-launcher-and-library.html">打开和更换角色</a></li><li><a href="05-avatar-menu.html">换服装和表情</a></li><li><a href="23-my-expressions.html">制作我的表情</a></li><li><a href="24-outfits-and-colors.html">换衣服和改颜色</a></li><li><a href="25-parts-and-shapes.html">调整部件和形态键</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>让角色动起来</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">用摄像头让角色动起来</a></li><li><a href="31-microphone.html">用声音让嘴动起来</a></li><li><a href="32-iphone.html">用 iPhone 驱动面部</a></li><li><a href="33-trackers.html">连接追踪器和动作捕捉</a></li><li><a href="34-vr-face.html">用 VR 头显驱动面部</a></li><li><a href="35-tune-face.html">调整表情和视线</a></li><li><a href="36-tune-body.html">调整身体和手的动作</a></li><li><a href="37-desk-and-held.html">使用桌面和手持物品</a></li><li><a href="38-hair-tail-ears.html">让头发、尾巴和耳朵动起来</a></li><li><a href="39-walk.html">在房间里走动</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>输出到直播</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">选择画面送到哪里</a></li><li><a href="41-obs.html">把角色放进 OBS</a></li><li><a href="42-another-pc.html">发送到另一台电脑</a></li><li><a href="43-virtual-camera.html">当作 Discord 和 Zoom 的摄像头</a></li><li><a href="44-discord-share.html">在 Discord 上展示游戏和角色</a></li><li><a href="45-go-live.html">不用 OBS 直接开播</a></li><li><a href="46-broadcast-studio.html">布置直播画面</a></li><li><a href="47-send-motion.html">把动作发送到 VRChat 和其他应用</a></li><li><a href="48-desktop-avatar.html">把角色放到桌面上</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>回应观众</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">连接直播账号</a></li><li><a href="51-discord-friends.html">对 Discord 好友做出反应</a></li><li><a href="09-interactions.html">对打赏和聊天做出反应</a></li><li><a href="53-donation-goal.html">把打赏和聊天显示在画面上</a></li><li><a href="54-roulette-and-dice.html">转盘和骰子</a></li><li><a href="55-voice-and-heart.html">用声音和心率触发反应</a></li><li><a href="09-node-editor.html">用节点自己制作</a></li><li><a href="09-session.html">和远方的好友同屏直播</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>布置演播室</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">保存和切换场景</a></li><li><a href="61-background.html">更换背景</a></li><li><a href="08-rooms.html">进入房间</a></li><li><a href="63-objects.html">放置物品、文字和屏幕</a></li><li><a href="64-lights.html">调整灯光</a></li><li><a href="65-camera.html">移动摄像机</a></li><li><a href="66-many-cameras.html">用多个摄像机直播</a></li><li><a href="08-camera-effects.html">添加画面效果</a></li><li><a href="68-several-avatars.html">放置多个角色</a></li><li><a href="69-live-deco.html">装饰画面</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>姿势与动作</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">制作姿势</a></li><li><a href="71-pose-library.html">导入并使用姿势文件</a></li><li><a href="72-motion-start.html">开始制作舞蹈和动作</a></li><li><a href="73-motion-edit.html">打磨动作</a></li><li><a href="74-motion-play.html">播放和导出动作</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>照片与视频</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">拍照</a></li><li><a href="81-record.html">拍视频和动图</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>设置</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html" aria-current="page">更改语言和界面外观</a></li><li><a href="91-hotkeys.html">设置快捷键和 Stream Deck</a></li><li><a href="92-performance.html">卡顿时让应用更轻快</a></li><li><a href="93-updates-and-backup.html">更新和备份</a></li><li><a href="94-ai.html">交给自己的 AI</a></li><li><a href="95-web-companion.html">用浏览器和 MIDI 操作</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>帮助</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">解决问题</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details></nav></aside>
   <div class="side-shade" data-side-close></div>
   <main id="main" class="page">
     <article class="text">
-      <header class="page-head"><h1 id="设置">设置</h1></header>
-      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#常规">常规</a></li><li class="sub"><a href="#语言与界面大小">语言与界面大小</a></li><li class="sub"><a href="#快捷键">快捷键</a></li><li class="sub"><a href="#设置搜索">设置搜索</a></li><li><a href="#窗口--性能">窗口 · 性能</a></li><li class="sub"><a href="#窗口">窗口</a></li><li class="sub"><a href="#性能">性能</a></li><li><a href="#文件--关于">文件 · 关于</a></li><li class="sub"><a href="#mcp连接你的-ai">MCP（连接你的 AI）</a></li><li class="sub"><a href="#许可证与诊断">许可证与诊断</a></li><li class="sub"><a href="#关于">关于</a></li><li class="sub"><a href="#更新">更新</a></li></ul></details><p>配置窗口、性能、语言、快捷键、Stream Deck、MCP 及程序管理选项。</p>
-<h2 id="常规">常规</h2>
-<h3 id="语言与界面大小">语言与界面大小</h3>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-settings-ui.webp?v=49c22a0d70" aria-label="查看大图: 语言与界面显示设置"><img src="../assets/shots/zh/guide-settings-ui.webp?v=49c22a0d70" width="499" height="753" alt="语言与界面显示设置" loading="lazy" decoding="async"></a><figcaption>语言与界面显示设置</figcaption></figure>
-<p>在语言中可切换 한국어、English、日本語与简体中文。在界面中可调整主题、面板位置和字体大小；如果觉得文字偏小，可提高界面缩放比例。拖动侧栏面板外侧边缘可调节宽度，双击即可恢复默认宽度。</p>
-<h3 id="快捷键">快捷键</h3>
-<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-hotkeys.webp?v=683bdf5cbc" aria-label="查看大图: 将操作绑定到按键的快捷键设置"><img src="../assets/shots/zh/guide-hotkeys.webp?v=683bdf5cbc" width="499" height="528" alt="将操作绑定到按键的快捷键设置" loading="lazy" decoding="async"></a><figcaption>将操作绑定到按键的快捷键设置</figcaption></figure>
+      <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="24" height="24" alt="" decoding="async"><span>设置</span></p><h1 id="更改语言和界面外观">更改语言和界面外观</h1></header>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#language">更改语言</a></li><li><a href="#theme">颜色与大小</a></li><li><a href="#window">窗口大小</a></li><li><a href="#start">启动时的样子</a></li><li><a href="#about">版本与消息</a></li></ul></details><p>更改应用的语言、颜色、文字大小和窗口大小。</p>
+<h2 id="language">更改语言</h2>
 <ol class="steps">
-<li>点击添加快捷键。</li>
-<li>选择要触发的操作。</li>
-<li>指定对应的按键组合。</li>
-<li>对于表情与开关类操作，可选择按住期间生效或切换保持直至再次按下。</li>
+<li>在快捷栏打开 <img class="appicon in-text" src="../assets/icons/Settings.webp?v=3068df7f09" width="20" height="20" alt="" decoding="async"> 设置。</li>
+<li>在“语言”里选择，马上生效。</li>
 </ol>
-<p>全局快捷键在游戏处于前台或窗口最小化到托盘时同样生效（包含截取直播画面与截取共享画面 (Pro)）。请避免选用与其他常用软件冲突的按键组合。</p>
-<h4 id="stream-deck">Stream Deck</h4>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-streamdeck.webp?v=eb3ae92527" aria-label="查看大图: 快捷键卡片中的 Stream Deck 连接设置"><img src="../assets/shots/zh/guide-streamdeck.webp?v=eb3ae92527" width="499" height="135" alt="快捷键卡片中的 Stream Deck 连接设置" loading="lazy" decoding="async"></a><figcaption>快捷键卡片中的 Stream Deck 连接设置</figcaption></figure>
-<p>在设置 → 快捷键 → Stream Deck 中，点击安装插件安装专用插件并开启连接开关后，在绑定快捷键时直接按下 Stream Deck 实体按钮即可完成关联。同时支持无需按键添加，Basic 与 Pro 版本均可使用。</p>
-<h3 id="设置搜索">设置搜索</h3>
-<p>在顶部放大镜（或按 <code>Ctrl+F</code>）的搜索菜单和设置栏中输入关键词，例如 AFK、镜像、Spout2、Stream Deck、MCP、VRChat OSC、房间、打赏显示。点击搜索结果即可直接跳转至对应菜单并展开卡片。</p>
-<h2 id="窗口--性能">窗口 · 性能</h2>
-<h3 id="窗口">窗口</h3>
-<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-settings-window.webp?v=c13f897c6a" aria-label="查看大图: 窗口大小与关闭按钮设置"><img src="../assets/shots/zh/guide-settings-window.webp?v=c13f897c6a" width="499" height="442" alt="窗口大小与关闭按钮设置" loading="lazy" decoding="async"></a><figcaption>窗口大小与关闭按钮设置</figcaption></figure>
+<p>可以选择 한국어、English、日本語、简体中文、繁體中文。</p>
+<h2 id="theme">颜色与大小</h2>
+<p>在设置的“界面”里更改。</p>
+
+<ul>
+<li>“主题”：浅色、深色，或自选颜色。</li>
+<li>“大小”：文字和按钮的大小。按 <kbd>Ctrl</kbd><span class="plus">+</span><kbd>=</kbd> 和 <kbd>Ctrl</kbd><span class="plus">+</span><kbd>-</kbd> 也能调整。</li>
+<li>“快捷栏位置”：左侧、下方、右侧。</li>
+<li>“透明效果”：关闭后，窗口后面的内容不再透出来。</li>
+</ul>
+
+<h2 id="window">窗口大小</h2>
+<p>在设置的“窗口”里更改。</p>
 <div class="table two"><table>
 <thead>
 <tr>
 <th>项目</th>
-<th>作用</th>
+<th>改变什么</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>窗口大小</td>
-<td>设置程序在显示器上占用的窗口尺寸。</td>
+<td>“分辨率”</td>
+<td>应用窗口的大小</td>
 </tr>
 <tr>
-<td>全屏</td>
-<td>以全屏模式显示程序。</td>
+<td>“全屏”</td>
+<td>铺满整个屏幕。按 <kbd>Alt</kbd><span class="plus">+</span><kbd>Enter</kbd> 也可以。</td>
 </tr>
 <tr>
-<td>始终置顶</td>
-<td>让程序窗口保持在其他窗口最前方。</td>
+<td>“窗口置顶”</td>
+<td>放在其他窗口之上。</td>
 </tr>
 <tr>
-<td>关闭窗口</td>
-<td>选择点击 X 按钮时是直接退出还是最小化到系统托盘。</td>
+<td>“关闭按钮”</td>
+<td>设置关闭时是退出应用，还是隐藏到托盘继续运行。</td>
 </tr>
 </tbody>
 </table></div>
-<p>推流输出分辨率请在 <a href="09-output.html#输出画面">输出画面</a> 中单独设置。</p>
-<h3 id="性能">性能</h3>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-settings-performance.webp?v=a74653ba84" aria-label="查看大图: 帧率与画质设置"><img src="../assets/shots/zh/guide-settings-performance.webp?v=a74653ba84" width="499" height="677" alt="帧率与画质设置" loading="lazy" decoding="async"></a><figcaption>帧率与画质设置</figcaption></figure>
-<ul>
-<li>FPS 限制：调高画面更流畅但增加电脑负载；调低可降低功耗。</li>
-<li>画质：调高细节更清晰，同时加重显卡负载。</li>
-<li>阴影：关闭后性能开销更低，但发丝、下巴下方等处的阴影会减少。</li>
-<li>优先级、处理器与GPU：在双 CCD X3D 处理器上，处理器自动分配会智能选用与游戏不同的 CCD；即使开启节能模式，在提高追踪 FPS 时也会解除效率模式限制以保持稳定帧率。</li>
-<li>后期处理：若帧率吃紧，可前往 <a href="08-scene.html#效果">效果</a> 逐项调低或关闭较重的效果。</li>
-</ul>
-<h2 id="文件--关于">文件 · 关于</h2>
-<h3 id="mcp连接你的-ai">MCP（连接你的 AI）</h3>
-<p>通过本机回环地址（<code>127.0.0.1</code>）将安装在这台电脑上的 AI 应用（如 Claude Code、Codex CLI、Claude Desktop、Cursor 等）与 Avatar Live 相连，协同完成灯光、房间与互动编排。Basic 与 Pro 均可开启，具体可执行的操作遵循当前版本的权限范围。</p>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-settings-mcp.webp?v=73989a4f21" aria-label="查看大图: 设置 › MCP（连接你的 AI）卡片"><img src="../assets/shots/zh/guide-settings-mcp.webp?v=73989a4f21" width="499" height="596" alt="设置 › MCP（连接你的 AI）卡片" loading="lazy" decoding="async"></a><figcaption>设置 › MCP（连接你的 AI）卡片</figcaption></figure>
-<ol class="steps">
-<li>在设置 → MCP（连接你的 AI）中开启允许 AI 连接开关。</li>
-<li>Claude Desktop 可直接点击安装扩展完成配置；Claude Code、Codex CLI 与 Cursor 请先点击设置密钥，再点击对应应用旁的复制设置并粘贴执行。</li>
-<li>连接后，AI 应用可以读取设置与诊断信息，并对灯光与预设、游戏灯光同步、房间、简易设置规则、输出、屏幕共享布局以及节点图提出修改建议。</li>
-</ol>
-<ul>
-<li>审批与撤销：AI 提出的任何修改都必须由你在弹窗或设置 → MCP 中确认内容并点击应用才会生效（也可点击拒绝），已应用的修改可通过撤销上一次 AI 更改一键撤回。</li>
-<li>闪烁安全限制：AI 无法开启或更改高频闪烁类效果，AI 生成的灯光变化也始终受限于安全阈值之内。</li>
-<li>使用其他应用（JSON）配置时，密钥会以明文保存在对应应用的配置文件中。如需重新生成密钥，连续点击两次新密钥即可。</li>
-</ul>
-<h3 id="许可证与诊断">许可证与诊断</h3>
-<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-settings-diagnostics.webp?v=21c815c7a9" aria-label="查看大图: 许可证管理与诊断工具"><img src="../assets/shots/zh/guide-settings-diagnostics.webp?v=21c815c7a9" width="499" height="688" alt="许可证管理与诊断工具" loading="lazy" decoding="async"></a><figcaption>许可证管理与诊断工具</figcaption></figure>
-<ul>
-<li>输入其他代码：许可证代码、Pro 升级以及 <a href="08-scene.html#dlc-房间包">DLC 房间包</a> 的 BOOTH 订单号均在此处输入。登记 DLC 订单不会覆盖原有许可证。</li>
-<li>公告：查看最新官方公告。</li>
-<li>发送错误报告：提交问题描述与诊断日志。若正在使用直播联动，报告还会附带连接状态与近期事件记录，详情请参阅 <a href="12-troubleshooting.html#直播联动无法使用时">直播联动无法使用时</a>。</li>
-<li>发送改进建议：反馈想要的新功能或使用中遇到的不便。</li>
-<li>打开日志文件夹：打开存放诊断日志的本地目录。</li>
-</ul>
-<h3 id="关于">关于</h3>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-settings-about.webp?v=d50333f07b" aria-label="查看大图: 应用信息与官方 Discord 链接"><img src="../assets/shots/zh/guide-settings-about.webp?v=d50333f07b" width="499" height="273" alt="应用信息与官方 Discord 链接" loading="lazy" decoding="async"></a><figcaption>应用信息与官方 Discord 链接</figcaption></figure>
-<p>在设置 → 关于中可查看 <code>.vavatar</code> 格式版本与开发者链接。通过官方 Discord 链接可获取最新资讯并交流提问，也可通过发送改进建议提交功能需求。</p>
-<h3 id="更新">更新</h3>
-<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-settings-updates.webp?v=11b303fbb5" aria-label="查看大图: 检查新版本与安装设置"><img src="../assets/shots/zh/guide-settings-updates.webp?v=11b303fbb5" width="499" height="308" alt="检查新版本与安装设置" loading="lazy" decoding="async"></a><figcaption>检查新版本与安装设置</figcaption></figure>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>按钮·项目</th>
-<th>作用</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>立即检查</td>
-<td>检查是否存在新版本。</td>
-</tr>
-<tr>
-<td>下载</td>
-<td>下载更新安装包。</td>
-</tr>
-<tr>
-<td>自动下载</td>
-<td>开启后会在后台提前下载新版本更新。</td>
-</tr>
-<tr>
-<td>重新启动并安装</td>
-<td>重启程序以立即应用更新。</td>
-</tr>
-<tr>
-<td>退出时安装</td>
-<td>在下次关闭程序时自动完成更新安装。</td>
-</tr>
-</tbody>
-</table></div>
-<p>程序启动时会自动检查一次新版本，更新提示仅展示新版本的变动内容。即使关闭自动下载，有新版本时仍可能弹出更新提醒。</p>
+<p>直播送出的画面尺寸，在<a href="09-output.html#picture">输出</a>里另外设置。</p>
+<h2 id="start">启动时的样子</h2>
+<p>在设置的“常规”里关掉“启动时显示快捷栏和窗口”，启动时就只显示角色。按 <kbd>F1</kbd> 会显示出来。想再看一次初次引导，点按“重新进行设置”。</p>
+<h2 id="about">版本与消息</h2>
+<p>设置的“关于”里有当前版本和官方 Discord。新消息在“公告”里查看。希望增加什么功能，请用“关于”里的“发送改进建议”告诉我们。</p>
     </article>
-    
-    <nav class="pager" aria-label="目录"><a class="prev" href="09-broadcast.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>直播</span></a><a class="next" href="12-troubleshooting.html"><small>下一页</small><span>问题排查<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <nav class="related" aria-label="另请参阅"><h2>另请参阅</h2><ul><li><a href="04-main-window.html">认识画面</a></li><li><a href="91-hotkeys.html">设置快捷键和 Stream Deck</a></li><li><a href="92-performance.html">卡顿时让应用更轻快</a></li></ul></nav>
+    <nav class="pager" aria-label="目录"><a class="prev" href="81-record.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>拍视频和动图</span></a><a class="next" href="91-hotkeys.html"><small>下一页</small><span>设置快捷键和 Stream Deck<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最后更新: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#常规">常规</a></li><li class="sub"><a href="#语言与界面大小">语言与界面大小</a></li><li class="sub"><a href="#快捷键">快捷键</a></li><li class="sub"><a href="#设置搜索">设置搜索</a></li><li><a href="#窗口--性能">窗口 · 性能</a></li><li class="sub"><a href="#窗口">窗口</a></li><li class="sub"><a href="#性能">性能</a></li><li><a href="#文件--关于">文件 · 关于</a></li><li class="sub"><a href="#mcp连接你的-ai">MCP（连接你的 AI）</a></li><li class="sub"><a href="#许可证与诊断">许可证与诊断</a></li><li class="sub"><a href="#关于">关于</a></li><li class="sub"><a href="#更新">更新</a></li></ul></nav>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#language">更改语言</a></li><li><a href="#theme">颜色与大小</a></li><li><a href="#window">窗口大小</a></li><li><a href="#start">启动时的样子</a></li><li><a href="#about">版本与消息</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "3eff8754a8"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "af6d0d06f8"}</script>
 <footer class="foot">
   <div class="foot-in">
     
-    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">使用指南</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>设置</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>设置</span></nav>
-    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">功能</a></li><li><a href="index.html#editions">版本</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新</a></li></ul></details><details class="foot-col" open><summary>使用指南<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">开始使用</a></li><li><a href="12-troubleshooting.html">问题排查</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details><details class="foot-col" open><summary>条款与政策<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul></details><details class="foot-col" open><summary>动态与联系<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">使用指南</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>设置</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>更改语言和界面外观</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">功能</a></li><li><a href="index.html#editions">版本</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新</a></li></ul></details><details class="foot-col" open><summary>使用指南<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 使用指南</a></li><li><a href="12-troubleshooting.html">解决问题</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details><details class="foot-col" open><summary>条款与政策<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul></details><details class="foot-col" open><summary>动态与联系<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
     <div class="foot-fine"><p>AVATAR LIVE 不是 VRChat Inc. 的官方产品，与 VRChat Inc. 无关联。VRChat 是 VRChat Inc. 的商标。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/10-settings.html" lang="ko">한국어</a><a href="../en/10-settings.html" lang="en">English</a><a href="../ja/10-settings.html" lang="ja">日本語</a><a href="../zh/10-settings.html" lang="zh-Hans" aria-current="true">简体中文</a></span></p></div>
   </div>
 </footer>
