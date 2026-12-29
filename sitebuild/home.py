@@ -156,9 +156,10 @@ class Page:
         if not self.there("H-32-a", "H-32-b"):
             waiting.update(("H-32-a", "H-32-b", "H-31"))
             return head
+        wide = "(max-width: 833px) 205vw, 1260px"  # cut to 4:5 there, so the whole picture is drawn 2.2 times as wide as its box
         return ('<div class="scene ask" data-ask>%s<div class="ask-after">%s</div><p class="ask-words">%s</p>%s'
                        '<button class="pill" type="button" data-apply data-apply-text="%s" data-again-text="%s">%s</button></div>') % (
-            self.pic("H-32-a", c["alt"]), self.pic("H-32-b", ""), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"])) + head
+            self.pic("H-32-a", c["alt"], wide), self.pic("H-32-b", "", wide), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"])) + head
 
     # ------------------------------------------------------ the sections ----
 
