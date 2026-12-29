@@ -35,8 +35,7 @@
     "output": {
       "label": "Streaming, Discord, replay",
       "title": ["Worn out from setting up OBS?", "Put your avatar over the game and go."],
-      "body": "Go live on CHZZK, SOOP, Twitch, YouTube, and Kick **without OBS.** Share your avatar over your game on Discord, or send it to OBS with a transparent background. **The moment that just went by?** One shortcut saves it.[^4]",
-      "saved": "Saved the last moment", "alt": "An avatar over a game picture"
+      "body": "Go live on CHZZK, SOOP, Twitch, YouTube, and Kick **without OBS.** Share your avatar over your game on Discord, or send it to OBS with a transparent background. **The moment that just went by?** One shortcut saves it.[^4]", "alt": "An avatar over a game picture"
     },
     "light": {
       "label": "Studio lights and cameras",

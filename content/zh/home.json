@@ -35,8 +35,7 @@
     "output": {
       "label": "直播、Discord、回放",
       "title": ["设置 OBS 设置到累了吧？", "把虚拟形象叠在游戏上，马上开播。"],
-      "body": "**不用 OBS，** 就能直接在 CHZZK、SOOP、Twitch、YouTube、Kick 开播。在 Discord 里叠在游戏画面上共享，送到 OBS 则是透明背景。**刚刚那一幕，** 按一个快捷键就存下来。[^4]",
-      "saved": "已保存刚才的画面", "alt": "叠在游戏画面上的虚拟形象"
+      "body": "**不用 OBS，** 就能直接在 CHZZK、SOOP、Twitch、YouTube、Kick 开播。在 Discord 里叠在游戏画面上共享，送到 OBS 则是透明背景。**刚刚那一幕，** 按一个快捷键就存下来。[^4]", "alt": "叠在游戏画面上的虚拟形象"
     },
     "light": {
       "label": "工作室灯光与摄像机",

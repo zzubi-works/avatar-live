@@ -105,10 +105,8 @@ class Page:
         return pad + head + small if pad else small + head
 
     def output(self, c, head):
-        if not self.there("H-10-a", "H-10-b"):
-            waiting.update(("H-10-a", "H-10-b"))
-            return head
-        return '<div class="bleed game">%s<div class="over">%s</div><span class="toast">%s%s</span></div>' % (self.film("H-10-a", c["alt"]), self.pic("H-10-b", "", "60vw"), ICON["check"], esc(c["saved"])) + head
+        """H-10 is one recording: a game with the avatar over it."""
+        return self.box("bleed game", self.film("H-10", c["alt"])) + head
 
     def light(self, c, head):
         """H-12 is the owner's street, its cameras cutting by themselves; H-11 are 36 stills of it with the light going round. The still of the
@@ -144,7 +142,7 @@ class Page:
 
     def photo(self, c, head):
         both = self.compare("H-24-a", "H-24-b", c) if self.there("H-24-a", "H-24-b") else self.blank("H-24", c["alt"])
-        return self.box("window right", self.pic("H-23", c["screen"])) + both + head
+        return both + self.box("window right", self.pic("H-23", c["screen"])) + head
 
     def motion(self, c, head):
         feet = [(self.film(n, c["alt"]), w) for n, w in (("H-21-a", c["before"]), ("H-21-b", c["after"]))]
