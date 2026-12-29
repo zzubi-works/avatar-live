@@ -68,7 +68,11 @@ def lamp(folder):
     """The light's 36 stills, cut to the avatar. The camera's film goes round clockwise; the page's map counts the other way (home.js), so the numbers are turned."""
     for n in range(36):
         with Image.open(os.path.join(folder, "H-11-%02d.png" % ((36 - n) % 36))) as im:
-            picture(im.convert("RGB").crop((609, 136, 1841, 1440)).resize((1133, 1200), Image.LANCZOS), os.path.join(ASSETS, "home", "H-11-%02d" % n), 1600)
+            still, stem = im.convert("RGB").crop((609, 136, 1841, 1440)).resize((1133, 1200), Image.LANCZOS), os.path.join(ASSETS, "home", "H-11-%02d" % n)
+        if n == 32:  # the one the page begins with, in smaller sizes too
+            picture(still, stem)
+        else:
+            still.save(stem + ".webp", quality=84, method=6)
 
 
 def main(args):
