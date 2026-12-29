@@ -113,7 +113,7 @@ Have your avatar hold a game controller, racing wheel, arcade stick, flight stic
 
 ![Held controller pose settings with Game controller selected](img/guide-held-pose.png)
 
-| Category | Supported types (9 total) | Dedicated controls |
+| Category | Supported types (10 total) | Dedicated controls |
 |---|---|---|
 | Game controller | Xbox style · PlayStation style | Button layout, Thumb on the stick (left and right independently) |
 | Racing wheel | Racing wheel | Rotation range (`270°` · `540°` · `900°`), automatic hand-over-hand repositioning on wide turns |
