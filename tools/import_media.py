@@ -1,12 +1,12 @@
 """Makes the site's files from the originals of the filming list.
 
     uv run --no-project --with pillow python tools/import_media.py <folder of originals> [H-05 G-012 ...]
-    uv run --no-project --with pillow python tools/import_media.py --tall <original> home/<name> [lines, 900]
-    uv run --no-project --with pillow python tools/import_media.py --one <original> <home|guide>/<name> [start] [seconds]
+    uv run --no-project --with pillow python tools/import_media.py --tall <original> home/<name> [lines, 900] [shape, 4/5]
+    uv run --no-project --with pillow python tools/import_media.py --one <original> <home|guide>/<name> [start] [seconds] [still]
 
 H-* go to assets/home/, G-* to assets/guide/ (lower case, as the guide's text writes them). A picture becomes name.webp with name@640/@960/@1600.webp
-beside it; a film name.mp4 and name.av1.mp4 (1080 lines, no sound) with its first frame as name.webp. Files that are newer than their original are kept.
---tall adds name-tall.mp4, the middle 4:5 of a wide film, for phones.
+beside it; a film name.mp4 and name.av1.mp4 (1080 lines, no sound) with its first frame, or the one at [still] seconds, as name.webp. Files that are newer than their original are kept.
+--tall adds name-tall.mp4, the middle 4:5 (or another shape) of a wide film, for phones.
 """
 import os
 import re
@@ -30,35 +30,35 @@ def picture(im, stem, widest=2560):
             im.resize((w, round(im.height * w / im.width)), Image.LANCZOS).save("%s@%d.webp" % (stem, w), quality=82, method=6)
 
 
-def film(src, stem, start=None, seconds=None):
+def film(src, stem, start=None, seconds=None, still=None):
     os.makedirs(os.path.dirname(stem), exist_ok=True)
     cut = (["-ss", start] if start else []) + (["-t", seconds] if seconds else [])
     base = ["ffmpeg", "-v", "error", "-y"] + cut + ["-i", src]
     size = ["-an", "-vf", "scale=-2:'min(1080,ih)':flags=lanczos,format=yuv420p", "-movflags", "+faststart"]
     subprocess.run(base + size + ["-c:v", "h264_nvenc", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-cq", "29", "-b:v", "0", "-maxrate", "6M", "-bufsize", "12M", stem + ".mp4"], check=True)
     subprocess.run(base + size + ["-c:v", "av1_nvenc", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-cq", "38", "-b:v", "0", "-maxrate", "3500k", "-bufsize", "7M", stem + ".av1.mp4"], check=True)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", stem + ".mp4", "-frames:v", "1", stem + ".tmp.png"], check=True)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", still or "0", "-i", stem + ".mp4", "-frames:v", "1", stem + ".tmp.png"], check=True)
     with Image.open(stem + ".tmp.png") as im:
         im.convert("RGB").save(stem + ".webp", quality=80, method=6)
     os.remove(stem + ".tmp.png")
 
 
-def one(src, target, start=None, seconds=None):
+def one(src, target, start=None, seconds=None, still=None):
     stem = os.path.join(ASSETS, *target.split("/"))
     made = stem + (".mp4" if src.lower().endswith((".mp4", ".mov", ".webm")) else ".webp")
-    if not start and os.path.isfile(made) and os.path.getmtime(made) > os.path.getmtime(src):
+    if not (start or still) and os.path.isfile(made) and os.path.getmtime(made) > os.path.getmtime(src):
         return
     if made.endswith(".mp4"):
-        film(src, stem, start, seconds)
+        film(src, stem, start, seconds, still)
     else:
         with Image.open(src) as im:
             picture(im, stem, 1600 if re.search(r"H-11-\d\d$", target) else 2560)
     print("%s  %d KB" % (os.path.relpath(made, ASSETS), os.path.getsize(made) // 1024))
 
 
-def tall(src, target, lines="900"):
+def tall(src, target, lines="900", shape="4/5"):
     stem = os.path.join(ASSETS, *target.split("/")) + "-tall"
-    base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", "crop=ih*4/5:ih,scale=-2:%s:flags=lanczos,format=yuv420p" % lines, "-movflags", "+faststart", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-b:v", "0"]
+    base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", "crop=ih*%s:ih,scale=-2:%s:flags=lanczos,format=yuv420p" % (shape, lines), "-movflags", "+faststart", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-b:v", "0"]
     subprocess.run(base + ["-c:v", "h264_nvenc", "-cq", "31", "-maxrate", "2200k", "-bufsize", "4400k", stem + ".mp4"], check=True)
     subprocess.run(base + ["-c:v", "av1_nvenc", "-cq", "41", "-maxrate", "1100k", "-bufsize", "2200k", stem + ".av1.mp4"], check=True)
 

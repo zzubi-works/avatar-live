@@ -8,7 +8,7 @@
     var o = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { o.disconnect(); run(); } }, { threshold: at }); o.observe(el);
   }
 
-  var rising = all(".ch-head, .stage, .figure, .shelf, .lamp-face, .window, .plan");
+  var rising = all(".ch-head, .stage, .figure, .shelf, .lamp-face, .app, .plan");
   if (!still && "IntersectionObserver" in window) {
     var up = new IntersectionObserver(function (l) { l.forEach(function (e) { if (e.isIntersecting) { up.unobserve(e.target); e.target.classList.add("in"); } }); }, { rootMargin: "0px 0px -8% 0px" });
     rising.forEach(function (el) { el.classList.add("rise"); up.observe(el); });
@@ -46,21 +46,20 @@
 
   // The light on the map: 36 pictures, one for every ten degrees around the avatar.
   all("[data-lamp]").forEach(function (box) {
-    var urls = box.dataset.frames.split(" "), img = box.querySelector(".street-lit img, .lamp-face img"), map = box.querySelector(".map-in"), kept = [], at = 32, held = 40, busy = false, street = "street" in box.dataset, idle;
+    var urls = box.dataset.frames.split(" "), img = box.querySelector(".lamp-face img"), map = box.querySelector(".map-in"), kept = [], at = 32, held = 40, busy = false;
     img.removeAttribute("srcset");
     function put(deg) {
       deg = (Math.round(deg) + 360) % 360; held = deg; map.style.setProperty("--a", deg + "deg");
       var step = Math.round(deg / 10) % 36, n = (36 - step) % 36;  // the map counts from the camera to the right, the pictures go round clockwise as seen from above
       map.setAttribute("aria-valuenow", step * 10);
       if (n !== at) { at = n; img.src = urls[n]; }
-      if (street && busy) { box.classList.add("lit"); clearTimeout(idle); idle = setTimeout(function () { box.classList.remove("lit"); }, 6000); }
     }
     function angle(e) { var r = map.getBoundingClientRect(); return Math.atan2(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2) * 180 / Math.PI; }
     map.addEventListener("pointerdown", function (e) { busy = true; map.setPointerCapture(e.pointerId); put(angle(e)); });
     map.addEventListener("pointermove", function (e) { if (map.hasPointerCapture(e.pointerId)) put(angle(e)); });
     map.addEventListener("keydown", function (e) { var d = { ArrowRight: 10, ArrowUp: 10, ArrowLeft: -10, ArrowDown: -10 }[e.key]; if (d) { e.preventDefault(); busy = true; put(Math.round(held / 10) * 10 + d); } });
     once(box, .01, function () { urls.forEach(function (u) { var i = new Image(); i.src = u; kept.push(i); }); });
-    if (!still && !street) once(box, .6, function () {
+    if (!still) once(box, .6, function () {
       Promise.all(kept.map(function (i) { return i.decode().catch(function () {}); })).then(function () {
         var t0 = performance.now();
         (function step(t) { if (busy) return; var p = Math.min((t - t0) / 5200, 1); put(40 + 360 * (p < .5 ? 2 * p * p : 1 - Math.pow(2 - 2 * p, 2) / 2)); if (p < 1) requestAnimationFrame(step); })(t0);

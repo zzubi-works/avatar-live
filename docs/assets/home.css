@@ -38,9 +38,9 @@
 /* the first screen with an avatar alone: the film takes the room the words leave and the words begin where it fades, however many lines they take */
 .hero:not(.full) { display: flex; flex-direction: column; align-items: stretch; max-height: none; }
 .hero:not(.full) .hero-show { position: relative; flex: 1 1 0; height: auto; min-height: min(62vw, 46vh); }
-.hero:not(.full) .hero-show :is(video, img) { /* as wide as its picture, so that a glow behind the head goes black before its edges */
+.hero:not(.full) .hero-show :is(video, img) { /* as wide as its picture: its sides go black before its edges */
   position: absolute; inset: 0 auto auto 50%; width: auto; height: 100%; aspect-ratio: 16 / 9; transform: translateX(-50%); object-fit: cover;
-  -webkit-mask: linear-gradient(transparent, #000 20%), linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(transparent, #000 20%), linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); mask-composite: intersect;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); mask-image: linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent);
 }
 .hero:not(.full) .hero-show::after { height: 26%; background: linear-gradient(transparent, #000 92%); }
 .hero:not(.full) .hero-text { width: 100%; }
@@ -54,7 +54,7 @@
 .end.full .hero-show { -webkit-mask-image: linear-gradient(transparent, #000 14%); mask-image: linear-gradient(transparent, #000 14%); }
 
 /* ------------------------------------------------------------ chapters ---- */
-/* An avatar alone stands on the black page itself. A picture with a room, a street or a game in it has a round frame as wide as the texts (.scene, .compare, .feet), or is a card (.shelf). */
+/* An avatar alone stands on the black page itself. A picture with a room or a game in it has a round frame as wide as the texts (.scene), is a card (.shelf), or is a small window in a column (.app). */
 
 /* A thin line between the sections, at the same distance everywhere: a picture under it belongs to the words below, never to those above. */
 .ch, .editors, .dlc, .value, .editions, .faq { --above: 88px; --below: 56px; position: relative; margin-top: var(--above); padding: var(--below) var(--gutter) 0; }
@@ -63,22 +63,21 @@
 #convert::before, .editors .ch::before { display: none; }
 .ch-head { max-width: 1060px; margin: 0 auto; text-align: center; }
 .ch-head > .appicon { margin: 0 0 18px; }
-.ch-motion:not(.bare) .ch-head > .appicon { margin-inline: auto; }
 .ch-head h2 { margin-top: 14px; font-size: clamp(30px, 4.6vw, 60px); line-height: 1.14; }
 .home :is(h1, h2) i { display: inline-block; max-width: 100%; font-style: normal; white-space: pre-wrap; text-wrap: balance; }
 .body { max-width: 760px; margin: 24px auto 0; color: #a1a1a6; font-size: clamp(17px, 1.7vw, 21px); line-height: 1.5; letter-spacing: -.014em; text-wrap: balance; }
 .body b { color: #f5f5f7; font-weight: 600; }
 .ch-head .more { margin-top: 20px; font-size: 19px; }
-.ch-outfit .ch-head, .ch-tracking .ch-head, .ch-output .ch-head, .ch-light .ch-head, .editors .ch-head, .ch-photo .ch-head, .ch-video .ch-head, .dlc .ch-head { text-align: left; }
-.ch-outfit .label, .ch-tracking .label, .ch-output .label, .ch-light .label, .editors .label, .ch-photo .label, .ch-video .label { justify-content: flex-start; }
-.ch-outfit .body, .ch-tracking .body, .ch-output .body, .ch-light .body, .editors .body, .ch-photo .body, .ch-video .body, .dlc .body { margin-left: 0; text-wrap: pretty; }
+.ch-outfit .ch-head, .ch-tracking .ch-head, .ch-output .ch-head, .ch-light .ch-head, .editors .ch-head, .dlc .ch-head { text-align: left; }
+.ch-outfit .label, .ch-tracking .label, .ch-output .label, .ch-light .label, .editors .label { justify-content: flex-start; }
+.ch-outfit .body, .ch-tracking .body, .ch-output .body, .ch-light .body, .editors .body, .dlc .body { margin-left: 0; text-wrap: pretty; }
 
 /* the picture stands above its own words, close to them; the wide gap is between the sections */
 .stage { position: relative; width: 100vw; margin: 0 calc(50% - 50vw); overflow: hidden; }
 .scene { position: relative; overflow: hidden; max-width: var(--page); margin: 0 auto; border-radius: 28px; background: #0a0a0b; }
 .scene > :is(video, img, .blank) { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
-:is(.stage, .window) + .ch-head { margin-top: 28px; }
-:is(.scene, .street, .feet, .compare) + .ch-head { margin-top: 44px; }
+.stage + .ch-head { margin-top: 28px; }
+.scene + .ch-head { margin-top: 44px; }
 .shelf + .ch-head { margin-top: 56px; } /* the cards have names of their own */
 .stage :is(video, img, .blank) { display: block; width: 100%; }
 .row-of { margin-top: -6vw; } /* the film is empty above the heads */
@@ -115,30 +114,20 @@
 .map-light { width: 30px; height: 30px; margin: -15px; border-radius: 50%; background: #ffd60a; box-shadow: 0 0 0 4px rgba(255, 214, 10, .24), 0 0 34px rgba(255, 214, 10, .7); }
 .map-beam { width: 96px; height: 92px; margin: 0 -48px; transform-origin: 48px 0; background: linear-gradient(rgba(255, 214, 10, .42), transparent); clip-path: polygon(44% 0, 56% 0, 100% 100%, 0 100%); }
 
-/* the light once its street is filmed: the map lies on the scene, the words come under it */
-.street { position: relative; max-width: var(--page); margin: 0 auto; }
-.street-lit { position: absolute; inset: 0; opacity: 0; transition: opacity .5s var(--ease); }
-.street-lit img { width: 100%; height: 100%; object-fit: cover; }
-.lit .street-lit { opacity: 1; }
-.street .map { position: absolute; left: 28px; bottom: 28px; margin: 0; padding: 18px 22px 16px; border-radius: 28px; background: rgba(28, 28, 30, .5); -webkit-backdrop-filter: saturate(180%) blur(24px); backdrop-filter: saturate(180%) blur(24px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12); text-align: center; }
-.street .map small { color: #d2d2d7; }
-.street .map-in { width: 220px; }
-.street :is(.map-light, .map-beam) { transform: rotate(calc(180deg - var(--a))) translateY(-86px); }
-.street .map-beam { height: 72px; }
-
-/* the editors: columns with a thin line between until their windows are there, then a window that runs out of the page */
+/* the editors: three columns with a thin line between, each with a small window of the app above its words */
 .editors { display: grid; max-width: calc(var(--page) + 2 * var(--gutter)); margin-inline: auto; }
 .editors .ch { margin-top: 0; padding: 36px 0; border-top: 1px solid #424245; }
 .editors .ch:first-child { padding-top: 0; border-top: 0; }
+.editors .ch-head { width: 100%; margin: 0; }
 .editors .ch-head h2 { font-size: clamp(26px, 2.3vw, 32px); line-height: 1.22; }
 .editors .body { font-size: 17px; }
-.window img { width: 100%; border-radius: 14px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .14), 0 40px 120px rgba(60, 80, 180, .22); }
-.window.down { max-width: var(--page); margin: 0 auto; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
-.feet { display: grid; max-width: var(--page); margin: 48px auto 0; grid-template-columns: 1fr 1fr; gap: 20px; }
-.feet figure { position: relative; }
-.feet video { width: 100%; border-radius: 28px; }
-.feet .film-btn { bottom: 56px; }
-.feet figcaption { margin-top: 14px; text-align: center; color: #a1a1a6; font-size: 17px; }
+.app { position: relative; overflow: hidden; aspect-ratio: 16 / 9; margin-bottom: 28px; border-radius: 12px; background: #1a1a1d; box-shadow: 0 0 0 1px rgba(255, 255, 255, .14); }
+.app :is(video, img, .blank) { width: 100%; height: 100%; object-fit: cover; }
+.app.pair > video { position: absolute; inset: 0 50% 0 0; width: 50%; }
+.app.pair > video ~ video { inset: 0 0 0 50%; border-left: 1px solid #000; }
+.app .tag { bottom: 10px; padding: 3px 10px; font-size: 12px; }
+.app.pair .tag { top: 10px; bottom: auto; } /* clear of the button */
+.app .tag-a { left: 10px; } .app .tag-b { right: 10px; }
 
 .pill { min-height: 40px; padding: 0 18px; border-radius: 999px; background: rgba(66, 66, 69, .72); color: #f5f5f7; font-size: 14px; -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
 .pill:hover { background: rgba(86, 86, 90, .8); }
@@ -173,15 +162,13 @@
 .shelf-nav button:disabled { opacity: .35; cursor: default; background: #2c2c2e; }
 .shelf.whole .shelf-nav { display: none; }
 
-.compare { position: relative; overflow: hidden; width: 100%; max-width: var(--page); margin: 0 auto; border-radius: 28px; cursor: ew-resize; touch-action: pan-y; }
-.compare img, .compare .blank { width: 100%; }
+.compare { position: absolute; inset: 0; cursor: ew-resize; touch-action: pan-y; }
 .compare-top { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
 .ch-head + .shelf { margin-top: 56px; }
-.compare + .row-of { margin-top: 0; }
 .compare input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
 .compare-line { position: absolute; inset: 0 auto; left: var(--at); width: 2px; margin-left: -1px; background: #fff; pointer-events: none; }
-.compare-line::after { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px; border-radius: 50%; background: rgba(255, 255, 255, .9); box-shadow: 0 4px 24px rgba(0, 0, 0, .4); }
-.compare-line::before { content: ""; position: absolute; z-index: 1; left: 50%; top: 50%; width: 24px; height: 24px; margin: -12px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d1d1f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 7l-5 5 5 5M15.5 7l5 5-5 5'/%3E%3C/svg%3E"); }
+.compare-line::after { content: ""; position: absolute; left: 50%; top: 50%; width: 32px; height: 32px; margin: -16px; border-radius: 50%; background: rgba(255, 255, 255, .9); box-shadow: 0 4px 24px rgba(0, 0, 0, .4); }
+.compare-line::before { content: ""; position: absolute; z-index: 1; left: 50%; top: 50%; width: 18px; height: 18px; margin: -9px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d1d1f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 7l-5 5 5 5M15.5 7l5 5-5 5'/%3E%3C/svg%3E"); }
 .compare input:focus-visible ~ .compare-line::after { outline: 3px solid var(--blue); }
 .tag { position: absolute; bottom: 20px; z-index: 1; padding: 6px 14px; border-radius: 999px; background: rgba(0, 0, 0, .55); font-size: 14px; pointer-events: none; }
 .tag-a { left: 20px; } .tag-b { right: 20px; }
@@ -303,39 +290,27 @@
   .lamp { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: center; gap: 24px; }
   .lamp .ch-head h2 { font-size: clamp(30px, 3.7vw, 52px); }
   .lamp-face { margin-right: calc(-1 * var(--gutter)); }
-  .ch-output.bare .ch-head { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); column-gap: 72px; }
-  .ch-output.bare .ch-head :is(.label, h2) { grid-column: 1; }
-  .ch-output.bare .ch-head .body { grid-column: 2; grid-row: 1 / 3; align-self: end; margin-top: 0; }
   .ch-output .ch-head h2 { font-size: clamp(30px, 4.9vw, 68px); }
-  .editors { grid-template-columns: repeat(3, 1fr); }
-  .editors .ch { padding: 8px 36px; border-top: 0; border-left: 1px solid #424245; }
-  .editors .ch:first-child { padding: 8px 36px 8px 0; border-left: 0; }
-  .editors .ch:last-child { padding-right: 0; }
+  .editors { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto 1fr; column-gap: clamp(40px, 5vw, 72px); }
+  .editors .ch, .editors .ch:first-child { display: grid; grid-row: span 2; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr); padding: 8px 0; border-top: 0; }
+  .editors .ch-head { grid-row: 2; } /* the words begin at one height, whatever stands above them */
+  .editors .ch + .ch::after { content: ""; position: absolute; inset: 0 auto 0 calc(clamp(40px, 5vw, 72px) / -2); width: 1px; background: #424245; }
   .shelf-in:has(> .card:nth-child(2):last-child) .card { --h: calc((min(var(--page), 100vw - 2 * var(--gutter)) - 20px) / 2.65); } /* two cards fill the page */
-  .ch-photo:not(.bare), .ch-video:not(.bare) { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); align-items: center; gap: 56px; }
-  .ch-photo:not(.bare) { padding-left: max(var(--gutter), calc(50vw - var(--page) / 2)); padding-right: 0; }
-  .ch-video:not(.bare) { padding-right: max(var(--gutter), calc(50vw - var(--page) / 2)); padding-left: 0; grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); }
-  :is(.ch-photo, .ch-video):not(.bare) .ch-head { margin-top: 0; }
-  .ch-photo:not(.bare) .ch-head { grid-area: 2 / 1; }
-  .ch-photo:not(.bare) .window { grid-area: 2 / 2; }
-  .window.right img { width: 118%; max-width: none; }
-  .window.left img { width: 118%; max-width: none; margin-left: -18%; }
-  .ch-photo .compare { grid-column: 1 / -1; margin-left: 0; }
 }
 @media (max-width: 833px) {
   .hero-show, .end .hero-show { height: 66%; }
   .hero.full .hero-show :is(video, img) { object-position: 62% 0; } /* the held-out hand stays inside */
   .hero.full .hero-show::after { height: 78%; background: linear-gradient(transparent, rgba(0, 0, 0, .6) 34%, rgba(0, 0, 0, .8) 66%, #000); }
   .hero-show .film, .hero-show :is(video, img, .blank), .hero:not(.full) .hero-show :is(video, img) { object-fit: cover; }
-  .hero:not(.full) .hero-show :is(video, img) { width: 100%; aspect-ratio: auto; -webkit-mask: linear-gradient(transparent, #000 18%); mask: linear-gradient(transparent, #000 18%); } /* its sides are the screen's own edges */
-  .hero:not(.full) .hero-show { min-height: 82vw; }
+  .hero:not(.full) .hero-show :is(video, img) { width: 100%; aspect-ratio: auto; -webkit-mask-image: none; mask-image: none; } /* its sides are the screen's own edges */
+  .hero:not(.full) .hero-show { min-height: 82vw; min-height: min(82vw, 35svh); } /* on a low screen the button stays in sight */
   .label { font-size: 17px; }
   .ch-head > .appicon { width: 52px; height: 52px; }
-  .scene, .compare, .feet video { border-radius: 20px; }
-  .scene > :is(video, img):has([data-tall]), .street .scene > :is(video, img), .scene.ask > img { aspect-ratio: 4 / 5; }
-  .ch-output .scene > :is(video, img) { aspect-ratio: 1; object-position: 0 100%; } /* the avatar stands at the lower left of the game */
-  .street .film-btn { top: 14px; bottom: auto; } /* clear of the map */
-  :is(.scene, .street, .feet, .compare) + .ch-head { margin-top: 32px; }
+  .scene { border-radius: 20px; }
+  .scene > :is(video, img):has([data-tall]), .scene.ask > img { aspect-ratio: 4 / 5; }
+  :is(.ch-output, .ch-react) .scene > :is(video, img) { aspect-ratio: 1; } /* square, so that the avatar is large enough to see */
+  .ch-output .scene > :is(video, img) { object-position: 0 100%; } /* it stands at the lower left of the game */
+  .scene + .ch-head { margin-top: 32px; }
   .row-of :is(video, img) { height: auto; } /* the whole film: no hand leaves it, and its button has a place of its own below */
   .row-of { padding-bottom: 46px; }
   .row-of .film-btn { bottom: 0; }
@@ -350,12 +325,7 @@
   .map-in { max-width: 240px; margin: 10px auto; }
   .map-light, .map-beam { transform: rotate(calc(180deg - var(--a))) translateY(-92px); }
   .hero h1 span:first-child { margin-bottom: .55em; }
-  .street .map { position: relative; left: auto; bottom: auto; margin: -120px auto 0; padding: 14px 18px 12px; }
-  .street .map-in { width: 200px; }
-  .street :is(.map-light, .map-beam) { transform: rotate(calc(180deg - var(--a))) translateY(-78px); }
   .ch-head + .shelf { margin-top: 40px; }
-  .compare + .window { margin-top: 32px; }
-  .window.down { margin: 0 calc(50% - 50vw); }
   .shelf-in { gap: 14px; }
   .card { --h: 74vw; }
   .card.wide { width: 86vw; }
@@ -363,9 +333,7 @@
   .wall { --gap: 6px; }
   .card-show .wall :is(img, video) { border-radius: 7px; }
   .card-show { border-radius: 20px; }
-  .window img { width: 150%; max-width: none; }
-  .window { width: 100vw; margin: 0 calc(50% - 50vw); padding-left: var(--gutter); overflow: hidden; }
-  .compare :is(img, .blank), .dress > div > :is(img, .blank) { aspect-ratio: 4 / 5; object-fit: cover; }
+  .dress > div > :is(img, .blank) { aspect-ratio: 4 / 5; object-fit: cover; }
   .dress-tools { inset: auto 12px 14px; flex-wrap: wrap; justify-content: center; }
   .ask-words { right: 14px; top: 12%; max-width: 84%; font-size: 16px; }
   .ask-sheet { width: 86%; }
