@@ -11,9 +11,9 @@ One webcam moves your avatar's face, hands, and upper body. You don't need any o
 ## Turn on the webcam {#connect}
 
 1. Click {icon:Input} Devices in the hotbar.
-2. Under “Webcam”, choose your camera and turn on the switch. After a moment, the avatar follows your movements.
+2. Under “Webcam”, click the name box, choose your webcam, and turn on the switch. After a moment, the avatar follows your movements.
 
-    ![Choosing a camera in the Devices window](img/g-050.png#3x4)
+    ![The Webcam card in the Devices window](img/g-050.png#3x4)
 
 3. Look straight at the screen and click “Recenter”.
 

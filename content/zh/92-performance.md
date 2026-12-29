@@ -10,7 +10,7 @@ related: 12-troubleshooting, 08-camera-effects, 09-output
 
 ## 依次尝试 {#steps}
 
-1. 看画面上的 fps。比设定值低很多，就说明慢了。
+1. 在 {icon:Settings} 设置的“性能”里打开“在画面上显示性能”，看画面上的 fps。比设定值低很多，就说明慢了。
 2. 在 {icon:Settings} 设置的“性能”里，把“FPS上限”设为 60。降到 30，负担会大大减轻。
 3. 在 {icon:Effects} 效果里关掉模糊和反射。
 4. 在 {icon:Lights} 灯光里减少开着阴影的灯。

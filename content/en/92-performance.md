@@ -10,7 +10,7 @@ If things stutter while a game is running, try these steps from the top.
 
 ## Try these in order {#steps}
 
-1. Look at the fps at the top of the screen. If it's far below the value you set, the app is running slowly.
+1. Under “Performance” in {icon:Settings} Settings, turn on “Show performance on the view” and look at the fps at the top of the screen. If it's far below the value you set, the app is running slowly.
 2. Under “Performance” in {icon:Settings} Settings, set “FPS limit” to 60. Lowering it to 30 reduces the load a lot.
 3. In {icon:Effects} Effects, turn off blur and reflections.
 4. In {icon:Lights} Lights, cut down the number of lights with shadows on.

@@ -14,9 +14,9 @@ related: 33-trackers, 47-send-motion, 35-tune-face
 
 1. 关闭 VRChat。如果开着，面部数据会被 VRChat 拿走。
 2. 启动 VRCFaceTracking，确认有适用于你头显的模块。
-3. 在快捷栏打开 {icon:Input} 设备，在“追踪来源”的“面部引擎”里选择“VR 头显（实验性）”。
+3. 在快捷栏打开 {icon:Input} 设备，在“追踪来源”的“面部引擎”里选择“VRCFT”。旁边写着“VR 头显（实验性）”。
 
-    ![在面部引擎里选择 VR 头显](img/g-058.png#3x4)
+    ![在面部引擎里选择 VRCFT](img/g-058.png#3x4)
 
 4. 头部和手选择 [SteamVR](33-trackers.md#steamvr)。
 5. 看向正前方，点按“正面校准”。

@@ -31,12 +31,12 @@ If you have a device that reads your fingers, such as Index controllers, turn on
 You can receive from any app that sends VMC. We have confirmed that ReboCap, HTC VIVE Tracker, and Tundra Tracker work.
 
 1. In the sending app, enter this PC's address and port `39539`. On the same PC, the address is `127.0.0.1`.
-2. In the “Devices” window, open “External tracking” and turn on “VMC input”.
+2. In the “Devices” window, click “External tracking” and turn on “VMC input”.
 
     ![VMC input](img/g-057.png#3x4)
 
 3. In “Tracking sources”, set the parts you want to move to VMC.
-4. Look straight ahead and click “Align”. If the arms are off, stand in a T-pose and click “T-pose”.
+4. Open “VMC settings” under “VMC input”, look straight ahead, and click “Align”. If the arms are off, stand in a T-pose and click “T-pose”.
 
 ## Receive from several devices {#vmc-more}
 
@@ -53,7 +53,7 @@ If two places send the same part, the one with the higher “Priority” wins. A
 mocopi, Rokoko, OptiTrack (NatNet), and Xsens MVN connect without going through another app.
 
 1. In the device's own program, set it to send to this PC.
-2. In the “Devices” window, open “Pro mocap” and turn on your device. The port must match the one on the device side.
+2. In the “Devices” window, click “Pro mocap” and turn on your device. The port must match the one on the device side.
 3. Turn on “Drive the main avatar”.
 4. Stand in a T-pose and click “Capture T-pose”.
 
@@ -68,7 +68,7 @@ In “Tracking sources”, set the arms, hands, or fingers to Ultraleap, and its
 Attach a tracker to a real object to move a prop in the room.
 
 1. Under “Objects” in {icon:Studio} Scene, [place a prop](63-objects.md#add).
-2. In the “Devices” window, open “6DoF Prop Tracker”. It lists the devices that SteamVR, Rokoko, OptiTrack, and Xsens found.
+2. In the “Devices” window, click “6DoF Prop Tracker”. It lists the devices that SteamVR, Rokoko, OptiTrack, and Xsens found.
 3. Under “Prop bindings”, choose which device moves each prop.
 
 ## Change expressions from another app (OSC) {#osc}
@@ -80,6 +80,6 @@ If you run VRChat at the same time, the ports clash. In that case, change to ano
 ## If something goes wrong {#trouble}
 
 - Data is coming in but nothing moves: In “Tracking sources”, check that the part is set to that device.
-- Data from another device doesn't arrive: Turn on “Local network”, and if you see “Allow in firewall”, click it.
+- VMC data from another device doesn't arrive: Turn on “Local network” in “VMC settings”, and if you see “Allow in firewall”, click it.
 - The body is twisted: Calibrate again in a T-pose.
 - You see “Start SteamVR?”: SteamVR isn't running. Start it and the app continues.
