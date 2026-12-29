@@ -45,7 +45,11 @@
 /* No two neighbours have the same shape: a picture stands on the black page itself, runs to both edges of the window, or sits beside the words.
    Round boxes are only where several things are leafed through (.shelf). */
 
-.ch, .dlc, .value, .editions, .faq { padding: 96px var(--gutter) 0; }
+/* A thin line between the sections, at the same distance everywhere: a picture under it belongs to the words below, never to those above. */
+.ch, .editors, .dlc, .value, .editions, .faq { --above: 88px; --below: 56px; position: relative; margin-top: var(--above); padding: var(--below) var(--gutter) 0; }
+:is(.ch, .editors, .dlc, .value, .editions, .faq)::before { content: ""; position: absolute; left: 50%; top: 0; width: min(var(--page), 100vw - 2 * var(--gutter)); height: 1px; transform: translateX(-50%); background: #333336; }
+#convert { margin-top: 0; }
+#convert::before, .editors .ch::before { display: none; }
 .ch-head { max-width: 1060px; margin: 0 auto; text-align: center; }
 .ch-head > .appicon { margin: 0 0 18px; }
 .ch-motion:not(.bare) .ch-head > .appicon { margin-inline: auto; }
@@ -62,18 +66,21 @@
 .bleed, .stage { position: relative; width: 100vw; margin: 0 calc(50% - 50vw); overflow: hidden; }
 .bleed + .ch-head { position: relative; margin-top: -40px; }
 :is(.stage, .window, .feet, .compare) + .ch-head { margin-top: 28px; }
+.shelf + .ch-head { margin-top: 56px; } /* the cards have names of their own */
 .bleed :is(video, img, .blank), .stage :is(video, img, .blank) { display: block; width: 100%; }
 .bleed :is(video, img) { height: clamp(420px, 56.25vw, 92vh); object-fit: cover; }
 .bleed { -webkit-mask-image: linear-gradient(transparent, #000 12%, #000 80%, transparent); mask-image: linear-gradient(transparent, #000 12%, #000 80%, transparent); }
+.row-of { margin-top: -6vw; } /* the film is empty above the heads */
 .row-of :is(video, img) { height: clamp(360px, 43vw, 88vh); object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(#000 58%, transparent 97%); mask-image: linear-gradient(#000 58%, transparent 97%); }
-.floor :is(video, img) { height: clamp(380px, 50vw, 84vh); object-fit: cover; }
+.floor { margin-top: -3vw; } /* empty while the avatar lies */
+.floor :is(video, img) { height: clamp(340px, 35vw, 62vh); object-fit: contain; }
 .floor :is(video, img) { object-position: 50% 100%; }
 .floor::after { content: ""; position: absolute; left: 50%; bottom: 7%; width: min(980px, 90%); height: 20%; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(150, 160, 255, .2), transparent); mix-blend-mode: screen; pointer-events: none; }
 .platforms { margin-top: 20px; color: #86868b; font-size: 15px; text-align: center; }
 .platforms span { white-space: nowrap; }
 
 /* outfit: the words at the left, one avatar on the page at the right */
-.ch-outfit { display: grid; max-width: 1440px; margin: 0 auto; }
+.ch-outfit { display: grid; max-width: 1440px; margin-inline: auto; }
 .figure { position: relative; }
 .figure :is(video, img, .blank) { width: 100%; -webkit-mask-image: linear-gradient(#000 74%, transparent 98%); mask-image: linear-gradient(#000 74%, transparent 98%); }
 
@@ -122,8 +129,9 @@
 .under .body { color: #e8e8ed; }
 
 /* the editors: columns with a thin line between until their windows are there, then a window that runs out of the page */
-.editors { display: grid; max-width: calc(var(--page) + 2 * var(--gutter)); margin: 0 auto; padding: 96px var(--gutter) 0; }
-.editors .ch { padding: 36px 0; border-top: 1px solid #424245; }
+.editors { display: grid; max-width: calc(var(--page) + 2 * var(--gutter)); margin-inline: auto; }
+.editors .ch { margin-top: 0; padding: 36px 0; border-top: 1px solid #424245; }
+.editors .ch:first-child { padding-top: 0; border-top: 0; }
 .editors .ch-head h2 { font-size: clamp(26px, 2.3vw, 32px); line-height: 1.22; }
 .editors .body { font-size: 17px; }
 .window img { width: 100%; border-radius: 14px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .14), 0 40px 120px rgba(60, 80, 180, .22); }
@@ -137,7 +145,7 @@
 .pill { min-height: 40px; padding: 0 18px; border-radius: 999px; background: rgba(66, 66, 69, .72); color: #f5f5f7; font-size: 14px; -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
 .pill:hover { background: rgba(86, 86, 90, .8); }
 
-.shelf { width: 100vw; margin: 56px calc(50% - 50vw) 0; --side: max(var(--gutter), calc(50vw - var(--page) / 2)); }
+.shelf { width: 100vw; margin: 0 calc(50% - 50vw); --side: max(var(--gutter), calc(50vw - var(--page) / 2)); }
 .shelf-in { display: flex; gap: 20px; padding: 0 var(--side); overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding: 0 var(--side); scrollbar-width: none; overscroll-behavior-x: contain; }
 .shelf-in::-webkit-scrollbar { display: none; }
 .card { flex: none; scroll-snap-align: start; --h: clamp(300px, 32vw, 440px); }
@@ -161,6 +169,7 @@
 .compare { position: relative; overflow: hidden; width: 100vw; margin: 56px calc(50% - 50vw) 0; cursor: ew-resize; touch-action: pan-y; }
 .compare img, .compare .blank { width: 100%; }
 .compare-top { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
+.ch-head + .shelf { margin-top: 56px; }
 .compare input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize; touch-action: pan-y; }
 .compare-line { position: absolute; inset: 0 auto; left: var(--at); width: 2px; margin-left: -1px; background: #fff; pointer-events: none; }
 .compare-line::after { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px; border-radius: 50%; background: rgba(255, 255, 255, .9); box-shadow: 0 4px 24px rgba(0, 0, 0, .4); }
@@ -264,7 +273,7 @@
 .versus thead th { font-size: 19px; font-weight: 600; }
 .versus .yes .i { display: inline-block; color: var(--link); font-size: 21px; stroke-width: 2.4; }
 .versus .no { color: #6e6e73; }
-.faq { max-width: calc(860px + 2 * var(--gutter)); margin: 0 auto; }
+.faq { max-width: calc(860px + 2 * var(--gutter)); margin-inline: auto; }
 .faq h2 { font-size: clamp(30px, 4vw, 48px); line-height: 1.15; text-align: center; margin-bottom: 32px; }
 .faq details { border-bottom: 1px solid #424245; }
 .faq summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 72px; padding: 16px 0; font-size: 19px; font-weight: 600; }
@@ -279,7 +288,7 @@
 @media (prefers-reduced-motion: reduce) { .dress *, .ask *, .turn > div { transition: none !important; animation: none !important; } }
 
 @media (min-width: 834px) {
-  .ch, .dlc, .value, .editions, .faq { padding-top: 176px; }
+  .ch, .editors, .dlc, .value, .editions, .faq { --above: 132px; --below: 88px; }
   .end { margin-top: 160px; }
 }
 @media (min-width: 834px) { .hero:lang(ja) h1 span:first-child, .hero:lang(zh-Hans) h1 span:first-child { font-size: .5em; } }
@@ -294,7 +303,7 @@
   .ch-output.bare .ch-head :is(.label, h2) { grid-column: 1; }
   .ch-output.bare .ch-head .body { grid-column: 2; grid-row: 1 / 3; align-self: end; margin-top: 0; }
   .ch-output .ch-head h2 { font-size: clamp(30px, 4.9vw, 68px); }
-  .editors { grid-template-columns: repeat(3, 1fr); padding-top: 176px; }
+  .editors { grid-template-columns: repeat(3, 1fr); }
   .editors .ch { padding: 8px 36px; border-top: 0; border-left: 1px solid #424245; }
   .editors .ch:first-child { padding-left: 0; border-left: 0; }
   .editors .ch:last-child { padding-right: 0; }
@@ -315,7 +324,6 @@
   .ch-photo .compare { grid-column: 1 / -1; margin-left: calc(-1 * max(var(--gutter), 50vw - var(--page) / 2)); }
 }
 @media (max-width: 833px) {
-  .ch, .dlc { padding-top: 128px; }
   .hero-show, .end .hero-show { height: 66%; }
   .hero-show .film, .hero-show :is(video, img, .blank) { object-fit: cover; }
   .label { font-size: 17px; }
@@ -324,7 +332,7 @@
   .row-of :is(video, img) { height: auto; } /* the whole film: no hand leaves it, and its button has a place of its own below */
   .row-of { padding-bottom: 46px; }
   .row-of .film-btn { bottom: 0; }
-  .floor :is(video, img) { height: 96vw; object-position: 58% 100%; }
+  .floor :is(video, img) { height: 96vw; object-fit: cover; object-position: 58% 100%; }
   .game .over { width: 78%; right: -6%; }
   .ch-outfit { grid-template-columns: minmax(0, 1fr); }
   .figure { order: -1; width: 100vw; margin: 0 calc(50% - 50vw) 24px; }
@@ -347,7 +355,7 @@
   .street .map { order: 2; margin: -120px auto 0; padding: 14px 18px 12px; }
   .street .map-in { width: 200px; }
   .street :is(.map-light, .map-beam) { transform: rotate(calc(180deg - var(--a))) translateY(-78px); }
-  .shelf { margin-top: 40px; }
+  .ch-head + .shelf { margin-top: 40px; }
   .shelf-in { gap: 14px; }
   .card { --h: 74vw; }
   .card:is(.wide, .whole-film) { width: 86vw; }

@@ -101,7 +101,8 @@ class Page:
 
     def tracking(self, c, head):
         cards = [(self.film(n, alt, ratio=r), '<h3>%s</h3>' % esc(name), kind) for (n, kind, r), (name, alt) in zip((("H-07", "wide", "16/9"), ("H-08", "slim", "4/5"), ("H-06", "wide", "16/9")), c["tiles"])]
-        return self.box("bleed", self.film("H-05", c["alt"])) + head + self.shelf(cards, c["label"])
+        pad, small = self.box("bleed", self.film("H-05", c["alt"])), self.shelf(cards, c["label"])
+        return pad + head + small if pad else small + head
 
     def output(self, c, head):
         if not self.there("H-10-a", "H-10-b"):
@@ -136,7 +137,7 @@ class Page:
         if water:
             top = '<div class="under"><div class="under-show">%s</div>%s</div>' % (water, head) + (self.shelf(cards, c["label"]) if shown else "")
         elif len(shown) > 1:
-            top = head + self.shelf(cards, c["label"])
+            top = self.shelf(cards, c["label"]) + head
         else:
             top = (self.box("stage floor" if "H-18" in ON_BLACK else "bleed", shown[0][0]) if shown else "") + head
         return top + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
