@@ -117,7 +117,8 @@ class Page:
     # a picture below the words is read as belonging to the next headline.
 
     def convert(self, c, head):
-        return self.box("stage row-of", self.film("H-03", c["alt"], ratio="64/27")) + head
+        film = self.film("H-03", c["alt"], ratio="64/27")  # the three <i> are where a phone stops, one at each avatar
+        return self.box("stage row-of", film and '<div class="row-in" data-row><div class="row-track">%s<i></i><i></i><i></i></div></div>' % film) + head
 
     def outfit(self, c, head):
         if not self.there("H-27-1", "H-27-2"):

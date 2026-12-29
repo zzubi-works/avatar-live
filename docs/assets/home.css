@@ -49,6 +49,14 @@
 @media (max-width: 833px) { .hero.wide { --lap: 15vw; min-height: min(100svh - var(--nav), 78.6vw + 330px - var(--lap)); } .hero.wide .hero-show { max-height: 78.6vw; } .hero.wide .hero-show :is(video, img) { object-fit: contain !important; object-position: 50% 0; transform: translateX(-50%); --from: 45% !important; } } /* the phone's film, 1146:900, whole */
 @media (min-width: 834px) { .hero.wide .hero-show { max-height: 70vw; } }
 .hero.wide .hero-text { margin-top: calc(-1 * var(--lap)); } /* the words lie over the legs, which go dark behind them */
+@media (max-width: 734px) { /* a phone: the body, three quarters of its film, is nearly as wide as the screen and the tail runs out at the right. --words: from the eyebrow to the foot of the buttons; a low screen makes the film smaller, never hides the button */
+  .hero.wide { --words: 322px; --lap: 19vw; --film: clamp(62vw, 100svh - var(--nav) - var(--words) + var(--lap), 99vw); min-height: 0; }
+  .hero.wide:lang(en) { --words: 381px; } .hero.wide:lang(ja) { --words: 406px; } .hero.wide:lang(zh-Hans) { --words: 348px; }
+  .hero.wide .hero-show { flex: none; height: var(--film) !important; min-height: 0 !important; max-height: none; }
+  .hero.wide .hero-show :is(video, img) { width: auto !important; aspect-ratio: 1146 / 900 !important; object-fit: cover !important; object-position: 83% 0; /* the still picture is wider than the phone's film: the same part of it */ transform: translateX(-38.5%); }
+  .hero.wide .hero-text { padding-bottom: 36px; }
+  .hero.wide .film-btn { bottom: calc(var(--lap) - 26px); } /* beside the eyebrow, whose line is short: the next one is as wide as the screen */
+}
 :is(.hero, .end):not(.full) .hero-show::after { height: 26%; background: linear-gradient(transparent, #000 92%); }
 .hero.wide:not(.full) .hero-show::after { height: calc(var(--lap) * 1.9); background: linear-gradient(transparent, rgba(0, 0, 0, .55) 45%, rgba(0, 0, 0, .8) 70%, #000 97%); }
 :is(.hero, .end):not(.full) .hero-text { width: 100%; }
@@ -90,6 +98,7 @@
 .scene + .ch-head { margin-top: 44px; }
 .shelf + .ch-head { margin-top: 56px; } /* the cards have names of their own */
 .stage :is(video, img, .blank) { display: block; width: 100%; }
+.row-track > i { display: none; }
 .row-of { margin-top: -6vw; } /* the film is empty above the heads */
 .row-of :is(video, img) { height: clamp(360px, 43vw, 88vh); object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(#000 58%, transparent 97%); mask-image: linear-gradient(#000 58%, transparent 97%); }
 .floor { margin-top: -3vw; } /* empty while the avatar lies */
@@ -343,8 +352,16 @@
   .ch-output .scene > :is(video, img) { object-position: 0 100%; } /* it stands at the lower left of the game */
   .ch-react .scene > :is(video, img) { object-position: 86% 50%; } /* the donation's card stands at the right of the avatar's head */
   .scene + .ch-head { margin-top: 32px; }
-  .row-of :is(video, img) { height: auto; } /* the whole film: no hand leaves it, and its button has a place of its own below */
-  .row-of { padding-bottom: 46px; }
+  /* one avatar at a time, the middle one first; the film slides sideways and stops at each. Nothing in here is positioned, so the film's button stays where it is, below */
+  .row-of { --row: min(228vw, 205svh); margin-top: calc(var(--row) * -.085); padding-bottom: 46px; }
+  .row-in { overflow: auto hidden; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .row-in::-webkit-scrollbar { display: none; }
+  .row-track { display: grid; grid-template-columns: 38% 23% 39%; box-sizing: content-box; width: var(--row); padding: 0 max(0px, 50vw - var(--row) * .195) 0 max(0px, 50vw - var(--row) * .19); }
+  .row-track > i { display: block; grid-row: 1; scroll-snap-align: center; scroll-snap-stop: always; }
+  .row-track > i:nth-of-type(1) { grid-column: 1; } .row-track > i:nth-of-type(2) { grid-column: 2; } .row-track > i:nth-of-type(3) { grid-column: 3; }
+  .row-track > :not(i) { grid-area: 1 / 1 / 2 / 4; }
+  .row-of .film { position: static; }
+  .row-of :is(video, img) { height: auto; }
   .row-of .film-btn { bottom: 0; }
   .floor :is(video, img) { height: 68vw; object-fit: cover; object-position: 58% 100%; mask-image: none; }
   .ch-outfit { grid-template-columns: minmax(0, 1fr); }

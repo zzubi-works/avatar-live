@@ -77,6 +77,17 @@
     b.addEventListener("click", function () { b.textContent = b.dataset[box.classList.toggle("done") ? "againText" : "applyText"]; });
   });
 
+  // Three avatars side by side; on a phone they are moved sideways one by one, and the middle one is first.
+  all("[data-row]").forEach(function (row) {
+    var stop = all("i", row), wide = false;
+    function fit() {
+      var is = row.scrollWidth > row.clientWidth + 8;
+      if (is && !wide) row.scrollLeft = stop[1].offsetLeft - stop[0].offsetLeft + (stop[1].offsetWidth - stop[0].offsetWidth) / 2;
+      wide = is; if (is) row.tabIndex = 0; else row.removeAttribute("tabindex");
+    }
+    addEventListener("resize", fit); fit();
+  });
+
   // The cards that are leafed through: the two buttons move by one card, and stand still at the ends.
   all("[data-shelf]").forEach(function (box) {
     var row = box.querySelector(".shelf-in"), buttons = all("[data-by]", box), cards = all(".card", box);
