@@ -34,7 +34,7 @@ Use the sliders under “Adjust” to set brightness, contrast, saturation, and 
 2. Click a picture. The effect turns on and its strength appears right below it.
 3. Set the strength with the slider.
 
-    ![Finding an effect](img/g-189.png)
+    ![Turning on an effect and setting its strength](img/g-189.png)
 
 Click it once more to turn it off. Your settings are kept. Turn off a group's switch to turn off every effect in it.
 

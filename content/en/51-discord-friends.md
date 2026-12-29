@@ -64,7 +64,8 @@ You can turn each game on or off, and set the highest bet and the number of play
 | `/panel` | Posts the reaction buttons. Only you and server admins can use it. |
 | `/react` | A friend picks a reaction. With none picked, the first one plays. |
 | `/points` `/daily` `/gift` `/rank` | Friends check, earn, and share points. |
-| `/roulette` `/slots` `/highlow` `/blackjack` `/duel` `/predict` `/lottery` `/race` `/quiz` `/boss` | Games played with points. |
+
+The commands for the games played with points are `/roulette`, `/slots`, `/highlow`, `/blackjack`, `/duel`, `/predict`, `/lottery`, `/race`, `/quiz`, and `/boss`.
 
 When Discord is set to English, you see these names, such as `/link`, `/panel`, and `/react`. Set how many points are given and which games are open in the point games section of “Discord”. Points are saved on this PC, separately for each channel.
 
