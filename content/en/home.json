@@ -91,7 +91,7 @@
   "value": {
     "title": ["About ¥39,000 bought separately.* $660 in engines alone.", "So why is it ¥6,990 here?"],
     "body": "Outfits, recoloring, a photo studio, posing, walking, even a bucket of water: **the work of 13 tools** and **11 commercial engines** with list prices totaling over $660, running in a single app. No monthly fee.",
-    "apart": "Bought separately*", "here": "Avatar Live Pro", "sum": "¥39,270", "price": "¥6,990",
+    "apart": "Bought separately*", "here": "Avatar Live Pro", "total": "Total", "sum": "¥39,270", "price": "¥6,990",
     "tools": [["Dressing", "¥2,500"], ["Recoloring", "¥3,500"], ["Outfit switching", "¥2,200"], ["Photo studio", "¥8,900"], ["Photo filters", "¥5,900"], ["Pose editing", "¥2,180"], ["Walking", "¥2,900"], ["Water and wet clothes", "¥4,900"], ["Transparent output with effects", "¥2,650"], ["Heart rate", "¥840"], ["Webcam hand tracking", "¥1,000"], ["Cloth grabbing", "¥1,200"], ["Automatic camera", "¥600"]],
     "engines": ["$660+", "11 commercial engines", "Engines for body movement, cloth, water, light, and shadow, all running inside the app."],
     "note": "* The sum of the prices shown on BOOTH on December 29, 2026 for 13 separately sold tools with the same purpose. It includes a discounted price, and prices may change. The range of features differs from tool to tool; some of these features are also in Basic, and some are in beta. The engine figure is the sum of Unity Asset Store list prices on the same day ($668.86). The engines run inside the app and are not supplied separately."

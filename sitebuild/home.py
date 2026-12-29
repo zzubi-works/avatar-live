@@ -135,7 +135,7 @@ class Page:
         return ('<section class="value" id="value"><header class="ch-head"><h2>%s</h2><p class="body">%s</p></header><div class="value-in"><div class="value-list"><h3>%s</h3><ul>%s</ul>'
                 '<p class="value-sum"><span>%s</span><s>%s</s></p></div><div class="value-side"><div class="value-engines"><b>%s</b><h3>%s</h3><p>%s</p></div>'
                 '<div class="value-here"><h3>%s</h3><b>%s</b></div></div></div><p class="fine">%s</p></section>') % (
-            lines(v["title"]), words(v["body"]), esc(v["apart"]), rows, esc(v["apart"]), esc(v["sum"]), esc(big), esc(name), esc(text), esc(v["here"]), esc(v["price"]), esc(v["note"]))
+            lines(v["title"]), words(v["body"]), esc(v["apart"]), rows, esc(v["total"]), esc(v["sum"]), esc(big), esc(name), esc(text), esc(v["here"]), esc(v["price"]), esc(v["note"]))
 
     def editions(self):
         e = self.t["editions"]
