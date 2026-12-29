@@ -16,8 +16,13 @@
 
   // Two pictures with a line between: the line is a range input, so keys and touch work by themselves.
   all("[data-compare]").forEach(function (box) {
-    var input = box.querySelector("input"), touched = false;
-    function put(v) { box.style.setProperty("--at", v + "%"); }
+    var input = box.querySelector("input"), a = box.querySelector(".tag-a"), b = box.querySelector(".tag-b"), touched = false;
+    function put(v) {
+      var x = v / 100 * box.offsetWidth;
+      box.style.setProperty("--at", v + "%");
+      a.classList.toggle("off", x - 20 < a.offsetLeft + a.offsetWidth); // the handle has reached the word, whose picture is nearly gone
+      b.classList.toggle("off", x + 20 > b.offsetLeft);
+    }
     input.addEventListener("input", function () { touched = true; put(input.value); });
     if (!still) once(box, .6, function () {
       var t0 = performance.now();

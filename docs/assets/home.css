@@ -169,7 +169,8 @@
 .compare-line::after { content: ""; position: absolute; left: 50%; top: 78%; width: 32px; height: 32px; margin: -16px; border-radius: 50%; background: rgba(255, 255, 255, .9); box-shadow: 0 4px 24px rgba(0, 0, 0, .4); }
 .compare-line::before { content: ""; position: absolute; z-index: 1; left: 50%; top: 78%; width: 18px; height: 18px; margin: -9px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231d1d1f' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8.5 7l-5 5 5 5M15.5 7l5 5-5 5'/%3E%3C/svg%3E"); }
 .compare input:focus-visible ~ .compare-line::after { outline: 3px solid var(--blue); }
-.tag { position: absolute; bottom: 20px; z-index: 1; padding: 6px 14px; border-radius: 999px; background: rgba(0, 0, 0, .55); font-size: 14px; pointer-events: none; }
+.tag { position: absolute; bottom: 20px; z-index: 1; padding: 6px 14px; border-radius: 999px; background: rgba(0, 0, 0, .55); font-size: 14px; pointer-events: none; transition: opacity .2s; }
+.tag.off { opacity: 0; }
 .tag-a { left: 20px; } .tag-b { right: 20px; }
 
 .dress > div[class^="look-"] { opacity: 0; transition: opacity .7s var(--ease); }
