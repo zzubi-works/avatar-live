@@ -12,12 +12,13 @@ If things stutter while a game is running, try these steps from the top.
 
 1. Under “Performance” in {icon:Settings} Settings, turn on “Show performance on the view” and look at the fps at the top of the screen. If it's far below the value you set, the app is running slowly.
 2. Under “Performance” in {icon:Settings} Settings, set “FPS limit” to 60. Lowering it to 30 reduces the load a lot.
+
+    ![Performance](img/g-245.png#3x4)
+
 3. In {icon:Effects} Effects, turn off blur and reflections.
 4. In {icon:Lights} Lights, cut down the number of lights with shadows on.
 5. In {icon:Output} Output, lower the size to 1080p.
 6. In {icon:Input} Devices, change “Tracking quality” under “Webcam” to “Eco”.
-
-    ![Performance](img/g-245.png#3x4)
 
 ## Performance items {#items}
 
@@ -28,7 +29,7 @@ If things stutter while a game is running, try these steps from the top.
 | “Shadows” | Turning them off makes things lighter, and the shade under the hair and chin goes away. |
 | “Light window on air” | Draws only the app window more lightly while you're sending to a stream. Stream quality stays the same. |
 | “Priority, processors and GPU” | Sets the CPU cores and graphics card the app uses. It's usually best left on automatic. |
-| “Game FPS saver” | Draws the app window more slowly while you play a full screen game. |
+| “Game FPS saver” | Draws the app window more slowly while you play a full screen game. It's under “Priority, processors and GPU”. |
 
 ## Render mode {#render-mode}
 
