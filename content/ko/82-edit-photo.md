@@ -3,7 +3,7 @@ where: 사진 편집
 icon: PhotoEditor
 edition: pro
 addon: yes
-keywords: 보정 라이트룸 노출 대비 색온도 톤 곡선 자르기 잡티 프리셋 xmp LUT 내보내기 JPEG
+keywords: 보정 라이트룸 노출 대비 색온도 톤 커브 곡선 자르기 잡티 프리셋 xmp LUT 내보내기 JPEG
 related: 83-edit-photo-mask, 80-take-photo, 08-camera-effects
 ---
 # 사진 고치기
