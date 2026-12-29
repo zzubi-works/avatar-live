@@ -58,9 +58,8 @@
     "motion": {
       "label": "Motion editing",
       "title": ["A streaming app that edits motion on a timeline, like Blender?", "Bet you won’t find another."],
-      "body": "Bring in an MMD motion (.vmd), refine it **down to the curves and finger joints,** and pin sliding feet in place right here.[^8]",
-      "before": "Before", "after": "After", "alt": "An avatar’s feet stepping on the floor", "screen": "The motion sequencer"
-    },
+      "body": "Bring in an MMD motion (.vmd), refine it **down to the curves and finger joints,** and pin sliding feet in place right here.[^8]", "alt": "The motion sequencer: as a curve goes down, the avatar’s index finger opens"
+      },
     "video": {
       "label": "Video editing",
       "title": ["Done recording? Don’t move the file.", "Cut it and export it right here."],

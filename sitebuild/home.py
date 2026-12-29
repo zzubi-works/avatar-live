@@ -137,17 +137,18 @@ class Page:
 
     # Each editor's column begins with one small picture of the app, all of the same size. They come in together: one empty column looks broken.
 
-    def app(self, head, inside, kind="app"):
-        shown = ("H-24-a", "H-24-b", "H-21-a", "H-21-b", "H-26")
+    def app(self, head, inside):
+        shown = ("H-24-a", "H-24-b", "H-21", "H-26")
         missing = [n for n in shown if not self.there(n)]
         waiting.update(missing)
-        return head if missing else '<div class="%s" data-one-button>%s</div>%s' % (kind, inside(), head)
+        return head if missing else '<div class="app">%s</div>%s' % (inside(), head)
 
     def photo(self, c, head):
         return self.app(head, lambda: self.compare("H-24-a", "H-24-b", c))
 
     def motion(self, c, head):
-        return self.app(head, lambda: '%s%s<span class="tag tag-a">%s</span><span class="tag tag-b">%s</span>' % (self.film("H-21-a", c["alt"]), self.film("H-21-b", ""), esc(c["before"]), esc(c["after"])), "app pair")
+        """H-21 is the sequencer in the page's language: a curve goes down, a finger opens, and back again."""
+        return self.app(head, lambda: self.film("H-21", c["alt"]))
 
     def video(self, c, head):
         return self.app(head, lambda: self.film("H-26", c["screen"]))
