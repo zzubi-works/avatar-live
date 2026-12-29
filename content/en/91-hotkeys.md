@@ -41,7 +41,7 @@ Choose these under “Add a hotkey”. You can also put them on the hotbar and a
 | “Screen share on/off” | Turns Discord screen sharing on and off. |
 | “Switch composition” | Changes to a screen you saved in [Broadcast studio](46-broadcast-studio.md#switch). |
 | “Cover the shared screen on/off” | Covers the screen your viewers see. |
-| “Save the last moments” | Keeps [the moment that just passed](45-go-live.md#replay) as a video. |
+| “Save replay” | Keeps [the moment that just passed](45-go-live.md#replay) as a video. |
 | “Mute the broadcast mic” | Turns off the microphone that goes out on your stream. |
 
 ## Stream Deck {#stream-deck}
@@ -65,7 +65,7 @@ These work while Avatar Live is in front.
 | [[Ctrl+F]] | Search for a feature |
 | [[Ctrl+1]] [[Ctrl+2]] [[Ctrl+3]] | Face, upper body, full body |
 | [[Ctrl+4]] to [[Ctrl+9]] | Saved framings |
-| [[F]] | Return the center the camera orbits to your avatar |
+| [[F]] | Put the camera back in front of your avatar |
 | [[Ctrl+S]] | Save the scene |
 | [[Ctrl+Z]] / [[Ctrl+Y]] | Undo, redo |
 | [[Ctrl+W]] | Close the window in front |

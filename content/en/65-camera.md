@@ -19,7 +19,8 @@ Switch between face, upper body, and full body with one button, then find the an
 | Tilt | Hold [[Ctrl]] and roll the wheel |
 | Move slowly | Hold [[Ctrl]] and drag |
 | Find your avatar | Double-click an empty spot |
-| Orbit around your avatar | [[F]] |
+| Go back in front of your avatar | [[F]] |
+| Switch between orbit and free move | [[V]] |
 
 To avoid bumping it while you stream, click the lock on the camera bar.
 
