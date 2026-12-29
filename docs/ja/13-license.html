@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>エディションとライセンス — AVATAR LIVE</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>エディションとライセンス — Avatar Live ユーザガイド</title>
 <meta name="description" content="Avatar Live の利用権、外部ツールの利用権、アバター・小道具の利用権はそれぞれ別個に定められています。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/13-license.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/13-license.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/13-license.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/13-license.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/13-license.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AVATAR LIVE">
-<meta property="og:title" content="エディションとライセンス — AVATAR LIVE">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="エディションとライセンス — Avatar Live ユーザガイド">
 <meta property="og:description" content="Avatar Live の利用権、外部ツールの利用権、アバター・小道具の利用権はそれぞれ別個に定められています。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ja/13-license.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ja.jpg">
@@ -17,37 +17,43 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
-<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<script src="../assets/site.js?v=dd342080d5" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=e4d263d0a9" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"エディション": "13-license.html#editions", "有効化とアップグレード": "13-license.html#activation", "アバターと小道具": "13-license.html#avatars", "nilotoon-互換シェーダーmit-オープンソースベースの独自実装": "13-license.html#nilotoon", "オープンソースと独立性": "13-license.html#open-source", "実験的機能": "13-license.html#experimental", "関連文書": "13-license.html#documents"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body class="doc">
+<body class="doc p-guide">
 <a class="skip" href="#main">本文へスキップ</a>
-<header class="site-header" data-header>
-  <div class="bar">
-    <a class="brand" href="index.html" aria-label="AVATAR LIVE"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a>
-    <nav class="primary" aria-label="Primary"><a href="index.html#overview">概要</a><a href="index.html#features">機能</a><a href="index.html#how">使い方</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ガイド</a><a href="updates.html">更新履歴</a></nav>
-    <div class="tools">
-      <details class="lang"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>日本語</span></summary><div class="lang-menu" role="menu"><a href="../ko/13-license.html" lang="ko">한국어</a><a href="../en/13-license.html" lang="en">English</a><a href="../ja/13-license.html" lang="ja" aria-current="true">日本語</a><a href="../zh/13-license.html" lang="zh-Hans">简体中文</a></div></details>
-      <button class="icon-btn theme-toggle" type="button" aria-label="テーマ切り替え" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg></button>
-      <a class="btn btn-primary btn-sm get" href="https://curiousbobby.booth.pm/items/8953441">購入する</a>
-      <button class="icon-btn menu-toggle" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">機能</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ユーザガイド</a><a href="updates.html">アップデート</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="言語"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/13-license.html" lang="ko" hreflang="ko">한국어</a><a href="../en/13-license.html" lang="en" hreflang="en">English</a><a href="../ja/13-license.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../zh/13-license.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="ライトとダークを切り替える" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">購入する</a>
     </div>
   </div>
-  <div class="mobile-nav" id="mobile-nav" hidden><a href="index.html#overview">概要</a><a href="index.html#features">機能</a><a href="index.html#how">使い方</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ガイド</a><a href="updates.html">更新履歴</a><a class="btn btn-primary" href="https://curiousbobby.booth.pm/items/8953441">購入する</a></div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">機能</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ユーザガイド</a><a href="updates.html">アップデート</a></div></div>
 </header>
-<div class="docs">
-  <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>ガイド目次</button>
-  <aside class="docs-side" id="docs-side"><nav aria-label="ガイド目次"><p class="side-h">ガイド</p><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="05-avatar-menu.html">アバターメニュー</a></li><li><a href="06-devices.html">デバイス</a></li><li><a href="07-motion.html">動き</a></li><li><a href="08-scene.html">スタジオ</a></li><li><a href="09-output.html">出力</a></li><li><a href="09-broadcast.html">配信</a></li><li><a href="10-settings.html">設定</a></li></ul><p class="side-h">ヘルプ</p><ul><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html" aria-current="page">エディションとライセンス</a></li></ul><p class="side-h">規約・ポリシー</p><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul><p class="side-h">更新履歴</p><ul><li><a href="updates.html">更新履歴</a></li></ul></nav></aside>
-  <main id="main" class="docs-main"><article class="prose"><h1 id="エディションとライセンス">エディションとライセンス<a class="anchor" href="#エディションとライセンス" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>Avatar Live の利用権、外部ツールの利用権、アバター・小道具の利用権はそれぞれ別個に定められています。</p>
-<h2 id="エディション">エディション<a class="anchor" href="#エディション" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap edition-table" tabindex="0"><table>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>目次</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live ユーザガイド</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>ガイドを検索</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="目次"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>はじめに</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live ユーザガイド</a></li><li><a href="02-install.html">インストールして起動する</a></li><li><a href="04-main-window.html">画面の見方を知る</a></li><li><a href="05-find-and-undo.html">設定を探す・元に戻す</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>アバター</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">アバターファイルを作成する</a></li><li><a href="03-launcher-and-library.html">アバターを開く・切り替える</a></li><li><a href="05-avatar-menu.html">衣装と表情を変える</a></li><li><a href="23-my-expressions.html">自分の表情を作る</a></li><li><a href="24-outfits-and-colors.html">服を着せて色を変える</a></li><li><a href="25-parts-and-shapes.html">パーツとシェイプキーを操作する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>顔と体を動かす</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">Web カメラで動かす</a></li><li><a href="31-microphone.html">声で口を動かす</a></li><li><a href="32-iphone.html">iPhoneで顔を動かす</a></li><li><a href="33-trackers.html">トラッカーとモーションキャプチャを接続する</a></li><li><a href="34-vr-face.html">VRヘッドセットで顔を動かす</a></li><li><a href="35-tune-face.html">表情と視線を合わせる</a></li><li><a href="36-tune-body.html">体と手の動きを調整する</a></li><li><a href="37-desk-and-held.html">机と手に持つ物を使う</a></li><li><a href="38-hair-tail-ears.html">髪、しっぽ、耳を動かす</a></li><li><a href="39-walk.html">部屋の中を歩き回る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>配信に映す</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">送り先を選ぶ</a></li><li><a href="41-obs.html">OBSにアバターを入れる</a></li><li><a href="42-another-pc.html">別のPCへ送る</a></li><li><a href="43-virtual-camera.html">DiscordやZoomのカメラとして使う</a></li><li><a href="44-discord-share.html">Discordでゲームとアバターを見せる</a></li><li><a href="45-go-live.html">OBSなしでそのまま配信する</a></li><li><a href="46-broadcast-studio.html">配信画面を作る</a></li><li><a href="47-send-motion.html">VRChatやほかのアプリへ動きを送る</a></li><li><a href="48-desktop-avatar.html">デスクトップにアバターを表示する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>視聴者に反応する</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">配信アカウントを接続する</a></li><li><a href="51-discord-friends.html">Discordの友達に反応する</a></li><li><a href="09-interactions.html">投げ銭とチャットに反応する</a></li><li><a href="53-donation-goal.html">投げ銭とチャットを画面に表示する</a></li><li><a href="54-roulette-and-dice.html">ルーレットとサイコロを使う</a></li><li><a href="55-voice-and-heart.html">声と心拍数で反応する</a></li><li><a href="09-node-editor.html">ノードで自分で作る</a></li><li><a href="56-scripts.html">スクリプトで機能を追加する</a></li><li><a href="09-session.html">離れた友達と同じ画面で配信する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>スタジオを作る</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">シーンを保存して切り替える</a></li><li><a href="61-background.html">背景を変える</a></li><li><a href="08-rooms.html">部屋に入る</a></li><li><a href="63-objects.html">物や文字、スクリーンを置く</a></li><li><a href="64-lights.html">照明を変える</a></li><li><a href="65-camera.html">カメラを動かす</a></li><li><a href="66-many-cameras.html">複数のカメラで配信する</a></li><li><a href="08-camera-effects.html">画面にエフェクトをかける</a></li><li><a href="68-several-avatars.html">複数のアバターを並べる</a></li><li><a href="69-live-deco.html">画面を飾る</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>ポーズとモーション</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">ポーズを作る</a></li><li><a href="71-pose-library.html">ポーズファイルを読み込んで使う</a></li><li><a href="72-motion-start.html">ダンスと動きを作り始める</a></li><li><a href="73-motion-edit.html">動きを整える</a></li><li><a href="74-motion-play.html">動きを再生して書き出す</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>写真と動画</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">写真を撮る</a></li><li><a href="81-record.html">動画とGIFを撮る</a></li><li><a href="82-edit-photo.html">写真を直す</a></li><li><a href="83-edit-photo-mask.html">写真の一部分だけを直す</a></li><li><a href="84-edit-video.html">動画編集を始める</a></li><li><a href="85-cut-video.html">動画を切ってつなぐ</a></li><li><a href="86-finish-video.html">字幕とエフェクトを入れて保存する</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>設定</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">言語と見た目を変える</a></li><li><a href="91-hotkeys.html">ショートカットキーとStream Deckを使う</a></li><li><a href="92-performance.html">重いときに軽くする</a></li><li><a href="93-updates-and-backup.html">アップデートとバックアップをする</a></li><li><a href="94-ai.html">自分のAIに任せる</a></li><li><a href="95-web-companion.html">ブラウザとMIDIで操作する</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>ヘルプ</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">困ったときに解決する</a></li><li><a href="13-license.html" aria-current="page">エディションとライセンス</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><h1 id="エディションとライセンス">エディションとライセンス</h1></header>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#editions">エディション</a></li><li><a href="#activation">アクティベーションとアップグレード</a></li><li><a href="#ndi">NDI</a></li><li><a href="#spout2">Spout2</a></li><li><a href="#vb-cable">VB-CABLE</a></li><li><a href="#avatars">アバターと小道具</a></li><li><a href="#nilotoon">NiloToon 互換シェーダー（MIT オープンソースベースの独自実装）</a></li><li><a href="#open-source">オープンソースと独立性</a></li><li><a href="#experimental">実験的機能</a></li><li><a href="#documents">関連文書</a></li></ul></details><p>Avatar Live の利用権、外部ツールの利用権、アバター・小道具の利用権はそれぞれ別個に定められています。</p>
+<h2 id="editions">エディション</h2>
+<div class="table many" tabindex="0"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -57,139 +63,189 @@
 </thead>
 <tbody>
 <tr>
-<td>利用範囲</td>
-<td>個人・非公開での利用</td>
-<td>配信・動画公開・商用利用</td>
+<td data-name="
+
+項目">利用範囲</td>
+<td data-name="Basic">個人・非公開での利用</td>
+<td data-name="Pro">配信・動画公開・商用利用</td>
 </tr>
 <tr>
-<td>価格</td>
-<td>1,990円</td>
-<td>6,990円</td>
+<td data-name="
+
+項目">価格</td>
+<td data-name="Basic">1,990円</td>
+<td data-name="Pro">6,990円</td>
 </tr>
 <tr>
-<td>トラッキング・アバターメニュー・風/重力（PhysBone）</td>
-<td>対応</td>
-<td>対応</td>
+<td data-name="
+
+項目">トラッキング・アバターメニュー・風/重力（PhysBone）</td>
+<td data-name="Basic">対応</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>OBS・仮想カメラ・VRChat OSC・Stream Deck・MCP</td>
-<td>対応</td>
-<td>対応</td>
+<td data-name="
+
+項目">OBS・仮想カメラ・VRChat OSC・Stream Deck・MCP</td>
+<td data-name="Basic">対応</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>基本画面エフェクト</td>
-<td>対応</td>
-<td>対応</td>
+<td data-name="
+
+項目">基本画面エフェクト</td>
+<td data-name="Basic">対応</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>写真保存・配信画面キャプチャ</td>
-<td>最大 1080p</td>
-<td>最大 8K</td>
+<td data-name="
+
+項目">写真保存・配信画面キャプチャ</td>
+<td data-name="Basic">最大 1080p</td>
+<td data-name="Pro">最大 8K</td>
 </tr>
 <tr>
-<td>最大出力</td>
-<td>1080p</td>
-<td>4K</td>
+<td data-name="
+
+項目">最大出力</td>
+<td data-name="Basic">1080p</td>
+<td data-name="Pro">4K</td>
 </tr>
 <tr>
-<td>ウォーターマーク</td>
-<td>あり</td>
-<td>なし</td>
+<td data-name="
+
+項目">ウォーターマーク</td>
+<td data-name="Basic">あり</td>
+<td data-name="Pro">なし</td>
 </tr>
 <tr>
-<td>手に持つポーズ（9 種コントローラー）</td>
-<td>—</td>
-<td>対応</td>
+<td data-name="
+
+項目">手に持つポーズ（9 種コントローラー）</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>ポージング・ポーズライブラリ・モーションシーケンサー・モーションプレーヤー</td>
-<td>—</td>
-<td>対応</td>
+<td data-name="
+
+項目">ポージング・ポーズライブラリ・モーションシーケンサー・モーションプレーヤー</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>オブジェクト・追加共有ソース（画像・テキスト含む）</td>
-<td>—</td>
-<td>対応</td>
+<td data-name="
+
+項目">写真編集・動画編集</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>複数アバター・スタジオカメラ</td>
-<td>—</td>
-<td>対応</td>
+<td data-name="
+
+項目">着せ替え・色・体型（ベータ）</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>リモートセッション・MP4 録画・共有画面キャプチャ</td>
-<td>—</td>
-<td>対応</td>
+<td data-name="
+
+項目">オブジェクト・追加共有ソース（画像・テキスト含む）</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>追加画面エフェクト</td>
-<td>—</td>
-<td>対応</td>
+<td data-name="
+
+項目">複数アバター・スタジオカメラ</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>配信連携・かんたん設定（ベータ）</td>
-<td>—</td>
-<td>対応</td>
+<td data-name="
+
+項目">リモートセッション・MP4 録画・共有画面キャプチャ</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>ノードエディター（ベータ）</td>
-<td>閲覧のみ</td>
-<td>対応</td>
+<td data-name="
+
+項目">追加画面エフェクト</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>内蔵の部屋・自分の部屋（FBX）・部屋の編集</td>
-<td>—</td>
-<td>対応</td>
+<td data-name="
+
+項目">配信連携・かんたん設定（ベータ）</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
 </tr>
 <tr>
-<td>DLC部屋パック</td>
-<td>別途購入</td>
-<td>別途購入</td>
+<td data-name="
+
+項目">ノードエディター（ベータ）</td>
+<td data-name="Basic">閲覧のみ</td>
+<td data-name="Pro">対応</td>
+</tr>
+<tr>
+<td data-name="
+
+項目">内蔵の部屋・自分の部屋（FBX）・部屋の編集</td>
+<td data-name="Basic" class="no">–</td>
+<td data-name="Pro">対応</td>
+</tr>
+<tr>
+<td data-name="
+
+項目">DLCルームパック</td>
+<td data-name="Basic">別途購入</td>
+<td data-name="Pro">別途購入</td>
 </tr>
 </tbody>
 </table></div>
 <p>価格および販売条件は BOOTH 商品ページの表記に従います。</p>
 <p>OBS・カメラ出力には Spout2・NDI・仮想カメラが含まれます。基本画面エフェクトはポストプロセッシング、追加画面エフェクトはポストエフェクトと環境光遮蔽です。MCP は Basic でも接続できますが、Pro 専用機能（ノード編集・Pro ライティングなど）は Pro でのみ利用できます。</p>
-<h2 id="有効化とアップグレード">有効化とアップグレード<a class="anchor" href="#有効化とアップグレード" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="activation">アクティベーションとアップグレード</h2>
 <ul>
 <li>1 ライセンスにつき、1 名が PC 1 台で使用できます。</li>
-<li>有効化とライセンス確認にはインターネット接続が必要です。</li>
-<li>別の PC へのセルフ移行は 1 回まで可能です。それ以降の移行はお問い合わせにて確認します。</li>
-<li>Basic → Pro：アップグレードを購入し、設定 → ライセンス → 別のコードを入力へ入力します。</li>
-<li>体験版からの購入：設定 → ライセンス → 別のコードを入力へライセンスコードを入力します。</li>
-<li>DLC部屋パック：BOOTH の注文番号を同じ別のコードを入力へ入力します。現在のライセンスは変わらず、その PC で部屋パックをダウンロードできるようになります。別の PC への移行は 1 回まで可能です。</li>
+<li>アクティベーションとライセンス確認にはインターネット接続が必要です。</li>
+<li>別の PC へのセルフ移行は 1 回まで可能です。それ以降の移行は、お問い合わせを通じて検討します。</li>
+<li>Basic → Pro：アップグレードを購入し、「設定 › ライセンス › 別のコードを入力」に入力します。</li>
+<li>体験版からの購入：「設定 › ライセンス › 別のコードを入力」にライセンスコードを入力します。</li>
+<li>DLCルームパック：BOOTH の注文番号を同じ「別のコードを入力」に入力します。現在のライセンスは変わらず、その PC でルームパックをダウンロードできるようになります。別の PC への移行は 1 回まで可能です。</li>
 </ul>
 <p>アプリやライセンスコードの再配布・貸与・共有・改変、および保護機能の回避は禁止されています。詳しくは <a href="legal-terms.html">利用規約</a> を確認してください。</p>
-<h2 id="ndi">NDI<a class="anchor" href="#ndi" aria-hidden="true" tabindex="-1">#</a></h2>
-<p>NDI® は Vizrt NDI AB の登録商標です。<a href="https://ndi.video/">NDI 公式サイト</a></p>
+<h2 id="ndi">NDI</h2>
+<p>NDI® は Vizrt NDI AB の登録商標です。<a href="https://ndi.video/" rel="noopener">NDI 公式サイト</a></p>
 <p>ネットワーク経由で映像を伝送するための外部技術です。</p>
 <ul>
 <li>Avatar Live に同梱されている NDI Runtime は NDI SDK ライセンスに従います。</li>
 <li>ライセンス全文はアプリ内の <code>AvatarLive_Data/Plugins/x86_64/Processing.NDI.Lib.Licenses.txt</code> に収録されています。</li>
-<li><a href="https://ndi.video/tools/">NDI Tools</a> は別途ダウンロードするソフトであり、Avatar Live には同梱されていません。</li>
-<li>OBS 側で受信に使う <a href="https://github.com/DistroAV/DistroAV">DistroAV</a> は別プロジェクトであり、同プロジェクトのライセンスに従います。</li>
+<li><a href="https://ndi.video/tools/" rel="noopener">NDI Tools</a> は別途ダウンロードするソフトであり、Avatar Live には同梱されていません。</li>
+<li>OBS 側で受信に使う <a href="https://github.com/DistroAV/DistroAV" rel="noopener">DistroAV</a> は別プロジェクトであり、同プロジェクトのライセンスに従います。</li>
 </ul>
-<p><a href="https://docs.ndi.video/all/developing-with-ndi/sdk/licensing">NDI SDK 利用条件</a> · <a href="09-output.html#ndi">NDI 接続方法</a></p>
-<h2 id="spout2">Spout2<a class="anchor" href="#spout2" aria-hidden="true" tabindex="-1">#</a></h2>
+<p><a href="https://docs.ndi.video/all/developing-with-ndi/sdk/licensing" rel="noopener">NDI SDK 利用条件</a> · <a href="42-another-pc.html">NDI 接続方法</a></p>
+<h2 id="spout2">Spout2</h2>
 <p>同じ Windows PC 内のアプリ間で映像をやり取りするための外部技術です。</p>
 <ul>
-<li>Avatar Live の Spout2 連携に使用している <a href="https://github.com/keijiro/KlakSpout">KlakSpout</a> は Unlicense に従います。配布パッケージ内のサードパーティ告知で全文を確認できます。</li>
-<li><a href="https://github.com/Off-World-Live/obs-spout2-plugin">OBS Spout2 Capture プラグイン</a> は別途インストールするソフトであり、同プロジェクトの GPL v2 条件に従います。</li>
+<li>Avatar Live の Spout2 連携に使用している <a href="https://github.com/keijiro/KlakSpout" rel="noopener">KlakSpout</a> は Unlicense に従います。配布パッケージ内のサードパーティ告知で全文を確認できます。</li>
+<li><a href="https://github.com/Off-World-Live/obs-spout2-plugin" rel="noopener">OBS Spout2 Capture プラグイン</a> は別途インストールするソフトであり、同プロジェクトの GPL v2 条件に従います。</li>
 <li>Avatar Live の購入によって OBS プラグインの著作権や個別の権利が移転することはありません。</li>
 </ul>
-<p><a href="09-output.html#spout2">Spout2 接続方法</a></p>
-<h2 id="vb-cable">VB-CABLE<a class="anchor" href="#vb-cable" aria-hidden="true" tabindex="-1">#</a></h2>
-<p><a href="https://vb-audio.com/Cable/">VB-Audio Software</a> が制作した外部の仮想オーディオドライバーです。</p>
+<p><a href="41-obs.html">Spout2 接続方法</a></p>
+<h2 id="vb-cable">VB-CABLE</h2>
+<p><a href="https://vb-audio.com/Cable/" rel="noopener">VB-Audio Software</a> が制作した外部の仮想オーディオドライバーです。</p>
 <ul>
 <li>VB-CABLE は Donationware であり、利用・配布・ライセンス条件は VB-Audio が定めています。</li>
 <li>インストールボタンは VB-Audio のオリジナルドライバーを導入する経路であり、Avatar Live が開発したドライバーではありません。</li>
-<li>必要なライセンスや寄付については <a href="https://vb-audio.com/Services/licensing.htm">VB-Audio 公式ライセンス案内</a> を確認してください。</li>
+<li>必要なライセンスや寄付については <a href="https://vb-audio.com/Services/licensing.htm" rel="noopener">VB-Audio 公式ライセンス案内</a> を確認してください。</li>
 <li>Avatar Live の購入や Pro アップグレードによって VB-CABLE の個別ライセンスが付与されるものではありません。</li>
 </ul>
-<h2 id="アバターと小道具">アバターと小道具<a class="anchor" href="#アバターと小道具" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="avatars">アバターと小道具</h2>
 <p>アバター・衣装・テクスチャ・シェーダー・ポーズ・3D 小道具などの権利は、それぞれの原制作者に帰属します。</p>
 <p>配信や動画で利用する際は、以下の項目と各原制作者の利用規約を事前に確認してください。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>確認する点</th>
@@ -216,30 +272,37 @@
 </tbody>
 </table></div>
 <p>アバターや小道具を使用する前に、各原制作者の権利と利用規約を確認してください。必要な許諾の取得と規約遵守の責任は利用者にあります。</p>
-<p>Avatar Live の購入や機能利用は、コンテンツの利用許諾に代わるものではありません。Avatar Live および開発元は、利用者によるコンテンツの使用・改変・送信・配布に起因する権利侵害や紛争について一切の責任を負いません。</p>
-<h2 id="nilotoon-互換シェーダーmit-オープンソースベースの独自実装">NiloToon 互換シェーダー（MIT オープンソースベースの独自実装）<a class="anchor" href="#nilotoon-互換シェーダーmit-オープンソースベースの独自実装" aria-hidden="true" tabindex="-1">#</a></h2>
-<p>Avatar Live は有料商用版 NiloToon Pro を同梱・再配布していません。別途有料シェーダーライセンスなしで URP 環境の NiloToon 系アバターを描画できるよう、MIT ライセンスで公開されている <a href="https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample">UnityURPToonLitShaderExample</a> オープンソースサンプルをベースに独自フォーク・実装した互換シェーダーを搭載しています。</p>
+<p>Avatar Live の購入や機能利用は、コンテンツの利用許諾に代わるものではありません。Avatar Live および開発元は、利用者によるコンテンツの使用・改変・送信・配布に起因する権利侵害や紛争について責任を負いません。</p>
+<h2 id="nilotoon">NiloToon 互換シェーダー（MIT オープンソースベースの独自実装）</h2>
+<p>Avatar Live は有料商用版 NiloToon Pro を同梱・再配布していません。別途有料シェーダーライセンスなしで URP 環境の NiloToon 系アバターを描画できるよう、MIT ライセンスで公開されている <a href="https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample" rel="noopener">UnityURPToonLitShaderExample</a> オープンソースサンプルをベースに独自フォーク・実装した互換シェーダーを搭載しています。</p>
 <ul>
 <li>公式有料版 NiloToon Pro および元アプリとは一部描画表現・特殊パラメーター・機能が異なる場合があり、原作者との公式な提携・公認関係はありません。</li>
 <li>今後、自社オリジナルシェーダー BobbyToon への置き換え・移行を予定しています。</li>
-<li><code>.meligo</code>・<code>.vsfavatar</code>・<code>.warudo</code>・<code>.vrm</code>・<code>.glb</code>/<code>.gltf</code> 形式および PotaToon 互換機能は相互運用性のための独自実装です。すべての商標および製品名の権利は各所有者に帰属し、一部のシェーダー・物理・コンポーネントの挙動は元アプリと異なる場合があります。</li>
+<li><code>.meligo</code>、<code>.vsfavatar</code>、<code>.warudo</code>、<code>.vrm</code>、<code>.glb</code>/<code>.gltf</code> 形式および PotaToon 互換機能は相互運用性のための独立した実装です。すべての商標および製品名の権利は各所有者に帰属し、一部のシェーダー・物理・コンポーネントの挙動は元アプリと異なる場合があります。</li>
 <li>著作権表示：<code>Copyright (c) 2020 ColinLeung-NiloCat</code>（MIT License）。ライセンス全文はアプリ配布パッケージ内の <code>THIRD_PARTY_NOTICES.md</code> で確認できます。</li>
 </ul>
-<h2 id="オープンソースと独立性">オープンソースと独立性<a class="anchor" href="#オープンソースと独立性" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="open-source">オープンソースと独立性</h2>
 <p>同梱されているオープンソースコンポーネントは各ライセンスに従います。アプリおよび Exporter に同梱された告知文書を確認してください。</p>
 <p>Avatar Live および Avatar Exporter は Curious Bobby Co. の独立した製品です。VRChat SDK・NDMF・Modular Avatar・VRCFury を配布しておらず、各開発元の公式製品または公認製品ではありません。VRChat のアカウントやサーバーへ接続することはありません。</p>
-<h2 id="実験的機能">実験的機能<a class="anchor" href="#実験的機能" aria-hidden="true" tabindex="-1">#</a></h2>
-<p>アプリ内で実験的と記載されている機能は、デバイスや環境によって動作が異なる場合があります。ご購入前に必要な環境と <a href="12-troubleshooting.html#サポート範囲">サポート範囲</a> を確認してください。</p>
-<h2 id="関連文書">関連文書<a class="anchor" href="#関連文書" aria-hidden="true" tabindex="-1">#</a></h2>
-<p><a href="legal-terms.html">利用規約</a> · <a href="legal-privacy.html">プライバシーポリシー</a> · <a href="legal-refund.html">返金ポリシー</a> · <a href="legal-seller.html">販売者情報</a></p></article><nav class="pager" aria-label="Pager"><a class="prev" href="12-troubleshooting.html"><span>前へ</span>問題解決</a><a class="next" href="legal-terms.html"><span>次へ</span>Avatar Live 利用規約</a></nav><p class="updated">最終更新: 2026-11-30</p></main>
-  <nav class="toc" aria-label="このページ"><p class="toc-h">このページ</p><ul><li><a href="#エディション">エディション</a></li><li><a href="#有効化とアップグレード">有効化とアップグレード</a></li><li><a href="#ndi">NDI</a></li><li><a href="#spout2">Spout2</a></li><li><a href="#vb-cable">VB-CABLE</a></li><li><a href="#アバターと小道具">アバターと小道具</a></li><li><a href="#nilotoon-互換シェーダーmit-オープンソースベースの独自実装">NiloToon 互換シェーダー（MIT オープンソースベースの独自実装）</a></li><li><a href="#オープンソースと独立性">オープンソースと独立性</a></li><li><a href="#実験的機能">実験的機能</a></li><li><a href="#関連文書">関連文書</a></li></ul></nav>
+<h2 id="experimental">実験的機能</h2>
+<p>アプリ内で実験的と記載されている機能は、デバイスや環境によって動作が異なる場合があります。ご購入前に必要なデバイスと <a href="12-troubleshooting.html#support">サポート範囲</a> を確認してください。</p>
+<h2 id="documents">関連文書</h2>
+<p><a href="legal-terms.html">利用規約</a> · <a href="legal-privacy.html">プライバシーポリシー</a> · <a href="legal-refund.html">返金ポリシー</a> · <a href="legal-seller.html">販売者情報</a></p>
+    </article>
+    <nav class="related" aria-label="関連項目"><h2>関連項目</h2><ul><li><a href="02-install.html">インストールして起動する</a></li><li><a href="08-rooms.html">部屋に入る</a></li><li><a href="93-updates-and-backup.html">アップデートとバックアップをする</a></li></ul></nav>
+    <nav class="pager" aria-label="目次"><a class="prev" href="12-troubleshooting.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>困ったときに解決する</span></a><i></i></nav>
+    <p class="updated">最終更新: 2026-12-30</p>
+  </main>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#editions">エディション</a></li><li><a href="#activation">アクティベーションとアップグレード</a></li><li><a href="#ndi">NDI</a></li><li><a href="#spout2">Spout2</a></li><li><a href="#vb-cable">VB-CABLE</a></li><li><a href="#avatars">アバターと小道具</a></li><li><a href="#nilotoon">NiloToon 互換シェーダー（MIT オープンソースベースの独自実装）</a></li><li><a href="#open-source">オープンソースと独立性</a></li><li><a href="#experimental">実験的機能</a></li><li><a href="#documents">関連文書</a></li></ul></nav>
 </div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="fbrand"><a class="brand" href="index.html"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a><p>Curious Bobby Co.</p></div>
-    <div class="fcol"><h2>製品</h2><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#how">使い方</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新履歴</a></li></ul></div><div class="fcol"><h2>ガイド</h2><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></div><div class="fcol"><h2>規約・ポリシー</h2><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></div><div class="fcol"><h2>リンク</h2><ul><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="https://x.com/hiria_user">X (Twitter)</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li></ul></div>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "b2900c8ba8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">ユーザガイド</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>ヘルプ</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>エディションとライセンス</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">アップデート</a></li></ul></details><details class="foot-col" open><summary>ユーザガイド<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live ユーザガイド</a></li><li><a href="12-troubleshooting.html">困ったときに解決する</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details><details class="foot-col" open><summary>規約とポリシー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></details><details class="foot-col" open><summary>お知らせとお問い合わせ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/13-license.html" lang="ko">한국어</a><a href="../en/13-license.html" lang="en">English</a><a href="../ja/13-license.html" lang="ja" aria-current="true">日本語</a><a href="../zh/13-license.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
-  <div class="wrap fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p>© 2026 Curious Bobby Co. All rights reserved.</p></div>
 </footer>
 </body>
 </html>

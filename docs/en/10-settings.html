@@ -2,174 +2,121 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Settings — AVATAR LIVE</title>
-<meta name="description" content="Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, licensing, and app updates.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Change the language and look — Avatar Live User Guide</title>
+<meta name="description" content="Change the app&#x27;s language, colors, text size, and window size.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/10-settings.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/10-settings.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/10-settings.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/10-settings.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/10-settings.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AVATAR LIVE">
-<meta property="og:title" content="Settings — AVATAR LIVE">
-<meta property="og:description" content="Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, licensing, and app updates.">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="Change the language and look — Avatar Live User Guide">
+<meta property="og:description" content="Change the app&#x27;s language, colors, text size, and window size.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/10-settings.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
-<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<script src="../assets/site.js?v=dd342080d5" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=e4d263d0a9" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"settings": "10-settings.html", "general": "10-settings.html", "language-and-ui-scale": "10-settings.html#language", "hotkeys": "91-hotkeys.html#hotkeys", "stream-deck": "91-hotkeys.html#stream-deck", "find-settings": "05-find-and-undo.html#search", "window-and-performance": "10-settings.html#window", "performance": "92-performance.html", "files-and-about": "93-updates-and-backup.html", "mcp-connect-your-ai": "94-ai.html", "license-and-diagnostics": "93-updates-and-backup.html#report", "updates": "93-updates-and-backup.html#update"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body class="doc">
+<body class="doc p-guide">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header" data-header>
-  <div class="bar">
-    <a class="brand" href="index.html" aria-label="AVATAR LIVE"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a>
-    <nav class="primary" aria-label="Primary"><a href="index.html#overview">Overview</a><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="index.html#editions">Editions</a><a href="01-getting-started.html" aria-current="page">Guide</a><a href="updates.html">Updates</a></nav>
-    <div class="tools">
-      <details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>English</span></summary><div class="lang-menu" role="menu"><a href="../ko/10-settings.html" lang="ko">한국어</a><a href="../en/10-settings.html" lang="en" aria-current="true">English</a><a href="../ja/10-settings.html" lang="ja">日本語</a><a href="../zh/10-settings.html" lang="zh-Hans">简体中文</a></div></details>
-      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg></button>
-      <a class="btn btn-primary btn-sm get" href="https://curiousbobby.booth.pm/items/8953441">Buy</a>
-      <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">Features</a><a href="index.html#editions">Editions</a><a href="01-getting-started.html" aria-current="page">User Guide</a><a href="updates.html">Updates</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="Language"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/10-settings.html" lang="ko" hreflang="ko">한국어</a><a href="../en/10-settings.html" lang="en" hreflang="en" aria-current="true">English</a><a href="../ja/10-settings.html" lang="ja" hreflang="ja">日本語</a><a href="../zh/10-settings.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="Switch between light and dark" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">Buy</a>
     </div>
   </div>
-  <div class="mobile-nav" id="mobile-nav" hidden><a href="index.html#overview">Overview</a><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="index.html#editions">Editions</a><a href="01-getting-started.html" aria-current="page">Guide</a><a href="updates.html">Updates</a><a class="btn btn-primary" href="https://curiousbobby.booth.pm/items/8953441">Buy</a></div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">Features</a><a href="index.html#editions">Editions</a><a href="01-getting-started.html" aria-current="page">User Guide</a><a href="updates.html">Updates</a></div></div>
 </header>
-<div class="docs">
-  <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Guide contents</button>
-  <aside class="docs-side" id="docs-side"><nav aria-label="Guide contents"><p class="side-h">Guide</p><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="05-avatar-menu.html">Avatar Menu</a></li><li><a href="06-devices.html">Devices</a></li><li><a href="07-motion.html">Motion</a></li><li><a href="08-scene.html">Studio</a></li><li><a href="09-output.html">Output</a></li><li><a href="09-broadcast.html">Broadcast</a></li><li><a href="10-settings.html" aria-current="page">Settings</a></li></ul><p class="side-h">Help</p><ul><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul><p class="side-h">Legal</p><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul><p class="side-h">Updates</p><ul><li><a href="updates.html">Updates</a></li></ul></nav></aside>
-  <main id="main" class="docs-main"><article class="prose"><h1 id="settings">Settings<a class="anchor" href="#settings" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>Configure window behavior, performance, language, Hotkeys, Stream Deck, MCP, licensing, and app updates.</p>
-<h2 id="general">General<a class="anchor" href="#general" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="language-and-ui-scale">Language and UI Scale<a class="anchor" href="#language-and-ui-scale" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-ui.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-ui.webp" width="499" height="753" style="--image-width:499px" alt="Language and UI appearance settings" loading="lazy" decoding="async"></a><figcaption>Language and UI appearance settings</figcaption></figure>
-<p>Choose 한국어, English, 日本語, or 简体中文 under Language. Customize the theme, panel position, and text size under UI — increase UI scale if text looks too small. Drag the outer edge of the settings drawer to resize its width, or double-click the edge to restore the default width.</p>
-<h3 id="hotkeys">Hotkeys<a class="anchor" href="#hotkeys" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-hotkeys.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-hotkeys.webp" width="499" height="528" style="--image-width:499px" alt="Hotkey settings linking actions to keyboard keys" loading="lazy" decoding="async"></a><figcaption>Hotkey settings linking actions to keyboard keys</figcaption></figure>
-<ol>
-<li>Click + Add a hotkey.</li>
-<li>Choose the action to trigger.</li>
-<li>Assign a key combination.</li>
-<li>For expressions and toggles, choose whether the action applies only while held or toggles on and off with each press.</li>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>Table of Contents</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live User Guide</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>Search this guide</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="Table of Contents"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>Get started</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live user guide</a></li><li><a href="02-install.html">Install and open the app</a></li><li><a href="04-main-window.html">Get to know the screen</a></li><li><a href="05-find-and-undo.html">Find and undo settings</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>Your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">Make an avatar file</a></li><li><a href="03-launcher-and-library.html">Open and switch avatars</a></li><li><a href="05-avatar-menu.html">Change outfits and expressions</a></li><li><a href="23-my-expressions.html">Make your own expressions</a></li><li><a href="24-outfits-and-colors.html">Change clothes and colors</a></li><li><a href="25-parts-and-shapes.html">Work with parts and shape keys</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>Move your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">Move with your webcam</a></li><li><a href="31-microphone.html">Move the mouth with your voice</a></li><li><a href="32-iphone.html">Move the face with an iPhone</a></li><li><a href="33-trackers.html">Connect trackers and motion capture</a></li><li><a href="34-vr-face.html">Move the face with a VR headset</a></li><li><a href="35-tune-face.html">Tune expressions and gaze</a></li><li><a href="36-tune-body.html">Tune body and hand movement</a></li><li><a href="37-desk-and-held.html">Desk and held objects</a></li><li><a href="38-hair-tail-ears.html">Move hair, tail, and ears</a></li><li><a href="39-walk.html">Walk around the room</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>Send it to your stream</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">Choose where to send your avatar</a></li><li><a href="41-obs.html">Put your avatar in OBS</a></li><li><a href="42-another-pc.html">Send to another PC</a></li><li><a href="43-virtual-camera.html">Use as a camera in Discord and Zoom</a></li><li><a href="44-discord-share.html">Show your game and avatar on Discord</a></li><li><a href="45-go-live.html">Go live without OBS</a></li><li><a href="46-broadcast-studio.html">Design your stream screen</a></li><li><a href="47-send-motion.html">Send movement to VRChat and other apps</a></li><li><a href="48-desktop-avatar.html">Show your avatar on the desktop</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>React to your viewers</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">Connect your streaming accounts</a></li><li><a href="51-discord-friends.html">React to your Discord friends</a></li><li><a href="09-interactions.html">React to donations and chat</a></li><li><a href="53-donation-goal.html">Show donations and chat on screen</a></li><li><a href="54-roulette-and-dice.html">Roulette and dice</a></li><li><a href="55-voice-and-heart.html">React to your voice and heart rate</a></li><li><a href="09-node-editor.html">Build your own with nodes</a></li><li><a href="56-scripts.html">Add features with scripts</a></li><li><a href="09-session.html">Stream with a faraway friend on one screen</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>Build your studio</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">Save and switch scenes</a></li><li><a href="61-background.html">Change the background</a></li><li><a href="08-rooms.html">Step into a room</a></li><li><a href="63-objects.html">Place things, text, and screens</a></li><li><a href="64-lights.html">Change the lighting</a></li><li><a href="65-camera.html">Move the camera</a></li><li><a href="66-many-cameras.html">Stream with several cameras</a></li><li><a href="08-camera-effects.html">Add screen effects</a></li><li><a href="68-several-avatars.html">Stand several avatars together</a></li><li><a href="69-live-deco.html">Decorate the screen</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>Poses and motion</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">Make a pose</a></li><li><a href="71-pose-library.html">Import and use pose files</a></li><li><a href="72-motion-start.html">Start making dances and motions</a></li><li><a href="73-motion-edit.html">Polish your motion</a></li><li><a href="74-motion-play.html">Play and export motions</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>Photos and videos</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">Take a photo</a></li><li><a href="81-record.html">Record videos and animations</a></li><li><a href="82-edit-photo.html">Edit your photos</a></li><li><a href="83-edit-photo-mask.html">Edit one part of a photo</a></li><li><a href="84-edit-video.html">Start editing video</a></li><li><a href="85-cut-video.html">Cut and join video</a></li><li><a href="86-finish-video.html">Add captions and effects, then save</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>Settings</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html" aria-current="page">Change the language and look</a></li><li><a href="91-hotkeys.html">Hotkeys and Stream Deck</a></li><li><a href="92-performance.html">Keep things light when it&#x27;s slow</a></li><li><a href="93-updates-and-backup.html">Update and back up</a></li><li><a href="94-ai.html">Ask your AI to do it</a></li><li><a href="95-web-companion.html">Control with a browser or MIDI</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>Help</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><p class="where" title="Where to find it"><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="24" height="24" alt="" decoding="async"><span>Settings</span></p><h1 id="change-the-language-and-look">Change the language and look</h1></header>
+      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#language">Change the language</a></li><li><a href="#theme">Colors and size</a></li><li><a href="#window">Window size</a></li><li><a href="#start">How it looks at startup</a></li><li><a href="#about">Version and news</a></li></ul></details><p>Change the app's language, colors, text size, and window size.</p>
+<h2 id="language">Change the language</h2>
+<ol class="steps">
+<li>Open <img class="appicon in-text" src="../assets/icons/Settings.webp?v=3068df7f09" width="20" height="20" alt="" decoding="async"> Settings in the hotbar.</li>
+<li>Choose one under “Language”. It changes right away.</li>
 </ol>
-<p>Global hotkeys continue working even when a game is focused or the Avatar Live window is hidden to the system tray (including Capture broadcast screen and Capture shared screen on Pro). Pick combinations that do not conflict with keys you frequently use in other apps.</p>
-<h4 id="stream-deck">Stream Deck<a class="anchor" href="#stream-deck" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/en/guide-streamdeck.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-streamdeck.webp" width="499" height="135" style="--image-width:499px" alt="Stream Deck connection settings inside the Hotkeys card" loading="lazy" decoding="async"></a><figcaption>Stream Deck connection settings inside the Hotkeys card</figcaption></figure>
-<p>Under Settings → Hotkeys → Stream Deck, click Install plugin to install the dedicated plugin and turn on Connect. You can then press a Stream Deck button directly when assigning a hotkey. Add without a key is also supported for Stream Deck-only bindings, available on both Basic and Pro.</p>
-<h3 id="find-settings">Find Settings<a class="anchor" href="#find-settings" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>Type any setting name — such as AFK, Mirror, Spout2, Stream Deck, MCP, VRChat OSC, Room, or Donation display — into the top magnifying glass (or press <code>Ctrl+F</code>). Clicking a search result jumps straight to that menu and expands the card.</p>
-<h2 id="window-and-performance">Window and Performance<a class="anchor" href="#window-and-performance" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="window">Window<a class="anchor" href="#window" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-window.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-window.webp" width="499" height="442" style="--image-width:499px" alt="Window size and close button settings" loading="lazy" decoding="async"></a><figcaption>Window size and close button settings</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<p>You can choose 한국어, English, 日本語, 简体中文, or 繁體中文.</p>
+<h2 id="theme">Colors and size</h2>
+<p>Change these under “UI” in Settings.</p>
+<figure class="fig tall"><a class="zoom" href="../assets/guide/g-240-en.webp?v=1829bdbb30" aria-label="View larger: Choosing a theme"><img src="../assets/guide/g-240-en.webp?v=1829bdbb30" width="390" height="1004" alt="Choosing a theme" loading="lazy" decoding="async"></a></figure>
+<ul>
+<li>“Theme”: Light, Dark, White, or Black. With “Custom”, you choose the colors yourself.</li>
+<li>“Size”: The size of text and buttons. You can also change it with <kbd>Ctrl</kbd><span class="plus">+</span><kbd>=</kbd> and <kbd>Ctrl</kbd><span class="plus">+</span><kbd>-</kbd>.</li>
+<li>“Hotbar position”: Left, bottom, or right.</li>
+<li>“Transparency effects”: Turn this off so nothing shows through windows.</li>
+<li>“Camera bar”: You can keep the bar faint and make it clear only when the pointer is over it.</li>
+</ul>
+<div class="pair"><figure class="fig"><a class="zoom" href="../assets/guide/g-241-en.webp?v=84cf720ed7" aria-label="View larger: Light theme"><img src="../assets/guide/g-241-en.webp?v=84cf720ed7" srcset="../assets/guide/g-241-en@640.webp?v=cf53acdeeb 640w, ../assets/guide/g-241-en@960.webp?v=b93b0e0e87 960w, ../assets/guide/g-241-en.webp?v=84cf720ed7 1600w" sizes="(max-width: 780px) 92vw, 740px" width="1600" height="900" alt="Light theme" loading="lazy" decoding="async"></a><figcaption>Light theme</figcaption></figure><figure class="fig"><a class="zoom" href="../assets/guide/g-242-en.webp?v=4ec2c7a9aa" aria-label="View larger: Dark theme"><img src="../assets/guide/g-242-en.webp?v=4ec2c7a9aa" srcset="../assets/guide/g-242-en@640.webp?v=7b08aef0e5 640w, ../assets/guide/g-242-en@960.webp?v=def0aa7768 960w, ../assets/guide/g-242-en.webp?v=4ec2c7a9aa 1600w" sizes="(max-width: 780px) 92vw, 740px" width="1600" height="900" alt="Dark theme" loading="lazy" decoding="async"></a><figcaption>Dark theme</figcaption></figure></div>
+<h2 id="window">Window size</h2>
+<p>Change these under “Window” in Settings.</p>
+<div class="table two"><table>
 <thead>
 <tr>
-<th>Setting</th>
+<th>Item</th>
 <th>What it changes</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Window size</td>
-<td>Sets how much space the Avatar Live window occupies on your monitor.</td>
+<td>“Resolution”</td>
+<td>The size of the app window</td>
 </tr>
 <tr>
-<td>Fullscreen</td>
-<td>Displays Avatar Live full screen.</td>
+<td>“Fullscreen”</td>
+<td>Fills the whole screen. <kbd>Alt</kbd><span class="plus">+</span><kbd>Enter</kbd> works too.</td>
 </tr>
 <tr>
-<td>Always on top</td>
-<td>Keeps the window floating above other applications.</td>
+<td>“Always on top”</td>
+<td>Keeps the window above other windows.</td>
 </tr>
 <tr>
-<td>Close button</td>
-<td>Chooses whether clicking <code>X</code> exits the app or hides it to the system tray.</td>
+<td>“Close button”</td>
+<td>Sets whether closing quits the app or hides it in the system tray and keeps it running.</td>
 </tr>
 </tbody>
 </table></div>
-<p>Your broadcast output resolution is configured separately under <a href="09-output.html#output-image">Output Image</a>.</p>
-<h3 id="performance">Performance<a class="anchor" href="#performance" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-performance.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-performance.webp" width="499" height="677" style="--image-width:499px" alt="Frame rate and quality settings" loading="lazy" decoding="async"></a><figcaption>Frame rate and quality settings</figcaption></figure>
-<ul>
-<li>FPS limit: Higher limits look smoother at higher PC load; lower limits reduce power draw.</li>
-<li>Graphics quality: Higher presets sharpen detail at higher GPU load.</li>
-<li>Shadows: Turning shadows off lowers GPU load, while removing shading under hair and the chin.</li>
-<li>Priority, processors and GPU: On dual-CCD X3D CPUs, automatic core selection places Avatar Live on the opposite CCD from your game; raising Tracking FPS also lifts efficiency-mode throttling in Eco mode to keep tracking steady.</li>
-<li>Post-processing: Reduce demanding effects one by one under <a href="08-scene.html#effects">Effects</a>.</li>
-</ul>
-<h2 id="files-and-about">Files and About<a class="anchor" href="#files-and-about" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="mcp-connect-your-ai">MCP (Connect Your AI)<a class="anchor" href="#mcp-connect-your-ai" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>Connect local AI apps installed on this PC (such as Claude Code, Codex CLI, Claude Desktop, and Cursor) over localhost (<code>127.0.0.1</code>) to direct Avatar Live together. Both Basic and Pro can enable MCP, while individual actions remain bound to your current edition's features.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-mcp.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-mcp.webp" width="499" height="594" style="--image-width:499px" alt="Settings › MCP (connect your AI) card" loading="lazy" decoding="async"></a><figcaption>Settings › MCP (connect your AI) card</figcaption></figure>
-<ol>
-<li>Turn on Allow AI connections under Settings → MCP (connect your AI).</li>
-<li>For Claude Desktop, click Install extension to install directly. For Claude Code, Codex CLI, and Cursor, click Set the key and paste the snippet from Copy setup for your app.</li>
-<li>Your AI app can then read settings and diagnostics, and propose changes to lighting and presets, game lighting sync, rooms, Simple setup rules, output, screen-share layouts, and node graphs.</li>
-</ol>
-<ul>
-<li>Approval and undo: Every proposed change waits for your review in a popup or under Settings → MCP — click Apply to accept or Reject to decline, and use Undo the last AI change at any time to revert.</li>
-<li>Flash safety limits: AI apps cannot enable or modify rapid flashing effects, and any AI-driven light animations stay within safe flash limits.</li>
-<li>Other apps (JSON) stores the key in plaintext inside that app's configuration file. Click New key twice to issue a fresh key.</li>
-</ul>
-<h3 id="license-and-diagnostics">License and Diagnostics<a class="anchor" href="#license-and-diagnostics" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-diagnostics.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-diagnostics.webp" width="499" height="603" style="--image-width:499px" alt="License management and diagnostics controls" loading="lazy" decoding="async"></a><figcaption>License management and diagnostics controls</figcaption></figure>
-<ul>
-<li>Enter another code: Enter license keys, Pro upgrade codes, and BOOTH order numbers for <a href="08-scene.html#dlc-room-packs">DLC Room Packs</a> here. Registering a DLC order never alters your existing license.</li>
-<li>Notices: View recent announcements.</li>
-<li>Send an error report: Submits a problem description along with diagnostic logs. When broadcast integration is active, connection states and recent events are included as well. See <a href="12-troubleshooting.html#when-broadcast-integration-does-not-work">When Broadcast Integration Does Not Work</a> for details.</li>
-<li>Send a suggestion: Share feature requests or feedback about rough edges.</li>
-<li>Open log folder: Opens the folder containing diagnostic log files.</li>
-</ul>
-<h3 id="about">About<a class="anchor" href="#about" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-about.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-about.webp" width="499" height="273" style="--image-width:499px" alt="App information and Official Discord link" loading="lazy" decoding="async"></a><figcaption>App information and Official Discord link</figcaption></figure>
-<p>Check the <code>.vavatar</code> format version and developer links under Settings → About. Join the Official Discord link for news and support, or use Send a suggestion to propose features.</p>
-<h3 id="updates">Updates<a class="anchor" href="#updates" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-settings-updates.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-settings-updates.webp" width="499" height="306" style="--image-width:499px" alt="Checking for new versions and installation options" loading="lazy" decoding="async"></a><figcaption>Checking for new versions and installation options</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>Control</th>
-<th>What it does</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Check now</td>
-<td>Checks whether a newer version is available.</td>
-</tr>
-<tr>
-<td>Download</td>
-<td>Downloads the update package.</td>
-</tr>
-<tr>
-<td>Auto-download updates</td>
-<td>Automatically downloads new updates in the background.</td>
-</tr>
-<tr>
-<td>Restart to install</td>
-<td>Restarts Avatar Live immediately to apply the update.</td>
-</tr>
-<tr>
-<td>Install when quitting</td>
-<td>Applies the downloaded update the next time you exit the app.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Avatar Live checks once for updates on startup, and the update notice displays only what changed in the new release. Update notifications may still appear even with Auto-download updates turned off.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="09-broadcast.html"><span>Previous</span>Broadcast</a><a class="next" href="12-troubleshooting.html"><span>Next</span>Troubleshooting</a></nav><p class="updated">Last updated: 2026-11-30</p></main>
-  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#general">General</a></li><li class="sub"><a href="#language-and-ui-scale">Language and UI Scale</a></li><li class="sub"><a href="#hotkeys">Hotkeys</a></li><li class="sub"><a href="#find-settings">Find Settings</a></li><li><a href="#window-and-performance">Window and Performance</a></li><li class="sub"><a href="#window">Window</a></li><li class="sub"><a href="#performance">Performance</a></li><li><a href="#files-and-about">Files and About</a></li><li class="sub"><a href="#mcp-connect-your-ai">MCP (Connect Your AI)</a></li><li class="sub"><a href="#license-and-diagnostics">License and Diagnostics</a></li><li class="sub"><a href="#about">About</a></li><li class="sub"><a href="#updates">Updates</a></li></ul></nav>
+<p>You set the size that goes out on stream separately, in <a href="09-output.html#picture">Output</a>.</p>
+<h2 id="start">How it looks at startup</h2>
+<p>Under “General” in Settings, turn off “Show the hotbar and windows at start” to open with only your avatar showing. Press <kbd>F1</kbd> to bring them back. To see the first guide again, click “Run setup again”.</p>
+<h2 id="about">Version and news</h2>
+<p>“About” in Settings shows your version and the official Discord. Read news under “Notices”. If there's a feature you'd like, tell us with “Send a suggestion” under “About”.</p>
+    </article>
+    <nav class="related" aria-label="See also"><h2>See also</h2><ul><li><a href="04-main-window.html">Get to know the screen</a></li><li><a href="91-hotkeys.html">Hotkeys and Stream Deck</a></li><li><a href="92-performance.html">Keep things light when it&#x27;s slow</a></li></ul></nav>
+    <nav class="pager" aria-label="Table of Contents"><a class="prev" href="86-finish-video.html"><small>Previous</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Add captions and effects, then save</span></a><a class="next" href="91-hotkeys.html"><small>Next</small><span>Hotkeys and Stream Deck<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">Last updated: 2026-12-30</p>
+  </main>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#language">Change the language</a></li><li><a href="#theme">Colors and size</a></li><li><a href="#window">Window size</a></li><li><a href="#start">How it looks at startup</a></li><li><a href="#about">Version and news</a></li></ul></nav>
 </div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="fbrand"><a class="brand" href="index.html"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a><p>Curious Bobby Co.</p></div>
-    <div class="fcol"><h2>Product</h2><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#editions">Editions</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">Updates</a></li></ul></div><div class="fcol"><h2>Guide</h2><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul></div><div class="fcol"><h2>Legal</h2><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul></div><div class="fcol"><h2>Links</h2><ul><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="https://x.com/hiria_user">X (Twitter)</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li></ul></div>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "b2900c8ba8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">User Guide</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>Settings</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>Change the language and look</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#editions">Editions</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">Updates</a></li></ul></details><details class="foot-col" open><summary>User Guide<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live user guide</a></li><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></details><details class="foot-col" open><summary>Terms and Policies<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul></details><details class="foot-col" open><summary>News and Contact<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE is not an official product of VRChat Inc. and is not affiliated with VRChat Inc. VRChat is a trademark of VRChat Inc.</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/10-settings.html" lang="ko">한국어</a><a href="../en/10-settings.html" lang="en" aria-current="true">English</a><a href="../ja/10-settings.html" lang="ja">日本語</a><a href="../zh/10-settings.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
-  <div class="wrap fine"><p>AVATAR LIVE is not an official product of VRChat Inc. and is not affiliated with VRChat Inc. VRChat is a trademark of VRChat Inc.</p><p>© 2026 Curious Bobby Co. All rights reserved.</p></div>
 </footer>
 </body>
 </html>

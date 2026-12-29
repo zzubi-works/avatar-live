@@ -1,8 +1,13 @@
+---
+icon: License
+keywords: 가격 베이직 프로 업그레이드 활성화 주문번호 PC 이전 저작권 상업 이용 방송 NDI Spout2 오픈소스
+related: 02-install, 08-rooms, 93-updates-and-backup
+---
 # 에디션과 라이선스
 
 Avatar Live의 사용권, 외부 프로그램의 사용권, 아바타·소품의 사용권은 각각 다릅니다.
 
-## 에디션
+## 에디션 {#editions}
 
 | 항목 | Basic | Pro |
 |---|---|---|
@@ -16,6 +21,8 @@ Avatar Live의 사용권, 외부 프로그램의 사용권, 아바타·소품의
 | 워터마크 | 있음 | 없음 |
 | 손에 드는 자세 (9종 컨트롤러) | — | 지원 |
 | 포징·포즈 라이브러리·모션 시퀀서·모션 재생기 | — | 지원 |
+| 사진 편집·영상 편집 | — | 지원 |
+| 옷 입히기·색·체형 (베타) | — | 지원 |
 | 소품·추가 공유 소스 (이미지·텍스트 포함) | — | 지원 |
 | 여러 아바타·스튜디오 카메라 | — | 지원 |
 | 원격 세션·MP4 녹화·공유 화면 캡처 | — | 지원 |
@@ -29,18 +36,18 @@ Avatar Live의 사용권, 외부 프로그램의 사용권, 아바타·소품의
 
 OBS·카메라 출력에는 Spout2·NDI·가상 카메라가 포함됩니다. 기본 화면 효과는 포스트 프로세싱, 추가 화면 효과는 후처리 효과와 환경 광 차폐입니다. MCP는 Basic에서도 연결할 수 있지만 Pro 전용 기능(노드 편집·Pro 조명 등)은 Pro에서 사용할 수 있습니다.
 
-## 활성화와 업그레이드
+## 활성화와 업그레이드 {#activation}
 
 - 라이선스 1개는 1명이 1대의 PC에서 사용합니다.
 - 활성화와 라이선스 확인에는 인터넷 연결이 필요합니다.
 - 다른 PC로 직접 옮기기는 1회 가능합니다. 이후 이전은 문의를 통해 검토합니다.
-- Basic → Pro: 업그레이드를 구매한 뒤 설정 → 라이선스 → 다른 코드 입력에 넣습니다.
-- 체험 중 구매: 설정 → 라이선스 → 다른 코드 입력에 라이선스를 넣습니다.
+- Basic → Pro: 업그레이드를 구매한 뒤 설정 › 라이선스 › 다른 코드 입력에 넣습니다.
+- 체험 중 구매: 설정 › 라이선스 › 다른 코드 입력에 라이선스를 넣습니다.
 - DLC 방 팩: BOOTH 주문번호를 같은 다른 코드 입력에 넣습니다. 라이선스는 그대로이고, 그 PC에서 방 팩을 받을 수 있게 됩니다. 다른 PC로 옮기기는 1회 가능합니다.
 
 프로그램·라이선스 코드의 재배포·대여·공유·수정이나 보호 수단 우회는 허용되지 않습니다. 자세한 내용은 [이용약관](legal-terms.md)을 따릅니다.
 
-## NDI
+## NDI {#ndi}
 
 NDI®는 Vizrt NDI AB의 등록 상표입니다. [NDI 공식 사이트](https://ndi.video/)
 
@@ -51,9 +58,9 @@ NDI®는 Vizrt NDI AB의 등록 상표입니다. [NDI 공식 사이트](https://
 - [NDI Tools](https://ndi.video/tools/)는 별도로 받는 프로그램입니다. Avatar Live에 포함되지 않습니다.
 - OBS에서 받는 [DistroAV](https://github.com/DistroAV/DistroAV)는 별도 프로젝트이며 해당 프로젝트의 라이선스를 따릅니다.
 
-[NDI SDK 이용 조건](https://docs.ndi.video/all/developing-with-ndi/sdk/licensing) · [NDI 연결 방법](09-output.md#ndi)
+[NDI SDK 이용 조건](https://docs.ndi.video/all/developing-with-ndi/sdk/licensing) · [NDI 연결 방법](42-another-pc.md)
 
-## Spout2
+## Spout2 {#spout2}
 
 같은 Windows PC에서 프로그램끼리 영상을 전달하는 외부 기술입니다.
 
@@ -61,9 +68,9 @@ NDI®는 Vizrt NDI AB의 등록 상표입니다. [NDI 공식 사이트](https://
 - [OBS Spout2 Capture 플러그인](https://github.com/Off-World-Live/obs-spout2-plugin)은 별도 설치 프로그램이며 해당 프로젝트의 GPL v2 조건을 따릅니다.
 - Avatar Live 구매가 OBS 플러그인의 저작권이나 별도 권리를 이전하지는 않습니다.
 
-[Spout2 연결 방법](09-output.md#spout2)
+[Spout2 연결 방법](41-obs.md)
 
-## VB-CABLE
+## VB-CABLE {#vb-cable}
 
 [VB-Audio Software](https://vb-audio.com/Cable/)가 제작한 별도의 가상 오디오 드라이버입니다.
 
@@ -72,7 +79,7 @@ NDI®는 Vizrt NDI AB의 등록 상표입니다. [NDI 공식 사이트](https://
 - 필요한 라이선스와 후원은 [VB-Audio 공식 라이선스 안내](https://vb-audio.com/Services/licensing.htm)를 확인하세요.
 - Avatar Live의 구매·Pro 업그레이드가 VB-CABLE의 별도 라이선스를 대신 부여하지 않습니다.
 
-## 아바타와 소품
+## 아바타와 소품 {#avatars}
 
 아바타·의상·텍스처·셰이더·포즈·3D 소품 등 콘텐츠의 권리는 각 원제작자에게 있습니다.
 
@@ -89,25 +96,25 @@ NDI®는 Vizrt NDI AB의 등록 상표입니다. [NDI 공식 사이트](https://
 
 Avatar Live의 구매나 기능 사용은 콘텐츠의 이용 허락을 대신하지 않습니다. Avatar Live 및 개발사는 이용자의 콘텐츠 사용·수정·전송·배포로 발생하는 권리 침해나 분쟁에 책임을 지지 않습니다.
 
-## NiloToon 호환 셰이더 (MIT 오픈소스 기반 독자 구현)
+## NiloToon 호환 셰이더 (MIT 오픈소스 기반 독자 구현) {#nilotoon}
 
 Avatar Live는 유료 상용 NiloToon Pro를 포함하거나 재배포하지 않습니다. 별도 유료 셰이더 라이선스 없이 URP 환경에서 NiloToon 계열 아바타를 렌더링할 수 있도록, MIT 라이선스로 공개된 [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) 오픈소스 예제를 기반으로 독자 포크·구현한 호환 셰이더를 제공합니다.
 
 - 공식 유료 NiloToon Pro 및 원본 앱과 일부 렌더링 표현·특수 파라미터·기능 차이가 있을 수 있으며, 원작자와 공식 제휴·승인 관계가 아닙니다.
-- 향후 자체 오리지널 셰이더 **BobbyToon**으로 대체·전환할 예정입니다.
+- 향후 자체 오리지널 셰이더 BobbyToon으로 대체·전환할 예정입니다.
 - `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` 포맷 및 PotaToon 호환 기능은 상호운용성을 위한 독립 구현이며, 모든 상표 및 제품명의 권리는 각 소유자에게 있습니다. 일부 셰이더·물리·컴포넌트 동작은 원본 앱과 다를 수 있습니다.
 - 원저작 표시: `Copyright (c) 2020 ColinLeung-NiloCat` (MIT License). 라이선스 전문은 앱 배포본의 `THIRD_PARTY_NOTICES.md`에서 확인할 수 있습니다.
 
-## 오픈소스와 독립성
+## 오픈소스와 독립성 {#open-source}
 
 포함된 오픈소스 구성 요소는 각각의 라이선스를 따릅니다. 프로그램과 Exporter에 동봉된 고지를 확인하세요.
 
 Avatar Live와 Avatar Exporter는 Curious Bobby Co.의 독립 제품입니다. VRChat SDK·NDMF·Modular Avatar·VRCFury를 배포하지 않으며, 각 개발사의 공식 제품이나 승인 제품이 아닙니다. VRChat 계정과 서버에 접속하지 않습니다.
 
-## 실험적 기능
+## 실험적 기능 {#experimental}
 
-앱에서 실험적으로 표시된 기능은 장치와 환경에 따라 동작이 다를 수 있습니다. 구매 전 필요한 장치와 [지원 범위](12-troubleshooting.md#지원-범위)를 확인하세요.
+앱에서 실험적으로 표시된 기능은 장치와 환경에 따라 동작이 다를 수 있습니다. 구매 전 필요한 장치와 [지원 범위](12-troubleshooting.md#support)를 확인하세요.
 
-## 관련 문서
+## 관련 문서 {#documents}
 
 [이용약관](legal-terms.md) · [개인정보처리방침](legal-privacy.md) · [환불 정책](legal-refund.md) · [판매자 정보](legal-seller.md)

@@ -2,264 +2,178 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>输出 — AVATAR LIVE</title>
-<meta name="description" content="将制作好的角色画面发送到 OBS、Discord、Zoom、VRChat，或配置屏幕共享。">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>选择画面送到哪里 — Avatar Live 使用指南</title>
+<meta name="description" content="把角色画面送到 OBS、Discord、CHZZK 等地方。在这里选择去向，并设置画质和背景。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/zh/09-output.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/09-output.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/09-output.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/09-output.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/09-output.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AVATAR LIVE">
-<meta property="og:title" content="输出 — AVATAR LIVE">
-<meta property="og:description" content="将制作好的角色画面发送到 OBS、Discord、Zoom、VRChat，或配置屏幕共享。">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="选择画面送到哪里 — Avatar Live 使用指南">
+<meta property="og:description" content="把角色画面送到 OBS、Discord、CHZZK 等地方。在这里选择去向，并设置画质和背景。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/zh/09-output.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-zh.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
-<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<script src="../assets/site.js?v=dd342080d5" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=e4d263d0a9" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"输出": "09-output.html", "该使用哪种方式": "09-output.html#choose", "推流输出": "09-output.html", "输出画面": "09-output.html#picture", "spout2": "41-obs.html#connect", "ndi": "42-another-pc.html#connect", "虚拟摄像头": "43-virtual-camera.html#connect", "vrchat-osc": "47-send-motion.html#osc", "屏幕共享": "44-discord-share.html#share", "来源编辑工作区与布局预设": "46-broadcast-studio.html", "共享没有声音时": "44-discord-share.html#sound", "遇到问题时": "12-troubleshooting.html#output"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body class="doc">
+<body class="doc p-guide">
 <a class="skip" href="#main">跳到正文</a>
-<header class="site-header" data-header>
-  <div class="bar">
-    <a class="brand" href="index.html" aria-label="AVATAR LIVE"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a>
-    <nav class="primary" aria-label="Primary"><a href="index.html#overview">概览</a><a href="index.html#features">功能</a><a href="index.html#how">使用方法</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">指南</a><a href="updates.html">更新记录</a></nav>
-    <div class="tools">
-      <details class="lang"><summary aria-label="语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>简体中文</span></summary><div class="lang-menu" role="menu"><a href="../ko/09-output.html" lang="ko">한국어</a><a href="../en/09-output.html" lang="en">English</a><a href="../ja/09-output.html" lang="ja">日本語</a><a href="../zh/09-output.html" lang="zh-Hans" aria-current="true">简体中文</a></div></details>
-      <button class="icon-btn theme-toggle" type="button" aria-label="切换主题" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg></button>
-      <a class="btn btn-primary btn-sm get" href="https://curiousbobby.booth.pm/items/8953441">购买</a>
-      <button class="icon-btn menu-toggle" type="button" aria-label="菜单" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">功能</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">使用指南</a><a href="updates.html">更新</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="语言"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/09-output.html" lang="ko" hreflang="ko">한국어</a><a href="../en/09-output.html" lang="en" hreflang="en">English</a><a href="../ja/09-output.html" lang="ja" hreflang="ja">日本語</a><a href="../zh/09-output.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="切换浅色和深色" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="菜单" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">购买</a>
     </div>
   </div>
-  <div class="mobile-nav" id="mobile-nav" hidden><a href="index.html#overview">概览</a><a href="index.html#features">功能</a><a href="index.html#how">使用方法</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">指南</a><a href="updates.html">更新记录</a><a class="btn btn-primary" href="https://curiousbobby.booth.pm/items/8953441">购买</a></div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">功能</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">使用指南</a><a href="updates.html">更新</a></div></div>
 </header>
-<div class="docs">
-  <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>指南目录</button>
-  <aside class="docs-side" id="docs-side"><nav aria-label="指南目录"><p class="side-h">指南</p><ul><li><a href="01-getting-started.html">开始使用</a></li><li><a href="05-avatar-menu.html">角色菜单</a></li><li><a href="06-devices.html">设备</a></li><li><a href="07-motion.html">动作</a></li><li><a href="08-scene.html">演播室</a></li><li><a href="09-output.html" aria-current="page">输出</a></li><li><a href="09-broadcast.html">直播</a></li><li><a href="10-settings.html">设置</a></li></ul><p class="side-h">帮助</p><ul><li><a href="12-troubleshooting.html">问题排查</a></li><li><a href="13-license.html">版本与许可证</a></li></ul><p class="side-h">条款与政策</p><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul><p class="side-h">更新记录</p><ul><li><a href="updates.html">更新记录</a></li></ul></nav></aside>
-  <main id="main" class="docs-main"><article class="prose"><h1 id="输出">输出<a class="anchor" href="#输出" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>将制作好的角色画面发送到 OBS、Discord、Zoom、VRChat，或配置屏幕共享。</p>
-<h2 id="该使用哪种方式">该使用哪种方式？<a class="anchor" href="#该使用哪种方式" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>目录</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live 使用指南</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>搜索指南</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="目录"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>快速入门</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 使用指南</a></li><li><a href="02-install.html">安装并启动</a></li><li><a href="04-main-window.html">认识画面</a></li><li><a href="05-find-and-undo.html">查找设置和撤销更改</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>角色</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">制作角色文件</a></li><li><a href="03-launcher-and-library.html">打开和更换角色</a></li><li><a href="05-avatar-menu.html">换服装和表情</a></li><li><a href="23-my-expressions.html">制作我的表情</a></li><li><a href="24-outfits-and-colors.html">换衣服和改颜色</a></li><li><a href="25-parts-and-shapes.html">调整部件和形态键</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>让角色动起来</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">用摄像头让角色动起来</a></li><li><a href="31-microphone.html">用声音让嘴动起来</a></li><li><a href="32-iphone.html">用 iPhone 驱动面部</a></li><li><a href="33-trackers.html">连接追踪器和动作捕捉</a></li><li><a href="34-vr-face.html">用 VR 头显驱动面部</a></li><li><a href="35-tune-face.html">调整表情和视线</a></li><li><a href="36-tune-body.html">调整身体和手的动作</a></li><li><a href="37-desk-and-held.html">使用桌面和手持物品</a></li><li><a href="38-hair-tail-ears.html">让头发、尾巴和耳朵动起来</a></li><li><a href="39-walk.html">在房间里走动</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>输出到直播</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html" aria-current="page">选择画面送到哪里</a></li><li><a href="41-obs.html">把角色放进 OBS</a></li><li><a href="42-another-pc.html">发送到另一台电脑</a></li><li><a href="43-virtual-camera.html">当作 Discord 和 Zoom 的摄像头</a></li><li><a href="44-discord-share.html">在 Discord 上展示游戏和角色</a></li><li><a href="45-go-live.html">不用 OBS 直接开播</a></li><li><a href="46-broadcast-studio.html">布置直播画面</a></li><li><a href="47-send-motion.html">把动作发送到 VRChat 和其他应用</a></li><li><a href="48-desktop-avatar.html">把角色放到桌面上</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>回应观众</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">连接直播账号</a></li><li><a href="51-discord-friends.html">对 Discord 好友做出反应</a></li><li><a href="09-interactions.html">对打赏和聊天做出反应</a></li><li><a href="53-donation-goal.html">把打赏和聊天显示在画面上</a></li><li><a href="54-roulette-and-dice.html">转盘和骰子</a></li><li><a href="55-voice-and-heart.html">用声音和心率触发反应</a></li><li><a href="09-node-editor.html">用节点自己制作</a></li><li><a href="56-scripts.html">用脚本添加功能</a></li><li><a href="09-session.html">和远方的好友同屏直播</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>布置演播室</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">保存和切换场景</a></li><li><a href="61-background.html">更换背景</a></li><li><a href="08-rooms.html">进入房间</a></li><li><a href="63-objects.html">放置物品、文字和屏幕</a></li><li><a href="64-lights.html">调整灯光</a></li><li><a href="65-camera.html">移动摄像机</a></li><li><a href="66-many-cameras.html">用多个摄像机直播</a></li><li><a href="08-camera-effects.html">添加画面效果</a></li><li><a href="68-several-avatars.html">放置多个角色</a></li><li><a href="69-live-deco.html">装饰画面</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>姿势与动作</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">制作姿势</a></li><li><a href="71-pose-library.html">导入并使用姿势文件</a></li><li><a href="72-motion-start.html">开始制作舞蹈和动作</a></li><li><a href="73-motion-edit.html">打磨动作</a></li><li><a href="74-motion-play.html">播放和导出动作</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>照片与视频</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">拍照</a></li><li><a href="81-record.html">拍视频和动图</a></li><li><a href="82-edit-photo.html">修整照片</a></li><li><a href="83-edit-photo-mask.html">只修改照片的一部分</a></li><li><a href="84-edit-video.html">开始剪辑视频</a></li><li><a href="85-cut-video.html">剪切和拼接视频</a></li><li><a href="86-finish-video.html">加字幕和效果并保存</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>设置</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">更改语言和界面外观</a></li><li><a href="91-hotkeys.html">设置快捷键和 Stream Deck</a></li><li><a href="92-performance.html">卡顿时让应用更轻快</a></li><li><a href="93-updates-and-backup.html">更新和备份</a></li><li><a href="94-ai.html">交给自己的 AI</a></li><li><a href="95-web-companion.html">用浏览器和 MIDI 操作</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>帮助</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">解决问题</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>输出</span></p><h1 id="选择画面送到哪里">选择画面送到哪里</h1></header>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#choose">送到哪里</a></li><li><a href="#what-is-sent">查看正在送出的画面</a></li><li><a href="#picture">设置尺寸和画质</a></li><li><a href="#background">把背景设为透明</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>把角色画面送到 OBS、Discord、CHZZK 等地方。在这里选择去向，并设置画质和背景。</p>
+<h2 id="choose">送到哪里</h2>
+<p>在快捷栏点按 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，会出现可以发送的去向。打开符合需要的那一项的开关。可以同时开启多个。</p>
+<div class="table two"><table>
 <thead>
 <tr>
-<th>使用需求</th>
-<th>对应功能</th>
+<th>想做的事</th>
+<th>打开什么</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>接入本机 OBS 并保留透明背景</td>
-<td>Spout2</td>
+<td>把角色放进 OBS 画面</td>
+<td><a href="41-obs.html">“OBS”</a></td>
 </tr>
 <tr>
-<td>将画面发送到局域网内另一台电脑</td>
-<td>NDI®</td>
+<td>不用 OBS，在 CHZZK、SOOP、YouTube、Twitch、Kick 直播</td>
+<td><a href="45-go-live.html">“直接开播”</a></td>
 </tr>
 <tr>
-<td>作为视频通话软件的摄像头使用</td>
-<td>虚拟摄像头</td>
+<td>给 Discord 好友同时看游戏和角色</td>
+<td><a href="44-discord-share.html">“Discord”</a></td>
 </tr>
 <tr>
-<td>将角色手臂与表情发送到 VRChat</td>
-<td>VRChat OSC</td>
+<td>当作 Discord 或 Zoom 的摄像头</td>
+<td><a href="43-virtual-camera.html">“虚拟摄像头”</a></td>
 </tr>
 <tr>
-<td>将游戏与角色同屏共享</td>
-<td>屏幕共享</td>
+<td>把画面送到另一台电脑</td>
+<td><a href="42-another-pc.html">“NDI®”</a></td>
 </tr>
 <tr>
-<td>与好友角色同台远程联播</td>
-<td><a href="09-broadcast.html#远程联播">远程联播</a>（直播 → 连接）</td>
-</tr>
-<tr>
-<td>拍摄照片或录制视频文件</td>
-<td><a href="08-scene.html#照片与录制">照片与录制</a>（演播室 → 照片与录制）</td>
+<td>把直播画面存成视频</td>
+<td><a href="81-record.html#broadcast">“直播录制”</a> <span class="badge badge-pro">Pro</span></td>
 </tr>
 </tbody>
 </table></div>
-<p>NDI® 是 Vizrt NDI AB 的注册商标。<a href="https://ndi.video/">NDI 官方介绍</a></p>
-<h2 id="推流输出">推流输出<a class="anchor" href="#推流输出" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="输出画面">输出画面<a class="anchor" href="#输出画面" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-output-image.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-output-image.webp" width="499" height="507" style="--image-width:499px" alt="输出分辨率与帧率设置" loading="lazy" decoding="async"></a><figcaption>输出分辨率与帧率设置</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>项目</th>
-<th>调整效果</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>分辨率</td>
-<td>可在 720p、1080p、1440p、4K、竖屏、21:9 或自定义尺寸中选择。分辨率越高画面越清晰，电脑负载也相应增加。</td>
-</tr>
-<tr>
-<td>FPS</td>
-<td>应用每秒渲染的帧数。Spout2 与 NDI 按此帧率输出；虚拟摄像头固定为 30fps；屏幕共享的帧率则在屏幕共享选项卡中单独设置。</td>
-</tr>
-<tr>
-<td>输出目标</td>
-<td>选择输出工作用的场景视图，或输出指定的演播室摄像机画面。</td>
-</tr>
-</tbody>
-</table></div>
-<p>Basic 支持最高 1080p 输出并带有水印，Pro 支持最高 4K 无水印输出。</p>
-<h3 id="spout2">Spout2<a class="anchor" href="#spout2" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>在同一台 Windows 电脑上将 Avatar Live 画面无损低延迟地传给 OBS。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-spout.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-spout.webp" width="499" height="310" style="--image-width:499px" alt="Spout2 推流输出设置" loading="lazy" decoding="async"></a><figcaption>Spout2 推流输出设置</figcaption></figure>
-<ol>
-<li>先退出 OBS，再安装 <a href="https://github.com/Off-World-Live/obs-spout2-plugin/releases">OBS Spout2 插件</a>。</li>
-<li>重新启动 OBS。</li>
-<li>在 Avatar Live 中打开输出 → 推流输出 → Spout2 Capture 开关。</li>
-<li>在 OBS 的来源 → <code>+</code> → Spout2 Capture 中选择 Avatar Live。</li>
-<li>如需透明背景，请在演播室 → 背景中选择透明，并在 OBS 中勾选 Composite with alpha。</li>
-</ol>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>项目</th>
-<th>作用</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Spout2 开关</td>
-<td>开启或停止画面发送。</td>
-</tr>
-<tr>
-<td>发送端名称</td>
-<td>显示在 OBS 来源列表中的发送名称。</td>
-</tr>
-<tr>
-<td>发送透明度</td>
-<td>同时传输背景的 Alpha 透明通道。</td>
-</tr>
-</tbody>
-</table></div>
-<p>Spout2 与 OBS 接收插件的使用条款请参阅 <a href="13-license.html#spout2">Spout2 声明</a>。</p>
-<h3 id="ndi">NDI<a class="anchor" href="#ndi" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>通过局域网将画面发送到另一台电脑的 OBS 等软件，Basic 与 Pro 均支持。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-ndi.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-ndi.webp" width="499" height="300" style="--image-width:499px" alt="NDI 推流输出设置" loading="lazy" decoding="async"></a><figcaption>NDI 推流输出设置</figcaption></figure>
-<ol>
-<li>先退出接收端电脑上的 OBS。</li>
-<li>安装 <a href="https://github.com/DistroAV/DistroAV/releases">DistroAV</a> 以及该版本要求的 NDI Runtime。</li>
-<li>在 Avatar Live 中开启输出 → 推流输出 → NDI®。</li>
-<li>在接收端 OBS 的来源 → <code>+</code> → NDI Source 中选择 Avatar Live。</li>
-</ol>
-<p>如果没有安装 OBS，也可用 <a href="https://ndi.video/tools/">NDI Tools 的 Studio Monitor</a> 测试画面。发送端与接收端电脑需处于可互相通信的网络中。</p>
-<p>NDI Runtime、NDI Tools 与 DistroAV 的使用条件请分别参阅 <a href="13-license.html#ndi">NDI 声明</a>。</p>
-<h3 id="虚拟摄像头">虚拟摄像头<a class="anchor" href="#虚拟摄像头" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>让角色直接出现在 Discord、Zoom 等通话软件的摄像头列表中。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-virtual-camera.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-virtual-camera.webp" width="499" height="370" style="--image-width:499px" alt="虚拟摄像头安装与推流设置" loading="lazy" decoding="async"></a><figcaption>虚拟摄像头安装与推流设置</figcaption></figure>
-<ol>
-<li>点击安装虚拟摄像头…注册驱动设备（需要 Windows 管理员授权）。</li>
-<li>打开虚拟摄像头开关。</li>
-<li>在目标软件的摄像头列表中选择 Avatar Live Camera。</li>
-</ol>
-<p>虚拟摄像头最高以 1920×1080、30fps 稳定输出，不支持传输透明背景。若移动了应用目录或路径包含中文导致摄像头打不开，请点击卡片上的重新注册为“Avatar Live Camera”…按钮重新注册，然后将使用该摄像头的软件从系统托盘彻底退出后再重新打开。</p>
-<h3 id="vrchat-osc">VRChat OSC<a class="anchor" href="#vrchat-osc" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>在输出 → 推流输出 → 外部输出中，可将所选角色的手臂、上身与表情实时发送到 VRChat，Basic 与 Pro 均支持。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-vrchat-osc.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-vrchat-osc.webp" width="499" height="818" style="--image-width:499px" alt="外部输出中的 VRChat OSC 与 VMC 输出设置" loading="lazy" decoding="async"></a><figcaption>外部输出中的 VRChat OSC 与 VMC 输出设置</figcaption></figure>
-<ol>
-<li>在输出 → 推流输出 → 外部输出中打开 VRChat OSC 开关。</li>
-<li>确认目标地址（<code>127.0.0.1</code>）与端口（<code>9000</code>）。</li>
-<li>在 VRChat 中开启 OSC，Avatar Live 的动作便会实时同步过去。</li>
-</ol>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>项目</th>
-<th>作用</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>配合VRChat自拍追踪</td>
-<td>开启后显示用于配合 VRChat 自拍追踪的上身、头部和骨盆追踪选项；关闭时则可选择手臂和手腕以及手臂、头部和手指压缩发送。</td>
-</tr>
-<tr>
-<td>面部表情</td>
-<td>发送角色的面部表情参数。</td>
-</tr>
-<tr>
-<td>VRCFaceTracking (FT/v2)</td>
-<td>按 VRCFaceTracking（FT/v2）格式发送面部参数。</td>
-</tr>
-<tr>
-<td>快速更新 (60 Hz)</td>
-<td>开启为 60 Hz 发送，关闭为 30 Hz 发送。</td>
-</tr>
-</tbody>
-</table></div>
-<p>VRChat 默认使用 9000 端口。如果 Avatar Live 的 OSC 输入或 <a href="06-devices.html#vr-头显面部追踪vrcft">VRCFT 面部输入</a> 正在占用 9000 端口，请先关闭或将输入端口改为 9002。同一外部输出卡片中还可开关用于向其他软件发送骨骼与形态键的 VMC 输出（默认端口 39540）。</p>
-<h2 id="屏幕共享">屏幕共享<a class="anchor" href="#屏幕共享" aria-hidden="true" tabindex="-1">#</a></h2>
-<p>将角色、图片和文字叠加在游戏或应用窗口上，直接共享给 Discord 等软件。HDR 显示器画面也会自动映射为与 SDR 一致的正常亮度。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-share.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-share.webp" width="499" height="983" style="--image-width:499px" alt="屏幕共享的共享状态、来源、音频与布局预设" loading="lazy" decoding="async"></a><figcaption>屏幕共享的共享状态、来源、音频与布局预设</figcaption></figure>
-<ol>
-<li>打开输出 → 屏幕共享。</li>
-<li>在共享状态中选择分辨率、FPS（30/60）以及要共享的游戏窗口或显示器。</li>
-<li>在来源与布局中调好角色与各来源的位置和大小，然后打开共享开关。</li>
-<li>在 Discord 的屏幕共享 → 应用程序中选择 Avatar Live Share Output。</li>
-</ol>
-<h3 id="来源编辑工作区与布局预设">来源编辑工作区与布局预设<a class="anchor" href="#来源编辑工作区与布局预设" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>点击来源与布局预览区右上角的在大视图中编辑布局（共享布局编辑），即可在独立大视图工作区中一站式管理来源、音频、精确布局与布局预设。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-share-workspace.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-share-workspace.webp" srcset="../assets/shots/zh/guide-share-workspace-960.webp 960w, ../assets/shots/zh/guide-share-workspace.webp 1920w" sizes="(max-width: 900px) 100vw, 860px" width="1920" height="1080" style="--image-width:1920px" alt="共享布局编辑工作区" loading="lazy" decoding="async"></a><figcaption>共享布局编辑工作区</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>项目</th>
-<th>作用</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>来源 · 添加来源 (Pro)</td>
-<td>在同一列表中拖动主画面、角色与额外来源（窗口、显示器、图片…、文字，最多 8 个）即可调整叠加层级，越靠上显示在越前景。</td>
-</tr>
-<tr>
-<td>锁定 / 解锁</td>
-<td>点击来源行旁的锁图标或在右键菜单中选择锁定后，预览区中不会误拖或误改大小；仍可通过数值输入和对齐按钮精确调整。</td>
-</tr>
-<tr>
-<td>精确布局</td>
-<td>在大视图编辑器中选择锚点（3×3 九宫格）并直接输入输出像素单位的 <code>X</code>、<code>Y</code>、<code>W</code>、<code>H</code>，实现像素级定位。</td>
-</tr>
-<tr>
-<td>布局预设</td>
-<td>点击 <code>+ 新建预设</code> 保存当前角色、来源布局及锁定状态并一键切换；勾选包含来源配置后还会一并保存来源列表。</td>
-</tr>
-<tr>
-<td>音频 · Avatar Live 声音</td>
-<td>除了游戏、桌面或指定应用声音外，还可开启 Avatar Live 声音（投掷、泼水、声音节点等应用音效）并独立调节音量（0–200%）。</td>
-</tr>
-</tbody>
-</table></div>
-<p>若想将合成后的共享画面录制成 MP4 或截屏保存为 PNG，请使用 <a href="08-scene.html#照片与录制">演播室 › 照片与录制</a> 中的直播画面录制与截取共享画面 (Pro)。</p>
-<h3 id="共享没有声音时">共享没有声音时<a class="anchor" href="#共享没有声音时" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>如果虚拟音频设备被设为了 Windows 默认播放设备或默认通信设备，共享声音将无法传入 Discord。此时开启共享时会弹出提醒，同时在输出 → 屏幕共享顶部显示问题设备名称和打开声音设置…按钮。在声音设置中右键你平时使用的耳机或音箱，同时设为默认设备和默认通信设备即可立即解决。</p>
-<p>若提示未检测到虚拟音频设备，可点击安装虚拟音频驱动安装 VB-Audio 的 VB-CABLE。VB-CABLE 属于第三方制作者的 Donationware，使用条款请参阅 <a href="13-license.html#vb-cable">VB-CABLE 声明</a>。</p>
-<h2 id="遇到问题时">遇到问题时<a class="anchor" href="#遇到问题时" aria-hidden="true" tabindex="-1">#</a></h2>
+
 <ul>
-<li><a href="12-troubleshooting.html#obs-与画面输出">OBS 中找不到来源或画面黑屏</a></li>
-<li><a href="12-troubleshooting.html#屏幕共享">游戏画面共享黑屏或没有声音</a></li>
-<li><a href="09-broadcast.html#连接故障排查">无法连接远程联播</a></li>
-</ul></article><nav class="pager" aria-label="Pager"><a class="prev" href="08-scene.html"><span>上一页</span>演播室</a><a class="next" href="09-broadcast.html"><span>下一页</span>直播</a></nav><p class="updated">最后更新: 2026-11-30</p></main>
-  <nav class="toc" aria-label="本页内容"><p class="toc-h">本页内容</p><ul><li><a href="#该使用哪种方式">该使用哪种方式？</a></li><li><a href="#推流输出">推流输出</a></li><li class="sub"><a href="#输出画面">输出画面</a></li><li class="sub"><a href="#spout2">Spout2</a></li><li class="sub"><a href="#ndi">NDI</a></li><li class="sub"><a href="#虚拟摄像头">虚拟摄像头</a></li><li class="sub"><a href="#vrchat-osc">VRChat OSC</a></li><li><a href="#屏幕共享">屏幕共享</a></li><li class="sub"><a href="#来源编辑工作区与布局预设">来源编辑工作区与布局预设</a></li><li class="sub"><a href="#共享没有声音时">共享没有声音时</a></li><li><a href="#遇到问题时">遇到问题时</a></li></ul></nav>
+<li>开关旁边的小字，是送到那里的画面。</li>
+<li>点按名称，会展开那个去向的设置。</li>
+<li>第一次使用 OBS、Discord、虚拟摄像头或 NDI® 时，展开后点按“设置方法”，会显示在接收软件里要做的事。</li>
+</ul>
+<p>想让 VRChat 角色一起动，用同一窗口下方的<a href="47-send-motion.html">“仅发送动作”</a>。</p>
+<div class="callout note" role="note"><span class="callout-i" aria-label="说明"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>直播或公开发布视频需要 <span class="badge badge-pro">Pro</span>。<span class="badge badge-basic">Basic</span> 是供个人、非公开使用的版本。</p>
+</div></div>
+<h2 id="what-is-sent">查看正在送出的画面</h2>
+<p>只要有画面送出，应用顶部就会出现红点和去向的名称。点按它可以看送出的画面，也可以对每个去向分别点按“停止”。</p>
+
+<p>送出的画面有两种。</p>
+<div class="table many" tabindex="0"><table>
+<thead>
+<tr>
+<th>画面</th>
+<th>看到的内容</th>
+<th>用在哪里</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-name="
+
+画面">“角色画面”</td>
+<td data-name="看到的内容">应用里看到的角色和房间</td>
+<td data-name="用在哪里">OBS、虚拟摄像头、NDI®</td>
+</tr>
+<tr>
+<td data-name="
+
+画面">“直播画面”</td>
+<td data-name="看到的内容">在游戏上叠放了角色、文字和图片的画面</td>
+<td data-name="用在哪里">Discord 屏幕共享、直接开播、直播画面录制</td>
+</tr>
+</tbody>
+</table></div>
+<p>OBS、虚拟摄像头和 NDI® 也可以送出直播画面。点按名称展开，在“发送的画面”里选“直播画面”。直播画面在<a href="46-broadcast-studio.html">直播工作室</a>里布置。</p>
+<div class="callout note" role="note"><span class="callout-i" aria-label="说明"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>如果放了多台摄像机并用于直播，“角色画面”送出的是<a href="66-many-cameras.html">正在播出的摄像机</a>看到的画面。</p>
+</div></div>
+<h2 id="picture">设置尺寸和画质</h2>
+<ol class="steps">
+<li>点按“输出”窗口里的“画质”。</li>
+<li>分别选择“角色画面”和“直播画面”的“分辨率”。两个画面是分开设置的。</li>
+<li>
+<p>选择“FPS”。不确定就保持 60。</p>
+<figure class="fig square"><a class="zoom" href="../assets/guide/g-092-zh.webp?v=8bd110dcd7" aria-label="查看大图: 画质卡片"><img src="../assets/guide/g-092-zh.webp?v=8bd110dcd7" width="340" height="386" alt="画质卡片" loading="lazy" decoding="async"></a></figure>
+</li>
+</ol>
+<p>“直接开播”的画质要<a href="45-go-live.html#quality">单独设置</a>。</p>
+<p>默认是 1080p。要送出比 1080p 更大的画面需要 <span class="badge badge-pro">Pro</span>，<span class="badge badge-basic">Basic</span> 的画面带水印。各版本能做什么，请看<a href="13-license.html#editions">版本与许可证</a>。</p>
+<h2 id="background">把背景设为透明</h2>
+<ol class="steps">
+<li>
+<p>在“输出”窗口最上方的“背景”里选择“仅角色”。房间消失，只送出角色。选一次，就会应用到所有去向。</p>
+
+</li>
+<li>
+<p>想连物体、图片、特效一起显示，就点按下方的“移除背景”，在“与角色一起保留”里打开。</p>
+</li>
+</ol>
+<p>在“移除背景”里打开“在我的画面中显示房间”后，送出的画面是透明的，应用里仍能看到房间。要重新连房间一起送出，选“包含房间”。</p>
+<div class="callout tip" role="note"><span class="callout-i" aria-label="提示"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 17.6h5.6M10 20.6h4M12 3.2a6.2 6.2 0 0 0-3.7 11.2c.6.5.9 1.2.9 2v1.2h5.6v-1.2c0-.8.3-1.5.9-2A6.2 6.2 0 0 0 12 3.2z"/></svg></span><div><p>在直播画面里加入游戏或显示器后，角色的房间会自动去掉。想在游戏上连房间一起显示，请在<a href="46-broadcast-studio.html">直播工作室</a>里选中角色，把“背景”改成“包含房间”。</p>
+</div></div>
+<h2 id="trouble">出问题时</h2>
+<ul>
+<li>顶部提示出现“需检查”时，点按它。会显示问题所在和重新启动的按钮。</li>
+<li>画面卡顿时，把“分辨率”降低一档试试。</li>
+<li>还是不行，请看<a href="12-troubleshooting.html#output">直播与录制问题</a>。</li>
+</ul>
+    </article>
+    <nav class="related" aria-label="另请参阅"><h2>另请参阅</h2><ul><li><a href="41-obs.html">把角色放进 OBS</a></li><li><a href="44-discord-share.html">在 Discord 上展示游戏和角色</a></li><li><a href="45-go-live.html">不用 OBS 直接开播</a></li></ul></nav>
+    <nav class="pager" aria-label="目录"><a class="prev" href="39-walk.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>在房间里走动</span></a><a class="next" href="41-obs.html"><small>下一页</small><span>把角色放进 OBS<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">最后更新: 2026-12-30</p>
+  </main>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#choose">送到哪里</a></li><li><a href="#what-is-sent">查看正在送出的画面</a></li><li><a href="#picture">设置尺寸和画质</a></li><li><a href="#background">把背景设为透明</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="fbrand"><a class="brand" href="index.html"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a><p>Curious Bobby Co.</p></div>
-    <div class="fcol"><h2>产品</h2><ul><li><a href="index.html#features">功能</a></li><li><a href="index.html#how">使用方法</a></li><li><a href="index.html#editions">版本</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新记录</a></li></ul></div><div class="fcol"><h2>指南</h2><ul><li><a href="01-getting-started.html">开始使用</a></li><li><a href="12-troubleshooting.html">问题排查</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></div><div class="fcol"><h2>条款与政策</h2><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul></div><div class="fcol"><h2>链接</h2><ul><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="https://x.com/hiria_user">X (Twitter)</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li></ul></div>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "b2900c8ba8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">使用指南</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>输出到直播</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>选择画面送到哪里</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">功能</a></li><li><a href="index.html#editions">版本</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新</a></li></ul></details><details class="foot-col" open><summary>使用指南<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live 使用指南</a></li><li><a href="12-troubleshooting.html">解决问题</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details><details class="foot-col" open><summary>条款与政策<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul></details><details class="foot-col" open><summary>动态与联系<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE 不是 VRChat Inc. 的官方产品，与 VRChat Inc. 无关联。VRChat 是 VRChat Inc. 的商标。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/09-output.html" lang="ko">한국어</a><a href="../en/09-output.html" lang="en">English</a><a href="../ja/09-output.html" lang="ja">日本語</a><a href="../zh/09-output.html" lang="zh-Hans" aria-current="true">简体中文</a></span></p></div>
   </div>
-  <div class="wrap fine"><p>AVATAR LIVE 不是 VRChat Inc. 的官方产品，与 VRChat Inc. 无关联。VRChat 是 VRChat Inc. 的商标。</p><p>© 2026 Curious Bobby Co. All rights reserved.</p></div>
 </footer>
 </body>
 </html>

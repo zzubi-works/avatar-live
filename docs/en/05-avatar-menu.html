@@ -2,195 +2,143 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Avatar Menu — AVATAR LIVE</title>
-<meta name="description" content="Use the outfits, hairstyles, expressions, and other controls built into your avatar by its creator. Available menu names and items vary by model.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Change outfits and expressions — Avatar Live User Guide</title>
+<meta name="description" content="Use the same expression menu you used in VRChat. Click to change outfits, hair, and expressions.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/05-avatar-menu.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/05-avatar-menu.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/05-avatar-menu.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/05-avatar-menu.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/05-avatar-menu.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AVATAR LIVE">
-<meta property="og:title" content="Avatar Menu — AVATAR LIVE">
-<meta property="og:description" content="Use the outfits, hairstyles, expressions, and other controls built into your avatar by its creator. Available menu names and items vary by model.">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="Change outfits and expressions — Avatar Live User Guide">
+<meta property="og:description" content="Use the same expression menu you used in VRChat. Click to change outfits, hair, and expressions.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/05-avatar-menu.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
-<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<script src="../assets/site.js?v=dd342080d5" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=e4d263d0a9" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>(function(){var m={"avatar-menu": "05-avatar-menu.html", "changing-outfits-and-expressions": "05-avatar-menu.html#menu", "quick-access-to-frequent-items": "05-avatar-menu.html#pin", "poses-and-tracking-pro": "05-avatar-menu.html#poses", "per-pose-tracking": "05-avatar-menu.html#pose-tracking", "default-and-afk-poses": "05-avatar-menu.html#default-pose", "when-tracking-is-lost": "05-avatar-menu.html#afk", "my-expressions": "23-my-expressions.html", "transferring-an-expression-with-anim": "23-my-expressions.html#anim", "hand-gestures": "05-avatar-menu.html#gestures", "resetting-parameters": "05-avatar-menu.html#reset", "hierarchy-and-shape-keys": "25-parts-and-shapes.html#parts"},h="";try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}if(m[h])location.replace(m[h])})()</script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body class="doc">
+<body class="doc p-guide">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header" data-header>
-  <div class="bar">
-    <a class="brand" href="index.html" aria-label="AVATAR LIVE"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a>
-    <nav class="primary" aria-label="Primary"><a href="index.html#overview">Overview</a><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="index.html#editions">Editions</a><a href="01-getting-started.html" aria-current="page">Guide</a><a href="updates.html">Updates</a></nav>
-    <div class="tools">
-      <details class="lang"><summary aria-label="Language"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>English</span></summary><div class="lang-menu" role="menu"><a href="../ko/05-avatar-menu.html" lang="ko">한국어</a><a href="../en/05-avatar-menu.html" lang="en" aria-current="true">English</a><a href="../ja/05-avatar-menu.html" lang="ja">日本語</a><a href="../zh/05-avatar-menu.html" lang="zh-Hans">简体中文</a></div></details>
-      <button class="icon-btn theme-toggle" type="button" aria-label="Toggle theme" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg></button>
-      <a class="btn btn-primary btn-sm get" href="https://curiousbobby.booth.pm/items/8953441">Buy</a>
-      <button class="icon-btn menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">Features</a><a href="index.html#editions">Editions</a><a href="01-getting-started.html" aria-current="page">User Guide</a><a href="updates.html">Updates</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="Language"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/05-avatar-menu.html" lang="ko" hreflang="ko">한국어</a><a href="../en/05-avatar-menu.html" lang="en" hreflang="en" aria-current="true">English</a><a href="../ja/05-avatar-menu.html" lang="ja" hreflang="ja">日本語</a><a href="../zh/05-avatar-menu.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="Switch between light and dark" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">Buy</a>
     </div>
   </div>
-  <div class="mobile-nav" id="mobile-nav" hidden><a href="index.html#overview">Overview</a><a href="index.html#features">Features</a><a href="index.html#how">How it works</a><a href="index.html#editions">Editions</a><a href="01-getting-started.html" aria-current="page">Guide</a><a href="updates.html">Updates</a><a class="btn btn-primary" href="https://curiousbobby.booth.pm/items/8953441">Buy</a></div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">Features</a><a href="index.html#editions">Editions</a><a href="01-getting-started.html" aria-current="page">User Guide</a><a href="updates.html">Updates</a></div></div>
 </header>
-<div class="docs">
-  <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Guide contents</button>
-  <aside class="docs-side" id="docs-side"><nav aria-label="Guide contents"><p class="side-h">Guide</p><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="05-avatar-menu.html" aria-current="page">Avatar Menu</a></li><li><a href="06-devices.html">Devices</a></li><li><a href="07-motion.html">Motion</a></li><li><a href="08-scene.html">Studio</a></li><li><a href="09-output.html">Output</a></li><li><a href="09-broadcast.html">Broadcast</a></li><li><a href="10-settings.html">Settings</a></li></ul><p class="side-h">Help</p><ul><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul><p class="side-h">Legal</p><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul><p class="side-h">Updates</p><ul><li><a href="updates.html">Updates</a></li></ul></nav></aside>
-  <main id="main" class="docs-main"><article class="prose"><h1 id="avatar-menu">Avatar Menu<a class="anchor" href="#avatar-menu" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>Use the outfits, hairstyles, expressions, and other controls built into your avatar by its creator. Available menu names and items vary by model.</p>
-<h2 id="changing-outfits-and-expressions">Changing Outfits and Expressions<a class="anchor" href="#changing-outfits-and-expressions" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/en/guide-avatar-menu.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-avatar-menu.webp" width="499" height="662" style="--image-width:499px" alt="Submenu showing expression and outfit controls" loading="lazy" decoding="async"></a><figcaption>Submenu showing expression and outfit controls</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>Control</th>
-<th>How it works</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Toggle</td>
-<td>Click once to turn on, and click again to turn off. Commonly used for outfits and accessories.</td>
-</tr>
-<tr>
-<td>Button</td>
-<td>Stays active only while held down, and resets when released.</td>
-</tr>
-<tr>
-<td>Radial slider</td>
-<td>Drag the handle to pick a value from 0% to 100%, adjusting linked colors, sizes, or expression strength.</td>
-</tr>
-<tr>
-<td>2D puppet</td>
-<td>Drag left, right, up, or down to blend multiple expressions or parameters at once.</td>
-</tr>
-<tr>
-<td>Submenu</td>
-<td>Opens a nested menu folder. Click Back to return to the parent menu.</td>
-</tr>
-</tbody>
-</table></div>
-<h2 id="quick-access-to-frequent-items">Quick Access to Frequent Items<a class="anchor" href="#quick-access-to-frequent-items" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/en/guide-menu-context.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-menu-context.webp" width="620" height="520" style="--image-width:620px" alt="Context menu for Quick Actions, shortcuts, and favorites opened by right-clicking an item" loading="lazy" decoding="async"></a><figcaption>Context menu for Quick Actions, shortcuts, and favorites opened by right-clicking an item</figcaption></figure>
-<ul>
-<li>Favorite: Pins the item near the top of the menu for fast access.</li>
-<li>Add to Quick Actions: Places a shortcut button on the bottom toolbar.</li>
-<li>Set shortcut: Assigns a keyboard hotkey or Stream Deck button to trigger the item.</li>
-</ul>
-<p>For hotkey behavior, hold mode applies the item only while the key is held down, while toggle mode keeps it active until you press the key again.</p>
-<h2 id="poses-and-tracking-pro">Poses and Tracking (Pro)<a class="anchor" href="#poses-and-tracking-pro" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/en/guide-menu-poses.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-menu-poses.webp" width="499" height="636" style="--image-width:499px" alt="Saved poses and My expressions" loading="lazy" decoding="async"></a><figcaption>Saved poses and My expressions</figcaption></figure>
-<ol>
-<li>Click a pose tile to apply it.</li>
-<li>Click the camera icon beside the pose to expand its tracking options.</li>
-<li>Turn Facial, Head, Arms, Fingers, and Torso on or off individually.</li>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>Table of Contents</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live User Guide</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>Search this guide</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="Table of Contents"><details class="side-group"><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>Get started</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live user guide</a></li><li><a href="02-install.html">Install and open the app</a></li><li><a href="04-main-window.html">Get to know the screen</a></li><li><a href="05-find-and-undo.html">Find and undo settings</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>Your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="02-avatar-exporter.html">Make an avatar file</a></li><li><a href="03-launcher-and-library.html">Open and switch avatars</a></li><li><a href="05-avatar-menu.html" aria-current="page">Change outfits and expressions</a></li><li><a href="23-my-expressions.html">Make your own expressions</a></li><li><a href="24-outfits-and-colors.html">Change clothes and colors</a></li><li><a href="25-parts-and-shapes.html">Work with parts and shape keys</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>Move your avatar</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="30-webcam.html">Move with your webcam</a></li><li><a href="31-microphone.html">Move the mouth with your voice</a></li><li><a href="32-iphone.html">Move the face with an iPhone</a></li><li><a href="33-trackers.html">Connect trackers and motion capture</a></li><li><a href="34-vr-face.html">Move the face with a VR headset</a></li><li><a href="35-tune-face.html">Tune expressions and gaze</a></li><li><a href="36-tune-body.html">Tune body and hand movement</a></li><li><a href="37-desk-and-held.html">Desk and held objects</a></li><li><a href="38-hair-tail-ears.html">Move hair, tail, and ears</a></li><li><a href="39-walk.html">Walk around the room</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>Send it to your stream</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">Choose where to send your avatar</a></li><li><a href="41-obs.html">Put your avatar in OBS</a></li><li><a href="42-another-pc.html">Send to another PC</a></li><li><a href="43-virtual-camera.html">Use as a camera in Discord and Zoom</a></li><li><a href="44-discord-share.html">Show your game and avatar on Discord</a></li><li><a href="45-go-live.html">Go live without OBS</a></li><li><a href="46-broadcast-studio.html">Design your stream screen</a></li><li><a href="47-send-motion.html">Send movement to VRChat and other apps</a></li><li><a href="48-desktop-avatar.html">Show your avatar on the desktop</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>React to your viewers</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="50-connect-channels.html">Connect your streaming accounts</a></li><li><a href="51-discord-friends.html">React to your Discord friends</a></li><li><a href="09-interactions.html">React to donations and chat</a></li><li><a href="53-donation-goal.html">Show donations and chat on screen</a></li><li><a href="54-roulette-and-dice.html">Roulette and dice</a></li><li><a href="55-voice-and-heart.html">React to your voice and heart rate</a></li><li><a href="09-node-editor.html">Build your own with nodes</a></li><li><a href="56-scripts.html">Add features with scripts</a></li><li><a href="09-session.html">Stream with a faraway friend on one screen</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>Build your studio</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="60-scenes.html">Save and switch scenes</a></li><li><a href="61-background.html">Change the background</a></li><li><a href="08-rooms.html">Step into a room</a></li><li><a href="63-objects.html">Place things, text, and screens</a></li><li><a href="64-lights.html">Change the lighting</a></li><li><a href="65-camera.html">Move the camera</a></li><li><a href="66-many-cameras.html">Stream with several cameras</a></li><li><a href="08-camera-effects.html">Add screen effects</a></li><li><a href="68-several-avatars.html">Stand several avatars together</a></li><li><a href="69-live-deco.html">Decorate the screen</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Sequencer.webp?v=8d38952e11" width="26" height="26" alt="" decoding="async"><span>Poses and motion</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="70-pose.html">Make a pose</a></li><li><a href="71-pose-library.html">Import and use pose files</a></li><li><a href="72-motion-start.html">Start making dances and motions</a></li><li><a href="73-motion-edit.html">Polish your motion</a></li><li><a href="74-motion-play.html">Play and export motions</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Photo.webp?v=6c95ca207c" width="26" height="26" alt="" decoding="async"><span>Photos and videos</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="80-take-photo.html">Take a photo</a></li><li><a href="81-record.html">Record videos and animations</a></li><li><a href="82-edit-photo.html">Edit your photos</a></li><li><a href="83-edit-photo-mask.html">Edit one part of a photo</a></li><li><a href="84-edit-video.html">Start editing video</a></li><li><a href="85-cut-video.html">Cut and join video</a></li><li><a href="86-finish-video.html">Add captions and effects, then save</a></li></ul></details><details class="side-group"><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>Settings</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">Change the language and look</a></li><li><a href="91-hotkeys.html">Hotkeys and Stream Deck</a></li><li><a href="92-performance.html">Keep things light when it&#x27;s slow</a></li><li><a href="93-updates-and-backup.html">Update and back up</a></li><li><a href="94-ai.html">Ask your AI to do it</a></li><li><a href="95-web-companion.html">Control with a browser or MIDI</a></li></ul></details><details class="side-group"><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>Help</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><p class="where" title="Where to find it"><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="24" height="24" alt="" decoding="async"><span>Menu</span></p><h1 id="change-outfits-and-expressions">Change outfits and expressions</h1></header>
+      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#menu">Use the menu</a></li><li><a href="#pin">Keep favorites close</a></li><li><a href="#poses">Strike a pose Pro</a></li><li><a href="#pose-tracking">Move while holding a pose Pro</a></li><li><a href="#default-pose">Everyday pose and away pose</a></li><li><a href="#afk">Timing when you&#x27;re away</a></li><li><a href="#gestures">Change expressions with hand gestures</a></li><li><a href="#reset">Go back to the start</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Use the same expression menu you used in VRChat. Click to change outfits, hair, and expressions.</p>
+<h2 id="menu">Use the menu</h2>
+<ol class="steps">
+<li>Click <img class="appicon in-text" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="20" height="20" alt="" decoding="async"> Menu in the hotbar.</li>
+<li>
+<p>Under “Expressions menu”, click what you want to change. Click it again to turn it off.</p>
+
+</li>
 </ol>
-<p>Parts turned on follow your live tracking; parts turned off hold the saved pose. For example, turning Head off and Facial on keeps the head still while your facial expressions continue to move.</p>
-<h3 id="per-pose-tracking">Per-Pose Tracking<a class="anchor" href="#per-pose-tracking" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-pose-tracking.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-pose-tracking.webp" width="499" height="610" style="--image-width:499px" alt="Per-body-part tracking toggles on a pose card" loading="lazy" decoding="async"></a><figcaption>Per-body-part tracking toggles on a pose card</figcaption></figure>
-<p>Click the camera icon next to a pose to toggle Facial, Head, Arms, Fingers, and Torso individually.</p>
+<p>The items were put in by whoever made the avatar, so they differ from avatar to avatar. If there are many, type a name in “Search toggles” at the top. For things that change bit by bit, like color or size, drag the slider or the dot in the square. Some items stay on only while you hold them, and some open another menu.</p>
+<h2 id="pin">Keep favorites close</h2>
+<p>Right-click an item to choose one of these.</p>
 <ul>
-<li>Enabled parts: Follow your live tracking input.</li>
-<li>Disabled parts: Hold the saved pose.</li>
-<li>Example: Turn Arms off while leaving Head and Facial on to hold an arm pose while still moving your head and expressions.</li>
+<li>“Add to the hotbar”: Click it right from the hotbar.</li>
+<li>“Set hotkey…”: Turn it on with your keyboard or a Stream Deck button.</li>
+<li>“Favorite”: Collects it at the top of the menu.</li>
 </ul>
-<h2 id="default-and-afk-poses">Default and AFK Poses<a class="anchor" href="#default-and-afk-poses" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/en/guide-default-pose.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-default-pose.webp" width="499" height="752" style="--image-width:499px" alt="Default pose and AFK pose selectors" loading="lazy" decoding="async"></a><figcaption>Default pose and AFK pose selectors</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>Option</th>
-<th>When it is used</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Default pose</td>
-<td>The baseline pose for body parts that are not currently being tracked.</td>
-</tr>
-<tr>
-<td>AFK pose</td>
-<td>The full-body pose applied when tracking is lost.</td>
-</tr>
-<tr>
-<td>Waiting expression</td>
-<td>The expression applied automatically while AFK.</td>
-</tr>
-<tr>
-<td>Desk pose</td>
-<td>The arm and hand pose used when your hands are not visible to the camera.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Adjust how long Avatar Live waits before entering AFK mode in <a href="#when-tracking-is-lost">When Tracking Is Lost</a>.</p>
-<h3 id="when-tracking-is-lost">When Tracking Is Lost<a class="anchor" href="#when-tracking-is-lost" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/en/guide-motion-afk.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-motion-afk.webp" width="499" height="752" style="--image-width:499px" alt="Tracking loss and AFK transition timing" loading="lazy" decoding="async"></a><figcaption>Tracking loss and AFK transition timing</figcaption></figure>
-<p>AFK is the standby state entered when both face and body tracking are lost. Configure its timing under Avatar Menu → Default &amp; AFK pose.</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
-<thead>
-<tr>
-<th>Timing</th>
-<th>Effect of increasing it</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Wait</td>
-<td>Holds your current pose longer before entering AFK during brief tracking dropouts.</td>
-</tr>
-<tr>
-<td>Blend in</td>
-<td>Transitions into the AFK pose more gradually.</td>
-</tr>
-<tr>
-<td>Return</td>
-<td>Blends back into live tracking more gradually once input resumes.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Choose the pose and expression used while AFK in <a href="#default-and-afk-poses">Default and AFK Poses</a>.</p>
-<h2 id="my-expressions">My Expressions<a class="anchor" href="#my-expressions" aria-hidden="true" tabindex="-1">#</a></h2>
-<p>Click New expression to sculpt and save a custom face shape, or import a <code>.anim</code> expression file. Click a saved tile to apply it, or right-click it to assign it to Quick Actions or a hotkey.</p>
-<figure><a class="zoomable" href="../assets/shots/en/guide-my-expression.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-my-expression.webp" width="499" height="220" style="--image-width:499px" alt="Custom expressions and add controls in My expressions" loading="lazy" decoding="async"></a><figcaption>Custom expressions and add controls in My expressions</figcaption></figure>
-<ol>
-<li>Click New expression.</li>
-<li>Adjust the facial shape keys to build your expression.</li>
-<li>Use the Preview slider to check the expression from 0% (neutral) to 100%.</li>
-<li>Save the expression.</li>
-<li>Click its tile in My expressions to apply it.</li>
+<p>To change the order, drag items.</p>
+<h2 id="poses">Strike a pose <span class="badge badge-pro">Pro</span></h2>
+<p>Click a picture under “Poses” to take that pose, and click it again to let go. To make a new pose, see <a href="70-pose.html">Make a pose</a>.</p>
+
+<h2 id="pose-tracking">Move while holding a pose <span class="badge badge-pro">Pro</span></h2>
+<p>You can stay in a sitting pose and move only your face and hands.</p>
+<ol class="steps">
+<li>Open <img class="appicon in-text" src="../assets/icons/Studio.webp?v=e21d58d786" width="20" height="20" alt="" decoding="async"> Scene in the hotbar and open “Posing”.</li>
+<li>Click the webcam icon next to a saved pose.</li>
+<li>
+<p>Turn on “Allow tracking”, then turn on the parts that should follow you. Parts you leave off stay in the pose.</p>
+
+</li>
 </ol>
-<p>You can also click Import .anim to load a Unity expression animation. Animated clips change expressions over time and follow the clip's loop setting.</p>
-<h3 id="transferring-an-expression-with-anim">Transferring an Expression with .anim<a class="anchor" href="#transferring-an-expression-with-anim" aria-hidden="true" tabindex="-1">#</a></h3>
-<p>Right-click a tile in My expressions and select Export .anim… to save it as a file. On another avatar that shares the same shape keys, use Import .anim to reuse that expression, or import the clip into Unity. Animated expressions keep their animation curves and loop settings. Blink, eye, and mouth tracking holds are not stored in <code>.anim</code> files, so configure those on the target avatar.</p>
-<h2 id="hand-gestures">Hand Gestures<a class="anchor" href="#hand-gestures" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/en/guide-gestures.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-gestures.webp" width="499" height="500" style="--image-width:499px" alt="Left and right hand gesture controls" loading="lazy" decoding="async"></a><figcaption>Left and right hand gesture controls</figcaption></figure>
-<p>Choose gestures such as Fist, Peace, or Open Hand independently for your left and right hands. If your avatar binds expressions to hand gestures, those expressions change as well. Turn on Gestures from webcam hands to drive gestures from your real hand shapes.</p>
-<h2 id="resetting-parameters">Resetting Parameters<a class="anchor" href="#resetting-parameters" aria-hidden="true" tabindex="-1">#</a></h2>
-<p>Open Avatar parameters → Reset to defaults to restore outfit, expression, and other menu values to the avatar's defaults.</p>
-<h2 id="hierarchy-and-shape-keys">Hierarchy and Shape Keys<a class="anchor" href="#hierarchy-and-shape-keys" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/en/guide-mesh-search.webp" target="_blank" rel="noopener"><img src="../assets/shots/en/guide-mesh-search.webp" width="499" height="519" style="--image-width:499px" alt="Meshes list and mesh/shape-key search" loading="lazy" decoding="async"></a><figcaption>Meshes list and mesh/shape-key search</figcaption></figure>
+<h2 id="default-pose">Everyday pose and away pose</h2>
+<p>Choose these under “Default &amp; AFK pose” in the “Menu” window.</p>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>When it's used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Default pose” <span class="badge badge-pro">Pro</span></td>
+<td>The usual pose of parts that aren't tracked</td>
+</tr>
+<tr>
+<td>“AFK pose” <span class="badge badge-pro">Pro</span></td>
+<td>The pose when you're away and neither your face nor body can be seen</td>
+</tr>
+<tr>
+<td>“Waiting expression” <span class="badge badge-pro">Pro</span></td>
+<td>The expression while you're away</td>
+</tr>
+<tr>
+<td>“Idle eyes”</td>
+<td>How the eyes blink and look around while you're still</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="afk">Timing when you're away</h2>
+<p>In the same place, raise “Wait” so that looking away for a moment doesn't switch to the away pose. Raise “Blend in” and “Return” to make the change slower.</p>
+<h2 id="gestures">Change expressions with hand gestures</h2>
+<p>Under “Hand gestures”, choose a shape for your left and right hands to show the expression set on your avatar. Turn on “Gestures from webcam hands” to change it by making a fist or a peace sign in front of the camera.</p>
+<h2 id="reset">Go back to the start</h2>
 <ul>
-<li>Hierarchy: Displays your avatar's parts as a tree. Check or uncheck items to turn parts on or off.</li>
-<li>Eye icon: Hides a part visually while keeping it active behind the scenes.</li>
-<li>Meshes · Search meshes: Lists the avatar's visible meshes, and lets you type in Search meshes to find both meshes and shape keys at once. Clicking a shape key in the search results opens the Shape Keys panel already filtered to that query.</li>
-<li>Shape keys: Adjust face and body blendshapes directly. Manually locked values can override live tracking.</li>
-</ul></article><nav class="pager" aria-label="Pager"><a class="prev" href="01-getting-started.html"><span>Previous</span>Getting Started</a><a class="next" href="06-devices.html"><span>Next</span>Devices</a></nav><p class="updated">Last updated: 2026-11-30</p></main>
-  <nav class="toc" aria-label="On this page"><p class="toc-h">On this page</p><ul><li><a href="#changing-outfits-and-expressions">Changing Outfits and Expressions</a></li><li><a href="#quick-access-to-frequent-items">Quick Access to Frequent Items</a></li><li><a href="#poses-and-tracking-pro">Poses and Tracking (Pro)</a></li><li class="sub"><a href="#per-pose-tracking">Per-Pose Tracking</a></li><li><a href="#default-and-afk-poses">Default and AFK Poses</a></li><li class="sub"><a href="#when-tracking-is-lost">When Tracking Is Lost</a></li><li><a href="#my-expressions">My Expressions</a></li><li class="sub"><a href="#transferring-an-expression-with-anim">Transferring an Expression with .anim</a></li><li><a href="#hand-gestures">Hand Gestures</a></li><li><a href="#resetting-parameters">Resetting Parameters</a></li><li><a href="#hierarchy-and-shape-keys">Hierarchy and Shape Keys</a></li></ul></nav>
+<li>Outfits and expressions only: Under “Avatar parameters”, click “Reset to defaults” twice.</li>
+<li>Tangled hair and clothes: Click “Reset” in <code>⋯</code> at the top of the window.</li>
+</ul>
+<h2 id="trouble">If something goes wrong</h2>
+<ul>
+<li>“This avatar has no expressions menu.”: The avatar doesn't include a menu. Make <a href="23-my-expressions.html">your own expressions</a> instead.</li>
+<li>Nothing changes when you click: An outfit can be hidden by another one that's on. For an expression, check whether <a href="23-my-expressions.html#auto">automatic expressions</a> are covering it.</li>
+</ul>
+    </article>
+    <nav class="related" aria-label="See also"><h2>See also</h2><ul><li><a href="23-my-expressions.html">Make your own expressions</a></li><li><a href="24-outfits-and-colors.html">Change clothes and colors</a></li><li><a href="91-hotkeys.html">Hotkeys and Stream Deck</a></li></ul></nav>
+    <nav class="pager" aria-label="Table of Contents"><a class="prev" href="03-launcher-and-library.html"><small>Previous</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Open and switch avatars</span></a><a class="next" href="23-my-expressions.html"><small>Next</small><span>Make your own expressions<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">Last updated: 2026-12-30</p>
+  </main>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#menu">Use the menu</a></li><li><a href="#pin">Keep favorites close</a></li><li><a href="#poses">Strike a pose Pro</a></li><li><a href="#pose-tracking">Move while holding a pose Pro</a></li><li><a href="#default-pose">Everyday pose and away pose</a></li><li><a href="#afk">Timing when you&#x27;re away</a></li><li><a href="#gestures">Change expressions with hand gestures</a></li><li><a href="#reset">Go back to the start</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
 </div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="fbrand"><a class="brand" href="index.html"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a><p>Curious Bobby Co.</p></div>
-    <div class="fcol"><h2>Product</h2><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#how">How it works</a></li><li><a href="index.html#editions">Editions</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">Updates</a></li></ul></div><div class="fcol"><h2>Guide</h2><ul><li><a href="01-getting-started.html">Getting Started</a></li><li><a href="12-troubleshooting.html">Troubleshooting</a></li><li><a href="13-license.html">Editions and Licenses</a></li></ul></div><div class="fcol"><h2>Legal</h2><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul></div><div class="fcol"><h2>Links</h2><ul><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="https://x.com/hiria_user">X (Twitter)</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li></ul></div>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "b2900c8ba8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">User Guide</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>Your avatar</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>Change outfits and expressions</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">Features</a></li><li><a href="index.html#editions">Editions</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">Updates</a></li></ul></details><details class="foot-col" open><summary>User Guide<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">Avatar Live user guide</a></li><li><a href="12-troubleshooting.html">Fix problems</a></li><li><a href="13-license.html">Editions and licenses</a></li></ul></details><details class="foot-col" open><summary>Terms and Policies<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live Terms of Use</a></li><li><a href="legal-privacy.html">Privacy Policy</a></li><li><a href="legal-refund.html">Refund Policy</a></li><li><a href="legal-seller.html">Seller Information</a></li></ul></details><details class="foot-col" open><summary>News and Contact<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE is not an official product of VRChat Inc. and is not affiliated with VRChat Inc. VRChat is a trademark of VRChat Inc.</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/05-avatar-menu.html" lang="ko">한국어</a><a href="../en/05-avatar-menu.html" lang="en" aria-current="true">English</a><a href="../ja/05-avatar-menu.html" lang="ja">日本語</a><a href="../zh/05-avatar-menu.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
-  <div class="wrap fine"><p>AVATAR LIVE is not an official product of VRChat Inc. and is not affiliated with VRChat Inc. VRChat is a trademark of VRChat Inc.</p><p>© 2026 Curious Bobby Co. All rights reserved.</p></div>
 </footer>
 </body>
 </html>

@@ -1,127 +1,349 @@
 {
-  "02-avatar-exporter": {
-    "to": "01-getting-started#export-avatar",
+  "01-getting-started": {
     "anchors": {
-      "install-exporter": "01-getting-started#install-the-exporter",
-      "create-an-avatar-file": "01-getting-started#create-an-avatar-file",
-      "when-modifying-the-avatar": "01-getting-started#updating-your-avatar",
-      "when-export-does-not-work": "01-getting-started#if-exporting-fails"
+      "getting-started": "01-getting-started",
+      "installing-and-running": "02-install#install",
+      "export-avatar": "02-avatar-exporter",
+      "install-the-exporter": "02-avatar-exporter#install",
+      "create-an-avatar-file": "02-avatar-exporter#export",
+      "updating-your-avatar": "02-avatar-exporter#again",
+      "if-exporting-fails": "02-avatar-exporter#trouble",
+      "1-open-your-avatar": "03-launcher-and-library#open",
+      "2-connect-your-tracking": "30-webcam#connect",
+      "3-set-the-background-and-framing": "01-getting-started#steps",
+      "4-connect-to-streaming-apps": "09-output#choose",
+      "avatar-library": "03-launcher-and-library",
+      "start-screen": "03-launcher-and-library#start-screen",
+      "choose-startup-devices": "03-launcher-and-library#start-devices",
+      "avatar-for-next-launch": "03-launcher-and-library#next-start",
+      "switching-avatars-while-running": "03-launcher-and-library#switch",
+      "if-startup-fails": "02-install#safe-start",
+      "main-screen": "04-main-window",
+      "left-menu": "04-main-window#hotbar",
+      "using-the-settings-panel": "04-main-window#windows",
+      "camera-toolbar": "65-camera#bar",
+      "wind-and-gravity-physbones": "38-hair-tail-ears#wind",
+      "work-view-and-output-view": "09-output#what-is-sent",
+      "common-controls": "05-find-and-undo#shortcuts",
+      "editions-and-exiting": "13-license#editions"
+    }
+  },
+  "05-avatar-menu": {
+    "anchors": {
+      "avatar-menu": "05-avatar-menu",
+      "changing-outfits-and-expressions": "05-avatar-menu#menu",
+      "quick-access-to-frequent-items": "05-avatar-menu#pin",
+      "poses-and-tracking-pro": "05-avatar-menu#poses",
+      "per-pose-tracking": "05-avatar-menu#pose-tracking",
+      "default-and-afk-poses": "05-avatar-menu#default-pose",
+      "when-tracking-is-lost": "05-avatar-menu#afk",
+      "my-expressions": "23-my-expressions",
+      "transferring-an-expression-with-anim": "23-my-expressions#anim",
+      "hand-gestures": "05-avatar-menu#gestures",
+      "resetting-parameters": "05-avatar-menu#reset",
+      "hierarchy-and-shape-keys": "25-parts-and-shapes#parts"
+    }
+  },
+  "06-devices": {
+    "to": "30-webcam",
+    "anchors": {
+      "devices": "30-webcam",
+      "camera-and-microphone": "30-webcam#connect",
+      "advanced-tracking-quality-and-webcam-sharing": "30-webcam#quality",
+      "tracking": "30-webcam#sources",
+      "tracking-sources": "30-webcam#sources",
+      "mouth": "31-microphone#mouth-source",
+      "webcam-full-body-and-fingers": "30-webcam#body",
+      "connecting-steamvr": "33-trackers#steamvr",
+      "connecting-an-iphone": "32-iphone#connect",
+      "vr-headset-face-tracking-vrcft": "34-vr-face#connect",
+      "connecting-vmc": "33-trackers#vmc",
+      "multiple-vmc-receivers": "33-trackers#vmc-more"
+    }
+  },
+  "07-motion": {
+    "to": "36-tune-body",
+    "anchors": {
+      "motion": "36-tune-body",
+      "face": "35-tune-face",
+      "automatic-face-setup": "35-tune-face#auto",
+      "face-adjustment": "35-tune-face#adjust",
+      "if-expressions-do-not-appear": "35-tune-face#missing",
+      "eyes-and-gaze": "35-tune-face#eyes",
+      "mouth-and-expressions": "31-microphone#level",
+      "automatic-expressions": "23-my-expressions#auto",
+      "head": "36-tune-body#head",
+      "body": "36-tune-body#body",
+      "hands": "36-tune-body#hands",
+      "desk": "37-desk-and-held#desk",
+      "held-controller-poses-pro": "37-desk-and-held#held",
+      "adjusting-size-position-and-hand-shape": "37-desk-and-held#fit"
+    }
+  },
+  "08-scene": {
+    "to": "60-scenes",
+    "anchors": {
+      "studio": "60-scenes",
+      "scene": "60-scenes",
+      "avatar-placement": "60-scenes#avatar-place",
+      "multiple-avatars-pro": "68-several-avatars#add",
+      "posing-pro": "70-pose",
+      "pose-library-pro": "71-pose-library",
+      "motion-sequencer-and-motion-player-pro": "72-motion-start",
+      "objects-pro": "63-objects#add",
+      "room": "08-rooms#choose",
+      "dlc-room-packs": "08-rooms#packs",
+      "buying-and-registering-in-the-app": "08-rooms#packs",
+      "downloading-rooms": "08-rooms#download",
+      "what-changes-when-you-choose-a-room": "08-rooms#look",
+      "walls-blocking-the-camera": "08-rooms#walls",
+      "tips": "08-rooms#tips",
+      "camera-pro": "65-camera#new",
+      "position-mode": "65-camera#follow",
+      "turn-style": "65-camera#turn",
+      "aim-mode": "65-camera#aim",
+      "lens-and-transitions": "65-camera#lens",
+      "director-and-multiview": "66-many-cameras#director",
+      "saving-scenes": "60-scenes#save",
+      "background": "61-background#kinds",
+      "lighting": "64-lights#add",
+      "position-and-target": "64-lights#aim",
+      "effects": "08-camera-effects",
+      "post-processing": "08-camera-effects#add",
+      "anti-aliasing": "08-camera-effects#quality",
+      "bloom": "08-camera-effects#light",
+      "color-grading": "08-camera-effects#grading",
+      "vignette": "08-camera-effects#film",
+      "film-grain": "08-camera-effects#film",
+      "chromatic-aberration": "08-camera-effects#film",
+      "depth-of-field": "08-camera-effects#blur",
+      "motion-blur": "08-camera-effects#blur",
+      "post-effects-pro": "08-camera-effects#add",
+      "color-and-tone": "08-camera-effects#grading",
+      "sharpening-and-dithering": "08-camera-effects#quality",
+      "bloom-1": "08-camera-effects#light",
+      "anamorphic-flares": "08-camera-effects#light",
+      "depth-of-field-1": "08-camera-effects#blur",
+      "chromatic-aberration-1": "08-camera-effects#film",
+      "lens-dirt": "08-camera-effects#light",
+      "vignette-1": "08-camera-effects#film",
+      "night-vision": "08-camera-effects#film",
+      "blur": "08-camera-effects#blur",
+      "pixelation": "08-camera-effects#art",
+      "ambient-occlusion-pro": "08-camera-effects#light",
+      "before-and-after-comparison": "08-camera-effects#add",
+      "my-expressions": "23-my-expressions",
+      "photo--recording": "80-take-photo"
+    }
+  },
+  "09-broadcast": {
+    "to": "50-connect-channels",
+    "anchors": {
+      "broadcast": "50-connect-channels",
+      "connections": "50-connect-channels#connect",
+      "connecting-twitch-chzzk-and-soop": "50-connect-channels#connect",
+      "connecting-discord": "51-discord-friends",
+      "1-add-the-discord-app": "51-discord-friends#add-app",
+      "2-link-a-channel": "51-discord-friends#connect",
+      "3-post-reaction-buttons": "51-discord-friends#buttons",
+      "discord-commands": "51-discord-friends#commands",
+      "websocket": "09-node-editor#websocket",
+      "remote-collaboration": "09-session",
+      "host-opening-a-room": "09-session#host",
+      "participant-joining-a-room": "09-session#join",
+      "avatar-display-and-placement": "09-session#place",
+      "before-sending-your-avatar": "09-session#before-sending",
+      "troubleshooting-connections": "09-session#trouble",
+      "session-data-notice": "09-session#data",
+      "interactions": "09-interactions",
+      "simple-setup": "09-interactions#make",
+      "creating-a-new-rule": "09-interactions#make",
+      "examples": "09-interactions#examples",
+      "expanding-a-rule": "09-interactions#rule",
+      "triggers": "09-interactions#triggers",
+      "actions": "09-interactions#actions",
+      "throw": "09-interactions#throw",
+      "liquid": "09-interactions#liquid",
+      "sticker": "09-interactions#sticker",
+      "light": "09-interactions#light",
+      "cooldown-and-per-viewer-limits": "09-interactions#cooldown",
+      "testing-and-troubleshooting": "09-interactions#test",
+      "falling-and-getting-up": "09-interactions#fall",
+      "donation-display": "53-donation-goal#box",
+      "node-editor": "09-node-editor",
+      "how-is-it-different-from-simple-setup": "09-node-editor#when",
+      "opening-the-editor": "09-node-editor#open",
+      "nodes-and-links": "09-node-editor#nodes",
+      "example-pour-water-for-a-donation-of-10000-won-or-more": "09-node-editor#example",
+      "editing-a-simple-setup-rule-in-the-node-editor": "09-node-editor#from-rule",
+      "sharing-graphs": "09-node-editor#share",
+      "test": "09-interactions#test-card",
+      "basic-and-pro": "50-connect-channels#editions"
+    }
+  },
+  "09-output": {
+    "anchors": {
+      "output": "09-output",
+      "which-method-should-you-use": "09-output#choose",
+      "stream": "09-output",
+      "output-image": "09-output#picture",
+      "spout2": "41-obs#connect",
+      "ndi": "42-another-pc#connect",
+      "virtual-camera": "43-virtual-camera#connect",
+      "vrchat-osc": "47-send-motion#osc",
+      "screen-share": "44-discord-share#share",
+      "layout-editor-workspace-and-presets": "46-broadcast-studio",
+      "if-shared-audio-does-not-play": "44-discord-share#sound",
+      "troubleshooting": "12-troubleshooting#output"
+    }
+  },
+  "10-settings": {
+    "anchors": {
+      "settings": "10-settings",
+      "general": "10-settings",
+      "language-and-ui-scale": "10-settings#language",
+      "hotkeys": "91-hotkeys#hotkeys",
+      "stream-deck": "91-hotkeys#stream-deck",
+      "find-settings": "05-find-and-undo#search",
+      "window-and-performance": "10-settings#window",
+      "performance": "92-performance",
+      "files-and-about": "93-updates-and-backup",
+      "mcp-connect-your-ai": "94-ai",
+      "license-and-diagnostics": "93-updates-and-backup#report",
+      "updates": "93-updates-and-backup#update"
+    }
+  },
+  "12-troubleshooting": {
+    "anchors": {
+      "troubleshooting": "12-troubleshooting",
+      "startup-and-avatars": "12-troubleshooting#start",
+      "face-and-hands": "12-troubleshooting#tracking",
+      "obs-and-video-output": "12-troubleshooting#output",
+      "screen-share": "12-troubleshooting#share",
+      "remote-collaboration": "12-troubleshooting#session",
+      "when-broadcast-integration-does-not-work": "12-troubleshooting#broadcast",
+      "when-performance-is-slow-or-the-image-is-blurry": "12-troubleshooting#slow",
+      "if-the-problem-persists": "12-troubleshooting#report",
+      "supported-scope": "12-troubleshooting#support"
+    }
+  },
+  "13-license": {
+    "anchors": {
+      "activation-and-upgrades": "13-license#activation",
+      "avatars-and-props": "13-license#avatars",
+      "nilotoon-compatible-shader-independent-mit-open-source-based-implementation": "13-license#nilotoon",
+      "open-source-and-independence": "13-license#open-source",
+      "experimental-features": "13-license#experimental",
+      "related-documents": "13-license#documents"
+    }
+  },
+  "02-avatar-exporter": {
+    "anchors": {
+      "install-exporter": "02-avatar-exporter#install",
+      "create-an-avatar-file": "02-avatar-exporter#export",
+      "when-modifying-the-avatar": "02-avatar-exporter#again",
+      "when-export-does-not-work": "02-avatar-exporter#trouble"
     }
   },
   "03-launcher-and-library": {
-    "to": "01-getting-started#avatar-library",
     "anchors": {
-      "splash-screen": "01-getting-started#start-screen",
-      "choose-a-device-to-start-with": "01-getting-started#choose-startup-devices",
-      "avatar-to-use-for-next-launch": "01-getting-started#avatar-for-next-launch",
-      "change-while-running": "01-getting-started#switching-avatars-while-running",
-      "when-things-dont-start-well": "01-getting-started#if-startup-fails"
+      "splash-screen": "03-launcher-and-library#start-screen",
+      "choose-a-device-to-start-with": "03-launcher-and-library#start-devices",
+      "avatar-to-use-for-next-launch": "03-launcher-and-library#next-start",
+      "change-while-running": "03-launcher-and-library#switch",
+      "when-things-dont-start-well": "02-install#safe-start"
     }
   },
   "04-main-window": {
-    "to": "01-getting-started#main-screen",
     "anchors": {
-      "left-menu": "01-getting-started#left-menu",
-      "using-the-settings-panel": "01-getting-started#using-the-settings-panel",
-      "camera-toolbar": "01-getting-started#camera-toolbar",
-      "work-screen-and-transmission-screen": "01-getting-started#work-view-and-output-view",
-      "frequently-used-operations": "01-getting-started#common-controls"
+      "left-menu": "04-main-window#hotbar",
+      "using-the-settings-panel": "04-main-window#windows",
+      "camera-toolbar": "65-camera#bar",
+      "work-screen-and-transmission-screen": "09-output#what-is-sent",
+      "frequently-used-operations": "05-find-and-undo#shortcuts"
     }
   },
   "08-camera-effects": {
-    "to": "08-scene#effects",
     "anchors": {
-      "post-processing": "08-scene#post-processing",
-      "anti-aliasing": "08-scene#anti-aliasing",
-      "bloom": "08-scene#bloom",
-      "color-grading": "08-scene#color-grading",
-      "vignette": "08-scene#vignette",
-      "film-grain": "08-scene#film-grain",
-      "chromatic-aberration": "08-scene#chromatic-aberration",
-      "depth-of-field": "08-scene#depth-of-field",
-      "motion-blur": "08-scene#motion-blur",
-      "advanced-post-effects-pro": "08-scene#post-effects-pro",
-      "color-and-tone": "08-scene#color-and-tone",
-      "sharpening-and-dithering": "08-scene#sharpening-and-dithering",
-      "bloom-1": "08-scene#bloom-1",
-      "anamorphic-flares": "08-scene#anamorphic-flares",
-      "depth-of-field-1": "08-scene#depth-of-field-1",
-      "chromatic-aberration-1": "08-scene#chromatic-aberration-1",
-      "lens-dirt": "08-scene#lens-dirt",
-      "vignette-1": "08-scene#vignette-1",
-      "night-vision": "08-scene#night-vision",
-      "blur": "08-scene#blur",
-      "pixelation": "08-scene#pixelation",
-      "ambient-occlusion-pro": "08-scene#ambient-occlusion-pro",
-      "compare-before-and-after": "08-scene#before-and-after-comparison"
+      "post-processing": "08-camera-effects#add",
+      "anti-aliasing": "08-camera-effects#quality",
+      "color-grading": "08-camera-effects#grading",
+      "film-grain": "08-camera-effects#film",
+      "chromatic-aberration": "08-camera-effects#film",
+      "depth-of-field": "08-camera-effects#blur",
+      "advanced-post-effects-pro": "08-camera-effects#add",
+      "color-and-tone": "08-camera-effects#grading",
+      "sharpening-and-dithering": "08-camera-effects#quality",
+      "bloom-1": "08-camera-effects#light",
+      "anamorphic-flares": "08-camera-effects#light",
+      "depth-of-field-1": "08-camera-effects#blur",
+      "chromatic-aberration-1": "08-camera-effects#film",
+      "lens-dirt": "08-camera-effects#light",
+      "vignette-1": "08-camera-effects#film",
+      "night-vision": "08-camera-effects#film",
+      "pixelation": "08-camera-effects#art",
+      "ambient-occlusion-pro": "08-camera-effects#light",
+      "compare-before-and-after": "08-camera-effects#add"
     }
   },
   "08-rooms": {
-    "to": "08-scene#dlc-room-packs",
     "anchors": {
-      "buy-and-register-in-the-app": "08-scene#buying-and-registering-in-the-app",
-      "download-rooms": "08-scene#downloading-rooms",
-      "what-changes-when-you-choose-a-room": "08-scene#what-changes-when-you-choose-a-room",
-      "walls-that-block-the-camera": "08-scene#walls-blocking-the-camera",
-      "tips": "08-scene#tips"
+      "buy-and-register-in-the-app": "08-rooms#packs",
+      "download-rooms": "08-rooms#download",
+      "what-changes-when-you-choose-a-room": "08-rooms#look",
+      "walls-that-block-the-camera": "08-rooms#walls"
     }
   },
   "09-interactions": {
-    "to": "09-broadcast#simple-setup",
     "anchors": {
-      "making-a-new-item": "09-broadcast#creating-a-new-rule",
-      "examples": "09-broadcast#examples",
-      "expanding-an-item": "09-broadcast#expanding-a-rule",
-      "triggers": "09-broadcast#triggers",
-      "actions": "09-broadcast#actions",
-      "cooldown-and-per-viewer-limit": "09-broadcast#cooldown-and-per-viewer-limits",
-      "testing-and-checking-problems": "09-broadcast#testing-and-troubleshooting"
+      "making-a-new-item": "09-interactions#make",
+      "expanding-an-item": "09-interactions#rule",
+      "cooldown-and-per-viewer-limit": "09-interactions#cooldown",
+      "testing-and-checking-problems": "09-interactions#test"
     }
   },
   "09-node-editor": {
-    "to": "09-broadcast#node-editor",
     "anchors": {
-      "how-is-it-different-from-simple-setup": "09-broadcast#how-is-it-different-from-simple-setup",
-      "opening-the-editor": "09-broadcast#opening-the-editor",
-      "nodes-and-links": "09-broadcast#nodes-and-links",
-      "example-pour-water-for-a-donation-of-10000-won-or-more": "09-broadcast#example-pour-water-for-a-donation-of-10000-won-or-more",
-      "when-you-edit-a-simple-setup-item-in-the-node-editor": "09-broadcast#editing-a-simple-setup-rule-in-the-node-editor",
-      "sharing-graphs": "09-broadcast#sharing-graphs"
+      "how-is-it-different-from-simple-setup": "09-node-editor#when",
+      "opening-the-editor": "09-node-editor#open",
+      "nodes-and-links": "09-node-editor#nodes",
+      "example-pour-water-for-a-donation-of-10000-won-or-more": "09-node-editor#example",
+      "when-you-edit-a-simple-setup-item-in-the-node-editor": "09-node-editor#from-rule",
+      "sharing-graphs": "09-node-editor#share"
     }
   },
   "09-reactions": {
-    "to": "09-broadcast#throw",
+    "to": "09-interactions#throw",
     "anchors": {
-      "throw": "09-broadcast#throw",
-      "liquid": "09-broadcast#liquid",
-      "sticker": "09-broadcast#sticker",
-      "light": "09-broadcast#light",
-      "falling-and-getting-up": "09-broadcast#falling-and-getting-up",
-      "donation-display": "09-broadcast#donation-display",
-      "test": "09-broadcast#test"
+      "throw": "09-interactions#throw",
+      "liquid": "09-interactions#liquid",
+      "sticker": "09-interactions#sticker",
+      "light": "09-interactions#light",
+      "falling-and-getting-up": "09-interactions#fall",
+      "donation-display": "53-donation-goal#box",
+      "test": "09-interactions#test-card"
     }
   },
   "09-session": {
-    "to": "09-broadcast#remote-collaboration",
     "anchors": {
-      "host-open-a-room": "09-broadcast#host-opening-a-room",
-      "participant-join-a-room": "09-broadcast#participant-joining-a-room",
-      "avatar-display-and-placement": "09-broadcast#avatar-display-and-placement",
-      "before-sending-your-avatar": "09-broadcast#before-sending-your-avatar",
-      "troubleshooting-connections": "09-broadcast#troubleshooting-connections",
-      "session-data-notice": "09-broadcast#session-data-notice"
+      "host-open-a-room": "09-session#host",
+      "participant-join-a-room": "09-session#join",
+      "avatar-display-and-placement": "09-session#place",
+      "before-sending-your-avatar": "09-session#before-sending",
+      "troubleshooting-connections": "09-session#trouble",
+      "session-data-notice": "09-session#data"
     }
   },
   "11-pro-features": {
-    "to": "08-scene#posing-pro",
+    "to": "70-pose",
     "anchors": {
-      "posing": "08-scene#posing-pro",
-      "tracking-by-posture": "05-avatar-menu#per-pose-tracking",
-      "basic-stance-and-ready-position": "05-avatar-menu#default-and-afk-poses",
-      "pose-library": "08-scene#pose-library-pro",
-      "object": "08-scene#objects-pro",
-      "my-expressions": "05-avatar-menu#my-expressions",
-      "auto-expressions": "07-motion#automatic-expressions"
+      "posing": "70-pose",
+      "tracking-by-posture": "05-avatar-menu#pose-tracking",
+      "basic-stance-and-ready-position": "05-avatar-menu#default-pose",
+      "pose-library": "71-pose-library",
+      "object": "63-objects#add",
+      "my-expressions": "23-my-expressions",
+      "auto-expressions": "23-my-expressions#auto"
     }
   }
 }
