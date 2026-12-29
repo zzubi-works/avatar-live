@@ -303,7 +303,7 @@
   .hero.full .hero-show::after { height: 78%; background: linear-gradient(transparent, rgba(0, 0, 0, .6) 34%, rgba(0, 0, 0, .8) 66%, #000); }
   .hero-show .film, .hero-show :is(video, img, .blank), .hero:not(.full) .hero-show :is(video, img) { object-fit: cover; }
   .hero:not(.full) .hero-show :is(video, img) { width: 100%; aspect-ratio: auto; -webkit-mask-image: none; mask-image: none; } /* its sides are the screen's own edges */
-  .hero:not(.full) .hero-show { min-height: 82vw; }
+  .hero:not(.full) .hero-show { min-height: 82vw; min-height: min(82vw, 35svh); } /* on a low screen the button stays in sight */
   .label { font-size: 17px; }
   .ch-head > .appicon { width: 52px; height: 52px; }
   .scene { border-radius: 20px; }

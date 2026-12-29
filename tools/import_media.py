@@ -1,12 +1,12 @@
 """Makes the site's files from the originals of the filming list.
 
     uv run --no-project --with pillow python tools/import_media.py <folder of originals> [H-05 G-012 ...]
-    uv run --no-project --with pillow python tools/import_media.py --tall <original> home/<name> [lines, 900]
+    uv run --no-project --with pillow python tools/import_media.py --tall <original> home/<name> [lines, 900] [shape, 4/5]
     uv run --no-project --with pillow python tools/import_media.py --one <original> <home|guide>/<name> [start] [seconds] [still]
 
 H-* go to assets/home/, G-* to assets/guide/ (lower case, as the guide's text writes them). A picture becomes name.webp with name@640/@960/@1600.webp
 beside it; a film name.mp4 and name.av1.mp4 (1080 lines, no sound) with its first frame, or the one at [still] seconds, as name.webp. Files that are newer than their original are kept.
---tall adds name-tall.mp4, the middle 4:5 of a wide film, for phones.
+--tall adds name-tall.mp4, the middle 4:5 (or another shape) of a wide film, for phones.
 """
 import os
 import re
@@ -56,9 +56,9 @@ def one(src, target, start=None, seconds=None, still=None):
     print("%s  %d KB" % (os.path.relpath(made, ASSETS), os.path.getsize(made) // 1024))
 
 
-def tall(src, target, lines="900"):
+def tall(src, target, lines="900", shape="4/5"):
     stem = os.path.join(ASSETS, *target.split("/")) + "-tall"
-    base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", "crop=ih*4/5:ih,scale=-2:%s:flags=lanczos,format=yuv420p" % lines, "-movflags", "+faststart", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-b:v", "0"]
+    base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", "crop=ih*%s:ih,scale=-2:%s:flags=lanczos,format=yuv420p" % (shape, lines), "-movflags", "+faststart", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-b:v", "0"]
     subprocess.run(base + ["-c:v", "h264_nvenc", "-cq", "31", "-maxrate", "2200k", "-bufsize", "4400k", stem + ".mp4"], check=True)
     subprocess.run(base + ["-c:v", "av1_nvenc", "-cq", "41", "-maxrate", "1100k", "-bufsize", "2200k", stem + ".av1.mp4"], check=True)
 

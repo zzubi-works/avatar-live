@@ -18,7 +18,7 @@ from sitebuild.common import LANGS, esc, load
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PAGE = """<!doctype html><html lang="%s"><meta charset="utf-8"><link rel="stylesheet" href="%s"><style>%s
 html, body { width: 1200px; height: 630px; overflow: hidden; background: #000; color: #f5f5f7; }
-img { position: absolute; left: 0; top: 0; width: 1200px; max-width: none; }
+img { position: absolute; left: 172px; top: 0; width: 856px; max-width: none; -webkit-mask-image: linear-gradient(#000 74%%, transparent); } /* the chin stays above the words */
 i { position: absolute; inset: 0; background: linear-gradient(transparent 325px, rgba(0, 0, 0, .7) 375px, rgba(0, 0, 0, .9) 540px, #000); }
 div { position: absolute; inset: auto 60px 46px; text-align: center; font-weight: 600; letter-spacing: -.028em; }
 div:is(:lang(ja), :lang(zh-Hans)) { letter-spacing: -.01em; }
