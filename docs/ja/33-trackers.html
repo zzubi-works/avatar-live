@@ -74,13 +74,13 @@
 <ol class="steps">
 <li>送る側のアプリに、このPCのアドレスとポート<code>39539</code>を入力します。同じPCの場合、アドレスは<code>127.0.0.1</code>です。</li>
 <li>
-<p>「デバイス」ウィンドウで「外部トラッキング」を開き、「VMC 入力」をオンにします。</p>
-<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-057</b><small>VMC 入力</small></span></figure>
+<p>「デバイス」ウィンドウで「外部トラッキング」をクリックし、「VMC 入力」をオンにします。</p>
+<figure class="fig tall"><a class="zoom" href="../assets/guide/g-057-ja.webp?v=5b20898159" aria-label="拡大して見る: VMC 入力"><img src="../assets/guide/g-057-ja.webp?v=5b20898159" width="340" height="634" alt="VMC 入力" loading="lazy" decoding="async"></a></figure>
 </li>
 <li>
 <p>「トラッキングソース」で、動かす部位をVMCにします。</p>
 </li>
-<li>正面を向いて、「合わせる」をクリックします。腕がずれる場合は、Tポーズで立って「Tポーズ」をクリックします。</li>
+<li>「VMC 入力」の下の「VMC 設定」を開き、正面を向いて「合わせる」をクリックします。腕がずれる場合は、Tポーズで立って「Tポーズ」をクリックします。</li>
 </ol>
 <h2 id="vmc-more">複数の機器から同時に受信する</h2>
 <p>体はトラッカー、指はグローブのように、2つ以上のアプリから受信するときに使います。</p>
@@ -94,7 +94,7 @@
 <p>mocopi、Rokoko、OptiTrack（NatNet）、Xsens MVNは、ほかのアプリを通さずに受信できます。</p>
 <ol class="steps">
 <li>機器側のソフトで、このPCへ送るように設定します。</li>
-<li>「デバイス」ウィンドウで「プロモーキャプ」を開き、使う機器をオンにします。ポートは機器側と同じにします。</li>
+<li>「デバイス」ウィンドウで「プロモーキャプ」をクリックし、使う機器をオンにします。ポートは機器側と同じにします。</li>
 <li>「メインアバターに適用」をオンにします。</li>
 <li>Tポーズで立ち、「Tポーズ基準を取得」をクリックします。</li>
 </ol>
@@ -105,7 +105,7 @@
 <p>現実の物にトラッカーを付けて、部屋の中の小道具を動かします。</p>
 <ol class="steps">
 <li><img class="appicon in-text" src="../assets/icons/Studio.webp?v=e21d58d786" width="20" height="20" alt="" decoding="async"> シーンの「オブジェクト」で、<a href="63-objects.html#add">小道具を置きます</a>。</li>
-<li>「デバイス」ウィンドウで、「6DoF プロップトラッカー」を開きます。SteamVR、Rokoko、OptiTrack、Xsensが見つけた機器が表示されます。</li>
+<li>「デバイス」ウィンドウで、「6DoF プロップトラッカー」をクリックします。SteamVR、Rokoko、OptiTrack、Xsensが見つけた機器が表示されます。</li>
 <li>「プロップ割り当て」で、小道具ごとに動かす機器を選びます。</li>
 </ol>
 <h2 id="osc">別のアプリから表情を変える (OSC)</h2>
@@ -114,7 +114,7 @@
 <h2 id="trouble">うまくいかないとき</h2>
 <ul>
 <li>受信しているのに動かない: 「トラッキングソース」で、その部位がその機器になっているか確認します。</li>
-<li>別の機器から送っているのに届かない: 「ローカルネットワーク」をオンにし、「ファイアウォールで許可」が表示されていたらクリックします。</li>
+<li>別の機器からVMCで送っているのに届かない: 「VMC 設定」で「ローカルネットワーク」をオンにし、「ファイアウォールで許可」が表示されていたらクリックします。</li>
 <li>体がねじれる: Tポーズでもう一度補正します。</li>
 <li>「SteamVR を起動しますか？」と表示される: SteamVRが終了しています。起動すると続きます。</li>
 </ul>
@@ -125,7 +125,7 @@
   </main>
   <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#steamvr">VR機器とトラッカーを使う（SteamVR）</a></li><li><a href="#vmc">ほかのモーションキャプチャアプリを使う（VMC）</a></li><li><a href="#vmc-more">複数の機器から同時に受信する</a></li><li><a href="#mocap">モーションキャプチャ機器から直接受信する</a></li><li><a href="#ultraleap">ハンドトラッカーを使う（Ultraleap）</a></li><li><a href="#prop-tracker">物に付けたトラッカーを使う Pro</a></li><li><a href="#osc">別のアプリから表情を変える (OSC)</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "f46e9bb029"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "1b6e86a451"}</script>
 <footer class="foot">
   <div class="foot-in">
     
