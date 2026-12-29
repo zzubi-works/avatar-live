@@ -10,22 +10,22 @@ Send your avatar to places like OBS, Discord, or CHZZK. Here you choose where it
 
 ## Where do you want to send it? {#choose}
 
-Click {icon:Output} Output in the hotbar to see “Send to”. Choose what fits what you want to do.
+Click {icon:Output} Output in the hotbar to see the places you can send to. Turn on the switch for what fits what you want to do. You can turn on more than one at a time.
 
-| What you want to do | What to choose |
+| What you want to do | What to turn on |
 |---|---|
 | Put your avatar in your OBS screen | [“OBS”](41-obs.md) |
 | Stream to CHZZK, SOOP, YouTube, Twitch, or Kick without OBS | [“Go live”](45-go-live.md) |
 | Show your game and avatar together to Discord friends | [“Discord”](44-discord-share.md) |
 | Use it as a camera in Discord or Zoom | [“Virtual camera”](43-virtual-camera.md) |
 | Send the picture to another PC | [“NDI®”](42-another-pc.md) |
-| Keep your stream screen as a video | [“Record live”](81-record.md) {pro} |
+| Keep your stream screen as a video | [“Record live”](81-record.md#broadcast) {pro} |
 
-![Send to in the Output window](img/g-090.png#3x4)
+![The Output window](img/g-090.png#3x4)
 
-- Click a name to open a setup window that takes you through it step by step.
-- Once a place is set up, turn it on and off with the circle on its left.
-- You can turn on more than one at a time.
+- The small text next to each switch is the picture sent there.
+- Click a name to open the settings for that place.
+- If it's your first time using a place, open it and click “How to set up”. It shows what to do in the receiving program.
 
 To move your VRChat avatar along with this one, use [“Movement only”](47-send-motion.md) near the bottom of the same window.
 
@@ -41,35 +41,36 @@ There are two kinds of outgoing picture.
 
 | Picture | What it shows | Used by |
 |---|---|---|
-| “My view” | The avatar and room you see in the app | OBS, Virtual camera, NDI® |
-| “Broadcast picture” | Your avatar, text, and pictures placed over a game | Discord screen share, Go live, Broadcast recording |
+| “Avatar” | The avatar and room you see in the app | OBS, Virtual camera, NDI® |
+| “Broadcast” | Your avatar, text, and pictures placed over a game | Discord screen share, Go live, Broadcast recording |
 
-You can also choose “Broadcast picture” in the setup windows for OBS, Virtual camera, and NDI®. Design it in the [Broadcast studio](46-broadcast-studio.md).
+You can also send the broadcast picture to OBS, Virtual camera, and NDI®. Click the name to open it, then choose “Broadcast” under “Picture sent”. Design the broadcast picture in the [Broadcast studio](46-broadcast-studio.md).
 
-> ℹ️ If you've placed several cameras and use them on your stream, the picture from the [camera on air](66-many-cameras.md) is sent instead of My view.
+> ℹ️ If you've placed several cameras and use them on your stream, “Avatar” sends what the [camera on air](66-many-cameras.md) sees.
 
 ## Set the size and quality {#picture}
 
 1. In the “Output” window, open “Quality”.
-2. Choose the “Resolution” for “My view” and for “Broadcast picture”. You set each one separately.
+2. Choose the “Resolution” for “Avatar” and for “Broadcast”. You set each one separately.
 3. Choose the “FPS”. If you're not sure, leave it at 60.
 
     ![The Quality card](img/g-092.png#3x4)
+
+The quality for “Go live” is [set separately](45-go-live.md#quality).
 
 It starts at 1080p. You need {pro} to send larger than 1080p, and the {basic} picture has a watermark. See [Editions and licenses](13-license.md#editions) for what each edition can do.
 
 ## Make the background transparent {#background}
 
-1. In the “Output” window, open “Background”.
-2. Choose “Avatar only”. The room disappears and only the avatar is sent.
+1. Under “Background” at the top of the “Output” window, choose “Avatar only”. The room disappears and only the avatar is sent. Your choice applies to every place at once.
 
     ![With the room](img/g-093.png) ![Avatar only](img/g-094.png)
 
-3. Under “Keep with the avatar”, turn on what you still want to show, such as objects, pictures, and effects.
+2. To show objects, pictures, and effects too, click “Background removal” near the bottom and turn them on under “Keep with the avatar”.
 
-Turn on “Show the room in My view” to send a transparent picture while you still see the room in the app. To send the room again, choose “With the room”.
+Turn on “Show the room in My view” under “Background removal” to send a transparent picture while you still see the room in the app. To send the room again, choose “With the room”.
 
-> ⚠️ A change here also changes your other outputs. To leave out the room only in Discord screen share and Go live, select the avatar in the [Broadcast studio](46-broadcast-studio.md) and change “Background” to “Avatar only”.
+> 💡 When you add a game or monitor to the broadcast picture, the avatar's room is left out automatically. To show the room over the game, select the avatar in the [Broadcast studio](46-broadcast-studio.md) and change “Background” to “With the room”.
 
 ## If something goes wrong {#trouble}
 

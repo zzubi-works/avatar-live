@@ -12,28 +12,27 @@ related: 09-output, 66-many-cameras, 46-broadcast-studio
 
 只需做一次。OBS 和 Avatar Live 要在同一台电脑上。
 
-1. 在快捷栏打开 {icon:Output} 输出，点按“OBS”。
+1. 在快捷栏打开 {icon:Output} 输出，打开“OBS”的开关。从这时起开始送出画面。
+2. 要叠在游戏上，就在窗口最上方的“背景”里选择“仅角色”。
+3. 点按“OBS”展开，再点按“设置方法”。
 
-    ![OBS 设置窗口](img/g-095.png)
+    ![在输出窗口里展开的 OBS](img/g-095.png#3x4)
 
-2. 在最上方选择要送出的画面。要叠在游戏上，就选“仅角色”。
-3. 点按“打开下载页面”，安装 OBS 用的 Spout2 插件。如果显示“OBS 已有 Spout2”，说明已经装好了，直接跳过。
-4. 退出 OBS 再重新打开。
-5. 回到应用，点按“完成了”。从这时起开始送出画面。
-6. 在 OBS 的来源列表点按 `+`，选择 Spout2 Capture。
+4. 点按“打开下载页面”，安装 OBS 用的 Spout2 插件，然后退出 OBS 再重新打开。如果显示“OBS 已有 Spout2”，说明已经装好了，直接跳过。
+5. 在 OBS 的来源列表点按 `+`，选择 Spout2 Capture。
 
     ![OBS 的添加来源列表](img/g-096.png)
 
-7. 在发送端名称里选 Avatar Live。OBS 里就会出现角色。
+6. 在发送端名称里选 Avatar Live。OBS 里就会出现角色。
 
-以后只要打开“OBS”的圆圈开关即可。
+以后只要打开“OBS”的开关即可。
 
 ## 透明叠加 {#alpha}
 
 如果角色后面是黑色的，检查三处。
 
-1. 看看送出的画面是不是“仅角色”。
-2. 看看同一窗口下方的“发送透明度”是否打开。
+1. 看看“输出”窗口最上方的“背景”是不是“仅角色”。
+2. 点按“OBS”展开，看看“发送透明度”是否打开。
 3. 在 OBS 里双击 Spout2 Capture，把合成方式（Composite mode）改为使用 Alpha 的方式。
 
 ![黑色背景](img/g-097.png) ![透明背景](img/g-098.png)
@@ -51,7 +50,7 @@ related: 09-output, 66-many-cameras, 46-broadcast-studio
 ## 出问题时 {#trouble}
 
 - 来源列表里没有 Spout2 Capture：安装插件后，完全退出 OBS 再打开。
-- 发送端名称里没有 Avatar Live：确认在应用里点按过“完成了”，并且“OBS”的圆圈开关是打开的。
+- 发送端名称里没有 Avatar Live：确认应用里“OBS”的开关是打开的。
 - 改过“发送端名称”后不显示了：在 OBS 里重新选择新名称。
 
 Spout2 的使用条款见 [Spout2 声明](13-license.md#spout2)。

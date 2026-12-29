@@ -95,13 +95,13 @@ Install the [plugin for OBS](41-obs.md#connect), then close OBS and open it agai
 
 <details markdown="1"><summary>It's black behind the avatar in OBS</summary>
 
-Change the picture you're sending to “Avatar only”, and in Spout2 Capture in OBS choose a composite mode that uses alpha. The steps are in [Layer it with transparency](41-obs.md#alpha).
+Choose “Avatar only” under “Background” at the top of {icon:Output} Output. Then, in Spout2 Capture in OBS, choose a composite mode that uses alpha. The steps are in [Layer it with transparency](41-obs.md#alpha).
 
 </details>
 
 <details markdown="1"><summary>The camera doesn't show up in Discord or Zoom</summary>
 
-Quit that program completely from the system tray, then open it again. If the camera still isn't there, open “Virtual camera” in {icon:Output} Output and click the button that installs it or registers it again.
+Quit that program completely from the system tray, then open it again. If the camera still isn't there, click “Virtual camera” in {icon:Output} Output to open its settings, then click “Install…” or “Register again…”.
 
 </details>
 
@@ -121,7 +121,7 @@ Check that the drive you're saving to has free space. Update your graphics drive
 
 <details markdown="1"><summary>Avatar Live isn't in the list</summary>
 
-In “Discord” in {icon:Output} Output, click “Start sharing”. Then look for Avatar Live Share Output in the Applications tab in Discord.
+In {icon:Output} Output, turn on the switch for “Discord”. Then look for Avatar Live Share Output in the Applications tab in Discord.
 
 </details>
 

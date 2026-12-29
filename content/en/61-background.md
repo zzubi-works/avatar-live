@@ -26,7 +26,7 @@ Put a color, photo, or sky behind your avatar. To remove the background in OBS, 
 | “Green” | To remove it with chroma key in OBS. |
 | “Transparent” | To send only your avatar, with no background, [when sending to OBS through Spout2](41-obs.md#alpha). |
 
-With Transparent, the background looks black in the app. In your streaming software, it's empty.
+With Transparent, the background looks black in the app. In OBS, it's empty.
 
 Add sky pictures you have with “Add sky file…” under “Sky”. `.hdr` and `.exr` files work too.
 

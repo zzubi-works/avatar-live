@@ -10,11 +10,11 @@ Place your avatar, text, and pictures over a game to make the screen viewers see
 
 ## Make a screen {#make}
 
-1. In the hotbar, open {icon:Output} Output and click “Broadcast studio” on the screen picture.
+1. In the hotbar, open {icon:Output} Output and click “Broadcast”.
 
     ![The Broadcast studio](img/g-107.png)
 
-2. Under “What should viewers see?”, choose “Game or window”, “Whole monitor”, or “Avatar only”.
+2. Under “Sources” on the left, click the arrows next to “My scene only”. Choose “Game or window” or “Monitor”, then double-click what you want to show. To show only your avatar, leave it as it is.
 3. Drag the avatar on the screen to place it, and drag a corner to resize it.
 4. Under “Compositions” at the bottom, click “Save this screen”. Next time, just click its picture to get this screen.
 

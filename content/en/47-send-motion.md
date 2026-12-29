@@ -11,12 +11,10 @@ Send only the movement instead of the picture. You can move your VRChat avatar's
 ## Move your VRChat avatar {#osc}
 
 1. In VRChat, open the Action Menu and turn on Options → OSC → Enabled.
-2. In the Avatar Live hotbar, open {icon:Output} Output and open “Movement only”.
-3. Turn on “VRChat OSC”.
+2. In the Avatar Live hotbar, open {icon:Output} Output. Under “Movement only” near the bottom, turn on the switch for “VRChat OSC”.
+3. Click “VRChat OSC” to open its settings and choose what to send.
 
     ![Movement only](img/g-110.png#3x4)
-
-4. Choose what to send.
 
 | Item | When on |
 |---|---|
@@ -29,7 +27,7 @@ Leave the address `127.0.0.1` and port `9000` as they are. Change the address on
 
 ## Send to other apps {#vmc}
 
-For an app that receives VMC, turn on “VMC output” and enter the “Port” shown in the receiving app. The default is `39540`. To send expressions too, keep “Shape keys” on.
+For an app that receives VMC, turn on the switch for “VMC output”. Then click its name and enter the “Port” shown in the receiving app. The default is `39540`. To send expressions too, keep “Shape keys” on.
 
 ## If something goes wrong {#trouble}
 

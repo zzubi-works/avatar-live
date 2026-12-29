@@ -13,11 +13,11 @@ related: 41-obs, 09-output
 2台のPCは、同じルーターにつないでおきます。受け取る側のPCのOBSには、NDI®を受信するプラグインが必要です。
 
 1. 受け取る側のPCに[DistroAV](https://github.com/DistroAV/DistroAV/releases)をインストールし、その案内に従ってNDI Runtimeもインストールします。終わったらOBSを再起動します。
-2. アバターがあるPCで、ホットバーの{icon:Output} 出力を開き、「NDI®」をクリックします。
+2. アバターがあるPCで、ホットバーの{icon:Output} 出力を開き、「NDI®」のスイッチをオンにします。
 
-    ![NDIの設定ウィンドウ](img/g-099.png)
+    ![出力ウィンドウで開いたNDI®](img/g-099.png#3x4)
 
-3. 送る画面を選び、「できました」をクリックします。
+3. 部屋なしでアバターだけを送るには、ウィンドウのいちばん上にある「背景」で「アバターのみ」を選びます。
 4. 受け取る側のPCのOBSで、ソースの`+` → NDI Sourceを追加し、名前にAvatar Liveが含まれるものを選びます。
 
 OBSを使わずに届いているかだけ確かめたい場合は、[NDI Tools](https://ndi.video/tools/)のStudio Monitorも使えます。

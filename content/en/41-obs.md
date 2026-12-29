@@ -12,28 +12,27 @@ Add your avatar to your OBS screen. The background is transparent, so you can pl
 
 You only do this once. OBS and Avatar Live need to be on the same PC.
 
-1. Open {icon:Output} Output in the hotbar and click “OBS”.
+1. Open {icon:Output} Output in the hotbar and turn on the switch for “OBS”. The picture is sent from now on.
+2. To place your avatar over a game, choose “Avatar only” under “Background” at the top of the window.
+3. Click “OBS” to open its settings, then click “How to set up”.
 
-    ![The OBS setup window](img/g-095.png)
+    ![OBS opened in the Output window](img/g-095.png#3x4)
 
-2. At the top, choose the picture to send. To place it over a game, choose “Avatar only”.
-3. Click “Open the download page” and install the Spout2 plugin for OBS. If you see “OBS has Spout2”, you already have it, so move on.
-4. Close OBS and open it again.
-5. Go back to the app and click “All set”. The picture is sent from now on.
-6. In the OBS source list, click `+` and choose Spout2 Capture.
+4. Click “Open the download page”, install the Spout2 plugin for OBS, then close OBS and open it again. If you see “OBS has Spout2”, you already have it, so move on.
+5. In the OBS source list, click `+` and choose Spout2 Capture.
 
     ![The list for adding a source in OBS](img/g-096.png)
 
-7. Choose Avatar Live as the sender name. Your avatar appears in OBS.
+6. Choose Avatar Live as the sender name. Your avatar appears in OBS.
 
-From now on, just turn on the circle next to “OBS”.
+From now on, just turn on the switch for “OBS”.
 
 ## Layer it with transparency {#alpha}
 
 If you see black behind your avatar, check three things.
 
-1. Check that the picture you're sending is “Avatar only”.
-2. Check that “Send transparency” near the bottom of the same window is on.
+1. Check that “Background” at the top of the “Output” window is set to “Avatar only”.
+2. Click “OBS” to open its settings, and check that “Send transparency” is on.
 3. In OBS, double-click Spout2 Capture and change Composite mode to one that uses alpha.
 
 ![Black background](img/g-097.png) ![Transparent background](img/g-098.png)
@@ -51,7 +50,7 @@ If you've placed several cameras, you can send each one to OBS as its own source
 ## If something goes wrong {#trouble}
 
 - Spout2 Capture isn't in the source list: After installing the plugin, close OBS completely and open it again.
-- Avatar Live isn't in the sender names: Check that you clicked “All set” in the app, and that the circle next to “OBS” is on.
+- Avatar Live isn't in the sender names: Check that the switch for “OBS” is on in the app.
 - Nothing shows after you change the “Sender name”: Choose the new name again in OBS.
 
 For the terms that apply to Spout2, see the [Spout2 notice](13-license.md#spout2).

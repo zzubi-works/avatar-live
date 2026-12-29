@@ -13,11 +13,11 @@ related: 41-obs, 09-output
 두 PC가 같은 공유기에 연결되어 있어야 합니다. 받는 PC의 OBS에는 NDI®를 받는 플러그인이 필요합니다.
 
 1. 받는 PC에 [DistroAV](https://github.com/DistroAV/DistroAV/releases)를 설치하고, 그 안내대로 NDI Runtime도 설치합니다. 끝나면 OBS를 다시 켭니다.
-2. 아바타가 있는 PC에서 핫바의 {icon:Output} 출력을 열고 「NDI®」를 누릅니다.
+2. 아바타가 있는 PC에서 핫바의 {icon:Output} 출력을 열고 「NDI®」의 스위치를 켭니다.
 
-    ![NDI 설정 창](img/g-099.png)
+    ![출력 창에서 펼친 NDI®](img/g-099.png#3x4)
 
-3. 보낼 화면을 고르고 「다 됐어요」를 누릅니다.
+3. 방 없이 아바타만 보내려면 창 맨 위의 「배경」에서 「아바타만」을 고릅니다.
 4. 받는 PC의 OBS에서 소스 `+` → NDI Source를 넣고, 이름에 Avatar Live가 있는 것을 고릅니다.
 
 OBS 없이 잘 오는지만 보려면 [NDI Tools](https://ndi.video/tools/)의 Studio Monitor를 써도 됩니다.

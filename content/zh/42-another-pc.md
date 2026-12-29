@@ -13,11 +13,11 @@ related: 41-obs, 09-output
 两台电脑要连在同一个路由器上。接收电脑的 OBS 需要能接收 NDI® 的插件。
 
 1. 在接收电脑上安装 [DistroAV](https://github.com/DistroAV/DistroAV/releases)，并按它的说明安装 NDI Runtime。装完后重启 OBS。
-2. 在运行角色的电脑上，打开快捷栏的 {icon:Output} 输出，点按“NDI®”。
+2. 在运行角色的电脑上，打开快捷栏的 {icon:Output} 输出，打开“NDI®”的开关。
 
-    ![NDI 设置窗口](img/g-099.png)
+    ![在输出窗口里展开的 NDI®](img/g-099.png#3x4)
 
-3. 选好要发送的画面，点按“完成了”。
+3. 不要房间、只送出角色的话，在窗口最上方的“背景”里选择“仅角色”。
 4. 在接收电脑的 OBS 里添加来源 `+` → NDI Source，选名称里带 Avatar Live 的那个。
 
 不用 OBS、只想确认画面是否传到，也可以用 [NDI Tools](https://ndi.video/tools/) 里的 Studio Monitor。
