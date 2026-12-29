@@ -1,127 +1,351 @@
 {
-  "02-avatar-exporter": {
-    "to": "01-getting-started#导出角色",
+  "01-getting-started": {
     "anchors": {
-      "安装-exporter": "01-getting-started#安装-exporter",
-      "创建角色文件": "01-getting-started#创建角色文件",
-      "修改角色时": "01-getting-started#修改角色后",
-      "导出失败时": "01-getting-started#无法导出时"
+      "安装与运行": "02-install#install",
+      "导出角色": "02-avatar-exporter",
+      "安装-exporter": "02-avatar-exporter#install",
+      "创建角色文件": "02-avatar-exporter#export",
+      "修改角色后": "02-avatar-exporter#again",
+      "无法导出时": "02-avatar-exporter#trouble",
+      "1-打开角色": "03-launcher-and-library#open",
+      "2-连接动作追踪": "30-webcam#connect",
+      "3-调整背景与构图": "01-getting-started#steps",
+      "4-连接到直播软件": "09-output#choose",
+      "角色库": "03-launcher-and-library",
+      "启动画面": "03-launcher-and-library#start-screen",
+      "选择启动时使用的设备": "03-launcher-and-library#start-devices",
+      "下次启动时使用的角色": "03-launcher-and-library#next-start",
+      "运行中更换角色": "03-launcher-and-library#switch",
+      "无法顺利启动时": "02-install#safe-start",
+      "主界面": "04-main-window",
+      "左侧菜单": "04-main-window#hotbar",
+      "使用设置面板": "04-main-window#windows",
+      "相机工具栏": "65-camera#bar",
+      "风与重力physbone": "38-hair-tail-ears#wind",
+      "工作画面与推流画面": "09-output#what-is-sent",
+      "常用操作": "05-find-and-undo#shortcuts",
+      "版本与退出": "13-license#editions"
+    }
+  },
+  "05-avatar-menu": {
+    "anchors": {
+      "切换服装与表情": "05-avatar-menu#menu",
+      "快速调用常用项目": "05-avatar-menu#pin",
+      "姿势与追踪-pro": "05-avatar-menu#poses",
+      "按姿势设置追踪": "05-avatar-menu#pose-tracking",
+      "默认姿势与待机姿势": "05-avatar-menu#default-pose",
+      "追踪丢失时": "05-avatar-menu#afk",
+      "我的表情": "23-my-expressions",
+      "使用-anim-迁移到其他角色": "23-my-expressions#anim",
+      "手势": "05-avatar-menu#gestures",
+      "恢复默认": "05-avatar-menu#reset",
+      "层级结构与形态键": "25-parts-and-shapes#parts"
+    }
+  },
+  "06-devices": {
+    "to": "30-webcam",
+    "anchors": {
+      "摄像头--麦克风": "30-webcam#connect",
+      "追踪质量高级设置与摄像头共享": "30-webcam#quality",
+      "追踪": "30-webcam#sources",
+      "追踪源": "30-webcam#sources",
+      "嘴": "31-microphone#mouth-source",
+      "摄像头全身与手指": "30-webcam#body",
+      "连接-steamvr": "33-trackers#steamvr",
+      "连接-iphone": "32-iphone#connect",
+      "vr-头显面部追踪vrcft": "34-vr-face#connect",
+      "连接-vmc": "33-trackers#vmc",
+      "多-vmc-接收器": "33-trackers#vmc-more"
+    }
+  },
+  "07-motion": {
+    "to": "36-tune-body",
+    "anchors": {
+      "面部": "35-tune-face",
+      "自动面部设置": "35-tune-face#auto",
+      "面部调整": "35-tune-face#adjust",
+      "表情无法显示时": "35-tune-face#missing",
+      "眼睛--视线": "35-tune-face#eyes",
+      "嘴--表情": "31-microphone#level",
+      "自动表情": "23-my-expressions#auto",
+      "头部": "36-tune-body#head",
+      "身体": "36-tune-body#body",
+      "手": "36-tune-body#hands",
+      "桌面": "37-desk-and-held#desk",
+      "手持姿势-pro": "37-desk-and-held#held",
+      "调整大小位置与手形": "37-desk-and-held#fit"
+    }
+  },
+  "08-scene": {
+    "to": "60-scenes",
+    "anchors": {
+      "场景": "60-scenes",
+      "角色布局": "60-scenes#avatar-place",
+      "多个角色-pro": "68-several-avatars#add",
+      "摆姿势-pro": "70-pose",
+      "姿势库-pro": "71-pose-library",
+      "动作序列器与动作播放器-pro": "72-motion-start",
+      "物体-pro": "63-objects#add",
+      "房间": "08-rooms#choose",
+      "dlc-房间包": "08-rooms#packs",
+      "购买并在应用中登记": "08-rooms#packs",
+      "下载房间": "08-rooms#download",
+      "选择房间后会改变的内容": "08-rooms#look",
+      "遮挡相机的墙": "08-rooms#walls",
+      "提示": "08-rooms#tips",
+      "相机-pro": "65-camera#new",
+      "位置方式": "65-camera#follow",
+      "旋转基准": "65-camera#turn",
+      "视线方式": "65-camera#aim",
+      "镜头与切换": "65-camera#lens",
+      "导演与多视图": "66-many-cameras#director",
+      "场景保存": "60-scenes#save",
+      "背景": "61-background#kinds",
+      "灯光": "64-lights#add",
+      "位置与目标": "64-lights#aim",
+      "效果": "08-camera-effects",
+      "后期处理": "08-camera-effects#basic",
+      "抗锯齿": "08-camera-effects#aa",
+      "辉光": "08-camera-effects#bloom",
+      "色彩校正": "08-camera-effects#grading",
+      "暗角": "08-camera-effects#vignette",
+      "胶片颗粒": "08-camera-effects#grain",
+      "色差": "08-camera-effects#chromatic",
+      "景深": "08-camera-effects#dof",
+      "动态模糊": "08-camera-effects#motion-blur",
+      "后期效果-pro": "08-camera-effects#advanced",
+      "颜色与色调": "08-camera-effects#grading",
+      "锐化与抖动": "08-camera-effects#sharpen",
+      "辉光-1": "08-camera-effects#advanced-bloom",
+      "变形镜头光斑": "08-camera-effects#flare",
+      "景深-1": "08-camera-effects#advanced-dof",
+      "色差-1": "08-camera-effects#chromatic",
+      "镜头污渍": "08-camera-effects#dirt",
+      "暗角-1": "08-camera-effects#vignette",
+      "夜视": "08-camera-effects#night",
+      "全屏模糊": "08-camera-effects#blur",
+      "像素化": "08-camera-effects#pixelate",
+      "环境光遮蔽-pro": "08-camera-effects#ao",
+      "效果前后对比": "08-camera-effects#compare",
+      "我的表情": "23-my-expressions",
+      "照片与录制": "80-take-photo"
+    }
+  },
+  "09-broadcast": {
+    "to": "50-connect-channels",
+    "anchors": {
+      "连接": "50-connect-channels#connect",
+      "连接-twitch--chzzk--soop": "50-connect-channels#connect",
+      "连接-discord": "51-discord-friends",
+      "1-添加-discord-应用": "51-discord-friends#add-app",
+      "2-连接频道": "51-discord-friends#connect",
+      "3-发布反应按钮": "51-discord-friends#buttons",
+      "discord-命令": "51-discord-friends#commands",
+      "websocket": "09-node-editor#websocket",
+      "远程联播": "09-session",
+      "房主创建房间": "09-session#host",
+      "参与者加入房间": "09-session#join",
+      "角色显示与布局": "09-session#place",
+      "发送角色之前": "09-session#before-sending",
+      "连接故障排查": "09-session#trouble",
+      "会话数据说明": "09-session#data",
+      "互动": "09-interactions",
+      "简易设置": "09-interactions#make",
+      "创建新条目": "09-interactions#make",
+      "示例": "09-interactions#examples",
+      "展开条目": "09-interactions#rule",
+      "触发": "09-interactions#triggers",
+      "动作": "09-interactions#actions",
+      "投掷": "09-interactions#throw",
+      "液体": "09-interactions#liquid",
+      "贴纸": "09-interactions#sticker",
+      "灯光": "09-interactions#light",
+      "冷却与按观众限制": "09-interactions#cooldown",
+      "测试与排查问题": "09-interactions#test",
+      "倒下与起身": "09-interactions#fall",
+      "打赏显示": "53-donation-goal#box",
+      "节点编辑器": "09-node-editor",
+      "与简易设置有什么不同": "09-node-editor#when",
+      "打开编辑器": "09-node-editor#open",
+      "节点与连线": "09-node-editor#nodes",
+      "示例1-万韩元以上的打赏时泼水": "09-node-editor#example",
+      "在节点编辑器中修改简易设置条目后": "09-node-editor#from-rule",
+      "分享节点图": "09-node-editor#share",
+      "测试": "09-interactions#test-card",
+      "basic-与-pro": "50-connect-channels#editions"
+    }
+  },
+  "09-output": {
+    "anchors": {
+      "该使用哪种方式": "09-output#choose",
+      "推流输出": "09-output",
+      "输出画面": "09-output#picture",
+      "spout2": "41-obs#connect",
+      "ndi": "42-another-pc#connect",
+      "虚拟摄像头": "43-virtual-camera#connect",
+      "vrchat-osc": "47-send-motion#osc",
+      "屏幕共享": "44-discord-share#share",
+      "来源编辑工作区与布局预设": "46-broadcast-studio",
+      "共享没有声音时": "44-discord-share#sound",
+      "遇到问题时": "12-troubleshooting#output"
+    }
+  },
+  "10-settings": {
+    "anchors": {
+      "常规": "10-settings",
+      "语言与界面大小": "10-settings#language",
+      "快捷键": "91-hotkeys#hotkeys",
+      "stream-deck": "91-hotkeys#stream-deck",
+      "设置搜索": "05-find-and-undo#search",
+      "窗口--性能": "10-settings#window",
+      "窗口": "10-settings#window",
+      "性能": "92-performance",
+      "文件--关于": "93-updates-and-backup",
+      "mcp连接你的-ai": "94-ai",
+      "许可证与诊断": "93-updates-and-backup#report",
+      "关于": "10-settings#about",
+      "更新": "93-updates-and-backup#update"
+    }
+  },
+  "12-troubleshooting": {
+    "anchors": {
+      "启动与角色": "12-troubleshooting#start",
+      "面部与手部": "12-troubleshooting#tracking",
+      "obs-与画面输出": "12-troubleshooting#output",
+      "屏幕共享": "12-troubleshooting#share",
+      "远程联播": "12-troubleshooting#session",
+      "直播联动无法使用时": "12-troubleshooting#broadcast",
+      "画面卡顿或模糊时": "12-troubleshooting#slow",
+      "仍无法解决时": "12-troubleshooting#report",
+      "支持范围": "12-troubleshooting#support"
+    }
+  },
+  "13-license": {
+    "anchors": {
+      "版本": "13-license#editions",
+      "激活与升级": "13-license#activation",
+      "角色与道具": "13-license#avatars",
+      "nilotoon-兼容着色器基于-mit-开源协议的独立实现": "13-license#nilotoon",
+      "开源与独立性": "13-license#open-source",
+      "实验性功能": "13-license#experimental",
+      "相关文档": "13-license#documents"
+    }
+  },
+  "02-avatar-exporter": {
+    "anchors": {
+      "安装-exporter": "02-avatar-exporter#install",
+      "创建角色文件": "02-avatar-exporter#export",
+      "修改角色时": "02-avatar-exporter#again",
+      "导出失败时": "02-avatar-exporter#trouble"
     }
   },
   "03-launcher-and-library": {
-    "to": "01-getting-started#角色库",
     "anchors": {
-      "开始屏幕": "01-getting-started#启动画面",
-      "选择要开始的设备": "01-getting-started#选择启动时使用的设备",
-      "用于下一次运行的角色": "01-getting-started#下次启动时使用的角色",
-      "运行中更换": "01-getting-started#运行中更换角色",
-      "启动不顺时": "01-getting-started#无法顺利启动时"
+      "开始屏幕": "03-launcher-and-library#start-screen",
+      "选择要开始的设备": "03-launcher-and-library#start-devices",
+      "用于下一次运行的角色": "03-launcher-and-library#next-start",
+      "运行中更换": "03-launcher-and-library#switch",
+      "启动不顺时": "02-install#safe-start"
     }
   },
   "04-main-window": {
-    "to": "01-getting-started#主界面",
     "anchors": {
-      "左侧菜单": "01-getting-started#左侧菜单",
-      "使用设置面板": "01-getting-started#使用设置面板",
-      "摄像机工具栏": "01-getting-started#相机工具栏",
-      "工作屏幕与直播屏幕": "01-getting-started#工作画面与推流画面",
-      "常用操作": "01-getting-started#常用操作"
+      "左侧菜单": "04-main-window#hotbar",
+      "使用设置面板": "04-main-window#windows",
+      "摄像机工具栏": "65-camera#bar",
+      "工作屏幕与直播屏幕": "09-output#what-is-sent",
+      "常用操作": "05-find-and-undo#shortcuts"
     }
   },
   "08-camera-effects": {
-    "to": "08-scene#效果",
     "anchors": {
-      "基础后处理": "08-scene#后期处理",
-      "抗锯齿": "08-scene#抗锯齿",
-      "辉光": "08-scene#辉光",
-      "色彩校正": "08-scene#色彩校正",
-      "暗角": "08-scene#暗角",
-      "胶片颗粒": "08-scene#胶片颗粒",
-      "色差": "08-scene#色差",
-      "景深": "08-scene#景深",
-      "动态模糊": "08-scene#动态模糊",
-      "高级后处理效果-pro": "08-scene#后期效果-pro",
-      "颜色和色调": "08-scene#颜色与色调",
-      "锐化和抖动": "08-scene#锐化与抖动",
-      "辉光-1": "08-scene#辉光-1",
-      "变形镜头光斑": "08-scene#变形镜头光斑",
-      "景深-1": "08-scene#景深-1",
-      "色差-1": "08-scene#色差-1",
-      "镜头污渍": "08-scene#镜头污渍",
-      "暗角-1": "08-scene#暗角-1",
-      "夜视": "08-scene#夜视",
-      "全屏模糊": "08-scene#全屏模糊",
-      "像素化": "08-scene#像素化",
-      "环境光遮蔽-pro": "08-scene#环境光遮蔽-pro",
-      "效果前后对比": "08-scene#效果前后对比"
+      "基础后处理": "08-camera-effects#basic",
+      "抗锯齿": "08-camera-effects#aa",
+      "辉光": "08-camera-effects#bloom",
+      "色彩校正": "08-camera-effects#grading",
+      "暗角": "08-camera-effects#vignette",
+      "胶片颗粒": "08-camera-effects#grain",
+      "色差": "08-camera-effects#chromatic",
+      "景深": "08-camera-effects#dof",
+      "动态模糊": "08-camera-effects#motion-blur",
+      "高级后处理效果-pro": "08-camera-effects#advanced",
+      "颜色和色调": "08-camera-effects#grading",
+      "锐化和抖动": "08-camera-effects#sharpen",
+      "辉光-1": "08-camera-effects#advanced-bloom",
+      "变形镜头光斑": "08-camera-effects#flare",
+      "景深-1": "08-camera-effects#advanced-dof",
+      "色差-1": "08-camera-effects#chromatic",
+      "镜头污渍": "08-camera-effects#dirt",
+      "暗角-1": "08-camera-effects#vignette",
+      "夜视": "08-camera-effects#night",
+      "全屏模糊": "08-camera-effects#blur",
+      "像素化": "08-camera-effects#pixelate",
+      "环境光遮蔽-pro": "08-camera-effects#ao",
+      "效果前后对比": "08-camera-effects#compare"
     }
   },
   "08-rooms": {
-    "to": "08-scene#dlc-房间包",
     "anchors": {
-      "购买并在应用中登记": "08-scene#购买并在应用中登记",
-      "下载房间": "08-scene#下载房间",
-      "选择房间后会改变的内容": "08-scene#选择房间后会改变的内容",
-      "遮挡相机的墙": "08-scene#遮挡相机的墙",
-      "提示": "08-scene#提示"
+      "购买并在应用中登记": "08-rooms#packs",
+      "下载房间": "08-rooms#download",
+      "选择房间后会改变的内容": "08-rooms#look",
+      "遮挡相机的墙": "08-rooms#walls",
+      "提示": "08-rooms#tips"
     }
   },
   "09-interactions": {
-    "to": "09-broadcast#简易设置",
     "anchors": {
-      "创建新条目": "09-broadcast#创建新条目",
-      "示例": "09-broadcast#示例",
-      "展开条目": "09-broadcast#展开条目",
-      "触发": "09-broadcast#触发",
-      "动作": "09-broadcast#动作",
-      "冷却与按观众限制": "09-broadcast#冷却与按观众限制",
-      "测试与排查问题": "09-broadcast#测试与排查问题"
+      "创建新条目": "09-interactions#make",
+      "示例": "09-interactions#examples",
+      "展开条目": "09-interactions#rule",
+      "触发": "09-interactions#triggers",
+      "动作": "09-interactions#actions",
+      "冷却与按观众限制": "09-interactions#cooldown",
+      "测试与排查问题": "09-interactions#test"
     }
   },
   "09-node-editor": {
-    "to": "09-broadcast#节点编辑器",
     "anchors": {
-      "与简易设置有什么不同": "09-broadcast#与简易设置有什么不同",
-      "打开编辑器": "09-broadcast#打开编辑器",
-      "节点与连线": "09-broadcast#节点与连线",
-      "示例1-万韩元以上的打赏时泼水": "09-broadcast#示例1-万韩元以上的打赏时泼水",
-      "在节点编辑器中修改简易设置条目后": "09-broadcast#在节点编辑器中修改简易设置条目后",
-      "分享图": "09-broadcast#分享节点图"
+      "与简易设置有什么不同": "09-node-editor#when",
+      "打开编辑器": "09-node-editor#open",
+      "节点与连线": "09-node-editor#nodes",
+      "示例1-万韩元以上的打赏时泼水": "09-node-editor#example",
+      "在节点编辑器中修改简易设置条目后": "09-node-editor#from-rule",
+      "分享图": "09-node-editor#share"
     }
   },
   "09-reactions": {
-    "to": "09-broadcast#投掷",
+    "to": "09-interactions#throw",
     "anchors": {
-      "投掷": "09-broadcast#投掷",
-      "液体": "09-broadcast#液体",
-      "贴纸": "09-broadcast#贴纸",
-      "灯光": "09-broadcast#灯光",
-      "倒下与起身": "09-broadcast#倒下与起身",
-      "打赏显示": "09-broadcast#打赏显示",
-      "测试": "09-broadcast#测试"
+      "投掷": "09-interactions#throw",
+      "液体": "09-interactions#liquid",
+      "贴纸": "09-interactions#sticker",
+      "灯光": "09-interactions#light",
+      "倒下与起身": "09-interactions#fall",
+      "打赏显示": "53-donation-goal#box",
+      "测试": "09-interactions#test-card"
     }
   },
   "09-session": {
-    "to": "09-broadcast#远程联播",
     "anchors": {
-      "房主创建房间": "09-broadcast#房主创建房间",
-      "参与者加入房间": "09-broadcast#参与者加入房间",
-      "角色显示与布局": "09-broadcast#角色显示与布局",
-      "发送角色之前": "09-broadcast#发送角色之前",
-      "连接故障排查": "09-broadcast#连接故障排查",
-      "会话数据说明": "09-broadcast#会话数据说明"
+      "房主创建房间": "09-session#host",
+      "参与者加入房间": "09-session#join",
+      "角色显示与布局": "09-session#place",
+      "发送角色之前": "09-session#before-sending",
+      "连接故障排查": "09-session#trouble",
+      "会话数据说明": "09-session#data"
     }
   },
   "11-pro-features": {
-    "to": "08-scene#摆姿势-pro",
+    "to": "70-pose",
     "anchors": {
-      "姿势": "08-scene#摆姿势-pro",
-      "按姿势跟踪": "05-avatar-menu#按姿势设置追踪",
-      "基本姿势和待机姿势": "05-avatar-menu#默认姿势与待机姿势",
-      "姿势库": "08-scene#姿势库-pro",
-      "对象": "08-scene#物体-pro",
-      "我的表情": "05-avatar-menu#我的表情",
-      "自动表情": "07-motion#自动表情"
+      "姿势": "70-pose",
+      "按姿势跟踪": "05-avatar-menu#pose-tracking",
+      "基本姿势和待机姿势": "05-avatar-menu#default-pose",
+      "姿势库": "71-pose-library",
+      "对象": "63-objects#add",
+      "我的表情": "23-my-expressions",
+      "自动表情": "23-my-expressions#auto"
     }
   }
 }

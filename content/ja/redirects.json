@@ -1,127 +1,351 @@
 {
-  "02-avatar-exporter": {
-    "to": "01-getting-started#アバターをエクスポート",
+  "01-getting-started": {
     "anchors": {
-      "exporter-のインストール": "01-getting-started#exporter-のインストール",
-      "アバターファイルを作成する": "01-getting-started#アバターファイルを作成する",
-      "アバターを修正したとき": "01-getting-started#アバターを修正したとき",
-      "エクスポートできないとき": "01-getting-started#エクスポートできないとき"
+      "インストールして起動する": "02-install#install",
+      "アバターをエクスポート": "02-avatar-exporter",
+      "exporter-のインストール": "02-avatar-exporter#install",
+      "アバターファイルを作成する": "02-avatar-exporter#export",
+      "アバターを修正したとき": "02-avatar-exporter#again",
+      "エクスポートできないとき": "02-avatar-exporter#trouble",
+      "1-アバターを開く": "03-launcher-and-library#open",
+      "2-動きを接続する": "30-webcam#connect",
+      "3-背景と構図を決める": "01-getting-started#steps",
+      "4-配信ソフトに接続する": "09-output#choose",
+      "アバターライブラリ": "03-launcher-and-library",
+      "開始画面": "03-launcher-and-library#start-screen",
+      "開始するデバイスを選ぶ": "03-launcher-and-library#start-devices",
+      "次回起動時に使用するアバター": "03-launcher-and-library#next-start",
+      "起動中に切り替える": "03-launcher-and-library#switch",
+      "起動がうまくいかないとき": "02-install#safe-start",
+      "メイン画面": "04-main-window",
+      "左側メニュー": "04-main-window#hotbar",
+      "設定パネルの使い方": "04-main-window#windows",
+      "カメラツールバー": "65-camera#bar",
+      "風重力physbone": "38-hair-tail-ears#wind",
+      "作業画面と配信画面": "09-output#what-is-sent",
+      "よく使う操作": "05-find-and-undo#shortcuts",
+      "エディションと終了": "13-license#editions"
+    }
+  },
+  "05-avatar-menu": {
+    "anchors": {
+      "衣装と表情を変える": "05-avatar-menu#menu",
+      "よく使う項目をすぐ呼び出す": "05-avatar-menu#pin",
+      "ポーズとトラッキング-pro": "05-avatar-menu#poses",
+      "ポーズごとのトラッキング": "05-avatar-menu#pose-tracking",
+      "基本ポーズと待機ポーズ": "05-avatar-menu#default-pose",
+      "トラッキングが途切れたとき": "05-avatar-menu#afk",
+      "マイ表情": "23-my-expressions",
+      "anim-で別のアバターに引き継ぐ": "23-my-expressions#anim",
+      "手のジェスチャー": "05-avatar-menu#gestures",
+      "元に戻す": "05-avatar-menu#reset",
+      "階層構造とシェイプキー": "25-parts-and-shapes#parts"
+    }
+  },
+  "06-devices": {
+    "to": "30-webcam",
+    "anchors": {
+      "カメラマイク": "30-webcam#connect",
+      "トラッキング品質の詳細と-web-カメラ共有": "30-webcam#quality",
+      "トラッキング": "30-webcam#sources",
+      "トラッキングソース": "30-webcam#sources",
+      "口": "31-microphone#mouth-source",
+      "web-カメラの全身指トラッキング": "30-webcam#body",
+      "steamvr-接続": "33-trackers#steamvr",
+      "iphone-接続": "32-iphone#connect",
+      "vr-ヘッドセットの顔トラッキングvrcft": "34-vr-face#connect",
+      "vmc-接続": "33-trackers#vmc",
+      "マルチ-vmc-受信機": "33-trackers#vmc-more"
+    }
+  },
+  "07-motion": {
+    "to": "36-tune-body",
+    "anchors": {
+      "顔": "35-tune-face",
+      "顔を自動設定": "35-tune-face#auto",
+      "顔の調整": "35-tune-face#adjust",
+      "表情が出ないとき": "35-tune-face#missing",
+      "目視線": "35-tune-face#eyes",
+      "口表情": "31-microphone#level",
+      "自動表情": "23-my-expressions#auto",
+      "頭": "36-tune-body#head",
+      "体": "36-tune-body#body",
+      "手": "36-tune-body#hands",
+      "デスク": "37-desk-and-held#desk",
+      "手に持つポーズ-pro": "37-desk-and-held#held",
+      "サイズ位置手の形の調整": "37-desk-and-held#fit"
+    }
+  },
+  "08-scene": {
+    "to": "60-scenes",
+    "anchors": {
+      "シーン": "60-scenes",
+      "アバター配置": "60-scenes#avatar-place",
+      "複数アバター-pro": "68-several-avatars#add",
+      "ポージング-pro": "70-pose",
+      "ポーズライブラリ-pro": "71-pose-library",
+      "モーションシーケンサーとモーションプレーヤー-pro": "72-motion-start",
+      "オブジェクト-pro": "63-objects#add",
+      "部屋": "08-rooms#choose",
+      "dlc部屋パック": "08-rooms#packs",
+      "購入してアプリに登録する": "08-rooms#packs",
+      "部屋をダウンロードする": "08-rooms#download",
+      "部屋を選ぶと変わるもの": "08-rooms#look",
+      "カメラを遮る壁": "08-rooms#walls",
+      "ヒント": "08-rooms#tips",
+      "カメラ-pro": "65-camera#new",
+      "位置方式": "65-camera#follow",
+      "回転基準": "65-camera#turn",
+      "視線方式": "65-camera#aim",
+      "レンズと切り替え": "65-camera#lens",
+      "ディレクターとマルチビュー": "66-many-cameras#director",
+      "シーンを保存": "60-scenes#save",
+      "背景": "61-background#kinds",
+      "ライティング": "64-lights#add",
+      "位置と対象": "64-lights#aim",
+      "エフェクト": "08-camera-effects",
+      "ポストプロセッシング": "08-camera-effects#basic",
+      "アンチエイリアシング": "08-camera-effects#aa",
+      "ブルーム": "08-camera-effects#bloom",
+      "色補正": "08-camera-effects#grading",
+      "ビネット": "08-camera-effects#vignette",
+      "フィルムグレイン": "08-camera-effects#grain",
+      "色収差": "08-camera-effects#chromatic",
+      "被写界深度": "08-camera-effects#dof",
+      "モーションブラー": "08-camera-effects#motion-blur",
+      "ポストエフェクト-pro": "08-camera-effects#advanced",
+      "色トーン": "08-camera-effects#grading",
+      "シャープディザ": "08-camera-effects#sharpen",
+      "ブルーム-1": "08-camera-effects#advanced-bloom",
+      "アナモフィックフレア": "08-camera-effects#flare",
+      "被写界深度-1": "08-camera-effects#advanced-dof",
+      "色収差-1": "08-camera-effects#chromatic",
+      "レンズ汚れ": "08-camera-effects#dirt",
+      "ビネット-1": "08-camera-effects#vignette",
+      "ナイトビジョン": "08-camera-effects#night",
+      "ブラー": "08-camera-effects#blur",
+      "ピクセル化": "08-camera-effects#pixelate",
+      "環境光遮蔽-pro": "08-camera-effects#ao",
+      "適用前後を比較": "08-camera-effects#compare",
+      "マイ表情": "23-my-expressions",
+      "写真と録画": "80-take-photo"
+    }
+  },
+  "09-broadcast": {
+    "to": "50-connect-channels",
+    "anchors": {
+      "接続": "50-connect-channels#connect",
+      "twitchchzzksoop-の接続": "50-connect-channels#connect",
+      "discord-接続": "51-discord-friends",
+      "1-discord-アプリを追加する": "51-discord-friends#add-app",
+      "2-チャンネルを接続する": "51-discord-friends#connect",
+      "3-リアクションボタンを投稿する": "51-discord-friends#buttons",
+      "discord-のコマンド": "51-discord-friends#commands",
+      "websocket": "09-node-editor#websocket",
+      "リモートコラボ配信": "09-session",
+      "ホスト部屋を開く": "09-session#host",
+      "参加者部屋に入る": "09-session#join",
+      "アバターの表示と配置": "09-session#place",
+      "アバターを送信する前に": "09-session#before-sending",
+      "接続できない場合": "09-session#trouble",
+      "セッションデータについて": "09-session#data",
+      "インタラクション": "09-interactions",
+      "かんたん設定": "09-interactions#make",
+      "新しい項目を作る": "09-interactions#make",
+      "例": "09-interactions#examples",
+      "項目を開く": "09-interactions#rule",
+      "トリガー": "09-interactions#triggers",
+      "アクション": "09-interactions#actions",
+      "投げる": "09-interactions#throw",
+      "液体": "09-interactions#liquid",
+      "ステッカー": "09-interactions#sticker",
+      "照明": "09-interactions#light",
+      "クールダウンと視聴者ごとの制限": "09-interactions#cooldown",
+      "テストと問題の確認": "09-interactions#test",
+      "倒れる起き上がる": "09-interactions#fall",
+      "寄付表示": "53-donation-goal#box",
+      "ノードエディター": "09-node-editor",
+      "かんたん設定と何が違いますか": "09-node-editor#when",
+      "エディターを開く": "09-node-editor#open",
+      "ノードと接続": "09-node-editor#nodes",
+      "例1万ウォン以上のドネーションで水をかける": "09-node-editor#example",
+      "かんたん設定の項目をノードエディターで変更すると": "09-node-editor#from-rule",
+      "グラフを共有する": "09-node-editor#share",
+      "テスト": "09-interactions#test-card",
+      "basic-と-pro": "50-connect-channels#editions"
+    }
+  },
+  "09-output": {
+    "anchors": {
+      "どの方法を使えばよいですか": "09-output#choose",
+      "配信出力": "09-output",
+      "出力映像": "09-output#picture",
+      "spout2": "41-obs#connect",
+      "ndi": "42-another-pc#connect",
+      "仮想カメラ": "43-virtual-camera#connect",
+      "vrchat-osc": "47-send-motion#osc",
+      "画面共有": "44-discord-share#share",
+      "ソース編集ワークスペースとレイアウトプリセット": "46-broadcast-studio",
+      "共有音が出ないとき": "44-discord-share#sound",
+      "問題があるとき": "12-troubleshooting#output"
+    }
+  },
+  "10-settings": {
+    "anchors": {
+      "一般": "10-settings",
+      "言語と画面サイズ": "10-settings#language",
+      "ショートカット": "91-hotkeys#hotkeys",
+      "stream-deck": "91-hotkeys#stream-deck",
+      "設定の検索": "05-find-and-undo#search",
+      "ウィンドウパフォーマンス": "10-settings#window",
+      "ウィンドウ": "10-settings#window",
+      "パフォーマンス": "92-performance",
+      "ファイル情報": "93-updates-and-backup",
+      "mcp自分の-ai-を接続": "94-ai",
+      "ライセンスと診断": "93-updates-and-backup#report",
+      "情報": "10-settings#about",
+      "アップデート": "93-updates-and-backup#update"
+    }
+  },
+  "12-troubleshooting": {
+    "anchors": {
+      "起動とアバター": "12-troubleshooting#start",
+      "顔と手": "12-troubleshooting#tracking",
+      "obsと映像出力": "12-troubleshooting#output",
+      "画面共有": "12-troubleshooting#share",
+      "リモートコラボ配信": "12-troubleshooting#session",
+      "配信連携がうまくいかないとき": "12-troubleshooting#broadcast",
+      "画面が重いぼやけるとき": "12-troubleshooting#slow",
+      "解決しない場合": "12-troubleshooting#report",
+      "サポート範囲": "12-troubleshooting#support"
+    }
+  },
+  "13-license": {
+    "anchors": {
+      "エディション": "13-license#editions",
+      "有効化とアップグレード": "13-license#activation",
+      "アバターと小道具": "13-license#avatars",
+      "nilotoon-互換シェーダーmit-オープンソースベースの独自実装": "13-license#nilotoon",
+      "オープンソースと独立性": "13-license#open-source",
+      "実験的機能": "13-license#experimental",
+      "関連文書": "13-license#documents"
+    }
+  },
+  "02-avatar-exporter": {
+    "anchors": {
+      "exporter-のインストール": "02-avatar-exporter#install",
+      "アバターファイルを作成する": "02-avatar-exporter#export",
+      "アバターを修正したとき": "02-avatar-exporter#again",
+      "エクスポートできないとき": "02-avatar-exporter#trouble"
     }
   },
   "03-launcher-and-library": {
-    "to": "01-getting-started#アバターライブラリ",
     "anchors": {
-      "開始画面": "01-getting-started#開始画面",
-      "開始するデバイスを選ぶ": "01-getting-started#開始するデバイスを選ぶ",
-      "次回実行に使用するアバター": "01-getting-started#次回起動時に使用するアバター",
-      "実行中に変更する": "01-getting-started#起動中に切り替える",
-      "起動がうまくいかないとき": "01-getting-started#起動がうまくいかないとき"
+      "開始画面": "03-launcher-and-library#start-screen",
+      "開始するデバイスを選ぶ": "03-launcher-and-library#start-devices",
+      "次回実行に使用するアバター": "03-launcher-and-library#next-start",
+      "実行中に変更する": "03-launcher-and-library#switch",
+      "起動がうまくいかないとき": "02-install#safe-start"
     }
   },
   "04-main-window": {
-    "to": "01-getting-started#メイン画面",
     "anchors": {
-      "左側メニュー": "01-getting-started#左側メニュー",
-      "設定パネルの使い方": "01-getting-started#設定パネルの使い方",
-      "カメラツールバー": "01-getting-started#カメラツールバー",
-      "作業画面と配信画面": "01-getting-started#作業画面と配信画面",
-      "よく使う操作": "01-getting-started#よく使う操作"
+      "左側メニュー": "04-main-window#hotbar",
+      "設定パネルの使い方": "04-main-window#windows",
+      "カメラツールバー": "65-camera#bar",
+      "作業画面と配信画面": "09-output#what-is-sent",
+      "よく使う操作": "05-find-and-undo#shortcuts"
     }
   },
   "08-camera-effects": {
-    "to": "08-scene#エフェクト",
     "anchors": {
-      "ポストプロセッシング": "08-scene#ポストプロセッシング",
-      "アンチエイリアシング": "08-scene#アンチエイリアシング",
-      "ブルーム": "08-scene#ブルーム",
-      "色補正": "08-scene#色補正",
-      "ビネット": "08-scene#ビネット",
-      "フィルムグレイン": "08-scene#フィルムグレイン",
-      "色収差": "08-scene#色収差",
-      "被写界深度": "08-scene#被写界深度",
-      "モーションブラー": "08-scene#モーションブラー",
-      "追加ポストエフェクト-pro": "08-scene#ポストエフェクト-pro",
-      "色トーン": "08-scene#色トーン",
-      "シャープディザ": "08-scene#シャープディザ",
-      "ブルーム-1": "08-scene#ブルーム-1",
-      "アナモフィックフレア": "08-scene#アナモフィックフレア",
-      "被写界深度-1": "08-scene#被写界深度-1",
-      "色収差-1": "08-scene#色収差-1",
-      "レンズ汚れ": "08-scene#レンズ汚れ",
-      "ビネット-1": "08-scene#ビネット-1",
-      "ナイトビジョン": "08-scene#ナイトビジョン",
-      "ブラー": "08-scene#ブラー",
-      "ピクセル化": "08-scene#ピクセル化",
-      "環境遮蔽-pro": "08-scene#環境光遮蔽-pro",
-      "適用前後を比較": "08-scene#適用前後を比較"
+      "ポストプロセッシング": "08-camera-effects#basic",
+      "アンチエイリアシング": "08-camera-effects#aa",
+      "ブルーム": "08-camera-effects#bloom",
+      "色補正": "08-camera-effects#grading",
+      "ビネット": "08-camera-effects#vignette",
+      "フィルムグレイン": "08-camera-effects#grain",
+      "色収差": "08-camera-effects#chromatic",
+      "被写界深度": "08-camera-effects#dof",
+      "モーションブラー": "08-camera-effects#motion-blur",
+      "追加ポストエフェクト-pro": "08-camera-effects#advanced",
+      "色トーン": "08-camera-effects#grading",
+      "シャープディザ": "08-camera-effects#sharpen",
+      "ブルーム-1": "08-camera-effects#advanced-bloom",
+      "アナモフィックフレア": "08-camera-effects#flare",
+      "被写界深度-1": "08-camera-effects#advanced-dof",
+      "色収差-1": "08-camera-effects#chromatic",
+      "レンズ汚れ": "08-camera-effects#dirt",
+      "ビネット-1": "08-camera-effects#vignette",
+      "ナイトビジョン": "08-camera-effects#night",
+      "ブラー": "08-camera-effects#blur",
+      "ピクセル化": "08-camera-effects#pixelate",
+      "環境遮蔽-pro": "08-camera-effects#ao",
+      "適用前後を比較": "08-camera-effects#compare"
     }
   },
   "08-rooms": {
-    "to": "08-scene#dlc部屋パック",
     "anchors": {
-      "購入してアプリに登録する": "08-scene#購入してアプリに登録する",
-      "部屋をダウンロードする": "08-scene#部屋をダウンロードする",
-      "部屋を選ぶと変わるもの": "08-scene#部屋を選ぶと変わるもの",
-      "カメラを遮る壁": "08-scene#カメラを遮る壁",
-      "ヒント": "08-scene#ヒント"
+      "購入してアプリに登録する": "08-rooms#packs",
+      "部屋をダウンロードする": "08-rooms#download",
+      "部屋を選ぶと変わるもの": "08-rooms#look",
+      "カメラを遮る壁": "08-rooms#walls",
+      "ヒント": "08-rooms#tips"
     }
   },
   "09-interactions": {
-    "to": "09-broadcast#かんたん設定",
     "anchors": {
-      "新しい項目を作る": "09-broadcast#新しい項目を作る",
-      "例": "09-broadcast#例",
-      "項目を開く": "09-broadcast#項目を開く",
-      "トリガー": "09-broadcast#トリガー",
-      "アクション": "09-broadcast#アクション",
-      "クールダウンと視聴者ごとの制限": "09-broadcast#クールダウンと視聴者ごとの制限",
-      "テストと問題の確認": "09-broadcast#テストと問題の確認"
+      "新しい項目を作る": "09-interactions#make",
+      "例": "09-interactions#examples",
+      "項目を開く": "09-interactions#rule",
+      "トリガー": "09-interactions#triggers",
+      "アクション": "09-interactions#actions",
+      "クールダウンと視聴者ごとの制限": "09-interactions#cooldown",
+      "テストと問題の確認": "09-interactions#test"
     }
   },
   "09-node-editor": {
-    "to": "09-broadcast#ノードエディター",
     "anchors": {
-      "かんたん設定と何が違いますか": "09-broadcast#かんたん設定と何が違いますか",
-      "エディターを開く": "09-broadcast#エディターを開く",
-      "ノードと接続": "09-broadcast#ノードと接続",
-      "例1万ウォン以上のドネーションで水をかける": "09-broadcast#例1万ウォン以上のドネーションで水をかける",
-      "かんたん設定の項目をノードエディターで変更すると": "09-broadcast#かんたん設定の項目をノードエディターで変更すると",
-      "グラフを共有する": "09-broadcast#グラフを共有する"
+      "かんたん設定と何が違いますか": "09-node-editor#when",
+      "エディターを開く": "09-node-editor#open",
+      "ノードと接続": "09-node-editor#nodes",
+      "例1万ウォン以上のドネーションで水をかける": "09-node-editor#example",
+      "かんたん設定の項目をノードエディターで変更すると": "09-node-editor#from-rule",
+      "グラフを共有する": "09-node-editor#share"
     }
   },
   "09-reactions": {
-    "to": "09-broadcast#投げる",
+    "to": "09-interactions#throw",
     "anchors": {
-      "投げる": "09-broadcast#投げる",
-      "液体": "09-broadcast#液体",
-      "ステッカー": "09-broadcast#ステッカー",
-      "照明": "09-broadcast#照明",
-      "倒れる起き上がる": "09-broadcast#倒れる起き上がる",
-      "寄付表示": "09-broadcast#寄付表示",
-      "テスト": "09-broadcast#テスト"
+      "投げる": "09-interactions#throw",
+      "液体": "09-interactions#liquid",
+      "ステッカー": "09-interactions#sticker",
+      "照明": "09-interactions#light",
+      "倒れる起き上がる": "09-interactions#fall",
+      "寄付表示": "53-donation-goal#box",
+      "テスト": "09-interactions#test-card"
     }
   },
   "09-session": {
-    "to": "09-broadcast#リモートコラボ配信",
     "anchors": {
-      "ホスト部屋を開く": "09-broadcast#ホスト部屋を開く",
-      "参加者部屋に入る": "09-broadcast#参加者部屋に入る",
-      "アバターの表示と配置": "09-broadcast#アバターの表示と配置",
-      "アバターを送信する前に": "09-broadcast#アバターを送信する前に",
-      "接続できない場合": "09-broadcast#接続できない場合",
-      "セッションデータについて": "09-broadcast#セッションデータについて"
+      "ホスト部屋を開く": "09-session#host",
+      "参加者部屋に入る": "09-session#join",
+      "アバターの表示と配置": "09-session#place",
+      "アバターを送信する前に": "09-session#before-sending",
+      "接続できない場合": "09-session#trouble",
+      "セッションデータについて": "09-session#data"
     }
   },
   "11-pro-features": {
-    "to": "08-scene#ポージング-pro",
+    "to": "70-pose",
     "anchors": {
-      "ポージング": "08-scene#ポージング-pro",
-      "体勢別追跡": "05-avatar-menu#ポーズごとのトラッキング",
-      "基本姿勢と待機姿勢": "05-avatar-menu#基本ポーズと待機ポーズ",
-      "ポーズライブラリ": "08-scene#ポーズライブラリ-pro",
-      "オブジェクト": "08-scene#オブジェクト-pro",
-      "自分の表情": "05-avatar-menu#マイ表情",
-      "自動表情": "07-motion#自動表情"
+      "ポージング": "70-pose",
+      "体勢別追跡": "05-avatar-menu#pose-tracking",
+      "基本姿勢と待機姿勢": "05-avatar-menu#default-pose",
+      "ポーズライブラリ": "71-pose-library",
+      "オブジェクト": "63-objects#add",
+      "自分の表情": "23-my-expressions",
+      "自動表情": "23-my-expressions#auto"
     }
   }
 }
