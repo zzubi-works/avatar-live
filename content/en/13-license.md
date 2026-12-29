@@ -14,7 +14,7 @@ Usage rights for Avatar Live itself, third-party tools, and your avatars or prop
 | Photo saving · Capture broadcast | Up to 1080p | Up to 8K |
 | Maximum output | 1080p | 4K |
 | Watermark | Shown | None |
-| Held controller poses (9 controller types) | — | Supported |
+| Held controller poses (10 controller types) | — | Supported |
 | Posing, Pose library, Motion Sequencer, Motion Player | — | Supported |
 | Objects and extra screen-share sources (including images and text) | — | Supported |
 | Multiple avatars and Studio cameras | — | Supported |
