@@ -1,4 +1,4 @@
-"""Makes the share images (assets/brand/og-<lang>.jpg, 1200x630): the homepage's first screen, the avatar on the dark stage over its title.
+"""Makes the share images (assets/brand/og-<lang>.jpg, 1200x630): the homepage's first screen, the owner's scene over its title.
 
     uv run --no-project --with playwright --with pillow --with markdown python make_og.py
 
@@ -18,8 +18,8 @@ from sitebuild.common import LANGS, esc, load
 ROOT = os.path.dirname(os.path.abspath(__file__))
 PAGE = """<!doctype html><html lang="%s"><meta charset="utf-8"><link rel="stylesheet" href="%s"><style>%s
 html, body { width: 1200px; height: 630px; overflow: hidden; background: #000; color: #f5f5f7; }
-img { position: absolute; left: 96px; top: -14px; width: 1008px; max-width: none; }
-i { position: absolute; inset: 0; background: linear-gradient(transparent 262px, rgba(0, 0, 0, .57) 337px, #000 412px); }
+img { position: absolute; left: 0; top: 0; width: 1200px; max-width: none; }
+i { position: absolute; inset: 0; background: linear-gradient(transparent 250px, rgba(0, 0, 0, .62) 400px, rgba(0, 0, 0, .9) 560px, #000); }
 div { position: absolute; inset: auto 60px 46px; text-align: center; font-weight: 600; letter-spacing: -.028em; }
 div:is(:lang(ja), :lang(zh-Hans)) { letter-spacing: -.01em; }
 span { display: block; width: fit-content; margin: 0 auto; white-space: nowrap; transform-origin: 50%% 100%%; }

@@ -11,7 +11,7 @@ CHAPTERS = [("convert", "App", ()), ("outfit", "Avatar", ("pro", "beta")), ("tra
             ("react", "Broadcast", ("pro", "beta")), ("photo", "PhotoEditor", ("pro",)), ("motion", "Sequencer", ("pro",)), ("video", "VideoEditor", ("soon",)), ("ai", "Settings", ())]
 EDITORS = ("photo", "motion", "video")
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
-ON_BLACK = {"H-01", "H-18", "H-30"}  # films of an avatar alone on the black stage; the others are the owner's scenes and fill the window. Take a name out when its new film comes in
+ON_BLACK = {"H-07", "H-18", "H-30"}  # films of an avatar alone on the black stage; the others are the owner's scenes and fill the window. Take a name out when its new film comes in
 HERO = os.environ.get("SITE_HERO", "H-01")  # another film for the first screen, to put two versions side by side
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 
@@ -100,7 +100,7 @@ class Page:
                        '<button class="pill" type="button" data-again>%s</button></div></div>') % (looks, app_icon("Avatar", 40), esc(c["file"]), dots, esc(c["again"]))
 
     def tracking(self, c, head):
-        cards = [(self.film(n, alt, ratio=r), '<h3>%s</h3>' % esc(name), kind) for (n, kind, r), (name, alt) in zip((("H-07", "wide", "16/9"), ("H-08", "slim", "4/5"), ("H-06", "wide", "16/9")), c["tiles"])]
+        cards = [(self.film(n, alt, "black" if n in ON_BLACK else "", r), '<h3>%s</h3>' % esc(name), kind) for (n, kind, r), (name, alt) in zip((("H-07", "wide", "16/9"), ("H-08", "slim", "4/5"), ("H-06", "wide", "16/9")), c["tiles"])]
         pad, small = self.box("bleed", self.film("H-05", c["alt"])), self.shelf(cards, c["label"])
         return pad + head + small if pad else small + head
 
@@ -130,7 +130,7 @@ class Page:
     def react(self, c, head):
         """H-16 is the owner's street: it fills the window and the words begin at its lower end. H-18, once filmed in a room with a floor, fills the window too."""
         water = self.film("H-16", c["alt"])
-        cards = [(self.film(n, alt), '<h3>%s</h3>' % esc(name), kind) for n, kind, (name, alt) in zip(("H-17", "H-18"), ("wide", "wide"), c["tiles"])]
+        cards = [(self.film(n, alt, "black" if n in ON_BLACK else ""), '<h3>%s</h3>' % esc(name), kind) for n, kind, (name, alt) in zip(("H-17", "H-18"), ("wide", "wide"), c["tiles"])]
         shown = [x for x in cards if x[0]]
         if water:
             top = '<div class="under"><div class="under-show">%s</div>%s</div>' % (water, head) + (self.shelf(cards, c["label"]) if shown else "")
@@ -188,6 +188,8 @@ class Page:
                 show = self.film(stem, c["alt"])
             else:
                 names = [n for n in ("%s-%d" % (stem, i) for i in range(1, 9)) if self.there(n)]
+                if not names:
+                    waiting.add(stem)  # the card keeps its words over an empty box
                 show = '<div class="turn" data-turn>%s</div>' % "".join('<div%s>%s</div>' % (" data-on" if i == 0 else "", self.pic(n, c["alt"] if i == 0 else "", "(max-width: 833px) 92vw, 760px")) for i, n in enumerate(names))
             cards.append((show, '<p class="label">%s%s</p><h3>%s</h3><p>%s</p>' % (esc(c["name"]), marks(("dlc",), self.lang), self.prose(c["title"]), self.prose(c["body"])), kind))
         return '<section class="dlc" id="dlc"><header class="ch-head"><h2>%s</h2><p class="body">%s</p><a class="more" href="%s">%s%s</a></header>%s</section>' % (

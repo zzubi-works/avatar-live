@@ -1,7 +1,7 @@
 """Makes the site's files from the originals of the filming list.
 
     uv run --no-project --with pillow python tools/import_media.py <folder of originals> [H-05 G-012 ...]
-    uv run --no-project --with pillow python tools/import_media.py --tall <original> home/<name>
+    uv run --no-project --with pillow python tools/import_media.py --tall <original> home/<name> [lines, 900]
     uv run --no-project --with pillow python tools/import_media.py --one <original> <home|guide>/<name> [start] [seconds]
 
 H-* go to assets/home/, G-* to assets/guide/ (lower case, as the guide's text writes them). A picture becomes name.webp with name@640/@960/@1600.webp
@@ -56,9 +56,9 @@ def one(src, target, start=None, seconds=None):
     print("%s  %d KB" % (os.path.relpath(made, ASSETS), os.path.getsize(made) // 1024))
 
 
-def tall(src, target):
+def tall(src, target, lines="900"):
     stem = os.path.join(ASSETS, *target.split("/")) + "-tall"
-    base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", "crop=ih*4/5:ih,scale=720:900:flags=lanczos,format=yuv420p", "-movflags", "+faststart", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-b:v", "0"]
+    base = ["ffmpeg", "-v", "error", "-y", "-i", src, "-an", "-vf", "crop=ih*4/5:ih,scale=-2:%s:flags=lanczos,format=yuv420p" % lines, "-movflags", "+faststart", "-preset", "p7", "-tune", "hq", "-rc", "vbr", "-b:v", "0"]
     subprocess.run(base + ["-c:v", "h264_nvenc", "-cq", "31", "-maxrate", "2200k", "-bufsize", "4400k", stem + ".mp4"], check=True)
     subprocess.run(base + ["-c:v", "av1_nvenc", "-cq", "41", "-maxrate", "1100k", "-bufsize", "2200k", stem + ".av1.mp4"], check=True)
 
