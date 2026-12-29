@@ -1,127 +1,359 @@
 {
-  "02-avatar-exporter": {
-    "to": "01-getting-started#아바타-내보내기",
+  "01-getting-started": {
     "anchors": {
-      "exporter-설치": "01-getting-started#exporter-설치",
-      "아바타-파일-만들기": "01-getting-started#아바타-파일-만들기",
-      "아바타를-수정했을-때": "01-getting-started#아바타를-수정했을-때",
-      "내보내기가-안-될-때": "01-getting-started#내보내기가-안-될-때"
+      "시작하기": "01-getting-started",
+      "설치하고-실행하기": "02-install#install",
+      "아바타-내보내기": "02-avatar-exporter",
+      "exporter-설치": "02-avatar-exporter#install",
+      "아바타-파일-만들기": "02-avatar-exporter#export",
+      "아바타를-수정했을-때": "02-avatar-exporter#again",
+      "내보내기가-안-될-때": "02-avatar-exporter#trouble",
+      "1-아바타-열기": "03-launcher-and-library#open",
+      "2-내-움직임-연결하기": "30-webcam#connect",
+      "3-배경과-구도-정하기": "01-getting-started#steps",
+      "4-방송-프로그램에-연결하기": "09-output#choose",
+      "아바타-라이브러리": "03-launcher-and-library",
+      "시작-화면": "03-launcher-and-library#start-screen",
+      "시작할-장치-고르기": "03-launcher-and-library#start-devices",
+      "다음-실행에-사용할-아바타": "03-launcher-and-library#next-start",
+      "실행-중에-바꾸기": "03-launcher-and-library#switch",
+      "시작이-잘-안-될-때": "02-install#safe-start",
+      "메인-화면": "04-main-window",
+      "왼쪽-메뉴": "04-main-window#hotbar",
+      "설정-패널-사용하기": "04-main-window#windows",
+      "카메라-도구막대": "65-camera#bar",
+      "바람중력-physbone": "38-hair-tail-ears#wind",
+      "작업-화면과-송출-화면": "09-output#what-is-sent",
+      "자주-쓰는-조작": "05-find-and-undo#shortcuts",
+      "에디션과-종료": "13-license#editions"
+    }
+  },
+  "05-avatar-menu": {
+    "anchors": {
+      "아바타-메뉴": "05-avatar-menu",
+      "의상과-표정-바꾸기": "05-avatar-menu#menu",
+      "자주-쓰는-항목-바로-꺼내기": "05-avatar-menu#pin",
+      "자세와-추적-pro": "05-avatar-menu#poses",
+      "자세별-추적": "05-avatar-menu#pose-tracking",
+      "기본-자세와-대기-자세": "05-avatar-menu#default-pose",
+      "추적을-잃었을-때": "05-avatar-menu#afk",
+      "내-표정": "23-my-expressions",
+      "anim으로-다른-아바타에-옮기기": "23-my-expressions#anim",
+      "손-제스처": "05-avatar-menu#gestures",
+      "되돌리기": "05-avatar-menu#reset",
+      "계층-구조와-쉐이프키": "25-parts-and-shapes#parts"
+    }
+  },
+  "06-devices": {
+    "to": "30-webcam",
+    "anchors": {
+      "장치": "30-webcam",
+      "카메라--마이크": "30-webcam#connect",
+      "트래킹-품질-고급과-웹캠-공유": "30-webcam#quality",
+      "트래킹": "30-webcam#sources",
+      "트래킹-소스": "30-webcam#sources",
+      "입": "31-microphone#mouth-source",
+      "웹캠-전신과-손가락": "30-webcam#body",
+      "steamvr-연결": "33-trackers#steamvr",
+      "iphone-연결": "32-iphone#connect",
+      "vr-헤드셋-얼굴-추적-vrcft": "34-vr-face#connect",
+      "vmc-연결": "33-trackers#vmc",
+      "다중-vmc-수신기": "33-trackers#vmc-more"
+    }
+  },
+  "07-motion": {
+    "to": "36-tune-body",
+    "anchors": {
+      "동작": "36-tune-body",
+      "얼굴": "35-tune-face",
+      "자동-얼굴-설정": "35-tune-face#auto",
+      "얼굴-조정": "35-tune-face#adjust",
+      "표정이-안-나올-때": "35-tune-face#missing",
+      "눈--시선": "35-tune-face#eyes",
+      "입--표정": "31-microphone#level",
+      "자동-표정": "23-my-expressions#auto",
+      "머리": "36-tune-body#head",
+      "몸": "36-tune-body#body",
+      "손": "36-tune-body#hands",
+      "책상": "37-desk-and-held#desk",
+      "손에-드는-자세-pro": "37-desk-and-held#held",
+      "크기위치손-모양-조정": "37-desk-and-held#fit"
+    }
+  },
+  "08-scene": {
+    "to": "60-scenes",
+    "anchors": {
+      "스튜디오": "60-scenes",
+      "장면": "60-scenes",
+      "아바타-배치": "60-scenes#avatar-place",
+      "여러-아바타-pro": "68-several-avatars#add",
+      "포징-pro": "70-pose",
+      "포즈-라이브러리-pro": "71-pose-library",
+      "모션-시퀀서와-모션-재생기-pro": "72-motion-start",
+      "오브젝트-pro": "63-objects#add",
+      "방": "08-rooms#choose",
+      "dlc-방-팩": "08-rooms#packs",
+      "사고-앱에-등록하기": "08-rooms#packs",
+      "방-받기": "08-rooms#download",
+      "방을-고르면-바뀌는-것": "08-rooms#look",
+      "카메라를-가리는-벽": "08-rooms#walls",
+      "팁": "08-rooms#tips",
+      "카메라-pro": "65-camera#new",
+      "위치-방식": "65-camera#follow",
+      "회전-기준": "65-camera#turn",
+      "시선-방식": "65-camera#aim",
+      "렌즈와-전환": "65-camera#lens",
+      "감독과-멀티뷰": "66-many-cameras#director",
+      "장면-저장": "60-scenes#save",
+      "배경": "61-background#kinds",
+      "조명": "64-lights#add",
+      "위치와-대상": "64-lights#aim",
+      "효과": "08-camera-effects",
+      "포스트-프로세싱": "08-camera-effects#add",
+      "안티에일리어싱": "08-camera-effects#quality",
+      "블룸": "08-camera-effects#light",
+      "색-보정": "08-camera-effects#grading",
+      "비네팅": "08-camera-effects#film",
+      "필름-그레인": "08-camera-effects#film",
+      "색수차": "08-camera-effects#film",
+      "피사계-심도": "08-camera-effects#blur",
+      "모션-블러": "08-camera-effects#blur",
+      "후처리-효과-pro": "08-camera-effects#add",
+      "색톤": "08-camera-effects#grading",
+      "선명하게디더": "08-camera-effects#quality",
+      "블룸-1": "08-camera-effects#light",
+      "아나모픽-플레어": "08-camera-effects#light",
+      "피사계-심도-1": "08-camera-effects#blur",
+      "색수차-1": "08-camera-effects#film",
+      "렌즈-먼지": "08-camera-effects#light",
+      "비네트": "08-camera-effects#film",
+      "야간-시야": "08-camera-effects#film",
+      "블러": "08-camera-effects#blur",
+      "픽셀화": "08-camera-effects#art",
+      "환경-광-차폐-pro": "08-camera-effects#light",
+      "적용-전후-비교": "08-camera-effects#add",
+      "내-표정": "23-my-expressions",
+      "사진-및-녹화": "80-take-photo"
+    }
+  },
+  "09-broadcast": {
+    "to": "50-connect-channels",
+    "anchors": {
+      "방송": "50-connect-channels",
+      "연결": "50-connect-channels#connect",
+      "twitch--치지직--soop-연결": "50-connect-channels#connect",
+      "디스코드-연결": "51-discord-friends",
+      "1-디스코드-앱-추가하기": "51-discord-friends#add-app",
+      "2-채널-연결하기": "51-discord-friends#connect",
+      "3-반응-버튼-올리기": "51-discord-friends#buttons",
+      "디스코드-명령": "51-discord-friends#commands",
+      "웹소켓": "09-node-editor#websocket",
+      "원격-합방": "09-session",
+      "방장-방-열기": "09-session#host",
+      "참가자-들어가기": "09-session#join",
+      "아바타-표시와-자리": "09-session#place",
+      "아바타를-보내기-전": "09-session#before-sending",
+      "연결이-안-될-때": "09-session#trouble",
+      "세션-데이터-안내": "09-session#data",
+      "인터랙션": "09-interactions",
+      "간편-설정": "09-interactions#make",
+      "새-항목-만들기": "09-interactions#make",
+      "예시": "09-interactions#examples",
+      "항목-펼쳐-보기": "09-interactions#rule",
+      "트리거": "09-interactions#triggers",
+      "동작": "09-interactions#actions",
+      "던지기": "09-interactions#throw",
+      "액체": "09-interactions#liquid",
+      "스티커": "09-interactions#sticker",
+      "조명": "09-interactions#light",
+      "쿨다운과-시청자별-제한": "09-interactions#cooldown",
+      "테스트와-문제-확인": "09-interactions#test",
+      "쓰러짐과-일어나기": "09-interactions#fall",
+      "후원-표시": "53-donation-goal#box",
+      "노드-편집기": "09-node-editor",
+      "간편-설정과-무엇이-다른가요": "09-node-editor#when",
+      "편집기-열기": "09-node-editor#open",
+      "노드와-연결": "09-node-editor#nodes",
+      "예시-1만-원-이상-후원에-물-뿌리기": "09-node-editor#example",
+      "간편-설정-항목을-노드-편집기에서-고치면": "09-node-editor#from-rule",
+      "그래프-나누기": "09-node-editor#share",
+      "테스트": "09-interactions#test-card",
+      "basic과-pro": "50-connect-channels#editions"
+    }
+  },
+  "09-output": {
+    "anchors": {
+      "출력": "09-output",
+      "어떤-방식을-쓰면-되나요": "09-output#choose",
+      "송출": "09-output",
+      "출력-이미지": "09-output#picture",
+      "spout2": "41-obs#connect",
+      "ndi": "42-another-pc#connect",
+      "가상-카메라": "43-virtual-camera#connect",
+      "vrchat-osc": "47-send-motion#osc",
+      "화면-공유": "44-discord-share#share",
+      "소스-편집-작업-공간과-레이아웃-프리셋": "46-broadcast-studio",
+      "공유-소리가-안-나올-때": "44-discord-share#sound",
+      "문제가-있을-때": "12-troubleshooting#output"
+    }
+  },
+  "10-settings": {
+    "anchors": {
+      "설정": "10-settings",
+      "일반": "10-settings",
+      "언어와-화면-크기": "10-settings#language",
+      "단축키": "91-hotkeys#hotkeys",
+      "stream-deck": "91-hotkeys#stream-deck",
+      "설정-검색": "05-find-and-undo#search",
+      "창--성능": "10-settings#window",
+      "창": "10-settings#window",
+      "성능": "92-performance",
+      "파일--정보": "93-updates-and-backup",
+      "mcp-내-ai-연결": "94-ai",
+      "라이선스와-진단": "93-updates-and-backup#report",
+      "정보": "10-settings#about",
+      "업데이트": "93-updates-and-backup#update"
+    }
+  },
+  "12-troubleshooting": {
+    "anchors": {
+      "시작과-아바타": "12-troubleshooting#start",
+      "얼굴과-손": "12-troubleshooting#tracking",
+      "obs와-영상-출력": "12-troubleshooting#output",
+      "화면-공유": "12-troubleshooting#share",
+      "원격-합방": "12-troubleshooting#session",
+      "방송-연동이-안-될-때": "12-troubleshooting#broadcast",
+      "화면이-느리거나-흐릴-때": "12-troubleshooting#slow",
+      "해결되지-않으면": "12-troubleshooting#report",
+      "지원-범위": "12-troubleshooting#support"
+    }
+  },
+  "13-license": {
+    "anchors": {
+      "에디션": "13-license#editions",
+      "활성화와-업그레이드": "13-license#activation",
+      "아바타와-소품": "13-license#avatars",
+      "nilotoon-호환-셰이더-mit-오픈소스-기반-독자-구현": "13-license#nilotoon",
+      "오픈소스와-독립성": "13-license#open-source",
+      "실험적-기능": "13-license#experimental",
+      "관련-문서": "13-license#documents"
+    }
+  },
+  "02-avatar-exporter": {
+    "anchors": {
+      "exporter-설치": "02-avatar-exporter#install",
+      "아바타-파일-만들기": "02-avatar-exporter#export",
+      "아바타를-수정했을-때": "02-avatar-exporter#again",
+      "내보내기가-안-될-때": "02-avatar-exporter#trouble"
     }
   },
   "03-launcher-and-library": {
-    "to": "01-getting-started#아바타-라이브러리",
     "anchors": {
-      "시작-화면": "01-getting-started#시작-화면",
-      "시작할-장치-고르기": "01-getting-started#시작할-장치-고르기",
-      "다음-실행에-사용할-아바타": "01-getting-started#다음-실행에-사용할-아바타",
-      "실행-중에-바꾸기": "01-getting-started#실행-중에-바꾸기",
-      "시작이-잘-안-될-때": "01-getting-started#시작이-잘-안-될-때"
+      "시작-화면": "03-launcher-and-library#start-screen",
+      "시작할-장치-고르기": "03-launcher-and-library#start-devices",
+      "다음-실행에-사용할-아바타": "03-launcher-and-library#next-start",
+      "실행-중에-바꾸기": "03-launcher-and-library#switch",
+      "시작이-잘-안-될-때": "02-install#safe-start"
     }
   },
   "04-main-window": {
-    "to": "01-getting-started#메인-화면",
     "anchors": {
-      "왼쪽-메뉴": "01-getting-started#왼쪽-메뉴",
-      "설정-패널-사용하기": "01-getting-started#설정-패널-사용하기",
-      "카메라-도구막대": "01-getting-started#카메라-도구막대",
-      "작업-화면과-송출-화면": "01-getting-started#작업-화면과-송출-화면",
-      "자주-쓰는-조작": "01-getting-started#자주-쓰는-조작"
+      "왼쪽-메뉴": "04-main-window#hotbar",
+      "설정-패널-사용하기": "04-main-window#windows",
+      "카메라-도구막대": "65-camera#bar",
+      "작업-화면과-송출-화면": "09-output#what-is-sent",
+      "자주-쓰는-조작": "05-find-and-undo#shortcuts"
     }
   },
   "08-camera-effects": {
-    "to": "08-scene#효과",
     "anchors": {
-      "포스트-프로세싱": "08-scene#포스트-프로세싱",
-      "안티에일리어싱": "08-scene#안티에일리어싱",
-      "블룸": "08-scene#블룸",
-      "색-보정": "08-scene#색-보정",
-      "비네팅": "08-scene#비네팅",
-      "필름-그레인": "08-scene#필름-그레인",
-      "색수차": "08-scene#색수차",
-      "피사계-심도": "08-scene#피사계-심도",
-      "모션-블러": "08-scene#모션-블러",
-      "후처리-효과-pro": "08-scene#후처리-효과-pro",
-      "색톤": "08-scene#색톤",
-      "선명하게디더": "08-scene#선명하게디더",
-      "블룸-1": "08-scene#블룸-1",
-      "아나모픽-플레어": "08-scene#아나모픽-플레어",
-      "피사계-심도-1": "08-scene#피사계-심도-1",
-      "색수차-1": "08-scene#색수차-1",
-      "렌즈-먼지": "08-scene#렌즈-먼지",
-      "비네트": "08-scene#비네트",
-      "야간-시야": "08-scene#야간-시야",
-      "블러": "08-scene#블러",
-      "픽셀화": "08-scene#픽셀화",
-      "환경-광-차폐-pro": "08-scene#환경-광-차폐-pro",
-      "적용-전후-비교": "08-scene#적용-전후-비교"
+      "포스트-프로세싱": "08-camera-effects#add",
+      "안티에일리어싱": "08-camera-effects#quality",
+      "블룸": "08-camera-effects#light",
+      "색-보정": "08-camera-effects#grading",
+      "비네팅": "08-camera-effects#film",
+      "필름-그레인": "08-camera-effects#film",
+      "색수차": "08-camera-effects#film",
+      "피사계-심도": "08-camera-effects#blur",
+      "모션-블러": "08-camera-effects#blur",
+      "후처리-효과-pro": "08-camera-effects#add",
+      "색톤": "08-camera-effects#grading",
+      "선명하게디더": "08-camera-effects#quality",
+      "블룸-1": "08-camera-effects#light",
+      "아나모픽-플레어": "08-camera-effects#light",
+      "피사계-심도-1": "08-camera-effects#blur",
+      "색수차-1": "08-camera-effects#film",
+      "렌즈-먼지": "08-camera-effects#light",
+      "비네트": "08-camera-effects#film",
+      "야간-시야": "08-camera-effects#film",
+      "블러": "08-camera-effects#blur",
+      "픽셀화": "08-camera-effects#art",
+      "환경-광-차폐-pro": "08-camera-effects#light",
+      "적용-전후-비교": "08-camera-effects#add"
     }
   },
   "08-rooms": {
-    "to": "08-scene#dlc-방-팩",
     "anchors": {
-      "사고-앱에-등록하기": "08-scene#사고-앱에-등록하기",
-      "방-받기": "08-scene#방-받기",
-      "방을-고르면-바뀌는-것": "08-scene#방을-고르면-바뀌는-것",
-      "카메라를-가리는-벽": "08-scene#카메라를-가리는-벽",
-      "팁": "08-scene#팁"
+      "사고-앱에-등록하기": "08-rooms#packs",
+      "방-받기": "08-rooms#download",
+      "방을-고르면-바뀌는-것": "08-rooms#look",
+      "카메라를-가리는-벽": "08-rooms#walls",
+      "팁": "08-rooms#tips"
     }
   },
   "09-interactions": {
-    "to": "09-broadcast#간편-설정",
     "anchors": {
-      "새-항목-만들기": "09-broadcast#새-항목-만들기",
-      "예시": "09-broadcast#예시",
-      "항목-펼쳐-보기": "09-broadcast#항목-펼쳐-보기",
-      "트리거": "09-broadcast#트리거",
-      "동작": "09-broadcast#동작",
-      "쿨다운과-시청자별-제한": "09-broadcast#쿨다운과-시청자별-제한",
-      "테스트와-문제-확인": "09-broadcast#테스트와-문제-확인"
+      "새-항목-만들기": "09-interactions#make",
+      "예시": "09-interactions#examples",
+      "항목-펼쳐-보기": "09-interactions#rule",
+      "트리거": "09-interactions#triggers",
+      "동작": "09-interactions#actions",
+      "쿨다운과-시청자별-제한": "09-interactions#cooldown",
+      "테스트와-문제-확인": "09-interactions#test"
     }
   },
   "09-node-editor": {
-    "to": "09-broadcast#노드-편집기",
     "anchors": {
-      "간편-설정과-무엇이-다른가요": "09-broadcast#간편-설정과-무엇이-다른가요",
-      "편집기-열기": "09-broadcast#편집기-열기",
-      "노드와-연결": "09-broadcast#노드와-연결",
-      "예시-1만-원-이상-후원에-물-뿌리기": "09-broadcast#예시-1만-원-이상-후원에-물-뿌리기",
-      "간편-설정-항목을-노드-편집기에서-고치면": "09-broadcast#간편-설정-항목을-노드-편집기에서-고치면",
-      "그래프-나누기": "09-broadcast#그래프-나누기"
+      "간편-설정과-무엇이-다른가요": "09-node-editor#when",
+      "편집기-열기": "09-node-editor#open",
+      "노드와-연결": "09-node-editor#nodes",
+      "예시-1만-원-이상-후원에-물-뿌리기": "09-node-editor#example",
+      "간편-설정-항목을-노드-편집기에서-고치면": "09-node-editor#from-rule",
+      "그래프-나누기": "09-node-editor#share"
     }
   },
   "09-reactions": {
-    "to": "09-broadcast#던지기",
+    "to": "09-interactions#throw",
     "anchors": {
-      "던지기": "09-broadcast#던지기",
-      "액체": "09-broadcast#액체",
-      "스티커": "09-broadcast#스티커",
-      "조명": "09-broadcast#조명",
-      "쓰러짐과-일어나기": "09-broadcast#쓰러짐과-일어나기",
-      "후원-표시": "09-broadcast#후원-표시",
-      "테스트": "09-broadcast#테스트"
+      "던지기": "09-interactions#throw",
+      "액체": "09-interactions#liquid",
+      "스티커": "09-interactions#sticker",
+      "조명": "09-interactions#light",
+      "쓰러짐과-일어나기": "09-interactions#fall",
+      "후원-표시": "53-donation-goal#box",
+      "테스트": "09-interactions#test-card"
     }
   },
   "09-session": {
-    "to": "09-broadcast#원격-합방",
     "anchors": {
-      "방장-방-열기": "09-broadcast#방장-방-열기",
-      "참가자-들어가기": "09-broadcast#참가자-들어가기",
-      "아바타-표시와-자리": "09-broadcast#아바타-표시와-자리",
-      "아바타를-보내기-전": "09-broadcast#아바타를-보내기-전",
-      "연결이-안-될-때": "09-broadcast#연결이-안-될-때",
-      "세션-데이터-안내": "09-broadcast#세션-데이터-안내"
+      "방장-방-열기": "09-session#host",
+      "참가자-들어가기": "09-session#join",
+      "아바타-표시와-자리": "09-session#place",
+      "아바타를-보내기-전": "09-session#before-sending",
+      "연결이-안-될-때": "09-session#trouble",
+      "세션-데이터-안내": "09-session#data"
     }
   },
   "11-pro-features": {
-    "to": "08-scene#포징-pro",
+    "to": "70-pose",
     "anchors": {
-      "포징": "08-scene#포징-pro",
-      "자세별-추적": "05-avatar-menu#자세별-추적",
-      "기본-자세와-대기-자세": "05-avatar-menu#기본-자세와-대기-자세",
-      "포즈-라이브러리": "08-scene#포즈-라이브러리-pro",
-      "오브젝트": "08-scene#오브젝트-pro",
-      "내-표정": "05-avatar-menu#내-표정",
-      "자동-표정": "07-motion#자동-표정"
+      "포징": "70-pose",
+      "자세별-추적": "05-avatar-menu#pose-tracking",
+      "기본-자세와-대기-자세": "05-avatar-menu#default-pose",
+      "포즈-라이브러리": "71-pose-library",
+      "오브젝트": "63-objects#add",
+      "내-표정": "23-my-expressions",
+      "자동-표정": "23-my-expressions#auto"
     }
   }
 }
