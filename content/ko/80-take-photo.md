@@ -2,7 +2,7 @@
 where: 촬영
 icon: Photo
 keywords: 스크린샷 캡처 4K 8K 투명 PNG 타이머 연속 파노라마 360 서명 저장 폴더
-related: 82-edit-photo, 70-pose, 81-record
+related: 70-pose, 81-record, 65-camera
 ---
 # 사진 찍기
 
@@ -45,7 +45,7 @@ related: 82-edit-photo, 70-pose, 81-record
 
 ## 찍은 사진 보기 {pro} {#gallery}
 
-「저장한 사진」에서 사진을 누르면 크게 보입니다. 자르고 돌리거나, 「편집」으로 [색과 빛을 고칩니다](82-edit-photo.md).
+「저장한 사진」에서 사진을 누르면 크게 보입니다. 여기서 자르고 돌릴 수 있습니다.
 
 ## 잘 안될 때 {#trouble}
 

@@ -2,7 +2,7 @@
 where: 효과
 icon: Effects
 keywords: 포스트 프로세싱 필터 색보정 블룸 아웃포커싱 심도 비네트 그레인 LUT 안티에일리어싱 보정 뽀샤시
-related: 64-lights, 65-camera, 82-edit-photo
+related: 64-lights, 65-camera, 80-take-photo
 ---
 # 화면 효과 넣기
 
