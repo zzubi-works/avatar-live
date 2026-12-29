@@ -31,6 +31,14 @@ uv run --no-project --with markdown --with pillow python build.py --preview  # .
 A picture is `name.webp`, or `name-<lang>.webp` where the app's screen is in that language; a film is `name.mp4` with `name.av1.mp4`
 and its still `name.webp`. `tools/import_media.py` makes all of them from the originals. App screens must be captured in each language.
 
+## The homepage before the guide
+
+```
+python tools/home_first.py                   # after build.py: the public site (origin/main) with only its four homepages exchanged, in .local/home-first/docs
+```
+
+It stops when any other public file would change. While 5.1 is not out, photo and video editing say "Coming soon" (`CHAPTERS` in `sitebuild/home.py`).
+
 ## Checks
 
 ```
