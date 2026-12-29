@@ -156,14 +156,22 @@
 .card-show :is(img, video, .film, .turn, .turn > div) { width: 100%; height: 100%; object-fit: cover; }
 .card-show video.black { mix-blend-mode: lighten; -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent); }
 .card.slim video { object-position: 50% 0; }
-.card.whole-film { width: calc(var(--h) * 16 / 9); } /* a frame is the subject: its edges stay */
-.whole-film .card-show video { object-fit: contain; }
+/* A card whose pictures run past in three rows (site.js adds .running and .seen). A row goes from one end to the other and back, so no picture is there twice. */
+.wall { --gap: 8px; --tile: calc((var(--h) - 2 * var(--gap)) / 3); display: grid; align-content: center; gap: var(--gap); height: 100%; container-type: inline-size; background: #000; }
+.wall .row { display: flex; gap: var(--gap); width: max-content; animation: run calc(var(--n) * 6s) linear infinite alternate paused; }
+.wall .row:nth-child(2) { animation-direction: alternate-reverse; }
+.running .wall.seen .row { animation-play-state: running; }
+.card-show .wall :is(img, video) { flex: none; width: auto; height: var(--tile); aspect-ratio: 4 / 3; border-radius: 10px; background: #1a1a1d; }
+.card-show .wall-frames :is(img, video) { aspect-ratio: 16 / 9; }
+@keyframes run { to { transform: translateX(calc(100cqw - 100%)); } }
 .card h3 { margin-top: 18px; font-size: 19px; line-height: 1.38; letter-spacing: -.016em; text-wrap: pretty; }
 .card .label { justify-content: flex-start; margin-top: 20px; color: #a1a1a6; font-size: 15px; }
 .card .label + h3 { margin-top: 6px; font-size: 21px; }
 .card h3 + p { margin-top: 8px; max-width: 560px; color: #a1a1a6; font-size: 15px; }
 .shelf-nav { display: flex; justify-content: flex-end; gap: 12px; margin-top: 20px; padding: 0 var(--side); }
 .shelf-nav button { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #2c2c2e; font-size: 20px; transition: background .2s, opacity .2s; }
+.shelf-nav .shelf-stop { margin-right: 8px; }
+.shelf-stop .i { fill: currentColor; stroke: none; }
 .shelf-nav button:hover { background: #424245; }
 .shelf-nav button:disabled { opacity: .35; cursor: default; background: #2c2c2e; }
 .shelf.whole .shelf-nav { display: none; }
@@ -363,8 +371,10 @@
   .window.down { margin: 0 calc(50% - 50vw); }
   .shelf-in { gap: 14px; }
   .card { --h: 74vw; }
-  .card:is(.wide, .whole-film) { width: 86vw; }
-  .whole-film .card-show { height: auto; aspect-ratio: 16 / 9; } .card.slim { width: 70vw; }
+  .card.wide { width: 86vw; }
+  .card.slim { width: 70vw; }
+  .wall { --gap: 6px; }
+  .card-show .wall :is(img, video) { border-radius: 7px; }
   .card-show { border-radius: 20px; }
   .window img { width: 150%; max-width: none; }
   .window { width: 100vw; margin: 0 calc(50% - 50vw); padding-left: var(--gutter); overflow: hidden; }

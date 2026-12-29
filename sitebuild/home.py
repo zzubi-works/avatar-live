@@ -10,6 +10,17 @@ SHOP = "https://curiousbobby.booth.pm/"
 CHAPTERS = [("convert", "App", ()), ("outfit", "Avatar", ("pro", "beta")), ("tracking", "Input", ()), ("output", "Output", ()), ("light", "Lights", ("pro",)),
             ("react", "Broadcast", ("pro", "beta")), ("photo", "PhotoEditor", ("pro",)), ("motion", "Sequencer", ("pro",)), ("video", "VideoEditor", ("soon",)), ("ai", "Settings", ())]
 EDITORS = ("photo", "motion", "video")
+# What runs through a DLC card (assets/home/tiles/, made by tools/make_tiles.py from the products' own pictures): three rows, so that the number in the title can be seen.
+# The middle row runs the other way and shows its end first. Only what is sold: 28 of the 32 rooms (19 of the packs, 2 of the Christmas studio, 11 in 2D), all 17 reactions, all 46 frames.
+WALLS = {
+    "rooms": ("classroom-01 living 2d-gaming night-club 2d-strawberry nature-islands 2d-library japan-alley-night sewers-main 2d-bedroom",
+              "attic 2d-party classroom-02-night modern-school-gym 2d-lofi coworking-office 2d-xmas school-pool 2d-sakura",
+              "japan-alley 2d-green showroom-gallery 2d-radio classroom-01-evening sewers-corridor 2d-attic japan-apartment classroom-02"),
+    "reactions": ("petting hammer breath-heart snow-pile name-gift toss", "bubble name-letters sleepy heart-balloon claw freeze", "name-jar friend heartbeat name-note name-stamp"),
+    "frames": ("1-04 3-07 2-03 5-02 6-04 4-08 1-08 2-07 3-06 5-07 6-05 4-02 1-05 2-10 5-04 6-08",
+               "3-05 1-09 6-02 2-04 4-06 1-07 5-06 3-03 2-06 6-07 4-05 1-03 2-11 4-04 5-05",
+               "2-05 6-09 1-02 4-07 3-02 5-03 6-03 1-06 2-08 4-03 6-06 1-10 2-02 3-04 2-09"),
+}
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
 ON_BLACK = {"H-07", "H-18", "H-30"}  # films of an avatar alone on the black stage; the others are the owner's scenes and fill the window. Take a name out when its new film comes in
 HERO = os.environ.get("SITE_HERO", "H-01")  # another film for the first screen, to put two versions side by side
@@ -179,12 +190,21 @@ class Page:
             all_.insert(first, ("editors", '<div class="editors">%s</div>' % "".join(editors)))
         return "".join(h for _, h in all_)
 
+    def wall(self, name, alt):
+        """Three rows of small pictures that run slowly past; a tile with a film moves by itself. site.js starts it, and stands still with reduced motion."""
+        def tile(n):
+            rel = "home/tiles/%s/%s" % (name, n)
+            return video(rel, "", self.lang) if has(rel + ".mp4") else img(rel + ".webp")
+        return '<div class="wall wall-%s" role="img" aria-label="%s">%s</div>' % (name, esc(alt), "".join('<div class="row" style="--n:%d">%s</div>' % (len(r.split()), "".join(map(tile, r.split()))) for r in WALLS[name]))
+
     def dlc(self):
         d = self.t["dlc"]
         cards = []
-        for c, kind in zip(d["cards"], ("wide", "slim", "slim", "wide whole-film")):
+        for c, kind in zip(d["cards"], ("wide",) * 4):
             stem = "dlc-" + c["id"]
-            if pick("home", stem, self.lang, ".mp4"):
+            if c["id"] in WALLS:
+                show = self.wall(c["id"], c["alt"])
+            elif pick("home", stem, self.lang, ".mp4"):
                 show = self.film(stem, c["alt"])
             else:
                 names = [n for n in ("%s-%d" % (stem, i) for i in range(1, 9)) if self.there(n)]
