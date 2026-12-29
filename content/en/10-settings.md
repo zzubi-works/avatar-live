@@ -25,6 +25,7 @@ Change these under “UI” in Settings.
 - “Size”: The size of text and buttons. You can also change it with [[Ctrl+=]] and [[Ctrl+-]].
 - “Hotbar position”: Left, bottom, or right.
 - “Transparency effects”: Turn this off so nothing shows through windows.
+- “Camera bar”: You can keep the bar faint and make it clear only when the pointer is over it.
 
 ![Light theme](img/g-241.png) ![Dark theme](img/g-242.png)
 

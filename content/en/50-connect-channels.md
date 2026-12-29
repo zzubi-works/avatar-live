@@ -40,7 +40,7 @@ Douyin can't be used yet.
 
 - Toonation: Copy the key from the address of your Toonation alert widget, paste it into “Alert key”, and click “Save”.
 - YouTube: If “Sign in with Google” doesn't work, you can enter an “API key” instead. In “Video”, enter the address of the video you're streaming. YouTube limits how much can be checked in a day, so a long stream may stop receiving chat and donations.
-- Bilibili: Choose web danmaku and enter your room number or address.
+- Bilibili: Choose web danmaku and enter your room number or address. If nicknames appear hidden, also enter “Cookie”. To use the official Open Live, you need all of the access key ID, secret, app ID, and identity code.
 
 ## What each edition can do {#editions}
 

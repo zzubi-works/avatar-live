@@ -31,6 +31,19 @@ Your hotkeys work even when a game is in front or the app is hidden in the syste
 
 If a key is also used in your game, both react. Adding [[Ctrl]] or [[Alt]] makes overlaps less likely.
 
+## Useful while streaming {#streaming}
+
+Choose these under “Add a hotkey”. You can also put them on the hotbar and a Stream Deck.
+
+| Choose | What it does |
+|---|---|
+| “Output on/off” | Turns [places you send to](09-output.md) on and off, such as OBS, the virtual camera, or recording. “Go live” asks first whether to start. |
+| “Screen share on/off” | Turns Discord screen sharing on and off. |
+| “Switch composition” | Changes to a screen you saved in [Broadcast studio](46-broadcast-studio.md#switch). |
+| “Cover the shared screen on/off” | Covers the screen your viewers see. |
+| “Save the last moments” | Keeps [the moment that just passed](45-go-live.md#replay) as a video. |
+| “Mute the broadcast mic” | Turns off the microphone that goes out on your stream. |
+
 ## Stream Deck {#stream-deck}
 
 1. Turn on “Stream Deck” and click “Install plugin”.
@@ -52,6 +65,7 @@ These work while Avatar Live is in front.
 | [[Ctrl+F]] | Search for a feature |
 | [[Ctrl+1]] [[Ctrl+2]] [[Ctrl+3]] | Face, upper body, full body |
 | [[Ctrl+4]] to [[Ctrl+9]] | Saved framings |
+| [[F]] | Return the center the camera orbits to your avatar |
 | [[Ctrl+S]] | Save the scene |
 | [[Ctrl+Z]] / [[Ctrl+Y]] | Undo, redo |
 | [[Ctrl+W]] | Close the window in front |

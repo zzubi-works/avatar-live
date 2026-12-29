@@ -42,6 +42,8 @@ To react when your heart rate goes over a number, turn on “Heart rate rises”
 
 To move the avatar's mouth while it reads, turn on lip sync. Put words you don't want read in the blocked words.
 
+Click “Skip” to pass over what's being read, or “Stop all” to stop everything, including what's waiting.
+
 ## If something goes wrong {#trouble}
 
 - Your words aren't recognized: If you see “The microphone is off”, click “Turn on the microphone”.

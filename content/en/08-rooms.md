@@ -18,7 +18,7 @@ The built-in rooms and your own rooms are for {pro}. Room packs {dlc} sold separ
 
     ![Choosing a room](img/g-165.png)
 
-To leave the room, click “None”. If the placement is off, adjust the rotation, position, and size below.
+To leave the room, click “None”. If the placement is off, adjust the rotation, position, and size below. In a large room, you can choose another spot under “Where the avatar stands”.
 
 ## Register a room pack you bought {#packs}
 
@@ -40,6 +40,7 @@ When you open a room, lights and sky that suit it come with it.
 
 - Room lamps: Turn them on or off and change brightness under “Scene lights” in {icon:Lights} Lights. You can also choose whether they light your avatar.
 - “Room look”: Turns the glow, shade, and reflections in the pack on or off.
+- “Effects”: Turns the room's own movement on and off, such as the fire in the fireplace, twinkling light bulbs, or snow outside the window.
 
 ![A room with the lamps off and on](video/g-166.mp4)
 
@@ -57,6 +58,10 @@ Turn on “Hide what blocks the camera”. Only walls between the camera and you
 
 To go back to the start, click “Put the room back”. Some rooms don't let you move furniture.
 
+If something is hard to click on the screen, find it by name in “Pieces”. You can also turn hidden things back on here.
+
+To change the color of walls, floors, and furniture, open “Colors” under “Room” and click the part to change.
+
 ## Sit at a streaming desk {#desk}
 
 In rooms with a streaming desk, you can sit in the chair. Turn on “Sitting” under “Posing” in {icon:Studio} Scene. If your hands don't match the desk, adjust “Desk height”. Set what shows on the monitor, such as chat or a screen, under “Panel screen”.
@@ -69,5 +74,4 @@ Click `+` next to “Pack” and choose a `.fbx`, `.glb`, `.gltf`, or `.vprop` f
 
 - A room you bought doesn't show: Check that you registered the order number. It appears in the list only after you register.
 - A room takes a long time to open: Large rooms such as the alley take a while the first time.
-- You see “Restart in Built-in mode”: That room opens in Built-in mode. Click it, and the app restarts and opens the room.
 - A download stops: Check your storage space and internet, then click again. What you already downloaded is kept.

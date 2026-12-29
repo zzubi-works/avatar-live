@@ -14,12 +14,12 @@ related: 41-obs, 44-discord-share, 45-go-live
 
 | 想做的事 | 选什么 |
 |---|---|
-| 把角色放进 OBS 画面 | [“直播软件”](41-obs.md) |
+| 把角色放进 OBS 画面 | [“OBS”](41-obs.md) |
 | 不用 OBS，在 CHZZK、SOOP、YouTube、Twitch、Kick 直播 | [“直接开播”](45-go-live.md) |
-| 给 Discord 好友同时看游戏和角色 | [“Discord 屏幕共享”](44-discord-share.md) |
+| 给 Discord 好友同时看游戏和角色 | [“Discord”](44-discord-share.md) |
 | 当作 Discord 或 Zoom 的摄像头 | [“虚拟摄像头”](43-virtual-camera.md) |
 | 把画面送到另一台电脑 | [“NDI®”](42-another-pc.md) |
-| 把直播画面存成视频 | [“直播画面录制”](81-record.md) {pro} |
+| 把直播画面存成视频 | [“直播录制”](81-record.md) {pro} |
 
 ![输出窗口里的发送到](img/g-090.png#3x4)
 
@@ -41,10 +41,10 @@ related: 41-obs, 44-discord-share, 45-go-live
 
 | 画面 | 看到的内容 | 用在哪里 |
 |---|---|---|
-| “我的画面” | 应用里看到的角色和房间 | 直播软件、虚拟摄像头、NDI® |
+| “我的画面” | 应用里看到的角色和房间 | OBS、虚拟摄像头、NDI® |
 | “直播画面” | 在游戏上叠放了角色、文字和图片的画面 | Discord 屏幕共享、直接开播、直播画面录制 |
 
-直播软件、虚拟摄像头和 NDI® 的设置窗口里也可以选“直播画面”。直播画面在[直播工作室](46-broadcast-studio.md)里布置。
+OBS、虚拟摄像头和 NDI® 的设置窗口里也可以选“直播画面”。直播画面在[直播工作室](46-broadcast-studio.md)里布置。
 
 > ℹ️ 如果放了多台摄像机并用于直播，送出的是[正在播出的摄像机](66-many-cameras.md)画面，而不是我的画面。
 

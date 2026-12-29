@@ -23,7 +23,7 @@ In video calls, show your avatar as your camera instead of your face.
 
 The picture goes out at 30 frames per second. The camera has no transparent background, so choose a room or a [background](61-background.md).
 
-If left and right look reversed, turn on “Flip horizontal”. Call programs sometimes mirror the picture only for you, so first ask the other person how it looks.
+If left and right look reversed, turn on “Mirror the image”. Call programs sometimes mirror the picture only for you, so first ask the other person how it looks.
 
 ## Split into several cameras {pro} {#more}
 

@@ -35,10 +35,9 @@ It reacts to donations of 1,000 KRW or more. “Bigger with the amount” throws
 
 Reactions sold separately, such as the toy hammer and the head pat, work once you [register your order number](08-rooms.md#packs). You need {pro} to set them off with donations or chat.
 
-1. [Make a rule](#make) with `+` next to “Simple setup”.
-2. Open the rule you made and change “Action” to “Live Reactions”.
-3. Under “Reaction”, choose the one you want, such as the toy hammer or the head pat.
-4. Click `▶` to try it.
+1. Under “Live Reactions” in “Simple setup”, click the picture of the reaction you want. This makes a rule that plays it for a donation of KRW 1,000 or more.
+2. To change the amount or have chat trigger it, [open the rule and edit it](#make).
+3. Click `▶` to try it.
 
 To do it with nodes, see [Use reactions in the node editor](09-node-editor.md#reactions).
 
@@ -113,7 +112,7 @@ Choose which light to change, and its color, brightness, or preset. You can also
 
 ### Keep it from happening too often {#cooldown}
 
-Turn on “Wait for each viewer” so the same person has to wait the set time before the reaction happens again. Always turn it on for rules that react to chat. “Cooldown” lets it happen only once during the set time, no matter who sent it.
+Turn on “Cooldown per viewer” so the same person has to wait the set time before the reaction happens again. Always turn it on for rules that react to chat. “Cooldown” lets it happen only once during the set time, no matter who sent it.
 
 ## Fall down and get up {#fall}
 

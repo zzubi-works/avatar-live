@@ -121,7 +121,7 @@ Unityプロジェクトでその部分のマテリアルとシェーダーを確
 
 <details markdown="1"><summary>一覧にAvatar Liveがない</summary>
 
-{icon:Output} 出力の「Discordの画面共有」で「共有を開始」をクリックしてから、Discordのアプリケーション欄でAvatar Live Share Outputを探します。
+{icon:Output} 出力の「Discord」で「共有を開始」をクリックしてから、Discordのアプリケーション欄でAvatar Live Share Outputを探します。
 
 </details>
 

@@ -30,6 +30,8 @@ Use expressions saved as `.anim` files as they are. Click “Import .anim” and
 
 To move an expression you made to another avatar, right-click it, save it with “Export .anim…”, and import it on the other avatar. If the two avatars have different blendshape names, some may not move. The setting that turns off blinking isn't saved in the file, so turn it on again after you import.
 
+If your VRM avatar has expressions of its own, the same menu shows “Import all VRM expressions”. Click it to turn them all into your expressions.
+
 ## Change expression when you smile {#auto}
 
 1. Open {icon:Motion} Motion in the hotbar and turn on “Automatic expressions”.
@@ -40,6 +42,17 @@ To move an expression you made to another avatar, right-click it, save it with �
     ![Automatic expressions](img/g-027.png#3x4)
 
 If the expression flickers, raise “Show at least” under “Timing”.
+
+## More settings for each expression {#details}
+
+Set these in the folded sections on the screen where you make an expression.
+
+| Section | What you set |
+|---|---|
+| “Layer, transition & tracking mask” | How long it takes to turn on and off. When two expressions overlap, the one with the higher “Layer priority” shows. |
+| “Material & GameObject targets” | Colors and pictures to change, and things to show or hide, while the expression is on |
+| “Shape key limits between keys” | Other shape keys to reduce when one shape key grows. This keeps a face from getting squashed where they overlap. |
+| “Turn on by conditions” | The conditions that turn the expression on by itself. Turn on “Enable compound trigger”, then set the shape key and “Threshold”. |
 
 ## Create face movement for avatars without it {beta} {#generate}
 

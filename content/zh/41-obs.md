@@ -1,5 +1,5 @@
 ---
-where: 输出 › 直播软件
+where: 输出 › OBS
 icon: Output
 keywords: OBS Spout2 透明 插件 Streamlabs 色度键 绿幕 推流软件
 related: 09-output, 66-many-cameras, 46-broadcast-studio
@@ -12,7 +12,7 @@ related: 09-output, 66-many-cameras, 46-broadcast-studio
 
 只需做一次。OBS 和 Avatar Live 要在同一台电脑上。
 
-1. 在快捷栏打开 {icon:Output} 输出，点按“直播软件”。
+1. 在快捷栏打开 {icon:Output} 输出，点按“OBS”。
 
     ![OBS 设置窗口](img/g-095.png)
 
@@ -26,7 +26,7 @@ related: 09-output, 66-many-cameras, 46-broadcast-studio
 
 7. 在发送端名称里选 Avatar Live。OBS 里就会出现角色。
 
-之后只要打开“直播软件”的圆点即可。
+以后只要打开“OBS”的圆圈开关即可。
 
 ## 透明叠加 {#alpha}
 
@@ -51,7 +51,7 @@ related: 09-output, 66-many-cameras, 46-broadcast-studio
 ## 出问题时 {#trouble}
 
 - 来源列表里没有 Spout2 Capture：安装插件后，完全退出 OBS 再打开。
-- 发送端名称里没有 Avatar Live：确认在应用里点了“完成了”，并且“直播软件”的圆点是打开的。
+- 发送端名称里没有 Avatar Live：确认在应用里点按过“完成了”，并且“OBS”的圆圈开关是打开的。
 - 改过“发送端名称”后不显示了：在 OBS 里重新选择新名称。
 
 Spout2 的使用条款见 [Spout2 声明](13-license.md#spout2)。

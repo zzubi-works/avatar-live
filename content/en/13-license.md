@@ -21,6 +21,7 @@ Usage rights for Avatar Live itself, third-party tools, and your avatars or prop
 | Watermark | Shown | None |
 | Held controller poses (9 controller types) | — | Supported |
 | Posing, Pose library, Motion Sequencer, Motion Player | — | Supported |
+| Photo editor and Video editor | — | Supported |
 | Dressing, colors, body shape (beta) | — | Supported |
 | Objects and extra screen-share sources (including images and text) | — | Supported |
 | Multiple avatars and Studio cameras | — | Supported |

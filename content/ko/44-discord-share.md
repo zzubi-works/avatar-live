@@ -1,5 +1,5 @@
 ---
-where: 출력 › 디스코드 화면 공유
+where: 출력 › 디스코드
 icon: Output
 keywords: 화면공유 게임 소리 VB-CABLE 고라이브 디코
 related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
@@ -10,7 +10,7 @@ related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
 
 ## 공유하기 {#share}
 
-1. 핫바에서 {icon:Output} 출력을 열고 「디스코드 화면 공유」를 누릅니다.
+1. 핫바에서 {icon:Output} 출력을 열고 「디스코드」를 누릅니다.
 
     ![디스코드 설정 창](img/g-102.png)
 

@@ -24,13 +24,17 @@ Draw on your stream screen, add stickers, and let petals fall. You need Live Dec
 
     ![Drawing on the avatar's cheek](video/g-194.mp4)
 
+- “Symmetry”: Draws the same thing on the other side too.
+- “Hold motion while drawing”: Your avatar stays still while you draw on the 3D character.
+- “Text stamp”: Type some text and click the screen to stamp it there.
+
 ## Add stickers {#sticker}
 
 1. Choose “Stickers” and drag a picture onto the screen.
 2. Drag a corner to change its size and angle.
 3. In the bar that appears nearby, choose where it sticks. Stuck to your avatar, it moves with it.
 
-Add your own pictures with “Add” under “My picture”. Animated GIFs work too.
+Add your own pictures with “Add” under “My picture”. Animated GIFs work too. Open “Details” on the sticker's bar to set an outline, a shadow, and a time after which it disappears by itself.
 
 ## Let petals and snow fall {#particles}
 
@@ -41,6 +45,12 @@ Click a picture under “Particles”. You can combine up to four. Change the de
 ## Add a frame {#frame}
 
 Under “Frame”, choose a border, an instant photo, or a photocard. For frames with text, change the words under “Frame details”.
+
+Make four-cut photos and photo cards by putting photos in the boxes.
+
+1. Click “Add photo” in a box, or drag a photo onto it.
+2. Drag to move it, and use the wheel to set the size.
+3. Click “Save PNG”. It's saved in your Pictures folder.
 
 Moving frames {dlc} are sold separately for each theme. You can use them without Live Deco.
 
@@ -54,6 +64,7 @@ Use the button at the top of the window to choose whether it shows in the stream
 
 ## If something goes wrong {#trouble}
 
+- You can't draw on the character: You can't draw on the room or on empty space. On a screen that shows several cameras, make one of them large first, then draw.
 - It doesn't show in the stream: Check that the button at the top of the window isn't set to “Only in My view”.
 - The pictures are blank: They haven't been downloaded yet. Get them under “Add-ons” in {icon:Settings} Settings.
 - You want to clear everything at once: Hide everything from the menu of “Decorations”.

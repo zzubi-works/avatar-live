@@ -16,7 +16,7 @@ When you type, your avatar types. When you press your gamepad, your avatar's fin
 
     ![Hands following the keyboard and mouse](video/g-063.mp4)
 
-If the height or distance of the hands is off, adjust “Desk height” and “Hand spacing” under “Hand default pose”. If the movement is too big or too small, choose under “Typing style · limits”. If you use the mouse with your left hand, change it under “Mouse motion”.
+If the height or distance of the hands is off, adjust “Desk height” and “Hand spacing” under “Hand default pose”. If the movement is too big or too small, choose under “Typing style · limits”. If you use the mouse with your left hand, change it under “Mouse motion”. You can save the shape of the hand holding the mouse under “Own mouse pose” in the same place.
 
 ## Hold a gamepad and other objects {pro} {#held}
 

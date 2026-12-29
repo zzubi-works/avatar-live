@@ -3,7 +3,7 @@ where: Capture
 icon: Photo
 edition: pro
 keywords: record video mp4 GIF animated APNG vertical Shorts Reels TikTok music lyrics karaoke camcorder
-related: 80-take-photo, 45-go-live, 74-motion-play
+related: 80-take-photo, 84-edit-video, 74-motion-play
 ---
 # Record videos and animations
 
@@ -17,7 +17,17 @@ Record your avatar directly, without OBS. You can make vertical videos and anima
 
     ![Studio recording](img/g-222.png#3x4)
 
-“Studio recording” captures only your avatar and room. To record the stream screen with your game and avatar together, use “Broadcast recording”.
+“Studio recording” captures only your avatar and room. To include your game too, use broadcast recording, described below.
+
+## Record with your game {#broadcast}
+
+Record the screen you made in [Broadcast studio](46-broadcast-studio.md) just as it is.
+
+1. In Broadcast studio, choose a game or monitor and place your avatar.
+2. In {icon:Photo} Capture, open “Broadcast recording”.
+3. Click “Record”. Click it again to stop and save.
+
+For a sharper result, raise “Quality” under “Recording settings”. Click “Capture shared screen” to save the same screen as a photo.
 
 ## Add sound {#sound}
 
@@ -30,6 +40,18 @@ Turn on your microphone and app sound under “Recording sound”. Set this befo
 3. Under “Look”, choose a frame such as a phone or camcorder. It's optional.
 
     ![A vertical video](video/g-223.mp4#3x4)
+
+### Lines for framing {#grid}
+
+Choose “My view” under “Grid” in “Camera screen” to see lines that split the screen into thirds. Only you see them.
+
+### Shoot like the real thing {#shoot}
+
+Choose a camcorder or phone under “Look” to get “Shooting controls”.
+
+- “REC look”: Shows a red dot and “Timecode” as if you were recording. You can click the numbers to type a start time. Start the actual recording separately.
+- “Filter” and “Exposure”: Change the color and brightness of the screen.
+- Zoom, “Flash”, and “Night mode”: Give the feel of handling a camera.
 
 ## Make an animation {#gif}
 
@@ -47,6 +69,6 @@ If the lyrics are late or early, adjust “Offset”.
 
 ## If something goes wrong {#trouble}
 
-- Recording doesn't start: Check the free space on the drive you save to. Windows N editions need the Media Feature Pack.
+- Recording doesn't start: Read the reason shown on screen. Usually the drive you save to has no space. It may also ask you to update your graphics driver. Windows N editions need the Media Feature Pack.
 - There's no sound: Check that “Recording sound” was on.
 - It stutters: Lower from 1080p60 to 1080p30. Dance videos made in the [Motion Sequencer](74-motion-play.md#video) don't stutter.

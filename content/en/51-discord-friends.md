@@ -42,6 +42,19 @@ Change the buttons' names and emoji under “Discord” in the app. You can make
 
 You can also give a button a “Value”. To react bigger to a bigger value, enter that value in the minimum and maximum of the rule.
 
+## Run point games {#games}
+
+Each friend starts with points. They get more as time passes or when they check in, and spend them to send reactions or play games. Open games under “Point games” in “Discord”.
+
+| Game | How to play |
+|---|---|
+| “Hit guess” | Friends bet on where the next thing thrown will hit. |
+| “Face guess” | Friends guess your avatar's expression. |
+| “Boss fight” | Friends fight a boss together. |
+| “Prediction” | Write the “Question”, write the answers to choose from separated by `|`, and click “Open the prediction”. After “Close the bets”, choose the right answer. |
+
+You can turn each game on or off, and set the highest bet and the number of plays a day. Click “New season” to put everyone back to the starting points. To let a friend run games too, enter that friend's Discord user ID in “Host IDs”.
+
 ## All the commands {#commands}
 
 | Command | What it does |

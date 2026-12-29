@@ -26,7 +26,7 @@ Moving My view doesn't change the stream. So you can set up the next shot while 
 
 ### Set how it changes {#blend}
 
-Choose under “Coming in” in the camera's settings. “Cut” changes at once, and “Crossfade” blends the two pictures. Set the length with “Blend time”. You can change them all at once under “Every camera coming in”.
+Choose under “Transition” in the camera's settings. “Cut” changes at once, and “Crossfade” blends the two pictures. Set the length with “Transition time”. You can change them all at once under “Transition for every camera”.
 
 ### See them all {#multiview}
 
@@ -46,6 +46,10 @@ To set it up yourself, do this.
 
 When the current camera's animation ends, it moves to the next camera. A tag with a higher weight comes up more often.
 
+### Make one camera move {#animate}
+
+Turn on “Animation” in the camera's settings, and choose the position or field of view under “Moving values”. It moves from the start value to the end value over the time you set. You also choose whether it goes once or back and forth.
+
 ## Split the screen {#split}
 
 1. Turn on “Split Screen”.
@@ -55,7 +59,9 @@ When the current camera's animation ends, it moves to the next camera. A tag wit
 
     ![A split screen](img/g-185.png)
 
-Drag the line between boxes to change their width. You can have up to 4 boxes. Save a layout you like under “More settings”.
+Drag the line between boxes to change their width. You can have up to 4 boxes. Save a layout you like under “More settings”. You can save up to six.
+
+To have saved layouts or cameras change by themselves, turn on “Auto Play” under “Take turns”. They can appear in order, on repeat, or shuffled.
 
 ## Send each camera separately {#send}
 

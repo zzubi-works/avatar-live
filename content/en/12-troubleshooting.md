@@ -121,7 +121,7 @@ Check that the drive you're saving to has free space. Update your graphics drive
 
 <details markdown="1"><summary>Avatar Live isn't in the list</summary>
 
-In “Discord screen share” in {icon:Output} Output, click “Start sharing”. Then look for Avatar Live Share Output in the Applications tab in Discord.
+In “Discord” in {icon:Output} Output, click “Start sharing”. Then look for Avatar Live Share Output in the Applications tab in Discord.
 
 </details>
 

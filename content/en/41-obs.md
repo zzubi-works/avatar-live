@@ -1,5 +1,5 @@
 ---
-where: Output › Broadcast program
+where: Output › OBS
 icon: Output
 keywords: OBS Spout2 transparent plugin Streamlabs chroma key
 related: 09-output, 66-many-cameras, 46-broadcast-studio
@@ -12,7 +12,7 @@ Add your avatar to your OBS screen. The background is transparent, so you can pl
 
 You only do this once. OBS and Avatar Live need to be on the same PC.
 
-1. Open {icon:Output} Output in the hotbar and click “Broadcast program”.
+1. Open {icon:Output} Output in the hotbar and click “OBS”.
 
     ![The OBS setup window](img/g-095.png)
 
@@ -26,7 +26,7 @@ You only do this once. OBS and Avatar Live need to be on the same PC.
 
 7. Choose Avatar Live as the sender name. Your avatar appears in OBS.
 
-From now on, just turn on the circle next to “Broadcast program”.
+From now on, just turn on the circle next to “OBS”.
 
 ## Layer it with transparency {#alpha}
 
@@ -51,7 +51,7 @@ If you've placed several cameras, you can send each one to OBS as its own source
 ## If something goes wrong {#trouble}
 
 - Spout2 Capture isn't in the source list: After installing the plugin, close OBS completely and open it again.
-- Avatar Live isn't in the sender names: Check that you clicked “All set” in the app, and that the circle next to “Broadcast program” is on.
+- Avatar Live isn't in the sender names: Check that you clicked “All set” in the app, and that the circle next to “OBS” is on.
 - Nothing shows after you change the “Sender name”: Choose the new name again in OBS.
 
 For the terms that apply to Spout2, see the [Spout2 notice](13-license.md#spout2).

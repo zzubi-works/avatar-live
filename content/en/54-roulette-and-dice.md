@@ -23,7 +23,7 @@ When a donation comes in, the roulette spins and your avatar does what it lands 
 - Donations: Turn on “Donation trigger” and set a minimum amount. It's off at first.
 - Chat: Turn on “Chat command” and set a word such as `!roulette`. Set a cooldown too, so it doesn't spin too often.
 
-If several come in at once, each waits its turn. Results are kept in “Winners”, and you can save them to a file.
+If several come in at once, each waits its turn. Results are kept in “Winners”, and you can save them to a file. Click “Skip” to pass over the one spinning now, or “Clear” to remove the ones waiting.
 
 ## Roll the dice {#dice}
 

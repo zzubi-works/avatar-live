@@ -40,6 +40,8 @@ If one part has several colors, turn on “Only this color” and adjust “Colo
 
 If you can see a line between the face and body, use “Blend seams”.
 
+To give a part the same color as another, click “Match another part” and click that part. If only the skin that came with new clothes is lighter or darker, turn on “Match the skin's brightness” for those clothes.
+
 ## Change body shape {#body}
 
 Under “Body”, change head size, shoulders, waist, and the length and thickness of arms and legs. Click `↺` next to a name to go back to the original shape.
@@ -48,6 +50,7 @@ Under “Body”, change head size, shoulders, waist, and the length and thickne
 
 - Stiff skirts or straps: Choose them under “Add sway”. Set the feel with “Softness” and “Bounce”.
 - When clothes go through the body: Turn on “Collide with the body” and “Keep from clipping”.
+- If it still goes through: Click `+` under “Colliders” and choose where to attach one. Drag the shape that appears on the body to cover the spot that goes through. Turn on “Both sides together” to change the other side too.
 
 ## Make an on and off button {#toggle}
 

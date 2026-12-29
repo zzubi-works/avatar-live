@@ -34,6 +34,8 @@ Put furniture and text in the room, and show your game screen or chat. You can a
 
 Double-click text to edit it. Press [[Shift+Enter]] for a new line.
 
+To move several things together, make a “New group” and drag them into it. To change a thing's color, open its line and use “Color”.
+
 ## Attach to your avatar {#attach}
 
 1. Click the object in the list.
@@ -43,6 +45,11 @@ Double-click text to edit it. Press [[Shift+Enter]] for a new line.
 It moves along with your avatar. If you attach it to the camera, it always stays at the same spot on screen.
 
 To have it appear with that avatar in other scenes too, change “Belongs to” next to its name to the avatar. Set to the scene, it exists only in that scene.
+
+- “Hand pose”: Choose the shape of the hand holding the thing.
+- “Eat or drink”: Food gets smaller bit by bit when brought to the mouth, and reappears when you take it away.
+- “Follow softly”: The thing follows a little behind and sways.
+- “Face the camera”: Text or a picture keeps facing front even when your avatar turns.
 
 ## Show a screen {#screen}
 
@@ -59,7 +66,7 @@ To have it appear with that avatar in other scenes too, change “Belongs to” 
 
 ![A screen placed in the room](img/g-170.png)
 
-Under “Look”, you can curve the screen or round its corners.
+Under “Look”, you can curve the screen or round its corners. If the video has a green background, remove it with “Chroma key” in the same place.
 
 ## If something goes wrong {#trouble}
 

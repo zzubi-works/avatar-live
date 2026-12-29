@@ -53,7 +53,7 @@ A loaded motion appears as a bar. This is called a clip.
 
     ![Before and after the fix](video/g-206.mp4)
 
-If feet sink into the floor, turn on “Keep feet above the floor”.
+If feet sink into the floor, turn on “Keep feet above the floor”. To keep a hand or foot in place while the body moves, turn on “Stays in place” under that bone's “Property”.
 
 ## Music and mouth shapes {#sound}
 
@@ -76,11 +76,23 @@ Choose face expressions under “Add”, and click an expression at the time you
 
 You can also load an MMD camera `.vmd` file.
 
+To use several cameras, click “Add a camera” under the camera's “Property”. Go to the time where you want to change, and click “Cut to this camera here” to switch the view. Turn on “Follow someone” and the camera turns to follow your avatar.
+
 ## Move lights and props {#lights}
 
 Choose a light or prop under “Add” to change its brightness, color, or place over time. Light tracks need {pro}.
 
 To keep the room as well, turn on “Save the room too” when you save.
+
+## Check as you edit {#compare}
+
+Turn these on in the tools on the left.
+
+- “Poses before and after”: The poses before and after show faintly at the same time.
+- “The bone's path”: A line shows where a hand or foot travels. Drag a large dot on the line to change the key.
+- “Compare original”: Compares with the motion as it was before your changes.
+
+To show a picture or video to copy from, use “Reference picture or video” under “Add”. It doesn't appear in your stream or saved videos.
 
 ## Hold hands and hold things {#contact}
 

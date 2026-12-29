@@ -3,7 +3,7 @@ where: Broadcast › Interactions › Node editor
 icon: Nodes
 edition: pro
 keywords: blueprint graph script WebSocket automation advanced variable condition reaction toy hammer head pat
-related: 09-interactions, 54-roulette-and-dice, 94-ai
+related: 09-interactions, 56-scripts, 94-ai
 ---
 # Build your own with nodes
 
@@ -65,6 +65,12 @@ Reactions such as the toy hammer and the head pat don't have a node each. You ch
 3. Connect the donation node's EXIT to the ENTER of “Do a reaction”.
 
 > ℹ️ This node is in the list only on a PC with at least one reaction you bought. After buying one, [register your order number](08-rooms.md#packs).
+
+## Find the nodes that slow the app {pro} {#cost}
+
+1. Click “Time” on the right and turn on “Measure run time”.
+2. Stream as usual, or click Test.
+3. The graphs and nodes that take long appear at the top. Start by cutting down the ones under “Every frame”. Those nodes run without stopping.
 
 ## Continue from Simple setup {#from-rule}
 
