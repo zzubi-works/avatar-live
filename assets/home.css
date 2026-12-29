@@ -49,16 +49,18 @@
 @media (max-width: 833px) { .hero.wide { --lap: 15vw; min-height: min(100svh - var(--nav), 78.6vw + 330px - var(--lap)); } .hero.wide .hero-show { max-height: 78.6vw; } .hero.wide .hero-show :is(video, img) { object-fit: contain !important; object-position: 50% 0; transform: translateX(-50%); --from: 45% !important; } } /* the phone's film, 1146:900, whole */
 @media (min-width: 834px) { .hero.wide .hero-show { max-height: 70vw; } }
 .hero.wide .hero-text { margin-top: calc(-1 * var(--lap)); } /* the words lie over the legs, which go dark behind them */
-@media (max-width: 734px) { /* a phone: the body, three quarters of its film, is nearly as wide as the screen and the tail runs out at the right. --words: from the eyebrow to the foot of the buttons; a low screen makes the film smaller, never hides the button */
-  .hero.wide { --words: 322px; --lap: 19vw; --film: clamp(62vw, 100svh - var(--nav) - var(--words) + var(--lap), 99vw); min-height: 0; }
+@media (max-width: 833px) and (min-height: 480px) { /* a phone or a small tablet, upright: the body, three quarters of its film, is nearly as wide as the screen and the tail runs out at the right. --words: from the eyebrow to the foot of the buttons; a low screen makes the film smaller, never hides the button */
+  .hero.wide { --words: 322px; --lap: 19vw; --film: clamp(min(62vw, 45svh), 100svh - var(--nav) - var(--words) + var(--lap), 99vw); min-height: 0; }
   .hero.wide:lang(en) { --words: 381px; } .hero.wide:lang(ja) { --words: 406px; } .hero.wide:lang(zh-Hans) { --words: 348px; }
   .hero.wide .hero-show { flex: none; height: var(--film) !important; min-height: 0 !important; max-height: none; }
-  .hero.wide .hero-show :is(video, img) { width: auto !important; aspect-ratio: 1146 / 900 !important; object-fit: cover !important; object-position: 83% 0; /* the still picture is wider than the phone's film: the same part of it */ transform: translateX(-38.5%); }
+  .hero.wide .hero-show :is(video, img) { width: auto !important; aspect-ratio: 1146 / 900 !important; object-fit: cover !important; object-position: 83% 0; /* the still picture and the wide film: the part of them that is the phone's film */ transform: translateX(-38.5%); }
   .hero.wide .hero-text { padding-bottom: 36px; }
   .hero.wide .film-btn { bottom: calc(var(--lap) - 26px); } /* beside the eyebrow, whose line is short: the next one is as wide as the screen */
 }
 :is(.hero, .end):not(.full) .hero-show::after { height: 26%; background: linear-gradient(transparent, #000 92%); }
 .hero.wide:not(.full) .hero-show::after { height: calc(var(--lap) * 1.9); background: linear-gradient(transparent, rgba(0, 0, 0, .55) 45%, rgba(0, 0, 0, .8) 70%, #000 97%); }
+@media (max-width: 833px) and (max-height: 620px) and (orientation: landscape) { .hero.wide:not(.full) .hero-show::after { height: 100%; background: linear-gradient(transparent 10%, rgba(0, 0, 0, .74) 52%, rgba(0, 0, 0, .88) 76%, #000 97%); } } /* a low window: the words reach the body */
+@media (max-height: 479px) { .hero.wide:not(.full) .hero-show::after { height: 100%; background: linear-gradient(rgba(0, 0, 0, .58), rgba(0, 0, 0, .8) 40%, #000 92%); } } /* a phone on its side: the words cover most of the film */
 :is(.hero, .end):not(.full) .hero-text { width: 100%; }
 
 /* a scene of the owner's in place of the black stage: it fills the whole screen and only its lower end goes dark for the words */
@@ -387,9 +389,12 @@
   .card-show { border-radius: 20px; }
   .dress > div > :is(img, .blank) { aspect-ratio: 4 / 5; object-fit: cover; }
   .dress-tools { inset: auto 12px 14px; flex-wrap: wrap; justify-content: center; }
-  .ask-words { right: 12px; top: 12px; max-width: 84%; padding: 6px 14px; font-size: 16px; }
-  .ask .pill { inset: auto 12px 14px auto; }
-  .scene.ask > img, .ask-after img { object-position: 64% 50%; } /* the avatar to the left, so that the words stand beside its ears */
+  /* the avatar stands in the middle of the picture, where the words would lie on its ears and the button on its hand: the words go above the picture, the button below it */
+  .scene.ask { overflow: visible; margin-top: 52px; } .scene.ask + .ch-head { margin-top: 96px; }
+  .scene.ask > img, .ask-after { border-radius: 20px; overflow: hidden; }
+  .scene.ask > img, .ask-after img { object-position: 48% 50%; }
+  .ask-words { right: 0; top: auto; bottom: calc(100% + 12px); max-width: 100%; padding: 8px 16px; font-size: 16px; }
+  .ask .pill { inset: calc(100% + 16px) auto auto 50%; transform: translateX(-50%); }
   .ask-sheet { width: 86%; }
   .value-in { display: flex; flex-direction: column; }
   .value-left { display: contents; }
