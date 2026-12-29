@@ -115,7 +115,7 @@
 .map-light { width: 30px; height: 30px; margin: -15px; border-radius: 50%; background: #ffd60a; box-shadow: 0 0 0 4px rgba(255, 214, 10, .24), 0 0 34px rgba(255, 214, 10, .7); }
 .map-beam { width: 96px; height: 92px; margin: 0 -48px; transform-origin: 48px 0; background: linear-gradient(rgba(255, 214, 10, .42), transparent); clip-path: polygon(44% 0, 56% 0, 100% 100%, 0 100%); }
 
-/* the editors: three columns with a thin line between, each with a small window of the app above its words */
+/* the editors: each a small window of the app with its words; three columns with a thin line between where a column is wide enough (1220) */
 .editors { display: grid; max-width: calc(var(--page) + 2 * var(--gutter)); margin-inline: auto; }
 .editors .ch { margin-top: 0; padding: 36px 0; border-top: 1px solid #424245; }
 .editors .ch:first-child { padding-top: 0; border-top: 0; }
@@ -292,11 +292,18 @@
   .lamp .ch-head h2 { font-size: clamp(30px, 3.7vw, 52px); }
   .lamp-face { margin-right: calc(-1 * var(--gutter)); }
   .ch-output .ch-head h2 { font-size: clamp(30px, 4.9vw, 68px); }
+  .shelf-in:has(> .card:nth-child(2):last-child) .card { --h: calc((min(var(--page), 100vw - 2 * var(--gutter)) - 20px) / 2.65); } /* two cards fill the page */
+}
+@media (min-width: 834px) and (max-width: 1219px) { /* columns would make the windows smaller than on a phone: one under another, window left, words right */
+  .editors .ch:has(.app) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 40px; align-items: start; padding: 44px 0; }
+  .editors .ch:has(.app):first-child { padding-top: 8px; }
+  .editors .app { margin-bottom: 0; }
+}
+@media (min-width: 1220px) {
   .editors { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: auto 1fr; column-gap: clamp(40px, 5vw, 72px); }
   .editors .ch, .editors .ch:first-child { display: grid; grid-row: span 2; grid-template-rows: subgrid; grid-template-columns: minmax(0, 1fr); padding: 8px 0; border-top: 0; }
   .editors .ch-head { grid-row: 2; } /* the words begin at one height, whatever stands above them */
   .editors .ch + .ch::after { content: ""; position: absolute; inset: 0 auto 0 calc(clamp(40px, 5vw, 72px) / -2); width: 1px; background: #424245; }
-  .shelf-in:has(> .card:nth-child(2):last-child) .card { --h: calc((min(var(--page), 100vw - 2 * var(--gutter)) - 20px) / 2.65); } /* two cards fill the page */
 }
 @media (max-width: 833px) {
   .hero-show, .end .hero-show { height: 66%; }

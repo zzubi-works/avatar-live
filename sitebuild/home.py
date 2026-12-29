@@ -23,6 +23,7 @@ WALLS = {
 }
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
 ON_BLACK = {"H-01", "H-07", "H-18", "H-30"}  # films of an avatar alone on black: they stand on the page itself. H-01 is cut from its 4K original with crop=1824:1026:1018:90 (its phone film: --tall ... 900 3/2): the black clothes below the collar would be a hole in the black page
+APP = "(max-width: 833px) 92vw, (max-width: 1219px) 46vw, 372px"  # how wide an editor's window is drawn (.app)
 HERO = os.environ.get("SITE_HERO", "H-01")  # another film for the first screen, to put two versions side by side
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 
@@ -70,11 +71,11 @@ class Page:
             return video(rel[:-4], alt, self.lang, cls, eager)
         return self.pic(name, alt, cls=cls, ratio=ratio, eager=eager)
 
-    def compare(self, a, b, c):
+    def compare(self, a, b, c, sizes):
         """Two pictures of the same moment, one over the other; the line between them is a slider."""
         return ('<div class="compare" data-compare style="--at:50%%">%s<div class="compare-top">%s</div><span class="tag tag-a">%s</span><span class="tag tag-b">%s</span>'
                 '<input type="range" min="0" max="100" value="50" aria-label="%s"><i class="compare-line" aria-hidden="true"></i></div>') % (
-            self.pic(b, c["alt"]), self.pic(a, ""), esc(c["before"]), esc(c["after"]), esc(c["slide"]))
+            self.pic(b, c["alt"], sizes), self.pic(a, "", sizes), esc(c["before"]), esc(c["after"]), esc(c["slide"]))
 
     def box(self, kind, inside):
         return '<div class="%s">%s</div>' % (kind, inside) if inside else ""
@@ -144,14 +145,14 @@ class Page:
         return head if missing else '<div class="app">%s</div>%s' % (inside(), head)
 
     def photo(self, c, head):
-        return self.app(head, lambda: self.compare("H-24-a", "H-24-b", c))
+        return self.app(head, lambda: self.compare("H-24-a", "H-24-b", c, APP))
 
     def motion(self, c, head):
         """H-21 is the sequencer in the page's language: a curve goes down, a finger opens, and back again."""
         return self.app(head, lambda: self.film("H-21", c["alt"]))
 
     def video(self, c, head):
-        return self.app(head, lambda: self.film("H-26", c["screen"]))
+        return self.app(head, lambda: self.pic("H-26", c["screen"], APP))
 
     def ai(self, c, head):
         if not self.there("H-32-a", "H-32-b"):
