@@ -25,7 +25,7 @@ Find the setting you want by name, and undo changes you didn't mean to make.
 | Outfit, expression, position, and size, all at once | In the same `⋯`, click “Reset everything”. |
 | All app settings | In {icon:Settings} Settings, under “Settings files”, click “Reset” for “App settings”. |
 
-> ⚠️ Click “Back up now” before you reset the app settings, and you can [load them again](93-updates-and-backup.md#backup).
+> ⚠️ If you click “Back up now” before you reset the app settings, you can [load them again](93-updates-and-backup.md#backup).
 
 ## Keys you'll use often {#shortcuts}
 

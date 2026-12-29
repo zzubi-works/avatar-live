@@ -28,6 +28,8 @@ related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
 
 > 💡 选显示器时，在缩略图上拖一下，就只传出那一部分。
 
+HDR 显示器的画面也会以和普通画面相同的亮度传出。
+
 ## 选择传出的声音 {#audio}
 
 1. 在“输出”窗口的画面图上点按“直播工作室”。

@@ -20,7 +20,7 @@ Your iPhone needs the iFacialMocap or FaceMotion3D app. These apps are made by o
 
 4. Enter this PC's address, shown just below, in the destination address box of the iPhone app.
 5. Click “Test connection”.
-6. Look straight ahead and click “Recenter”.
+6. When the face starts moving, look straight ahead for about 3 seconds. It lines up by itself. If it's off, click “Recenter”.
 
 If you turn on “Webcam takes over if it drops”, the webcam moves the face while the iPhone is disconnected.
 

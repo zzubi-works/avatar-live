@@ -47,7 +47,7 @@ You can mix devices, for example an iPhone for your face and a webcam for your h
 
 Common combinations are in “Tracking templates”. Click “Apply” to change every part at once.
 
-“Face engine” is how your face is read. We recommend the default, “Auto”. OpenSeeFace reads only your face, so your arms and hands rest. The first time you choose it, about 126 MB is downloaded.
+“Face engine” is how your face is read. We recommend the default, “Auto”. OpenSeeFace reads only your face, so your arms and hands don't move. The first time you choose it, about 126 MB is downloaded.
 
 ## Make it smoother or lighter {#quality}
 
@@ -60,6 +60,8 @@ Under “Webcam”, open “Tracking quality” and choose one.
 | “Eco” | Your PC is struggling |
 
 If you have a 60 FPS camera, try raising “Tracking FPS” to 60. The avatar reacts faster. If your face looks small to the camera, raise “Camera resolution” under “Advanced”.
+
+If expressions stutter, turn on “Face first” under “Advanced”. When your PC is busy, it reads your face before your hands and body. To read hands and body less often, lower “Hand updates” and “Body updates”.
 
 ## Share the webcam with other apps {#share}
 

@@ -19,7 +19,7 @@ Learn how to open your avatar, make it move, and show it on your stream, from th
 
 3. [Move it with your webcam](30-webcam.md)
 
-    Turn on your webcam and set your facing direction.
+    Turn on your webcam and recenter the avatar.
 
 4. [Choose a background and lights](61-background.md)
 

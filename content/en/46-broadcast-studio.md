@@ -50,7 +50,7 @@ On each line, click the eye to hide it, or click the lock to keep it from moving
 | Move without snapping to lines | Hold [[Shift]] and drag |
 | Undo | [[Ctrl+Z]] |
 
-In the properties at the bottom left, you can type a position, rotate, and make things see-through. Under “Layer filters”, add filters such as removing a green background (chroma key), rounded corners, and outlines.
+In the properties at the bottom left, you can type a position, rotate, and make items transparent. Under “Layer filters”, add filters such as removing a green background (chroma key), rounded corners, and outlines.
 
 ## Switch screens {#switch}
 

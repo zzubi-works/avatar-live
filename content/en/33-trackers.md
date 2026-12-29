@@ -22,11 +22,13 @@ Move your whole body with VR gear, body trackers, or motion capture equipment.
 
 5. In “Tracking sources”, set the parts you want to move to SteamVR.
 
-One device each for your head and both hands is enough. If you have no trackers on your feet, set the height in “Settings” to your own height. To check that your arms are straight, turn on “Calibration guide”.
+One device each for your head and both hands is enough. If you have no trackers on your feet, open “Options” in “SteamVR” and set “Body height” to your own height. To check that your arms are straight, turn on “Calibration guide”.
+
+If you have a device that reads your fingers, such as Index controllers, turn on “Finger tracking” in the same place, then turn the “SteamVR” switch off and on. This is experimental.
 
 ## Other motion capture apps (VMC) {#vmc}
 
-You can receive from any app that sends VMC.
+You can receive from any app that sends VMC. We have confirmed that ReboCap, HTC VIVE Tracker, and Tundra Tracker work.
 
 1. In the sending app, enter this PC's address and port `39539`. On the same PC, the address is `127.0.0.1`.
 2. In the “Devices” window, open “External tracking” and turn on “VMC input”.

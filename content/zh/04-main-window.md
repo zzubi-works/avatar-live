@@ -22,7 +22,7 @@ related: 05-find-and-undo, 65-camera, 10-settings
 | {icon:Menu} 菜单 | 更换表情、服装、姿势。 |
 | {icon:Avatar} 编辑角色 {beta} | 给角色换衣服，改颜色和体型。 |
 | {icon:Input} 设备 | 连接摄像头、麦克风、iPhone、追踪器。 |
-| {icon:Motion} 动作 | 调整面部、身体和手的动作感觉。 |
+| {icon:Motion} 动作 | 调整面部、身体和手的动作效果。 |
 | {icon:Studio} 场景 | 摆放背景、房间、物体和其他角色。 |
 | {icon:Camera} 摄像机 | 放置和切换摄像机。 |
 | {icon:Lights} 灯光 | 布置光源，选择气氛。 |

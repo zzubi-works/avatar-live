@@ -72,5 +72,5 @@ Click “Edit” to choose what to add or remove. To close it, click outside or 
 ## If something goes wrong {#trouble}
 
 - All windows and the hotbar are gone: Press [[F1]].
-- You closed the app but it's still running: Closing is set to hide it in the tray. In {icon:Settings} Settings, under “Window”, change “Close button”.
+- You closed the app but it's still running: The close button is set to hide the app in the tray. In {icon:Settings} Settings, under “Window”, change “Close button”.
 - A window is in a strange place: Right-click its title and choose “First Size and Place”.

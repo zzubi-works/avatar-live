@@ -16,7 +16,7 @@ Your avatar's mouth moves as you speak. You don't need a webcam, and using both 
 
     ![The Microphone card](img/g-053.png#3x4)
 
-## Keep the mouth closed for noise {#gate}
+## Keep noise from moving the mouth {#gate}
 
 1. Without speaking, click “Measure” for “Background noise”. It listens for 3 seconds.
 2. Turn on “Noise gate”. Quiet sounds no longer move the mouth.
@@ -40,6 +40,7 @@ When you choose “Face + mic”, “Mixing” appears just below.
 - “Maximum”: Follows whichever opens the mouth wider.
 
 When you move the face with an iPhone, turn on “Mic moves iPhone mouth” to use your voice too.
+- “Mic → face”: Sets whether your voice also moves the mouth shapes made for face tracking. Usually, leave it on automatic.
 
 ## How much the mouth moves {#level}
 

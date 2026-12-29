@@ -28,6 +28,8 @@ Change the avatar's position and size in the [Broadcast studio](46-broadcast-stu
 
 > 💡 When you choose a monitor, drag over its picture to send only that area.
 
+An HDR monitor's picture also goes out at the same brightness as a regular screen.
+
 ## Choose the sound that goes out {#audio}
 
 1. In the “Output” window, click “Broadcast studio” on the screen picture.
