@@ -81,9 +81,12 @@ class Page:
     # ------------------------------------------------------- the scenes ----
     # Each gives the chapter's inside, its head included: no two neighbours have the same shape.
 
+    # A picture always stands above its own words, and nothing of a section comes after them but cards with names of their own:
+    # a picture below the words is read as belonging to the next headline.
+
     def convert(self, c, head):
         both = self.compare("H-02-a", "H-02-b", c) if self.there("H-02-a", "H-02-b") else ""
-        return head + both + self.box("stage row-of", self.film("H-03", c["alt"], ratio="64/27"))
+        return both + self.box("stage row-of", self.film("H-03", c["alt"], ratio="64/27")) + head
 
     def outfit(self, c, head):
         if not self.there("H-27-1", "H-27-2"):
@@ -104,7 +107,7 @@ class Page:
         if not self.there("H-10-a", "H-10-b"):
             waiting.update(("H-10-a", "H-10-b"))
             return head
-        return head + '<div class="bleed game">%s<div class="over">%s</div><span class="toast">%s%s</span></div>' % (self.film("H-10-a", c["alt"]), self.pic("H-10-b", "", "60vw"), ICON["check"], esc(c["saved"]))
+        return '<div class="bleed game">%s<div class="over">%s</div><span class="toast">%s%s</span></div>' % (self.film("H-10-a", c["alt"]), self.pic("H-10-b", "", "60vw"), ICON["check"], esc(c["saved"])) + head
 
     def light(self, c, head):
         """H-12 is the owner's street, its cameras cutting by themselves; H-11 are 36 stills of it with the light going round. The still of the
@@ -113,7 +116,9 @@ class Page:
         street = self.there("H-12")
         if not self.there(*frames):
             waiting.add("H-11")
-            return head + self.box("bleed", self.film("H-12", c["film"]))
+            if street:  # the film alone, without the map
+                return '<div class="street"><div class="street-show">%s</div><div class="street-words">%s</div></div>' % (self.film("H-12", c["film"]), head)
+            return head
         srcs = " ".join("../assets/%s?v=%s" % (r, asset_version(r)) for r in (pick("home", f, self.lang, ".webp") for f in frames))
         lit = self.pic("H-11-32", c["alt"], "100vw" if street else "(max-width: 833px) 100vw, 760px")
         map_ = ('<div class="map"><p>%s</p><div class="map-in" role="slider" tabindex="0" aria-label="%s" aria-valuemin="0" aria-valuemax="350" aria-valuenow="40">'
@@ -126,30 +131,34 @@ class Page:
     def react(self, c, head):
         """H-16 is the owner's street: it fills the window and the words begin at its lower end. H-18, once filmed in a room with a floor, fills the window too."""
         water = self.film("H-16", c["alt"])
-        top = '<div class="under"><div class="under-show">%s</div>%s</div>' % (water, head) if water else head
         cards = [(self.film(n, alt), '<h3>%s</h3>' % esc(name), kind) for n, kind, (name, alt) in zip(("H-17", "H-18"), ("wide", "wide"), c["tiles"])]
         shown = [x for x in cards if x[0]]
-        small = self.shelf(cards, c["label"]) if len(shown) > 1 else self.box("stage floor" if "H-18" in ON_BLACK else "bleed", shown[0][0]) if shown else ""
-        return top + small + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
+        if water:
+            top = '<div class="under"><div class="under-show">%s</div>%s</div>' % (water, head) + (self.shelf(cards, c["label"]) if shown else "")
+        elif len(shown) > 1:
+            top = head + self.shelf(cards, c["label"])
+        else:
+            top = (self.box("stage floor" if "H-18" in ON_BLACK else "bleed", shown[0][0]) if shown else "") + head
+        return top + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
 
     def photo(self, c, head):
         both = self.compare("H-24-a", "H-24-b", c) if self.there("H-24-a", "H-24-b") else self.blank("H-24", c["alt"])
-        return head + self.box("window right", self.pic("H-23", c["screen"])) + both
+        return self.box("window right", self.pic("H-23", c["screen"])) + both + head
 
     def motion(self, c, head):
         feet = [(self.film(n, c["alt"]), w) for n, w in (("H-21-a", c["before"]), ("H-21-b", c["after"]))]
-        return head + self.box("feet", "".join('<figure>%s<figcaption>%s</figcaption></figure>' % (f, esc(w)) for f, w in feet if f)) + self.box("window down", self.pic("H-20", c["screen"]))
+        return self.box("window down", self.pic("H-20", c["screen"])) + self.box("feet", "".join('<figure>%s<figcaption>%s</figcaption></figure>' % (f, esc(w)) for f, w in feet if f)) + head
 
     def video(self, c, head):
-        return head + self.box("window left", self.pic("H-26", c["screen"]))
+        return self.box("window left", self.pic("H-26", c["screen"])) + head
 
     def ai(self, c, head):
         if not self.there("H-32-a", "H-32-b"):
             waiting.update(("H-32-a", "H-32-b", "H-31"))
             return head
-        return head + ('<div class="bleed ask" data-ask>%s<div class="ask-after">%s</div><p class="ask-words">%s</p>%s'
+        return ('<div class="bleed ask" data-ask>%s<div class="ask-after">%s</div><p class="ask-words">%s</p>%s'
                        '<button class="pill" type="button" data-apply data-apply-text="%s" data-again-text="%s">%s</button></div>') % (
-            self.pic("H-32-a", c["alt"], "100vw"), self.pic("H-32-b", "", "100vw"), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"]))
+            self.pic("H-32-a", c["alt"], "100vw"), self.pic("H-32-b", "", "100vw"), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"])) + head
 
     # ------------------------------------------------------ the sections ----
 
