@@ -9,6 +9,7 @@ SHOP = "https://curiousbobby.booth.pm/"
 # The chapters in the owner's order: the app's menu icon, and what the edition marks say.
 CHAPTERS = [("convert", "App", ()), ("outfit", "Avatar", ("pro", "beta")), ("tracking", "Input", ()), ("output", "Output", ()), ("light", "Lights", ("some_pro",)),
             ("react", "Broadcast", ("pro",)), ("photo", "PhotoEditor", ("pro", "soon")), ("motion", "Sequencer", ("pro",)), ("video", "VideoEditor", ("pro", "soon")), ("ai", "Settings", ())]
+EDITORS = ("photo", "motion", "video")
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 
@@ -60,102 +61,125 @@ class Page:
     def box(self, kind, inside):
         return '<div class="%s">%s</div>' % (kind, inside) if inside else ""
 
-    def tiles(self, items, tall=False):
-        """Films beside each other, [(name, alt, words under the picture's corner)]; one button stops them together."""
-        shown = [(self.film(n, alt, ratio="4/5" if tall else "16/9"), words_) for n, alt, words_ in items]
-        shown = ['<figure class="tile">%s%s</figure>' % (f, "<figcaption>%s</figcaption>" % esc(w) if w else "") for f, w in shown if f]
-        return '<div class="tiles %s%s" data-one-button>%s</div>' % (("one", "two", "three")[len(shown) - 1], " tall" if tall else "", "".join(shown)) if shown else ""
+    def shelf(self, cards, label):
+        """Cards of different widths that are leafed through sideways, [(picture, words, kind)]; the last one runs out of the page. The one place where round boxes stand."""
+        cards = [c for c in cards if c[0]]
+        if not cards:
+            return ""
+        t = T[self.lang]
+        return ('<div class="shelf" data-shelf data-one-button><div class="shelf-in" tabindex="0" role="group" aria-label="%s">%s</div><p class="shelf-nav"><button type="button" data-by="-1" aria-label="%s">%s</button>'
+                '<button type="button" data-by="1" aria-label="%s">%s</button></p></div>') % (
+            esc(label), "".join('<article class="card %s"><div class="card-show">%s</div>%s</article>' % (kind, show, words_) for show, words_, kind in cards), esc(t["back"]), ICON["left"], esc(t["on"]), ICON["right"])
 
-    # ------------------------------------------------------- the visuals ----
+    # ------------------------------------------------------- the scenes ----
+    # Each gives the chapter's inside, its head included: no two neighbours have the same shape.
 
-    def convert(self, c):
-        faces = "".join('<div class="face">%s</div>' % self.film("face-%d" % (i + 1), a, ratio="4/5") for i, a in enumerate(c["alts"]))
-        both = self.compare("H-02-a", "H-02-b", dict(c, alt=c["alts"][0])) if self.there("H-02-a", "H-02-b") else ""
-        return both + '<div class="faces" data-one-button>%s</div>' % faces
+    def convert(self, c, head):
+        both = self.compare("H-02-a", "H-02-b", c) if self.there("H-02-a", "H-02-b") else ""
+        return head + both + self.box("stage row-of", self.film("H-03", c["alt"], ratio="64/27"))
 
-    def outfit(self, c):
+    def outfit(self, c, head):
         if not self.there("H-27-1", "H-27-2"):
             waiting.update(("H-27-1", "H-27-2"))
-            return self.tiles([("H-27", c["alt"], ""), ("H-28", c["alt_colour"], "")])
+            return head + self.box("figure", self.film("H-28", c["alt_colour"], ratio="10/9"))
         colours = [n for n in ("H-28-%d" % i for i in range(1, 7)) if self.there(n)]
         looks = "".join('<div class="look-%d"%s>%s</div>' % (i, ' data-on' if i == 0 else "", self.pic(n, c["alt"] if i < 2 else "")) for i, n in enumerate(["H-27-1", "H-27-2"] + colours))
         dots = "".join('<button type="button" data-look="%d" aria-label="%s: %s"%s style="--h:%d"></button>' % (
             i + 1, esc(c["wheel"]), esc(c["colours"][i]), ' class="own" aria-pressed="true"' if i == 0 else ' aria-pressed="false"', (i - 1) * 60) for i in range(len(colours) + 1)) if colours else ""
-        return ('<div class="dress" data-dress>%s<span class="file" aria-hidden="true">%s<b>%s</b></span><div class="dress-tools"><div class="dots">%s</div>'
-                '<button class="pill" type="button" data-again>%s</button></div></div>') % (looks, app_icon("Avatar", 40), esc(c["file"]), dots, esc(c["again"]))
+        return head + ('<div class="figure dress" data-dress>%s<span class="file" aria-hidden="true">%s<b>%s</b></span><div class="dress-tools"><div class="dots">%s</div>'
+                       '<button class="pill" type="button" data-again>%s</button></div></div>') % (looks, app_icon("Avatar", 40), esc(c["file"]), dots, esc(c["again"]))
 
-    def tracking(self, c):
-        return self.box("wide", self.film("H-05", c["alt"])) + self.tiles([(n, alt, name) for n, (name, alt) in zip(("H-07", "H-08", "H-06"), c["tiles"])], tall=True)
+    def tracking(self, c, head):
+        cards = [(self.film(n, alt, ratio=r), '<h3>%s</h3>' % esc(name), kind) for (n, kind, r), (name, alt) in zip((("H-07", "wide", "16/9"), ("H-08", "slim", "4/5"), ("H-06", "wide", "16/9")), c["tiles"])]
+        return self.box("bleed", self.film("H-05", c["alt"])) + head + self.shelf(cards, c["label"])
 
-    def output(self, c):
-        over = self.pic("H-10-b", "", "60vw")
-        if not self.there("H-10-a"):
-            waiting.add("H-10-a")
-            return ""
-        return '<div class="wide game">%s%s<span class="toast">%s%s</span></div>' % (self.film("H-10-a", c["alt"]), self.box("over", over), ICON["check"], esc(c["saved"]))
+    def output(self, c, head):
+        if not self.there("H-10-a", "H-10-b"):
+            waiting.update(("H-10-a", "H-10-b"))
+            return head
+        return head + '<div class="bleed game">%s<div class="over">%s</div><span class="toast">%s%s</span></div>' % (self.film("H-10-a", c["alt"]), self.pic("H-10-b", "", "60vw"), ICON["check"], esc(c["saved"]))
 
-    def light(self, c):
-        ring, frames = "", ["H-11-%02d" % i for i in range(36)]
-        if self.there(*frames):
-            srcs = " ".join("../assets/%s?v=%s" % (r, asset_version(r)) for r in (pick("home", f, self.lang, ".webp") for f in frames))
-            ring = ('<div class="lamp" data-lamp data-frames="%s">%s<div class="map"><p>%s</p><div class="map-in" role="slider" tabindex="0" aria-label="%s" aria-valuemin="0" aria-valuemax="350" aria-valuenow="40">'
-                    '<i class="map-you"></i><i class="map-cam"></i><i class="map-beam"></i><i class="map-light"></i></div><small>%s</small></div></div>') % (
-                srcs, self.pic("H-11-04", c["alt"]), esc(c["map"]), esc(c["map"]), esc(c["drag"]))
-        else:
+    def light(self, c, head):
+        frames = ["H-11-%02d" % i for i in range(36)]
+        room = self.box("bleed", self.film("H-12", c["film"]))
+        if not self.there(*frames):
             waiting.add("H-11")
-        return ring + self.box("wide", self.film("H-12", c["film"]))
+            return head + room
+        srcs = " ".join("../assets/%s?v=%s" % (r, asset_version(r)) for r in (pick("home", f, self.lang, ".webp") for f in frames))
+        return ('<div class="lamp" data-lamp data-frames="%s"><div class="lamp-words">%s<div class="map"><p>%s</p><div class="map-in" role="slider" tabindex="0" aria-label="%s" aria-valuemin="0" aria-valuemax="350" aria-valuenow="40">'
+                '<i class="map-you"></i><i class="map-cam"></i><i class="map-beam"></i><i class="map-light"></i></div><small>%s</small></div></div><div class="lamp-face">%s</div></div>') % (
+            srcs, head, esc(c["map"]), esc(c["map"]), esc(c["drag"]), self.pic("H-11-04", c["alt"], "(max-width: 833px) 100vw, 760px")) + room
 
-    def react(self, c):
-        two = [(n, alt, name) for n, (name, alt) in zip(("H-17", "H-18"), c["tiles"])]
-        small = self.tiles(two) if self.there("H-17", "H-18") else "".join(self.box("wide", self.film(n, alt)) for n, alt, _ in two)
-        return self.box("wide", self.film("H-16", c["alt"])) + small + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
+    def react(self, c, head):
+        water = self.box("bleed", self.film("H-16", c["alt"]))
+        cards = [(self.film(n, alt), '<h3>%s</h3>' % esc(name), kind) for n, kind, (name, alt) in zip(("H-17", "H-18"), ("wide", "wide"), c["tiles"])]
+        shown = [x for x in cards if x[0]]
+        small = self.shelf(cards, c["label"]) if len(shown) > 1 else self.box("stage floor", shown[0][0]) if shown else ""
+        return head + water + small + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
 
-    def photo(self, c):
+    def photo(self, c, head):
         both = self.compare("H-24-a", "H-24-b", c) if self.there("H-24-a", "H-24-b") else self.blank("H-24", c["alt"])
-        return both + self.box("screen", self.pic("H-23", c["screen"]))
+        return head + self.box("window right", self.pic("H-23", c["screen"])) + both
 
-    def motion(self, c):
-        return self.box("screen", self.pic("H-20", c["screen"])) + self.tiles([("H-21-a", c["alt"], c["before"]), ("H-21-b", c["alt"], c["after"])])
+    def motion(self, c, head):
+        feet = [(self.film(n, c["alt"]), w) for n, w in (("H-21-a", c["before"]), ("H-21-b", c["after"]))]
+        return head + self.box("feet", "".join('<figure>%s<figcaption>%s</figcaption></figure>' % (f, esc(w)) for f, w in feet if f)) + self.box("window down", self.pic("H-20", c["screen"]))
 
-    def video(self, c):
-        return self.box("screen", self.pic("H-26", c["screen"]))
+    def video(self, c, head):
+        return head + self.box("window left", self.pic("H-26", c["screen"]))
 
-    def ai(self, c):
-        return ('<div class="wide ask" data-ask>%s<div class="ask-after">%s</div><p class="ask-words">%s</p>%s'
-                '<button class="pill" type="button" data-apply data-apply-text="%s" data-again-text="%s">%s</button></div>') % (
-            self.pic("H-32-a", c["alt"]), self.pic("H-32-b", ""), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"]))
+    def ai(self, c, head):
+        if not self.there("H-32-a", "H-32-b"):
+            waiting.update(("H-32-a", "H-32-b", "H-31"))
+            return head
+        return head + ('<div class="bleed ask" data-ask>%s<div class="ask-after">%s</div><p class="ask-words">%s</p>%s'
+                       '<button class="pill" type="button" data-apply data-apply-text="%s" data-again-text="%s">%s</button></div>') % (
+            self.pic("H-32-a", c["alt"], "100vw"), self.pic("H-32-b", "", "100vw"), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"]))
 
     # ------------------------------------------------------ the sections ----
 
     def chapter(self, key, icon, kinds):
         c = self.t["chapters"][key]
-        show = getattr(self, key)(c)
-        return ('<section class="ch ch-%s" id="%s"><header class="ch-head">%s<p class="label">%s%s</p><h2>%s</h2><p class="body">%s</p></header>%s</section>') % (
-            key, key, app_icon(icon, 64), esc(c["label"]), marks(kinds, self.lang), lines(c["title"]), words(c["body"]), self.box("ch-show", show))
+        head = '<header class="ch-head">%s<p class="label">%s%s</p><h2>%s</h2><p class="body">%s</p></header>' % (
+            app_icon(icon, 64) if key in EDITORS else "", esc(c["label"]), marks(kinds, self.lang), lines(c["title"]), words(c["body"]))
+        inside = getattr(self, key)(c, head)
+        bare = not re.search(r"<(?:img|video)", inside.replace(head, "")) and 'class="blank"' not in inside
+        return '<section class="ch ch-%s%s" id="%s">%s</section>' % (key, " bare" if bare else "", key, inside)
+
+    def chapters(self):
+        """The editors stand beside each other in columns until their windows are photographed; then each has a scene of its own."""
+        all_ = [(x[0], self.chapter(*x)) for x in CHAPTERS]
+        editors = [h for k, h in all_ if k in EDITORS]
+        if all(' bare"' in h for h in editors):
+            first = next(i for i, (k, _) in enumerate(all_) if k in EDITORS)
+            all_ = [x for x in all_ if x[0] not in EDITORS]
+            all_.insert(first, ("editors", '<div class="editors">%s</div>' % "".join(editors)))
+        return "".join(h for _, h in all_)
 
     def dlc(self):
         d = self.t["dlc"]
         cards = []
-        for c in d["cards"]:
-            if c["id"] == "deco":
-                show = self.film("dlc-deco", c["alt"])
+        for c, kind in zip(d["cards"], ("wide", "slim", "slim", "wide")):
+            stem = "dlc-" + c["id"]
+            if pick("home", stem, self.lang, ".mp4"):
+                show = self.film(stem, c["alt"])
             else:
-                names = [n for n in ("dlc-%s-%d" % (c["id"], i) for i in range(1, 9)) if self.there(n)]
-                show = "".join('<div%s>%s</div>' % (" data-on" if i == 0 else "", self.pic(n, c["alt"] if i == 0 else "", "(max-width: 833px) 92vw, 620px")) for i, n in enumerate(names))
-                show = '<div class="turn" data-turn>%s</div>' % show
-            cards.append('<article class="dlc-card"><div class="dlc-show">%s</div><div class="dlc-text"><p class="label">%s%s</p><h3>%s</h3><p>%s</p></div></article>' % (
-                show, esc(c["name"]), marks(("dlc",), self.lang), esc(c["title"]), esc(c["body"])))
-        return '<section class="dlc" id="dlc"><header class="ch-head"><h2>%s</h2><p class="body">%s</p><a class="more" href="%s">%s%s</a></header><div class="dlc-cards">%s</div></section>' % (
-            lines([d["title"]]), esc(d["sub"]), SHOP, esc(d["more"]), ICON["right"], "".join(cards))
+                names = [n for n in ("%s-%d" % (stem, i) for i in range(1, 9)) if self.there(n)]
+                show = '<div class="turn" data-turn>%s</div>' % "".join('<div%s>%s</div>' % (" data-on" if i == 0 else "", self.pic(n, c["alt"] if i == 0 else "", "(max-width: 833px) 92vw, 760px")) for i, n in enumerate(names))
+            cards.append((show, '<p class="label">%s%s</p><h3>%s</h3><p>%s</p>' % (esc(c["name"]), marks(("dlc",), self.lang), esc(c["title"]), esc(c["body"])), kind))
+        return '<section class="dlc" id="dlc"><header class="ch-head"><h2>%s</h2><p class="body">%s</p><a class="more" href="%s">%s%s</a></header>%s</section>' % (
+            lines([d["title"]]), esc(d["sub"]), SHOP, esc(d["more"]), ICON["right"], self.shelf(cards, d["title"]))
 
     def value(self):
+        """The price list as a strip of paper that comes out of a printer line by line (home.js). It is no receipt of a purchase: no shop, no number, no code."""
         v = self.t["value"]
-        rows = "".join("<li><span>%s</span><span>%s</span></li>" % (esc(a), esc(b)) for a, b in v["tools"])
+        rows = "".join('<li><span>%s</span><i></i><span>%s</span></li>' % (esc(a), esc(b)) for a, b in v["tools"])
         big, name, text = v["engines"]
-        return ('<section class="value" id="value"><header class="ch-head"><h2>%s</h2><p class="body">%s</p></header><div class="value-in"><div class="value-list"><h3>%s</h3><ul>%s</ul>'
-                '<p class="value-sum"><span>%s</span><s>%s</s></p></div><div class="value-side"><div class="value-engines"><b>%s</b><h3>%s</h3><p>%s</p></div>'
-                '<div class="value-here"><h3>%s</h3><b>%s</b></div></div></div><p class="fine">%s</p></section>') % (
-            lines(v["title"]), words(v["body"]), esc(v["apart"]), rows, esc(v["total"]), esc(v["sum"]), esc(big), esc(name), esc(text), esc(v["here"]), esc(v["price"]), esc(v["note"]))
+        return ('<section class="value" id="value"><div class="value-in"><header class="value-words"><h2>%s</h2><p class="body">%s</p></header>'
+                '<p class="value-here"><span>%s</span><b>%s</b></p><div class="roll" data-roll><div class="printer"><div class="strip"><div class="paper"><h3>%s</h3><ul>%s</ul>'
+                '<p class="paper-sum"><span>%s</span><b>%s</b></p><p class="paper-engines"><span>%s</span><i></i><span>%s</span></p><small>%s</small></div></div><i class="slot" aria-hidden="true"></i></div></div></div>'
+                '<p class="fine">%s</p></section>') % (
+            lines(v["title"]), words(v["body"]), esc(v["here"]), esc(v["price"]), esc(v["apart"]), rows, esc(v["total"]), esc(v["sum"]), esc(name), esc(big), esc(text), esc(v["note"]))
 
     def editions(self):
         e = self.t["editions"]
@@ -179,7 +203,7 @@ class Page:
         end = '<section class="end"><div class="hero-show">%s</div><div class="hero-text"><h2>%s</h2><p class="sub">%s</p><p class="hero-links"><a class="button white" href="%s">%s</a></p></div></section>' % (
             self.film("H-30", c["alt"]), lines([c["title"]]), esc(c["sub"]), BOOTH, esc(c["primary"]))
         notes = '<div class="foot-notes"><ol>%s</ol><p>%s</p></div>' % ("".join('<li id="note-%d">%s</li>' % (i + 1, esc(n)) for i, n in enumerate(t["notes"])), esc(t["trademarks"]))
-        body = '<main id="main">%s<div id="features">%s</div>%s%s%s%s%s</main>' % (hero, "".join(self.chapter(*x) for x in CHAPTERS), self.dlc(), self.value(), self.editions(), faq, end)
+        body = '<main id="main">%s<div id="features">%s</div>%s%s%s%s%s</main>' % (hero, self.chapters(), self.dlc(), self.value(), self.editions(), faq, end)
         return "%s\n<body class=\"home\">\n%s\n%s\n%s\n</body>\n</html>\n" % (
             head(lang, "index.html", t["meta"]["title"], t["meta"]["description"], ["site.css", "home.css"], ["site.js", "home.js"], list(pages_of), dark=True),
             header(lang, "index.html", pages_of, home=True), body, footer(lang, "index.html", titles, pages_of, (), notes))

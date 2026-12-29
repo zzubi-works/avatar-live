@@ -15,7 +15,7 @@
       "label": "No conversion",
       "title": ["“I converted to VRM and my avatar’s face changed.”", "Not a thing here."],
       "body": "Poiyomi and lilToon colors, hair that sways, outfit toggles, and expression menus **all work just as you made them.**[^1]",
-      "alts": ["An avatar with black cat ears", "An avatar in a pink jacket", "An avatar with green hair"],
+      "alt": "Five different VRChat avatars standing side by side on a dark stage",
       "before": "Converted to VRM", "after": "Avatar Live", "slide": "Drag the line to compare the two"
     },
     "outfit": {
