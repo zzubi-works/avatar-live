@@ -3,7 +3,7 @@ where: 방송 › 인터랙션 › 노드 편집기
 icon: Nodes
 edition: pro
 keywords: 블루프린트 그래프 스크립트 웹소켓 WebSocket 자동화 고급 변수 조건 리액션 뿅망치 쓰다듬기
-related: 09-interactions, 54-roulette-and-dice, 94-ai
+related: 09-interactions, 56-scripts, 94-ai
 ---
 # 노드로 직접 만들기
 

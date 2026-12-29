@@ -14,7 +14,7 @@
      "pages": ["09-output", "41-obs", "42-another-pc", "43-virtual-camera", "44-discord-share", "45-go-live", "46-broadcast-studio", "47-send-motion", "48-desktop-avatar"]},
     {"id": "viewers", "icon": "Broadcast",
      "title": {"ko": "시청자에게 반응하기", "en": "React to your viewers", "ja": "視聴者に反応する", "zh": "回应观众"},
-     "pages": ["50-connect-channels", "51-discord-friends", "09-interactions", "53-donation-goal", "54-roulette-and-dice", "55-voice-and-heart", "09-node-editor", "09-session"]},
+     "pages": ["50-connect-channels", "51-discord-friends", "09-interactions", "53-donation-goal", "54-roulette-and-dice", "55-voice-and-heart", "09-node-editor", "56-scripts", "09-session"]},
     {"id": "studio", "icon": "Studio",
      "title": {"ko": "스튜디오 꾸미기", "en": "Build your studio", "ja": "スタジオを作る", "zh": "布置演播室"},
      "pages": ["60-scenes", "61-background", "08-rooms", "63-objects", "64-lights", "65-camera", "66-many-cameras", "08-camera-effects", "68-several-avatars", "69-live-deco"]},
