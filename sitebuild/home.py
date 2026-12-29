@@ -137,17 +137,18 @@ class Page:
 
     # Each editor's column begins with one small picture of the app, all of the same size. They come in together: one empty column looks broken.
 
-    def app(self, head, inside, kind="app"):
-        shown = ("H-24-a", "H-24-b", "H-21-a", "H-21-b", "H-26")
+    def app(self, head, inside):
+        shown = ("H-24-a", "H-24-b", "H-21", "H-26")
         missing = [n for n in shown if not self.there(n)]
         waiting.update(missing)
-        return head if missing else '<div class="%s" data-one-button>%s</div>%s' % (kind, inside(), head)
+        return head if missing else '<div class="app">%s</div>%s' % (inside(), head)
 
     def photo(self, c, head):
         return self.app(head, lambda: self.compare("H-24-a", "H-24-b", c))
 
     def motion(self, c, head):
-        return self.app(head, lambda: '%s%s<span class="tag tag-a">%s</span><span class="tag tag-b">%s</span>' % (self.film("H-21-a", c["alt"]), self.film("H-21-b", ""), esc(c["before"]), esc(c["after"])), "app pair")
+        """H-21 is the sequencer in the page's language: a curve goes down, a finger opens, and back again."""
+        return self.app(head, lambda: self.film("H-21", c["alt"]))
 
     def video(self, c, head):
         return self.app(head, lambda: self.film("H-26", c["screen"]))
@@ -156,9 +157,10 @@ class Page:
         if not self.there("H-32-a", "H-32-b"):
             waiting.update(("H-32-a", "H-32-b", "H-31"))
             return head
+        wide = "(max-width: 833px) 205vw, 1260px"  # cut to 4:5 there, so the whole picture is drawn 2.2 times as wide as its box
         return ('<div class="scene ask" data-ask>%s<div class="ask-after">%s</div><p class="ask-words">%s</p>%s'
                        '<button class="pill" type="button" data-apply data-apply-text="%s" data-again-text="%s">%s</button></div>') % (
-            self.pic("H-32-a", c["alt"]), self.pic("H-32-b", ""), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"])) + head
+            self.pic("H-32-a", c["alt"], wide), self.pic("H-32-b", "", wide), esc(c["prompt"]), self.box("ask-sheet", self.pic("H-31", c["screen"], "420px", ratio="4/3")), esc(c["apply"]), esc(c["again"]), esc(c["apply"])) + head
 
     # ------------------------------------------------------ the sections ----
 
@@ -192,7 +194,7 @@ class Page:
             if c["id"] in WALLS:
                 show = self.wall(c["id"], c["alt"])
             elif pick("home", stem, self.lang, ".mp4"):
-                show = self.film(stem, c["alt"])
+                show = self.film(stem, c["alt"], "black whole")  # the avatar alone on black, down to the sticker on its chest: crop=3400:2000:134:70 of the 4K film
             else:
                 names = [n for n in ("%s-%d" % (stem, i) for i in range(1, 9)) if self.there(n)]
                 if not names:
