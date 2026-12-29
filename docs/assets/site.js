@@ -52,18 +52,18 @@
     v.preload = "auto"; v.load();
   }
   function play(v) { fetchFilm(v); var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-  function button(v) {
+  function button(v, group) {  // one button for all the films of its group
     var b = document.createElement("button");
     b.type = "button"; b.className = "film-btn";
     function show() { var on = !v.dataset.stopped; b.innerHTML = ICONS[on ? "pause" : "play"]; b.setAttribute("aria-label", v.dataset[on ? "pause" : "play"]); b.classList.toggle("stopped", !on); }
     b.addEventListener("click", function () {
-      if (v.dataset.stopped) { delete v.dataset.stopped; play(v); } else { v.dataset.stopped = "1"; v.pause(); }
+      var on = v.dataset.stopped; group.forEach(function (f) { if (on) { delete f.dataset.stopped; play(f); } else { f.dataset.stopped = "1"; f.pause(); } });
       show();
     });
     show(); v.parentNode.insertBefore(b, v.nextSibling);
   }
   var films = all("video.loop");
-  films.forEach(function (v) { if (still) v.dataset.stopped = "1"; var one = v.closest("[data-one-button]"); if (!one || !one.querySelector(".wall") && one.querySelector("video.loop") === v) button(v); });
+  films.forEach(function (v) { if (still) v.dataset.stopped = "1"; var one = v.closest("[data-one-button]"); if (!one || !one.querySelector(".wall") && one.querySelector("video.loop") === v) button(v, one ? all("video.loop", one) : [v]); });
 
   // Cards whose pictures run past: they run while they are seen, and one button beside the arrows stops everything in the shelf.
   all(".shelf").forEach(function (shelf) {

@@ -15,8 +15,7 @@
       "label": "No conversion",
       "title": ["“I converted to VRM and my avatar’s face changed.”", "Not a thing here."],
       "body": "Poiyomi and lilToon colors, hair that sways, outfit toggles, and expression menus **all work just as you made them.**[^1]",
-      "alt": "Three different VRChat avatars standing side by side on a dark stage",
-      "before": "Converted to VRM", "after": "Avatar Live", "slide": "Drag the line to compare the two"
+      "alt": "Three different VRChat avatars standing side by side on a dark stage"
     },
     "outfit": {
       "label": "Outfits and colors",
@@ -41,7 +40,7 @@
       "label": "Studio lights and cameras",
       "title": ["Good light makes the face.", "Just move it around the map."],
       "body": "Cameras cut from one to the next by themselves. Add bloom and depth of field, and **an ordinary room looks like a studio.**[^5]",
-      "map": "The light map, from above", "drag": "Drag the light", "alt": "An avatar’s face, its shading changing with the light’s direction", "film": "An avatar in a room, seen by one camera after another"
+      "map": "The light map, from above", "drag": "Drag the light", "alt": "An avatar’s face, its shading changing with the light’s direction"
     },
     "react": {
       "label": "Stream events and physical reactions",

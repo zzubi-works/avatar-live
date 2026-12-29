@@ -22,7 +22,7 @@ WALLS = {
                "2-05 6-09 1-02 4-07 3-02 5-03 6-03 1-06 2-08 4-03 6-06 1-10 2-02 3-04 2-09"),
 }
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
-ON_BLACK = {"H-07", "H-18", "H-30"}  # films of an avatar alone on black: they stand on the page itself. A film with a room or a game behind it goes into a round frame (.scene). H-01 goes in here when its new film without a room comes
+ON_BLACK = {"H-07", "H-16", "H-17", "H-18", "H-30"}  # films of an avatar alone on black: they stand on the page itself. H-01 goes in here when its new film without a room comes
 HERO = os.environ.get("SITE_HERO", "H-01")  # another film for the first screen, to put two versions side by side
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 
@@ -100,8 +100,7 @@ class Page:
     # a picture below the words is read as belonging to the next headline.
 
     def convert(self, c, head):
-        both = self.compare("H-02-a", "H-02-b", c) if self.there("H-02-a", "H-02-b") else ""
-        return both + self.box("stage row-of", self.film("H-03", c["alt"], ratio="64/27")) + head
+        return self.box("stage row-of", self.film("H-03", c["alt"], ratio="64/27")) + head
 
     def outfit(self, c, head):
         if not self.there("H-27-1", "H-27-2"):
@@ -124,26 +123,15 @@ class Page:
         return self.scene("H-10", c["alt"]) + head
 
     def light(self, c, head):
-        """H-12 is the owner's street, its cameras cutting by themselves; H-11 are 36 stills of it with the light going round. The still of the
-        chosen light comes over the film while the map is used. Without the film the stills stand on the black page."""
+        """H-11 are 36 stills of the avatar on black with the light going round; the light on the map picks one."""
         frames = ["H-11-%02d" % i for i in range(36)]
-        street = self.there("H-12")
-        if not self.there(*frames):
-            waiting.add("H-11")
-            if street:  # the film alone, without the map
-                return self.scene("H-12", c["film"]) + head
-            return head
         srcs = " ".join("../assets/%s?v=%s" % (r, asset_version(r)) for r in (pick("home", f, self.lang, ".webp") for f in frames))
-        lit = self.pic("H-11-32", c["alt"], "(max-width: 1100px) 92vw, 1260px" if street else "(max-width: 833px) 100vw, 760px")
         map_ = ('<div class="map"><p>%s</p><div class="map-in" role="slider" tabindex="0" aria-label="%s" aria-valuemin="0" aria-valuemax="350" aria-valuenow="40">'
                 '<i class="map-you"></i><i class="map-cam"></i><i class="map-beam"></i><i class="map-light"></i></div><small>%s</small></div>') % (esc(c["map"]), esc(c["map"]), esc(c["drag"]))
-        if street:
-            return '<div class="street" data-lamp data-street data-frames="%s"><div class="scene">%s<div class="street-lit">%s</div></div>%s</div>%s' % (srcs, self.film("H-12", c["film"]), lit, map_, head)
-        waiting.add("H-12")
-        return '<div class="lamp" data-lamp data-frames="%s"><div class="lamp-words">%s%s</div><div class="lamp-face">%s</div></div>' % (srcs, head, map_, lit)
+        return '<div class="lamp" data-lamp data-frames="%s"><div class="lamp-words">%s%s</div><div class="lamp-face">%s</div></div>' % (srcs, head, map_, self.pic("H-11-32", c["alt"], "(max-width: 833px) 100vw, 760px"))
 
     def react(self, c, head):
-        water = self.scene("H-16", c["alt"])
+        water = self.box("stage floor", self.film("H-16", c["alt"]))
         cards = [(self.film(n, alt, "black" if n in ON_BLACK else ""), '<h3>%s</h3>' % esc(name), kind) for n, kind, (name, alt) in zip(("H-17", "H-18"), ("wide", "wide"), c["tiles"])]
         shown = [x for x in cards if x[0]]
         if water:
@@ -151,19 +139,22 @@ class Page:
         elif len(shown) > 1:
             top = self.shelf(cards, c["label"]) + head
         else:
-            top = (self.box("stage floor" if "H-18" in ON_BLACK else "scene", shown[0][0]) if shown else "") + head
+            top = (self.box("stage floor", shown[0][0]) if shown else "") + head
         return top + '<p class="platforms">%s</p>' % " ".join("<span>%s</span>" % esc(x) for x in c["platforms"].replace(" · ", " · \n").split("\n"))
 
+    # Each editor's column begins with one small picture of the app, all of the same size.
+
     def photo(self, c, head):
-        both = self.compare("H-24-a", "H-24-b", c) if self.there("H-24-a", "H-24-b") else self.blank("H-24", c["alt"])
-        return both + self.box("window right", self.pic("H-23", c["screen"])) + head
+        both = self.compare("H-24-a", "H-24-b", c) if self.there("H-24-a", "H-24-b") else self.pic("H-23", c["screen"], "(max-width: 833px) 92vw, 372px")
+        return self.box("app", both) + head
 
     def motion(self, c, head):
-        feet = [(self.film(n, c["alt"]), w) for n, w in (("H-21-a", c["before"]), ("H-21-b", c["after"]))]
-        return self.box("window down", self.pic("H-20", c["screen"])) + self.box("feet", "".join('<figure>%s<figcaption>%s</figcaption></figure>' % (f, esc(w)) for f, w in feet if f)) + head
+        if not self.there("H-21-a", "H-21-b"):
+            return self.box("app", self.pic("H-20", c["screen"], "(max-width: 833px) 92vw, 372px")) + head
+        return '<div class="app pair" data-one-button>%s%s<span class="tag tag-a">%s</span><span class="tag tag-b">%s</span></div>' % (self.film("H-21-a", c["alt"]), self.film("H-21-b", ""), esc(c["before"]), esc(c["after"])) + head
 
     def video(self, c, head):
-        return self.box("window left", self.pic("H-26", c["screen"])) + head
+        return self.box("app", self.pic("H-26", c["screen"], "(max-width: 833px) 92vw, 372px")) + head
 
     def ai(self, c, head):
         if not self.there("H-32-a", "H-32-b"):
@@ -180,18 +171,15 @@ class Page:
         head = '<header class="ch-head">%s<p class="label">%s%s</p><h2>%s</h2><p class="body">%s</p></header>' % (
             app_icon(icon, 64) if key in EDITORS else "", esc(c["label"]), marks(kinds, self.lang), lines(c["title"]), words(c["body"]))
         inside = getattr(self, key)(c, head)
-        bare = not re.search(r"<(?:img|video)", inside.replace(head, "")) and 'class="blank"' not in inside
-        return '<section class="ch ch-%s%s" id="%s">%s</section>' % (key, " bare" if bare else "", key, inside)
+        return '<section class="ch ch-%s" id="%s">%s</section>' % (key, key, inside)
 
     def chapters(self):
-        """The editors stand beside each other in columns until their windows are photographed; then each has a scene of its own."""
+        """The three editors stand beside each other in columns."""
         all_ = [(x[0], self.chapter(*x)) for x in CHAPTERS]
-        editors = [h for k, h in all_ if k in EDITORS]
-        if all(' bare"' in h for h in editors):
-            first = next(i for i, (k, _) in enumerate(all_) if k in EDITORS)
-            all_ = [x for x in all_ if x[0] not in EDITORS]
-            all_.insert(first, ("editors", '<div class="editors">%s</div>' % "".join(editors)))
-        return "".join(h for _, h in all_)
+        first = next(i for i, (k, _) in enumerate(all_) if k in EDITORS)
+        editors = '<div class="editors">%s</div>' % "".join(h for k, h in all_ if k in EDITORS)
+        rest = [h for k, h in all_ if k not in EDITORS]
+        return "".join(rest[:first] + [editors] + rest[first:])
 
     def wall(self, name, alt):
         """Three rows of small pictures that run slowly past; a tile with a film moves by itself. site.js starts it, and stands still with reduced motion."""
