@@ -36,7 +36,7 @@ An HDR monitor's picture also goes out at the same brightness as a regular scree
 
 1. In the “Output” window, click “Broadcast”. The Broadcast studio opens.
 2. In the sound area at the bottom, use the sliders to set the volume of the game and Avatar Live.
-3. To send sound from another app too, such as a music player, click “Add an app”.
+3. To send sound from another app too, such as a music player, click `+` in the sound area.
 
 ![The sound area](img/g-105.png)
 

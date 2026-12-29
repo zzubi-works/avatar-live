@@ -101,7 +101,7 @@ Choose “Avatar only” under “Background” at the top of {icon:Output} Outp
 
 <details markdown="1"><summary>The camera doesn't show up in Discord or Zoom</summary>
 
-Quit that program completely from the system tray, then open it again. If the camera still isn't there, click “Virtual camera” in {icon:Output} Output to open its settings, then click “Install…” or “Register again…”.
+Quit that program completely from the system tray, then open it again. If the camera still isn't there, click “Virtual camera” in {icon:Output} Output to open its settings. If you see “Install…” or “Register again…”, click it.
 
 </details>
 

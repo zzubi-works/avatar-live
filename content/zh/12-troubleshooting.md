@@ -101,7 +101,7 @@ related: 05-find-and-undo, 93-updates-and-backup, 13-license
 
 <details markdown="1"><summary>Discord 或 Zoom 里看不到摄像头</summary>
 
-从系统托盘完全退出那个程序，再重新打开。还是没有的话，在 {icon:Output} 输出里点按“虚拟摄像头”展开，再点按“安装…”或“重新注册…”。
+从系统托盘完全退出那个程序，再重新打开。还是没有的话，在 {icon:Output} 输出里点按“虚拟摄像头”展开，如果出现“安装…”或“重新注册…”，就点按它。
 
 </details>
 

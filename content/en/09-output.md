@@ -25,7 +25,7 @@ Click {icon:Output} Output in the hotbar to see the places you can send to. Turn
 
 - The small text next to each switch is the picture sent there.
 - Click a name to open the settings for that place.
-- If it's your first time using a place, open it and click “How to set up”. It shows what to do in the receiving program.
+- If it's your first time using OBS, Discord, Virtual camera, or NDI®, open it and click “How to set up”. It shows what to do in the receiving program.
 
 To move your VRChat avatar along with this one, use [“Movement only”](47-send-motion.md) near the bottom of the same window.
 

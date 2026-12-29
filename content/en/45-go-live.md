@@ -21,7 +21,7 @@ Stream to CHZZK, SOOP, Twitch, YouTube, or Kick right from Avatar Live. You can 
 4. Paste it into the “Stream key” field and click “Save”.
 5. To show a game too, click “Add a game or monitor” near the bottom of the window and double-click what you want to show. Change the avatar's position and size in the [Broadcast studio](46-broadcast-studio.md).
 6. To send your voice too, check that “Microphone sound” is on.
-7. Turn on the switch for “Go live” and click “Go live”.
+7. Turn on the switch for “Go live”, then click “Go live” in the window that appears.
 
 > 🔒 A stream key is like a password. Don't let it show on your stream or give it to anyone.
 
@@ -78,8 +78,8 @@ The video is saved in the `Videos\Avatar Live` folder. To save while you're stre
 
 ## If something goes wrong {#trouble}
 
-- “The platform does not take this key”: Copy the key again and paste it in. If you made a new key on the platform, enter the new one.
-- “The platform could not be reached”: Check your internet connection and the server URL.
+- “The platform does not take this key” or “The server refused it. Check the stream key.”: Copy the key again and paste it in. If you made a new key on the platform, enter the new one.
+- “The platform could not be reached” or “Could not reach the server. Check the internet and the server address.”: Check your internet connection and the server URL.
 - Turning on the switch only opens the settings and the stream doesn't start: Check that at least one platform is on, and enter a key where you see “Key needed”.
 - You're asked to save or cancel your changes: Click “Save” or “Cancel” under “Advanced”.
 - The stream keeps cutting out: Lower the “Video bitrate”.
