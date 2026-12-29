@@ -2,7 +2,7 @@
 import os
 import re
 
-from .common import BOOTH, ICON, T, app_icon, asset_version, esc, has, img, load, phrases, pick, rich, video
+from .common import BOOTH, ICON, T, app_icon, asset_version, esc, has, img, load, phrases, pick, rich, video, whole_numbers
 from .frame import footer, head, header
 
 SHOP = "https://curiousbobby.booth.pm/"
@@ -215,17 +215,17 @@ class Page:
                 '<p class="value-here"><span>%s</span><b>%s</b></p></div><div class="roll" data-roll><div class="printer"><div class="strip"><div class="paper"><h3>%s</h3><ul>%s</ul>'
                 '<p class="paper-sum"><span>%s</span><b>%s</b></p><p class="paper-engines"><span>%s</span><i></i><span>%s</span></p><small>%s</small></div></div><i class="slot" aria-hidden="true"></i></div></div></div>'
                 '<p class="fine">%s</p></section>') % (
-            lines(v["title"]), words(v["body"]), esc(v["here"]), esc(v["price"]), esc(v["apart"]), rows, esc(v["total"]), esc(v["sum"]), esc(name), esc(big), esc(text), esc(v["note"]))
+            lines(v["title"]), words(v["body"]), esc(v["here"]), esc(v["price"]), esc(v["apart"]), rows, esc(v["total"]), esc(v["sum"]), esc(name), esc(big), esc(text), esc(whole_numbers(v["note"])))
 
     def editions(self):
         e = self.t["editions"]
         plans = "".join('<article class="plan%s"><h3>%s%s</h3><p class="price">%s</p><p class="for">%s</p><a class="button%s" href="%s">%s</a>%s</article>' % (
             " pro" if i else "", esc(p["name"]), '<span class="mark mark-pick">%s</span>' % esc(e["pick"]) if i else "", esc(p["price"]), self.prose(p["for"]), "" if i else " line", BOOTH, esc(p["cta"]),
-            "<small>%s</small>" % esc(p["small"]) if p.get("small") else "") for i, p in enumerate(e["plans"]))
+            "<small>%s</small>" % esc(whole_numbers(p["small"])) if p.get("small") else "") for i, p in enumerate(e["plans"]))
 
         def cell(x):
             return '<td class="yes">%s<span class="sr">✓</span></td>' % ICON["check"] if x == "✓" else '<td class="no">–</td>' if x == "–" else "<td>%s</td>" % esc(x)
-        rows = "".join("<tr><th scope=\"row\">%s</th>%s%s</tr>" % (esc(a), cell(b), cell(c)) for a, b, c in e["rows"])
+        rows = "".join("<tr><th scope=\"row\">%s</th>%s%s</tr>" % (esc(whole_numbers(a)), cell(b), cell(c)) for a, b, c in e["rows"])
         return ('<section class="editions" id="editions"><header class="ch-head"><h2>%s</h2></header><div class="plans">%s</div><details class="versus"><summary>%s%s</summary>'
                 '<table><thead><tr><td></td><th scope="col">Basic</th><th scope="col">Pro</th></tr></thead><tbody>%s</tbody></table></details><p class="fine">%s <a href="legal-refund.html">%s</a></p></section>') % (
             lines([e["title"]]), plans, esc(e["compare"]), ICON["chev"], rows, esc(e["note"]), esc(e["refund"]))

@@ -127,8 +127,14 @@ def phrases(text):
     return "".join('<span class="ph">%s</span>' % x for x in re.findall(r".+?(?:[，。；]|$)", text) if x)
 
 
+def whole_numbers(text):
+    """In Chinese a line may break inside any word: a number stays with its unit, and a currency in one piece."""
+    return re.sub("([美日])元", "\\1\u2060元", re.sub("(?<=\\d) (?=[\u4e00-\u9fff])", "\u00a0", text))
+
+
 def rich(text):
     """home.json's text: "**words**" is the part in the text's full colour, a line break a line break."""
+    text = whole_numbers(text)
     text = re.sub("(?<=\\))(?=[가-힣])|(?<=[가-힣])(?=·)", "\u2060", text)  # a particle after a bracket, and a middle dot, stay on their word's line
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", esc(text)).replace("\n", "<br>")
 

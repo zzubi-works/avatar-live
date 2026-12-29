@@ -236,6 +236,7 @@
 .paper-sum b { font-size: 31px; font-weight: 700; letter-spacing: -.05em; white-space: nowrap; }
 .paper-engines { padding-top: 14px; font-weight: 600; }
 .paper small { display: block; margin-top: 4px; color: #5c5b58; font-size: 12px; }
+.editions .fine { max-width: 1060px; } /* as wide as the plans and the table above */
 .value .fine { max-width: var(--page); font-size: 13px; color: #a1a1a6; }
 .printing .paper { transform: translateY(var(--in, 0px)); transition: transform .13s linear; will-change: transform; }
 .printing.torn .paper { transform: translateY(-7px) rotate(-.7deg); transition: transform .5s var(--out); }
