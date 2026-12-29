@@ -36,10 +36,10 @@ def og(lang, visual):
     title = json.load(open(os.path.join(ROOT, "content", lang, "home.json"), encoding="utf-8"))["hero"]["title"]
     title = [x.replace("\u2060", "").replace("\u200b", "") for x in title]
     im = Image.new("RGB", (W, H))
-    im.paste(visual, ((W - visual.width) // 2, 0))
+    im.paste(visual, ((W - visual.width) // 2, -14))  # the chin stays above the words
     shade = Image.new("L", (1, H))
     for y in range(H):
-        shade.putpixel((0, y), round(255 * min(1, max(0, (y - 230) / 220)) ** .8 * .94))
+        shade.putpixel((0, y), round(255 * min(1, max(0, (y - 262) / 150)) ** .8))
     im.paste(Image.new("RGB", (W, H)), (0, 0), shade.resize((W, H)))
     draw = ImageDraw.Draw(im)
     big = lines(title[1], lang)
@@ -55,6 +55,6 @@ def og(lang, visual):
 
 if __name__ == "__main__":
     picture = Image.open(os.path.join(ROOT, "assets", "home", "H-01.webp")).convert("RGB")
-    picture = picture.resize((W, round(picture.height * W / picture.width)), Image.LANCZOS)
+    picture = picture.resize((round(W * .84), round(picture.height * W * .84 / picture.width)), Image.LANCZOS)
     for language in FONTS:
         og(language, picture)

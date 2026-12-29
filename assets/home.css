@@ -309,13 +309,14 @@
   .versus :is(th, td) { padding: 13px 6px; }
 }
 
-/* Japanese titles are wider: a size at which a phrase stays on one line. */
+/* Japanese and Chinese titles are wider: a size at which a phrase stays on one line. */
 @media (min-width: 834px) {
-  .ch-outfit .ch-head h2:lang(ja), .lamp .ch-head h2:lang(ja) { font-size: clamp(26px, 3vw, 43px); }
-  .ch-output .ch-head h2:lang(ja) { font-size: clamp(28px, 3.3vw, 47px); }
+  .ch-outfit .ch-head h2:lang(ja), .lamp .ch-head h2:lang(ja), .lamp .ch-head h2:lang(zh) { font-size: clamp(26px, 3vw, 43px); }
+  .ch-output .ch-head h2:is(:lang(ja), :lang(zh)) { font-size: clamp(28px, 3.3vw, 47px); }
 }
 @media (max-width: 833px) {
   .ch-head h2:lang(ja) { font-size: clamp(22px, 6.9vw, 44px); }
   .paper:lang(en) { font-size: 12.6px; }
   .paper:lang(en) li { gap: 5px; }
 }
+@media (min-width: 1100px) { .hero:lang(ja) h1 span:first-child { font-size: .4em; } } /* the list of tools on one line, below the face */
