@@ -38,6 +38,8 @@
 /* a scene of the owner's in place of the black stage: it fills the whole screen and only its lower end goes dark for the words */
 .full .hero-show { height: 100% !important; }
 .full .hero-show .film, .full .hero-show :is(video, img) { object-fit: cover; object-position: 50% 30%; }
+.hero.full .hero-show :is(video, img) { object-position: 50% 0; } /* a low window keeps the tips of the ears */
+.hero.full .eyebrow { color: #f5f5f7; }
 .full .hero-show::after { height: 72%; background: linear-gradient(transparent, rgba(0, 0, 0, .62) 52%, rgba(0, 0, 0, .86) 82%, #000); }
 .end.full .hero-show { -webkit-mask-image: linear-gradient(transparent, #000 14%); mask-image: linear-gradient(transparent, #000 14%); }
 
@@ -300,7 +302,7 @@
 }
 @media (min-width: 834px) { .hero:lang(ja) h1 span:first-child, .hero:lang(zh-Hans) h1 span:first-child { font-size: .5em; } }
 @media (min-width: 834px) { .hero.full h1 { font-size: clamp(30px, 3.8vw, 56px); } .hero.full h1:lang(ja) { font-size: clamp(28px, 3.2vw, 47px); } } /* one line, below the hand */
-@media (min-width: 834px) and (max-height: 800px) { .hero h1 { font-size: clamp(30px, 4vw, 52px); } }
+@media (min-width: 834px) and (max-height: 800px) { .hero h1 { font-size: clamp(30px, 4vw, 52px); } .hero.full h1, .hero.full h1:lang(ja) { font-size: clamp(28px, 3vw, 44px); } .hero.full .hero-show::after { height: 84%; } .hero.full .hero-text { padding-bottom: 26px; } .hero.full .hero-links { margin-top: 20px; } }
 @media (min-width: 834px) {
   .ch-outfit { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: center; gap: 24px; padding-left: max(var(--gutter), calc(50vw - var(--page) / 2)); }
   .ch-outfit .ch-head h2 { font-size: clamp(30px, 3.7vw, 52px); }
@@ -334,7 +336,7 @@
 }
 @media (max-width: 833px) {
   .hero-show, .end .hero-show { height: 66%; }
-  .hero.full .hero-show :is(video, img) { object-position: 62% 30%; } /* the held-out hand stays inside */
+  .hero.full .hero-show :is(video, img) { object-position: 62% 0; } /* the held-out hand stays inside */
   .hero.full .hero-show::after { height: 78%; background: linear-gradient(transparent, rgba(0, 0, 0, .6) 34%, rgba(0, 0, 0, .8) 66%, #000); }
   .hero-show .film, .hero-show :is(video, img, .blank) { object-fit: cover; }
   .label { font-size: 17px; }
@@ -410,3 +412,10 @@
 
 .home :is(.body, .sub, .plan p, .plan small, .card p, .fine, .foot-notes, .faq p):lang(ja) { word-break: auto-phrase; }
 .home :is(.body, .sub, .plan p, .plan small, .card :is(h3, p)):lang(zh-Hans) { word-break: keep-all; overflow-wrap: anywhere; } /* breaks after its commas and at spaces, never inside a word */
+/* On a phone held upright the film has a height of its own and the words begin below the hand (at .48 of the film), however low the screen and however many lines they take. */
+@supports (height: 1svh) { @media (max-width: 833px) and (orientation: portrait) {
+  .hero.full { --film: max(126vw, 100svh - var(--nav) - 124px); max-height: none; }
+  .hero.full .hero-show :is(video, img) { height: var(--film); }
+  .hero.full .hero-show::after { inset: calc(var(--film) * .22) 0 0; height: auto; background: linear-gradient(transparent, rgba(0, 0, 0, .6) calc(var(--film) * .265), rgba(0, 0, 0, .8) calc(var(--film) * .515), #000 calc(var(--film) * .78)); }
+  .hero.full .hero-text { padding-top: calc(var(--film) * .5); }
+} }
