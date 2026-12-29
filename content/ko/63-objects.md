@@ -11,7 +11,7 @@ related: 08-rooms, 53-donation-goal, 37-desk-and-held
 
 ## 놓기 {#add}
 
-1. 핫바에서 {icon:Studio} 씬을 열고 「오브젝트」를 펼칩니다.
+1. 핫바에서 {icon:Studio} 씬을 열고 「오브젝트」를 누릅니다.
 2. 「오브젝트 추가」를 누르고 고릅니다.
 
     ![오브젝트 추가](img/g-168.png#3x4)

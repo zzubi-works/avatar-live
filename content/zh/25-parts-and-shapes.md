@@ -10,7 +10,7 @@ related: 24-outfits-and-colors, 23-my-expressions, 05-avatar-menu
 
 ## 开关部件 {#parts}
 
-1. 在快捷栏打开 {icon:Menu} 菜单，展开“网格”。
+1. 在快捷栏打开 {icon:Menu} 菜单，点按“网格”。
 2. 在“搜索网格”里输入名称，例如 `hair` 或 `ear`。
 3. 取消名称旁的勾选，那个部件就消失。
 
@@ -34,7 +34,7 @@ related: 24-outfits-and-colors, 23-my-expressions, 05-avatar-menu
 
 把头变大，或做成可爱的比例。
 
-1. 在快捷栏打开 {icon:Studio} 场景，展开“角色”。
+1. 在快捷栏打开 {icon:Studio} 场景，点按“角色”。
 2. 打开“身体比例变形”。
 3. 调高“变形形状”的滑条。
 

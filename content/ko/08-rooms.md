@@ -12,7 +12,7 @@ related: 63-objects, 64-lights, 39-walk
 
 ## 방 고르기 {#choose}
 
-1. 핫바에서 {icon:Studio} 씬을 열고 「방」을 펼칩니다.
+1. 핫바에서 {icon:Studio} 씬을 열고 「방」을 누릅니다.
 2. 「팩」에서 묶음을 고릅니다.
 3. 방의 그림을 누릅니다.
 
@@ -22,7 +22,7 @@ related: 63-objects, 64-lights, 39-walk
 
 ## 산 방 팩 등록하기 {#packs}
 
-1. {icon:Settings} 설정을 열고 「라이선스」를 펼칩니다.
+1. {icon:Settings} 설정을 열고 「라이선스」를 누릅니다.
 2. 「다른 코드 입력」을 누르고 BOOTH 주문번호를 넣습니다.
 3. 열렸다는 안내가 나오면 「방」으로 돌아가 방을 [받습니다](#download).
 

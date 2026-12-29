@@ -11,7 +11,7 @@ related: 34-vr-face, 33-trackers, 09-output
 ## VRChat 아바타 움직이기 {#osc}
 
 1. VRChat에서 액션 메뉴를 열고 Options → OSC → Enabled를 켭니다.
-2. Avatar Live의 핫바에서 {icon:Output} 출력을 열고 「움직임만 보내기」를 펼칩니다.
+2. Avatar Live의 핫바에서 {icon:Output} 출력을 열고 「움직임만 보내기」를 누릅니다.
 3. 「VRChat OSC」를 켭니다.
 
     ![움직임만 보내기](img/g-110.png#3x4)

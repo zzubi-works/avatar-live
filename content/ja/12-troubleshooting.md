@@ -150,7 +150,7 @@ Unityプロジェクトでその部分のマテリアルとシェーダーを確
 
 <details markdown="1"><summary>Discordで友達にアプリが起動していないと表示される</summary>
 
-Avatar Liveが起動していて、Discordのスイッチがオンになっている必要があります。そのチャンネルが[接続されたチャンネル](51-discord-friends.md#connect)かどうかも確認してください。
+Avatar Liveが起動していて、「接続」の「Discord」がオンになっている必要があります。そのチャンネルが[接続されたチャンネル](51-discord-friends.md#connect)かどうかも確認してください。
 
 </details>
 

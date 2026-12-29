@@ -10,7 +10,7 @@ related: 08-rooms, 64-lights, 09-output
 
 ## 选择背景 {#choose}
 
-1. 在快捷栏打开 {icon:Studio} 场景，展开“背景”。
+1. 在快捷栏打开 {icon:Studio} 场景，点按“背景”。
 2. 点按图片立即切换。
 
     ![背景](img/g-162.png#3x4)

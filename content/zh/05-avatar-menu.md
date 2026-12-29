@@ -37,7 +37,7 @@ related: 23-my-expressions, 24-outfits-and-colors, 91-hotkeys
 
 可以保持坐姿，只让面部和手动起来。
 
-1. 在快捷栏打开 {icon:Studio} 场景，展开“摆姿势”。
+1. 在快捷栏打开 {icon:Studio} 场景，点按“摆姿势”。
 2. 点按已保存姿势旁的摄像头图标。
 3. 打开“允许追踪”，再打开要跟随你动作的部位。关闭的部位保持姿势不动。
 

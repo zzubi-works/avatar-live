@@ -24,7 +24,7 @@ This app doesn't read messages. It only receives commands and answers them.
 
 ## Link a channel {#connect}
 
-1. In the Avatar Live hotbar, open {icon:Broadcast} Broadcast, and turn on “Discord” under “Connections”.
+1. In the Avatar Live hotbar, open {icon:Broadcast} Broadcast, and under “Connections”, click the round icon of “Discord” to turn it on. Then click its name to open it.
 2. Click “Make a connect code”, then “Copy the code”. A code works once, within 10 minutes.
 3. In the Discord channel, choose `/link`, paste the code, and send it.
 4. In the app, check the channel name and click “Connect”.
@@ -73,6 +73,6 @@ When Discord is set to English, you see these names, such as `/link`, `/panel`, 
 
 ## If something goes wrong {#trouble}
 
-- A friend sees that it's off: Avatar Live must be running and the “Discord” switch must be on.
+- A friend sees that it's off: Avatar Live must be running and “Discord” must be on.
 - The code doesn't work: More than 10 minutes passed. Make a new one.
 - A button is clicked but the avatar doesn't move: Check that the button's “Rule” isn't empty.
