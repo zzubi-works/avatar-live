@@ -38,7 +38,10 @@
 /* the first screen with an avatar alone: the film takes the room the words leave and the words begin where it fades, however many lines they take */
 .hero:not(.full) { display: flex; flex-direction: column; align-items: stretch; max-height: none; }
 .hero:not(.full) .hero-show { position: relative; flex: 1 1 0; height: auto; min-height: min(62vw, 46vh); }
-.hero:not(.full) .hero-show :is(video, img) { position: absolute; inset: 0; object-fit: contain; }
+.hero:not(.full) .hero-show :is(video, img) { /* as wide as its picture, so that a glow behind the head goes black before its edges */
+  position: absolute; inset: 0 auto auto 50%; width: auto; height: 100%; aspect-ratio: 16 / 9; transform: translateX(-50%); object-fit: cover;
+  -webkit-mask: linear-gradient(transparent, #000 20%), linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); -webkit-mask-composite: source-in; mask: linear-gradient(transparent, #000 20%), linear-gradient(90deg, transparent, #000 22%, #000 78%, transparent); mask-composite: intersect;
+}
 .hero:not(.full) .hero-show::after { height: 26%; background: linear-gradient(transparent, #000 92%); }
 .hero:not(.full) .hero-text { width: 100%; }
 
@@ -81,7 +84,7 @@
 .row-of { margin-top: -6vw; } /* the film is empty above the heads */
 .row-of :is(video, img) { height: clamp(360px, 43vw, 88vh); object-fit: cover; object-position: 50% 0; -webkit-mask-image: linear-gradient(#000 58%, transparent 97%); mask-image: linear-gradient(#000 58%, transparent 97%); }
 .floor { margin-top: -3vw; } /* empty while the avatar lies */
-.floor :is(video, img) { height: clamp(340px, 35vw, 62vh); object-fit: contain; }
+.floor :is(video, img) { height: clamp(260px, 23vw, 42vh); object-fit: contain; }
 .floor :is(video, img) { object-position: 50% 100%; }
 .floor::after { content: ""; position: absolute; left: 50%; bottom: 7%; width: min(980px, 90%); height: 20%; transform: translateX(-50%); background: radial-gradient(closest-side, rgba(150, 160, 255, .2), transparent); mix-blend-mode: screen; pointer-events: none; }
 .platforms { margin-top: 20px; color: #86868b; font-size: 15px; text-align: center; }
@@ -324,6 +327,7 @@
   .hero.full .hero-show :is(video, img) { object-position: 62% 0; } /* the held-out hand stays inside */
   .hero.full .hero-show::after { height: 78%; background: linear-gradient(transparent, rgba(0, 0, 0, .6) 34%, rgba(0, 0, 0, .8) 66%, #000); }
   .hero-show .film, .hero-show :is(video, img, .blank), .hero:not(.full) .hero-show :is(video, img) { object-fit: cover; }
+  .hero:not(.full) .hero-show :is(video, img) { width: 100%; aspect-ratio: auto; -webkit-mask: linear-gradient(transparent, #000 18%); mask: linear-gradient(transparent, #000 18%); } /* its sides are the screen's own edges */
   .hero:not(.full) .hero-show { min-height: 82vw; }
   .label { font-size: 17px; }
   .ch-head > .appicon { width: 52px; height: 52px; }
@@ -334,7 +338,7 @@
   .row-of :is(video, img) { height: auto; } /* the whole film: no hand leaves it, and its button has a place of its own below */
   .row-of { padding-bottom: 46px; }
   .row-of .film-btn { bottom: 0; }
-  .floor :is(video, img) { height: 96vw; object-fit: cover; object-position: 58% 100%; }
+  .floor :is(video, img) { height: 68vw; object-fit: cover; object-position: 58% 100%; }
   .ch-outfit { grid-template-columns: minmax(0, 1fr); }
   .figure { order: -1; width: 100vw; margin: 0 calc(50% - 50vw) 24px; }
   .lamp-words { display: contents; }
