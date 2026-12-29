@@ -20,7 +20,7 @@ Switch between face, upper body, and full body with one button, then find the an
 | Move slowly | Hold [[Ctrl]] and drag |
 | Find your avatar | Double-click an empty spot |
 | Go back in front of your avatar | [[F]] |
-| Switch between orbit and free move | [[V]] |
+| Switch between orbit and free look | [[V]] |
 
 To avoid bumping it while you stream, click the lock on the camera bar.
 
