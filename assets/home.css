@@ -110,6 +110,8 @@
 .card-show { position: relative; height: var(--h); overflow: hidden; border-radius: 28px; background: linear-gradient(#1a1a1d, #0a0a0b); }
 .card-show :is(img, video, .film, .turn, .turn > div) { width: 100%; height: 100%; object-fit: cover; }
 .ch .card-show video { mix-blend-mode: lighten; -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent); }
+.card.whole-film { width: calc(var(--h) * 16 / 9); } /* a frame is the subject: its edges stay */
+.whole-film .card-show video { object-fit: contain; }
 .card h3 { margin-top: 18px; font-size: 19px; line-height: 1.38; letter-spacing: -.016em; text-wrap: pretty; }
 .card .label { justify-content: flex-start; margin-top: 20px; color: #a1a1a6; font-size: 15px; }
 .card .label + h3 { margin-top: 6px; font-size: 21px; }
@@ -199,12 +201,8 @@
 .printing .paper { transform: translateY(var(--in, 0px)); transition: transform .13s linear; will-change: transform; }
 .printing.torn .paper { transform: translateY(-7px) rotate(-.7deg); transition: transform .5s var(--out); }
 @media (min-width: 834px) {
-  .value-in { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 72px; }
-  .roll { grid-column: 2; grid-row: 1 / 3; }
-  .value-words { grid-column: 1; }
-  .value-here { grid-column: 1; }
-  .printing-page .value-words { position: sticky; top: calc(var(--nav) + 8vh); align-self: start; }
-  .printing-page .value-here { position: sticky; top: calc(var(--nav) + 8vh + var(--words, 300px)); align-self: start; }
+  .value-in { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); column-gap: 72px; }
+  .printing-page .value-left { position: sticky; top: max(calc(var(--nav) + 24px), calc(50vh - var(--words, 500px) / 2)); align-self: start; }
 }
 
 /* ------------------------------------------------- editions, questions ---- */
@@ -275,7 +273,7 @@
   .label { font-size: 17px; }
   .ch-head > .appicon { width: 52px; height: 52px; }
   .bleed :is(video, img) { height: 118vw; }
-  .row-of :is(video, img) { height: 112vw; }
+  .row-of :is(video, img) { height: 84vw; }
   .floor :is(video, img) { height: 96vw; object-position: 58% 50%; }
   .game .over { width: 78%; right: -6%; }
   .figure { width: 100vw; margin: 24px calc(50% - 50vw) 0; }
@@ -288,7 +286,7 @@
   .shelf { margin-top: 40px; }
   .shelf-in { gap: 14px; }
   .card { --h: 74vw; }
-  .card.wide { width: 86vw; } .card.slim { width: 70vw; }
+  .card:is(.wide, .whole-film) { width: 86vw; } .card.slim { width: 70vw; }
   .card-show { border-radius: 20px; }
   .window img { width: 150%; max-width: none; }
   .window { width: 100vw; margin: 40px calc(50% - 50vw) 0; padding-left: var(--gutter); overflow: hidden; }
@@ -298,6 +296,7 @@
   .ask-words { right: 14px; top: 12%; max-width: 84%; font-size: 16px; }
   .ask-sheet { width: 86%; }
   .value-in { display: flex; flex-direction: column; }
+  .value-left { display: contents; }
   .value-here { order: 3; margin-top: 56px; text-align: center; }
   .value-words { text-align: left; }
   .roll { margin-top: 48px; }
@@ -308,4 +307,15 @@
   .plan.pro { padding: 36px 0 0; border-left: 0; border-top: 1px solid #424245; }
   .versus table { font-size: 14px; }
   .versus :is(th, td) { padding: 13px 6px; }
+}
+
+/* Japanese titles are wider: a size at which a phrase stays on one line. */
+@media (min-width: 834px) {
+  .ch-outfit .ch-head h2:lang(ja), .lamp .ch-head h2:lang(ja) { font-size: clamp(26px, 3vw, 43px); }
+  .ch-output .ch-head h2:lang(ja) { font-size: clamp(28px, 3.3vw, 47px); }
+}
+@media (max-width: 833px) {
+  .ch-head h2:lang(ja) { font-size: clamp(22px, 6.9vw, 44px); }
+  .paper:lang(en) { font-size: 12.6px; }
+  .paper:lang(en) li { gap: 5px; }
 }

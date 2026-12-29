@@ -1,6 +1,6 @@
 """Builds the Avatar Live website into docs/ (GitHub Pages serves main:/docs).
 
-    uv run --no-project --with markdown --with pillow python build.py              docs/, fails when a picture is missing
+    uv run --no-project --with markdown --with pillow python build.py              docs/, fails when a picture is missing (--without-missing leaves the guide's out)
     uv run --no-project --with markdown --with pillow python build.py --preview    .local/site and a server for it; missing pictures are numbered blanks
 
 content/guide.json            the guide's groups and the order of its pages
@@ -130,6 +130,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--preview", action="store_true", help="build into .local/site and serve it")
     parser.add_argument("--build-only", action="store_true", help="with --preview: do not serve")
+    parser.add_argument("--without-missing", action="store_true", help="leave out the guide's pictures that are not there yet, and count that as whole")
     parser.add_argument("--serve", action="store_true", help="only serve the last preview")
     parser.add_argument("--port", type=int, default=8151)
     args = parser.parse_args()
@@ -137,7 +138,8 @@ def main():
     out = os.path.join(ROOT, ".local", "site") if args.preview else os.path.join(ROOT, "docs")
     if args.serve:
         return serve(os.path.join(ROOT, ".local", "site"), args.port)
-    whole = build(out, args.preview)
+    guide.LEAVE_OUT = args.without_missing
+    whole = build(out, args.preview) or args.without_missing
     if args.preview and not args.build_only:
         print("http://127.0.0.1:%d/ko/index.html" % args.port)
         serve(out, args.port)

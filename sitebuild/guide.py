@@ -14,6 +14,7 @@ BADGES = {"pro": "pro", "basic": "basic", "beta": "beta", "addon": "addon", "dlc
 CALLOUTS = {"💡": "tip", "🔒": "privacy", "⚠️": "warn", "⚠": "warn", "ℹ️": "note", "ℹ": "note"}
 SEARCH_VERSION = "1"  # build.py sets it: a hash of the texts, so that a changed guide is searched and not the one a browser kept
 missing = set()  # pictures the text asks for that are not there yet
+LEAVE_OUT = False  # build.py --without-missing: their place is left out, not drawn
 
 
 def icon(name, size, cls="appicon"):
@@ -81,7 +82,10 @@ def parts_block(m, lang):
         x, y = at.split(",")
         dots.append('<span class="dot" style="left:%s%%;top:%s%%">%d</span>' % (x.strip(), y.strip(), i + 1))
         rows.append("<li><b>%s</b><span>%s</span></li>" % (inline(esc(name), lang), inline(esc(what), lang)))
-    return '\n\n<div class="parts"><div class="parts-pic">%s%s</div><ol class="parts-list">%s</ol></div>\n\n' % (picture(src, alt, lang), "".join(dots), "".join(rows))
+    pic = picture(src, alt, lang)
+    if not pic:
+        return '\n\n<div class="parts"><ol class="parts-list">%s</ol></div>\n\n' % "".join(rows)
+    return '\n\n<div class="parts"><div class="parts-pic">%s%s</div><ol class="parts-list">%s</ol></div>\n\n' % (pic, "".join(dots), "".join(rows))
 
 
 def find(src, lang, page):
@@ -100,6 +104,8 @@ def picture(src, alt, lang, page=""):
     kind, rel = find(src, lang, page)
     if not rel:
         missing.add((lang, page, src))
+        if LEAVE_OUT:
+            return ""
         w, h = (hint.split("x") + ["9"])[:2] if re.match(r"\d+x\d+$", hint) else ("16", "9")
         return '<span class="blank" style="aspect-ratio:%s/%s"><b>%s</b><small>%s</small></span>' % (w, h, esc(os.path.basename(src).split(".")[0].upper()), esc(alt))
     if kind == "video":
@@ -126,6 +132,12 @@ def figures(body, lang, page):
 
     def block(m):
         tags = [one(t) for t in re.findall(r"<img [^>]*?/?>", m.group(1))]
+        if LEAVE_OUT:
+            for x in tags:
+                picture(x[0], x[1], lang, page)  # counts it
+            tags = [x for x in tags if find(x[0].partition("#")[0], lang, page)[1]]
+            if not tags:
+                return ""
         if len(tags) == 1:
             src, alt, title = tags[0]
             # The guide of before wrote every picture's words under it; a new one says so with a title.

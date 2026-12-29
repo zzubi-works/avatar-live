@@ -159,7 +159,7 @@ class Page:
     def dlc(self):
         d = self.t["dlc"]
         cards = []
-        for c, kind in zip(d["cards"], ("wide", "slim", "slim", "wide")):
+        for c, kind in zip(d["cards"], ("wide", "slim", "slim", "wide whole-film")):
             stem = "dlc-" + c["id"]
             if pick("home", stem, self.lang, ".mp4"):
                 show = self.film(stem, c["alt"])
@@ -175,8 +175,8 @@ class Page:
         v = self.t["value"]
         rows = "".join('<li><span>%s</span><i></i><span>%s</span></li>' % (esc(a), esc(b)) for a, b in v["tools"])
         big, name, text = v["engines"]
-        return ('<section class="value" id="value"><div class="value-in"><header class="value-words"><h2>%s</h2><p class="body">%s</p></header>'
-                '<p class="value-here"><span>%s</span><b>%s</b></p><div class="roll" data-roll><div class="printer"><div class="strip"><div class="paper"><h3>%s</h3><ul>%s</ul>'
+        return ('<section class="value" id="value"><div class="value-in"><div class="value-left"><header class="value-words"><h2>%s</h2><p class="body">%s</p></header>'
+                '<p class="value-here"><span>%s</span><b>%s</b></p></div><div class="roll" data-roll><div class="printer"><div class="strip"><div class="paper"><h3>%s</h3><ul>%s</ul>'
                 '<p class="paper-sum"><span>%s</span><b>%s</b></p><p class="paper-engines"><span>%s</span><i></i><span>%s</span></p><small>%s</small></div></div><i class="slot" aria-hidden="true"></i></div></div></div>'
                 '<p class="fine">%s</p></section>') % (
             lines(v["title"]), words(v["body"]), esc(v["here"]), esc(v["price"]), esc(v["apart"]), rows, esc(v["total"]), esc(v["sum"]), esc(name), esc(big), esc(text), esc(v["note"]))

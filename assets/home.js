@@ -87,7 +87,7 @@
 
   // The price list is printed as the page moves: one line for every step. Low windows and reduced motion get the whole paper at once.
   all("[data-roll]").forEach(function (roll) {
-    var printer = roll.querySelector(".printer"), paper = roll.querySelector(".paper"), section = roll.closest(".value"), words = section.querySelector(".value-words"), stops = [], high = 0, last = -1;
+    var printer = roll.querySelector(".printer"), paper = roll.querySelector(".paper"), section = roll.closest(".value"), words = section.querySelector(".value-left"), stops = [], high = 0, last = -1;
     if (still) return;
     function measure() {
       section.classList.remove("printing-page"); roll.classList.remove("printing", "torn"); roll.style.height = printer.style.top = printer.style.position = ""; last = -1;
@@ -95,13 +95,13 @@
       if (high + 16 > room) return void (stops = []);
       stops = all("h3, li, .paper-sum, .paper-engines", paper).map(function (e) { return e.offsetTop + e.offsetHeight + 4; }); stops.push(paper.offsetHeight + 14);
       section.classList.add("printing-page"); roll.classList.add("printing");
-      section.style.setProperty("--words", words.offsetHeight + 8 + "px");
+      section.style.setProperty("--words", words.offsetHeight + "px");
       printer.style.position = "sticky"; printer.style.top = 48 + Math.max(0, (room - high) / 2) + "px";
       roll.style.height = high + 540 + "px"; step();
     }
     function step() {
       if (!stops.length) return;
-      var top = roll.getBoundingClientRect().top - parseFloat(printer.style.top), p = (document.documentElement.clientHeight * .62 - top) / (document.documentElement.clientHeight * .62 + 440), n = Math.max(0, Math.min(stops.length - 1, Math.floor(p * stops.length)));
+      var top = roll.getBoundingClientRect().top - parseFloat(printer.style.top), from = document.documentElement.clientHeight * (innerWidth < 834 ? 1 : .62), p = (from - top) / (from + 440), n = Math.max(0, Math.min(stops.length - 1, Math.floor(p * stops.length)));
       if (n === last) return; last = n;
       roll.style.setProperty("--in", paper.offsetHeight + 14 - stops[n] + "px"); roll.classList.toggle("torn", n === stops.length - 1);
     }
