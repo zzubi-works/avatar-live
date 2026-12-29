@@ -1,8 +1,6 @@
 /* Avatar Live — the user guide, the updates, the terms: quiet pages for reading. */
 
 .doc .nav { position: relative; }
-.p-guide .nav-in { max-width: 1440px; }
-@media (min-width: 834px) { .p-guide .nav-in { padding: 0 32px; } }
 :root:has(.doc) { --nav: 52px; }
 
 /* The guide's own bar, under the site's: its contents (narrow screens), its name, its search. It stays while the page scrolls. */
@@ -189,7 +187,14 @@ figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-heigh
   .table.two tr:first-child { border-top: 1px solid var(--line); }
   .table.two td, .table.two td:first-child { width: auto; padding: 0; border: 0; white-space: normal; }
   .table.two td + td { margin-top: 3px; color: var(--text-2); }
-  .table.many table { min-width: 560px; }
+  .table.many :is(table, tbody, tr, td) { display: block; width: 100%; }
+  .table.many thead { display: none; }
+  .table.many tr { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .table.many tr:first-child { border-top: 1px solid var(--line); }
+  .table.many td { display: grid; grid-template-columns: minmax(84px, 26%) minmax(0, 1fr); gap: 14px; padding: 4px 0 0; border: 0; }
+  .table.many td::before { content: attr(data-name); color: var(--text-2); }
+  .table.many td:first-child { display: block; padding: 0; font-weight: 600; }
+  .table.many td:first-child::before { content: none; }
   .text ol.steps > li { padding-left: 42px; }
 }
 @media (max-width: 560px) {
@@ -200,6 +205,7 @@ figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-heigh
 
 /* ----------------------------------------------------------- the terms ---- */
 
+.tabs-small { display: none; }
 .tabs { display: flex; gap: 26px; }
 .tabs a { position: relative; display: flex; align-items: center; height: 52px; color: var(--text); font-size: 12px; opacity: .84; white-space: nowrap; }
 .tabs a:hover { opacity: 1; text-decoration: none; }
@@ -214,10 +220,15 @@ figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-heigh
 .legal .text h2 { margin-top: 52px; font-size: 24px; }
 .legal .text h3 { margin-top: 32px; font-size: 19px; }
 @media (max-width: 833px) {
-  .legalbar .guidebar-in { overflow-x: auto; scrollbar-width: none; }
-  .legalbar .guidebar-name { display: none; }
-  .tabs { gap: 24px; }
-  .tabs a { font-size: 14px; }
+  .legalbar .guidebar-in { height: auto; }
+  .legalbar .guidebar-name, .tabs { display: none; }
+  .tabs-small { display: block; flex: 1; }
+  .tabs-small summary { display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-size: 17px; font-weight: 600; }
+  .tabs-small summary .i { color: var(--text-2); font-size: 19px; transition: transform .3s var(--ease); }
+  .tabs-small[open] summary .i { transform: rotate(180deg); }
+  .tabs-small nav { padding-bottom: 8px; }
+  .tabs-small a { display: flex; align-items: center; min-height: 44px; border-top: 1px solid var(--bar-line); color: var(--text); font-size: 15px; }
+  .tabs-small a[aria-current] { font-weight: 600; }
   .legal-head { padding: 48px 0 32px; }
 }
 
@@ -232,7 +243,14 @@ figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-heigh
 .updates .text .version-date { margin-top: 4px; color: var(--text-2); font-size: 15px; line-height: 1.5; letter-spacing: -.01em; }
 .updates .text ul { gap: 14px; }
 .updates .toc { top: 0; max-height: 100vh; padding: 72px 0; }
-@media (max-width: 1023px) { .updates-in { display: block; } .updates .toc { display: none; } }
+.updates .text .old { margin-top: 64px; border-top: 1px solid var(--line); }
+.updates .text .old + .old { margin-top: 0; border-top: 0; }
+.updates .text .old > summary { min-height: 84px; }
+.old-name { font-size: 24px; letter-spacing: -.02em; }
+.old small { margin-left: auto; color: var(--text-2); font-size: 14px; font-weight: 400; }
+.updates .text .old-list { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 4px; font-size: 15px; }
+@media (max-width: 1023px) { .updates-in { display: block; } .updates .toc { display: none; } .updates .toc-small { margin-top: 28px; } }
+@media (max-width: 560px) { .old small { display: none; } }
 @media (max-width: 833px) { .updates-head { padding-top: 48px; } .updates-head .lead { font-size: 19px; } .updates .text h2 { font-size: 28px; } }
 
 /* --------------------------------------------- the search, the pictures ---- */

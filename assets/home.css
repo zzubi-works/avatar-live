@@ -2,7 +2,7 @@
 
 .home { background: #000; }
 .home main { overflow: clip; }
-.home .nav { background: rgba(0, 0, 0, .72); }
+.home .nav::before { background: rgba(0, 0, 0, .72); }
 .home h1, .home h2 { letter-spacing: -.028em; }
 .home:lang(ja) h1, .home:lang(ja) h2, .home:lang(zh-Hans) h1, .home:lang(zh-Hans) h2 { letter-spacing: -.01em; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
@@ -51,7 +51,10 @@
 .tiles, .faces { display: grid; gap: 20px; }
 .tiles.two { grid-template-columns: 1fr 1fr; }
 .tiles.three, .faces { grid-template-columns: repeat(3, 1fr); }
+.tiles.two.tall .tile :is(video, img, .blank) { aspect-ratio: 1; object-fit: cover; }
+.ch-outfit .tile video { aspect-ratio: 10 / 9; object-fit: cover; }
 .tiles.three .tile :is(video, img, .blank), .face :is(video, img, .blank) { aspect-ratio: 4 / 5; width: 100%; height: 100%; object-fit: cover; }
+.tile:has(figcaption)::after { content: ""; position: absolute; inset: 0 0 auto; height: 38%; background: linear-gradient(rgba(0, 0, 0, .5), transparent); pointer-events: none; }
 .tile figcaption { position: absolute; left: 26px; top: 22px; z-index: 2; font-size: 21px; font-weight: 600; letter-spacing: -.016em; text-shadow: 0 1px 14px rgba(0, 0, 0, .6); }
 .platforms { margin-top: 12px; color: #86868b; font-size: 15px; text-align: center; }
 .pill { min-height: 40px; padding: 0 18px; border-radius: 999px; background: rgba(66, 66, 69, .72); color: #f5f5f7; font-size: 14px; -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
@@ -192,7 +195,8 @@
   .screen { border-radius: 10px; }
   .compare :is(img, .blank), .dress > div > :is(img, .blank), .ask > :is(img, .blank), .ask-after :is(img, .blank) { aspect-ratio: 4 / 5; object-fit: cover; }
   .ch-react .wide:first-child video, .ch-tracking .wide video, .ch-light .wide video { aspect-ratio: 4 / 5; object-fit: cover; }
-  .tile figcaption { left: 18px; top: 16px; font-size: 19px; }
+  .tile:has(figcaption)::after { content: ""; position: absolute; inset: 0 0 auto; height: 38%; background: linear-gradient(rgba(0, 0, 0, .5), transparent); pointer-events: none; }
+.tile figcaption { left: 18px; top: 16px; font-size: 19px; }
   .lamp { grid-template-columns: 1fr; }
   .dress-tools { inset: auto 12px 14px; flex-wrap: wrap; justify-content: center; }
   .game .over { width: 74%; right: -8%; }

@@ -37,16 +37,16 @@ UPDATES = ["updates"]
 T = {
     "ko": {
         "skip": "본문으로 건너뛰기", "menu": "메뉴", "language": "언어", "theme": "밝게, 어둡게 바꾸기", "buy": "구입하기",
-        "nav": [("index.html#features", "기능"), ("index.html#editions", "에디션"), ("01-getting-started.html", "사용 설명서"), ("updates.html", "업데이트")],
-        "guide": "Avatar Live 사용 설명서", "contents": "목차", "search": "사용 설명서 검색", "search_none": "찾는 말이 들어 있는 페이지가 없습니다.",
+        "nav": [("index.html#features", "기능"), ("index.html#editions", "에디션"), ("01-getting-started.html", "사용 가이드"), ("updates.html", "업데이트")],
+        "guide": "Avatar Live 사용 가이드", "contents": "목차", "search": "사용 가이드 검색", "search_none": "찾는 말이 들어 있는 페이지가 없습니다.",
         "search_hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "close": "닫기", "toc": "이 페이지에서", "prev": "이전", "next": "다음", "related": "함께 보기",
         "updated": "최종 업데이트", "copy": "복사", "copied": "복사됨", "zoom": "크게 보기", "play": "재생", "pause": "일시 정지", "where": "여는 곳",
         "legal": "약관 및 정책", "updates": "업데이트 내역", "pro": "Pro", "basic": "Basic", "beta": "베타", "addon": "추가 기능", "some_pro": "일부 Pro", "dlc": "DLC", "soon": "곧 나옵니다",
         "tip": "도움말", "note": "참고", "warn": "주의", "privacy": "개인정보",
-        "f_product": "Avatar Live", "f_guide": "사용 설명서", "f_legal": "약관 및 정책", "f_links": "소식과 문의",
+        "f_product": "Avatar Live", "f_guide": "사용 가이드", "f_legal": "약관 및 정책", "f_links": "소식과 문의",
         "disclaimer": "AVATAR LIVE는 VRChat Inc.의 공식 제품이 아니며, VRChat Inc.와 제휴 관계가 없습니다. VRChat은 VRChat Inc.의 상표입니다.",
-        "missing_title": "이 주소에는\n페이지가 없습니다.", "missing_body": "주소가 바뀌었거나 잘못 적혔을 수 있습니다.", "missing_home": "첫 페이지로 가기", "missing_guide": "사용 설명서 열기",
-        "moved": "페이지가 옮겨졌습니다.",
+        "missing_title": "이 주소에는\n페이지가 없습니다.", "missing_body": "주소가 바뀌었거나 잘못 적혔을 수 있습니다.", "missing_home": "첫 페이지로 가기", "missing_guide": "사용 가이드 열기",
+        "moved": "페이지가 옮겨졌습니다.", "version": "버전 %s",
     },
     "en": {
         "skip": "Skip to content", "menu": "Menu", "language": "Language", "theme": "Switch between light and dark", "buy": "Buy",
@@ -59,7 +59,7 @@ T = {
         "f_product": "Avatar Live", "f_guide": "User Guide", "f_legal": "Terms and Policies", "f_links": "News and Contact",
         "disclaimer": "AVATAR LIVE is not an official product of VRChat Inc. and is not affiliated with VRChat Inc. VRChat is a trademark of VRChat Inc.",
         "missing_title": "There’s no page\nat this address.", "missing_body": "The address may have changed, or it may be mistyped.", "missing_home": "Go to the homepage", "missing_guide": "Open the User Guide",
-        "moved": "This page has moved.",
+        "moved": "This page has moved.", "version": "Version %s",
     },
     "ja": {
         "skip": "本文へスキップ", "menu": "メニュー", "language": "言語", "theme": "ライトとダークを切り替える", "buy": "購入する",
@@ -72,20 +72,20 @@ T = {
         "f_product": "Avatar Live", "f_guide": "ユーザガイド", "f_legal": "規約とポリシー", "f_links": "お知らせとお問い合わせ",
         "disclaimer": "AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。",
         "missing_title": "このアドレスに\nページはありません。", "missing_body": "アドレスが変わったか、入力に間違いがあるかもしれません。", "missing_home": "トップページへ", "missing_guide": "ユーザガイドを開く",
-        "moved": "ページは移動しました。",
+        "moved": "ページは移動しました。", "version": "バージョン %s",
     },
     "zh": {
         "skip": "跳到正文", "menu": "菜单", "language": "语言", "theme": "切换浅色和深色", "buy": "购买",
-        "nav": [("index.html#features", "功能"), ("index.html#editions", "版本"), ("01-getting-started.html", "使用手册"), ("updates.html", "更新")],
-        "guide": "Avatar Live 使用手册", "contents": "目录", "search": "搜索手册", "search_none": "没有包含这些字词的页面。",
+        "nav": [("index.html#features", "功能"), ("index.html#editions", "版本"), ("01-getting-started.html", "使用指南"), ("updates.html", "更新")],
+        "guide": "Avatar Live 使用指南", "contents": "目录", "search": "搜索指南", "search_none": "没有包含这些字词的页面。",
         "search_hint": "输入想做的事，或菜单的名称。", "close": "关闭", "toc": "本页内容", "prev": "上一页", "next": "下一页", "related": "另请参阅",
         "updated": "最后更新", "copy": "复制", "copied": "已复制", "zoom": "查看大图", "play": "播放", "pause": "暂停", "where": "打开位置",
         "legal": "条款与政策", "updates": "更新记录", "pro": "Pro", "basic": "Basic", "beta": "测试版", "addon": "附加功能", "some_pro": "部分 Pro", "dlc": "DLC", "soon": "即将推出",
         "tip": "提示", "note": "说明", "warn": "注意", "privacy": "隐私",
-        "f_product": "Avatar Live", "f_guide": "使用手册", "f_legal": "条款与政策", "f_links": "动态与联系",
+        "f_product": "Avatar Live", "f_guide": "使用指南", "f_legal": "条款与政策", "f_links": "动态与联系",
         "disclaimer": "AVATAR LIVE 不是 VRChat Inc. 的官方产品，与 VRChat Inc. 无关联。VRChat 是 VRChat Inc. 的商标。",
-        "missing_title": "这个地址\n没有页面。", "missing_body": "地址可能已经更改，或者输入有误。", "missing_home": "前往首页", "missing_guide": "打开使用手册",
-        "moved": "页面已移动。",
+        "missing_title": "这个地址\n没有页面。", "missing_body": "地址可能已经更改，或者输入有误。", "missing_home": "前往首页", "missing_guide": "打开使用指南",
+        "moved": "页面已移动。", "version": "版本 %s",
     },
 }
 RIGHTS = "© 2026 Curious Bobby Co. All rights reserved."
@@ -122,8 +122,14 @@ def slug(text):
     return text.replace(" ", "-")
 
 
+def phrases(text):
+    """A short text that may break only after its commas and full stops: Chinese has no spaces, and a browser cuts its words anywhere."""
+    return "".join('<span class="ph">%s</span>' % x for x in re.findall(r".+?(?:[，。；]|$)", text) if x)
+
+
 def rich(text):
     """home.json's text: "**words**" is the part in the text's full colour, a line break a line break."""
+    text = re.sub("(?<=\\))(?=[가-힣])|(?<=[가-힣])(?=·)", "\u2060", text)  # a particle after a bracket, and a middle dot, stay on their word's line
     return re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", esc(text)).replace("\n", "<br>")
 
 

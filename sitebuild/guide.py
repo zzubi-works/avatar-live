@@ -6,7 +6,7 @@ import re
 
 import markdown
 
-from .common import CONTENT, ICON, LANGS, LEGAL, T, app_icon, asset_version, esc, has, img, pick, size_of, slug, video
+from .common import CONTENT, ICON, LANGS, LEGAL, T, app_icon, asset_version, esc, has, img, phrases, pick, size_of, slug, video
 
 LINE_ICONS = {"Help": '<circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/>',
               "License": '<path d="M7 3.5h7l4 4v13H7zM14 3.5v4h4M10 12h5M10 15.5h5"/>'}
@@ -143,6 +143,12 @@ def table(m):
     t = re.sub(r"<td([^>]*)>\s*[–—-]\s*</td>", r'<td\1 class="no">–</td>', t)
     if kind == "two" and not any(heads):
         t = re.sub(r"<thead>.*?</thead>", "", t, flags=re.S)
+    if kind == "many":
+        # On a phone a row stands as a card: its first cell on top, every other one behind the name of its column.
+        def row(r):
+            cells = iter(heads)
+            return re.sub(r"<td", lambda _: '<td data-name="%s"' % esc(html.unescape(next(cells, ""))), r.group(0))
+        t = re.sub(r"<tr>.*?</tr>", row, t, flags=re.S)
     return '<div class="table %s"%s>%s</div>' % (kind, ' tabindex="0"' if kind == "many" else "", t)
 
 
@@ -292,10 +298,11 @@ def legal_page(page, body, names):
     date = ""
     m = re.match(r"\s*<p>([^<]{4,40}\d{4}[^<]{0,60})</p>", body)
     if m:
-        date, body = '<p class="legal-date">%s</p>' % m.group(1), body[m.end():]
-    return """<div class="guidebar legalbar"><div class="guidebar-in"><span class="guidebar-name">{name}</span><nav class="tabs" aria-label="{name}">{tabs}</nav></div></div>
+        date, body = '<p class="legal-date">%s</p>' % re.sub(r"\s*([(（].*[)）])$", r' <span class="ph">\1</span>', m.group(1)), body[m.end():]
+    return """<div class="guidebar legalbar"><div class="guidebar-in"><span class="guidebar-name">{name}</span><nav class="tabs" aria-label="{name}">{tabs}</nav>
+<details class="tabs-small"><summary>{name}{chev}</summary><nav aria-label="{name}">{tabs}</nav></details></div></div>
 <main id="main" class="legal"><header class="legal-head"><h1 id="{top}">{title}</h1>{date}</header><article class="text">{body}</article></main>""".format(
-        name=esc(T[lang]["legal"]), tabs=tabs, title=esc(page.title), top=esc(slug(page.title)), date=date, body=body)
+        name=esc(T[lang]["legal"]), chev=ICON["chev"], tabs=tabs, title=esc(page.title), top=esc(slug(page.title)), date=date, body=body)
 
 
 def updates_page(page, body, heads):
@@ -308,9 +315,29 @@ def updates_page(page, body, heads):
         date, _, number = m.group(2).partition(" — ")
         return '<h2 id="%s">%s</h2><p class="version-date">%s</p>' % (m.group(1), number, date) if number else m.group(0)
     body = re.sub(r'<h2 id="([^"]*)">(.*?)</h2>', version, body)
-    items = "".join('<li><a href="#%s">%s</a></li>' % (esc(s), esc(w.partition(" — ")[2] or w)) for lv, s, w in heads if lv == 2)
+    # The newest great version is open; each one before it is folded, with its own versions named at its top. docs.js opens the fold an address leads into.
+    parts = re.split(r'(?=<h2 id="[^"]*">)', body)
+    groups, items = [], []
+    for part in parts[1:]:
+        s, words = re.match(r'<h2 id="([^"]*)">(.*?)</h2>', part).groups()
+        date = re.search(r'<p class="version-date">(.*?)</p>', part)
+        great = re.match(r"v?(\d+)", words)
+        great = great.group(1) if great else groups[-1][0]
+        if not groups or groups[-1][0] != great:
+            groups.append((great, []))
+        groups[-1][1].append((s, words, date.group(1) if date else "", part))
+    out = [parts[0]] + [p for *_, p in groups[0][1]]
+    items = ['<li><a href="#%s">%s</a></li>' % (s, w) for s, w, *_ in groups[0][1]]
+    for great, versions in groups[1:]:
+        name, dates = t["version"] % great, [d for _, _, d, _ in versions if d]
+        out.append('<details class="old" id="version-%s"><summary><span class="old-name">%s</span><small>%s – %s</small></summary><p class="old-list">%s</p>%s</details>' % (
+            great, esc(name), dates[-1], dates[0], "".join('<a href="#%s">%s</a>' % (s, w) for s, w, *_ in versions), "".join(p for *_, p in versions)))
+        items.append('<li><a href="#version-%s">%s</a></li>' % (great, esc(name)))
+    body, items = "".join(out), "".join(items)
+    if lang == "zh":
+        lead = phrases(lead)
     return """<main id="main" class="updates"><header class="updates-head"><h1 id="{top}">{title}</h1><p class="lead">{lead}</p></header>
-<div class="updates-in"><article class="text">{body}</article><nav class="toc" aria-label="{toc}"><p>{toc}</p><ul>{items}</ul></nav></div></main>""".format(
+<div class="updates-in"><article class="text"><details class="toc-small"><summary>{toc}</summary><ul>{items}</ul></details>{body}</article><nav class="toc" aria-label="{toc}"><p>{toc}</p><ul>{items}</ul></nav></div></main>""".format(
         title=esc(page.title), top=esc(slug(page.title)), lead=lead, body=body, toc=esc(t["toc"]), items=items)
 
 

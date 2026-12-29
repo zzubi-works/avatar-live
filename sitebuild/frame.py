@@ -1,7 +1,7 @@
 """What every page shares: the head, the bar at the top, the footer, and the small pages (languages, 404, moved pages)."""
 import json
 
-from .common import (BASE, BASE_PATH, BOOTH, GITHUB, ICON, LANGS, LEGAL, RIGHTS, T, X_URL, app_icon, asset_version, esc)
+from .common import (BASE, BASE_PATH, BOOTH, GITHUB, ICON, LANGS, LEGAL, RIGHTS, T, X_URL, app_icon, asset_version, esc, phrases)
 
 THEME_SCRIPT = "<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>"
 
@@ -130,18 +130,43 @@ def root_page():
     return small("Avatar Live", body, "assets/", more='<link rel="canonical" href="%s/">%s' % (BASE, alts), script="<script>%slocation.replace(t+'/index.html')</script>" % PICK)
 
 
-def missing_page(prefix=BASE_PATH):
-    """404.html stands for any address under the site, so its own addresses are whole ones."""
-    parts = []
-    for k, v in LANGS.items():
+def missing_page(prefix, titles, pages_of, search_version):
+    """404.html stands for any address under the site, so a <base> says where its links start. It is written in four languages, each with the site's
+    own bar, search and footer; the script puts the visitor's in place, and English is there without it."""
+    def one(k):
         t = T[k]
-        parts.append('<section data-lang="%s" lang="%s"%s><h1>%s</h1><p>%s</p><p class="missing-links"><a class="more" href="%s/%s/index.html">%s</a><a class="more" href="%s/%s/01-getting-started.html">%s</a></p></section>' % (
-            k, v["html"], "" if k == "en" else " hidden", esc(t["missing_title"]).replace("\n", "<br>"), esc(t["missing_body"]), prefix, k, esc(t["missing_home"]), prefix, k, esc(t["missing_guide"])))
-    langs = "".join('<a href="%s/%s/index.html" lang="%s">%s</a>' % (prefix, k, v["html"], v["name"]) for k, v in LANGS.items())
-    body = '<header class="nav"><div class="nav-in"><a class="nav-name" href="%s/">%s<span>Avatar Live</span></a></div></header><main class="missing">%s</main><footer class="pick-foot">%s</footer>' % (prefix, app_icon("App", 28, up=prefix + "/"), "".join(parts), langs)
-    script = ("<script>%svar m=location.pathname.match(/\\/(ko|en|ja|zh)(\\/|$)/);if(m)t=m[1];document.addEventListener('DOMContentLoaded',function(){"
-              "document.documentElement.lang=t==='zh'?'zh-Hans':t;document.querySelectorAll('[data-lang]').forEach(function(s){s.hidden=s.dataset.lang!==t})})</script>" % PICK)
-    return small("404 — Avatar Live", body, prefix + "/assets/", more='<meta name="robots" content="noindex">', script=script)
+        words = {"search": t["search"], "hint": t["search_hint"], "none": t["search_none"], "close": t["close"], "v": search_version}
+        text = phrases(t["missing_body"]) if k == "zh" else esc(t["missing_body"])
+        main = ('<main class="missing" id="main"><h1>%s</h1><p>%s</p><button class="missing-search" type="button" data-search>%s<span>%s</span></button>'
+                '<p class="missing-links"><a class="more" href="index.html">%s</a><a class="more" href="01-getting-started.html">%s</a></p></main>') % (
+            esc(t["missing_title"]).replace("\n", "<br>"), text, ICON["search"], esc(t["search"]), esc(t["missing_home"]), esc(t["missing_guide"]))
+        bar = header(k, "index.html", pages_of)
+        return bar[bar.index("<header"):] + main + footer(k, "index.html", titles[k], pages_of) + '<script type="application/json" id="find-words">%s</script>' % json.dumps(words, ensure_ascii=False).replace("</", "<\\/")
+    css = "".join('<link rel="stylesheet" href="../assets/%s?v=%s">' % (c, asset_version(c)) for c in ("site.css", "docs.css"))
+    js = "".join('<script src="../assets/%s?v=%s" defer></script>' % (c, asset_version(c)) for c in ("site.js", "docs.js"))
+    fonts = {v["html"]: v["font"] for v in LANGS.values()}
+    return """<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<base href="%s/en/">
+<title>404 — Avatar Live</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex"><meta name="color-scheme" content="light dark">
+<script>%svar m=location.pathname.match(/\\/(ko|en|ja|zh)(\\/|$)/);if(m)t=m[1];document.querySelector("base").href="%s/"+t+"/";document.documentElement.lang=t==="zh"?"zh-Hans":t;var lost="lost-"+t;
+document.write('<link rel="stylesheet" href="'+%s[document.documentElement.lang]+'">')</script>
+<link rel="icon" href="../assets/brand/favicon.png">
+%s
+%s
+%s
+</head>
+<body class="small">
+<div class="lost">%s</div>
+%s
+<script>if(document.getElementById(lost))document.querySelector(".lost").innerHTML=document.getElementById(lost).innerHTML</script>
+</body>
+</html>
+""" % (prefix, PICK, prefix, json.dumps(fonts), css, js, THEME_SCRIPT, one("en"), "".join('<template id="lost-%s">%s</template>' % (k, one(k)) for k in LANGS if k != "en"))
 
 
 def moved_page(lang, to, anchors, title):
