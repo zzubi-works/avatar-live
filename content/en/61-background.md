@@ -22,7 +22,7 @@ Put a color, photo, or sky behind your avatar. To remove the background in OBS, 
 | “2D set” | To stand your avatar in a room made of pictures. |
 | “My photos” | To use a PNG or JPG you have. |
 | “Sky” | To have a sky that continues as you turn around. |
-| “Solid” | To fill with one color. |
+| “Color” | To fill with one color. |
 | “Green” | To remove it with chroma key in OBS. |
 | “Transparent” | To send only your avatar, with no background, [when sending to OBS through Spout2](41-obs.md#alpha). |
 
