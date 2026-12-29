@@ -28,6 +28,8 @@ related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
 
 > 💡 모니터를 고를 때 그림 위를 끌면 그 부분만 나갑니다.
 
+HDR 모니터의 화면도 보통 화면과 같은 밝기로 나갑니다.
+
 ## 나가는 소리 고르기 {#audio}
 
 1. 「출력」 창의 화면 그림에서 「방송 스튜디오」를 누릅니다.

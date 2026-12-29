@@ -40,7 +40,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 
     ![Stream Deck](img/g-244.png)
 
-{basic}과 {pro} 모두 쓸 수 있습니다.
+키보드의 키 없이 Stream Deck에서만 쓰려면 「키 없이 추가」를 누릅니다. {basic}과 {pro} 모두 쓸 수 있습니다.
 
 ## 앱에서 늘 쓰는 키 {#fixed}
 
