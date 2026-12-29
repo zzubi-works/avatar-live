@@ -333,6 +333,7 @@
   .ch-head > .appicon { width: 52px; height: 52px; }
   .scene, .compare, .feet video { border-radius: 20px; }
   .scene > :is(video, img):has([data-tall]), .street .scene > :is(video, img), .scene.ask > img { aspect-ratio: 4 / 5; }
+  .ch-output .scene > :is(video, img) { aspect-ratio: 1; object-position: 0 100%; } /* the avatar stands at the lower left of the game */
   .street .film-btn { top: 14px; bottom: auto; } /* clear of the map */
   :is(.scene, .street, .feet, .compare) + .ch-head { margin-top: 32px; }
   .row-of :is(video, img) { height: auto; } /* the whole film: no hand leaves it, and its button has a place of its own below */
