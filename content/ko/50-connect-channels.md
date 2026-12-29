@@ -20,7 +20,7 @@ related: 09-interactions, 51-discord-friends, 45-go-live
 
 연결됨이 나오면 [후원과 채팅에 반응](09-interactions.md)하게 만들 수 있습니다.
 
-> 🔒 Twitch, 치지직, SOOP 로그인은 Avatar Live 서버를 거쳐 이어집니다. 로그인 정보는 이 PC에만 저장되고 서버에는 남지 않습니다.
+> 🔒 치지직과 SOOP 로그인은 Avatar Live 서버를 거쳐 이어지고, 서버에는 남지 않습니다. 로그인 정보는 이 PC에 저장됩니다. Kick만 Avatar Live 서버에 암호화해 보관합니다.
 
 ## 플랫폼마다 받는 것 {#platforms}
 

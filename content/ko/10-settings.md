@@ -13,7 +13,7 @@ related: 04-main-window, 91-hotkeys, 92-performance
 1. 핫바에서 {icon:Settings} 설정을 엽니다.
 2. 「언어」에서 고릅니다. 바로 바뀝니다.
 
-한국어, English, 日本語, 简体中文이 있습니다.
+한국어, English, 日本語, 简体中文, 繁體中文이 있습니다.
 
 ## 색과 크기 {#theme}
 
