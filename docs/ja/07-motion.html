@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>動き — AVATAR LIVE</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>動き — Avatar Live ユーザガイド</title>
 <meta name="description" content="表情や動きをアバターへどれだけ大きく、どれだけなめらかに反映するかを設定します。設定はアバターごとに保存されます。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/07-motion.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/07-motion.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/07-motion.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/07-motion.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/07-motion.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AVATAR LIVE">
-<meta property="og:title" content="動き — AVATAR LIVE">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="動き — Avatar Live ユーザガイド">
 <meta property="og:description" content="表情や動きをアバターへどれだけ大きく、どれだけなめらかに反映するかを設定します。設定はアバターごとに保存されます。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ja/07-motion.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ja.jpg">
@@ -17,38 +17,43 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
-<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<script src="../assets/site.js?v=dd342080d5" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body class="doc">
+<body class="doc p-guide">
 <a class="skip" href="#main">本文へスキップ</a>
-<header class="site-header" data-header>
-  <div class="bar">
-    <a class="brand" href="index.html" aria-label="AVATAR LIVE"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a>
-    <nav class="primary" aria-label="Primary"><a href="index.html#overview">概要</a><a href="index.html#features">機能</a><a href="index.html#how">使い方</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ガイド</a><a href="updates.html">更新履歴</a></nav>
-    <div class="tools">
-      <details class="lang"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>日本語</span></summary><div class="lang-menu" role="menu"><a href="../ko/07-motion.html" lang="ko">한국어</a><a href="../en/07-motion.html" lang="en">English</a><a href="../ja/07-motion.html" lang="ja" aria-current="true">日本語</a><a href="../zh/07-motion.html" lang="zh-Hans">简体中文</a></div></details>
-      <button class="icon-btn theme-toggle" type="button" aria-label="テーマ切り替え" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg></button>
-      <a class="btn btn-primary btn-sm get" href="https://curiousbobby.booth.pm/items/8953441">購入する</a>
-      <button class="icon-btn menu-toggle" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">機能</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ユーザガイド</a><a href="updates.html">アップデート</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="言語"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/07-motion.html" lang="ko" hreflang="ko">한국어</a><a href="../en/07-motion.html" lang="en" hreflang="en">English</a><a href="../ja/07-motion.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../zh/07-motion.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="ライトとダークを切り替える" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">購入する</a>
     </div>
   </div>
-  <div class="mobile-nav" id="mobile-nav" hidden><a href="index.html#overview">概要</a><a href="index.html#features">機能</a><a href="index.html#how">使い方</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ガイド</a><a href="updates.html">更新履歴</a><a class="btn btn-primary" href="https://curiousbobby.booth.pm/items/8953441">購入する</a></div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">機能</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ユーザガイド</a><a href="updates.html">アップデート</a></div></div>
 </header>
-<div class="docs">
-  <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>ガイド目次</button>
-  <aside class="docs-side" id="docs-side"><nav aria-label="ガイド目次"><p class="side-h">ガイド</p><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="05-avatar-menu.html">アバターメニュー</a></li><li><a href="06-devices.html">デバイス</a></li><li><a href="07-motion.html" aria-current="page">動き</a></li><li><a href="08-scene.html">スタジオ</a></li><li><a href="09-output.html">出力</a></li><li><a href="09-broadcast.html">配信</a></li><li><a href="10-settings.html">設定</a></li></ul><p class="side-h">ヘルプ</p><ul><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul><p class="side-h">規約・ポリシー</p><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul><p class="side-h">更新履歴</p><ul><li><a href="updates.html">更新履歴</a></li></ul></nav></aside>
-  <main id="main" class="docs-main"><article class="prose"><h1 id="動き">動き<a class="anchor" href="#動き" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>表情や動きをアバターへどれだけ大きく、どれだけなめらかに反映するかを設定します。設定はアバターごとに保存されます。</p>
-<h2 id="顔">顔<a class="anchor" href="#顔" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-motion-face.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-motion-face.webp" width="499" height="938" style="--image-width:499px" alt="顔トラッキングと表情の調整" loading="lazy" decoding="async"></a><figcaption>顔トラッキングと表情の調整</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>目次</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live ユーザガイド</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>ガイドを検索</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="目次"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>はじめに</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">はじめに</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>アバター</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">アバターメニュー</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>顔と体を動かす</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">デバイス</a></li><li><a href="07-motion.html" aria-current="page">動き</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>スタジオを作る</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">スタジオ</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>配信に映す</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">出力</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>視聴者に反応する</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">配信</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>設定</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">設定</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>ヘルプ</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><h1 id="動き">動き</h1></header>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#顔">顔</a></li><li class="sub"><a href="#顔を自動設定">顔を自動設定</a></li><li class="sub"><a href="#顔の調整">顔の調整</a></li><li class="sub"><a href="#表情が出ないとき">表情が出ないとき</a></li><li><a href="#目視線">目・視線</a></li><li><a href="#口表情">口・表情</a></li><li class="sub"><a href="#自動表情">自動表情</a></li><li><a href="#頭">頭</a></li><li><a href="#体">体</a></li><li><a href="#手">手</a></li><li><a href="#デスク">デスク</a></li><li><a href="#手に持つポーズ-pro">手に持つポーズ (Pro)</a></li><li class="sub"><a href="#サイズ位置手の形の調整">サイズ・位置・手の形の調整</a></li></ul></details><p>表情や動きをアバターへどれだけ大きく、どれだけなめらかに反映するかを設定します。設定はアバターごとに保存されます。</p>
+<h2 id="顔">顔</h2>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-motion-face.webp?v=1799eb59ba" aria-label="拡大して見る: 顔トラッキングと表情の調整"><img src="../assets/shots/ja/guide-motion-face.webp?v=1799eb59ba" width="499" height="938" alt="顔トラッキングと表情の調整" loading="lazy" decoding="async"></a><figcaption>顔トラッキングと表情の調整</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -78,26 +83,26 @@
 </tr>
 </tbody>
 </table></div>
-<h3 id="顔を自動設定">顔を自動設定<a class="anchor" href="#顔を自動設定" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-face-calibration.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-face-calibration.webp" width="595" height="558" style="--image-width:595px" alt="顔を自動設定の案内" loading="lazy" decoding="async"></a><figcaption>顔を自動設定の案内</figcaption></figure>
-<ol>
+<h3 id="顔を自動設定">顔を自動設定</h3>
+<figure class="fig square"><a class="zoom" href="../assets/shots/ja/guide-face-calibration.webp?v=65af7d5dde" aria-label="拡大して見る: 顔を自動設定の案内"><img src="../assets/shots/ja/guide-face-calibration.webp?v=65af7d5dde" width="595" height="558" alt="顔を自動設定の案内" loading="lazy" decoding="async"></a><figcaption>顔を自動設定の案内</figcaption></figure>
+<ol class="steps">
 <li>顔を自動設定を押します。</li>
 <li>案内に従って正面を見たり表情を作ったりします。</li>
 <li>測定を押して次のステップに進みます。</li>
 <li>最後に適用を押します。</li>
 </ol>
-<h3 id="顔の調整">顔の調整<a class="anchor" href="#顔の調整" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-face-adjust.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-face-adjust.webp" width="499" height="819" style="--image-width:499px" alt="目・眉・口を個別に合わせる顔の調整" loading="lazy" decoding="async"></a><figcaption>目・眉・口を個別に合わせる顔の調整</figcaption></figure>
+<h3 id="顔の調整">顔の調整</h3>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-face-adjust.webp?v=234ac4a962" aria-label="拡大して見る: 目・眉・口を個別に合わせる顔の調整"><img src="../assets/shots/ja/guide-face-adjust.webp?v=234ac4a962" width="499" height="819" alt="目・眉・口を個別に合わせる顔の調整" loading="lazy" decoding="async"></a><figcaption>目・眉・口を個別に合わせる顔の調整</figcaption></figure>
 <ul>
 <li>目・眉・口・頬：各パーツの表情が大きく動く度合いを個別に調整します。</li>
 <li>左右を一緒に編集：オンにすると左右を同じ値でまとめて変更します。</li>
 <li>スムージング：細かな表情の揺れを抑えます。上げすぎると反応が遅れます。</li>
 </ul>
-<h3 id="表情が出ないとき">表情が出ないとき<a class="anchor" href="#表情が出ないとき" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="表情が出ないとき">表情が出ないとき</h3>
 <p>アバターに組み込まれている表情だけを動かせます。VRCFaceTracking の設定があればそれを、ARKit シェイプキーがあればその顔シェイプを使います。モデルに存在しない表情は感度を上げても新しく増えません。</p>
-<h2 id="目視線">目・視線<a class="anchor" href="#目視線" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-motion-eyes.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-motion-eyes.webp" width="499" height="983" style="--image-width:499px" alt="まばたきと視線の設定" loading="lazy" decoding="async"></a><figcaption>まばたきと視線の設定</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h2 id="目視線">目・視線</h2>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-motion-eyes.webp?v=ceea8d15f9" aria-label="拡大して見る: まばたきと視線の設定"><img src="../assets/shots/ja/guide-motion-eyes.webp?v=ceea8d15f9" width="499" height="983" alt="まばたきと視線の設定" loading="lazy" decoding="async"></a><figcaption>まばたきと視線の設定</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -132,8 +137,8 @@
 </tbody>
 </table></div>
 <p>頭のトラッキング、フェイストラッキング、カメラを見るはそれぞれ独立して設定できます。頭を固定したポーズのまま、瞳だけカメラへ向けることもできます。</p>
-<h2 id="口表情">口・表情<a class="anchor" href="#口表情" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-motion-mouth.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-motion-mouth.webp" width="499" height="680" style="--image-width:499px" alt="マイクリップシンクと口の設定" loading="lazy" decoding="async"></a><figcaption>マイクリップシンクと口の設定</figcaption></figure>
+<h2 id="口表情">口・表情</h2>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-motion-mouth.webp?v=02cb31c2f9" aria-label="拡大して見る: マイクリップシンクと口の設定"><img src="../assets/shots/ja/guide-motion-mouth.webp?v=02cb31c2f9" width="499" height="680" alt="マイクリップシンクと口の設定" loading="lazy" decoding="async"></a><figcaption>マイクリップシンクと口の設定</figcaption></figure>
 <ul>
 <li>口：声による口の開き具合と、現在の口の形（母音）を表示します。</li>
 <li>自動レベル：周囲の環境音と話し声の大きさを自動で学習し、口が開く範囲を調整します。オンのときは学習したノイズの底と声のピーク（dB）が表示されます。</li>
@@ -143,12 +148,12 @@
 <li>音声キャリブレーション：案内された母音を発音して自分の声に合わせます。</li>
 <li>舌・頬の膨らみ（実験的）：ボタンやショートカットでその表情を適用します。モデルに必要な表情がある場合のみ表示され、割り当てたキー横の <code>×</code>（キーを消す）ボタンでキーを解除できます。</li>
 </ul>
-<h3 id="自動表情">自動表情<a class="anchor" href="#自動表情" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-auto-expression.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-auto-expression.webp" width="499" height="663" style="--image-width:499px" alt="自動表情の割り当て設定" loading="lazy" decoding="async"></a><figcaption>自動表情の割り当て設定</figcaption></figure>
+<h3 id="自動表情">自動表情</h3>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-auto-expression.webp?v=63da3519c7" aria-label="拡大して見る: 自動表情の割り当て設定"><img src="../assets/shots/ja/guide-auto-expression.webp?v=63da3519c7" width="499" height="663" alt="自動表情の割り当て設定" loading="lazy" decoding="async"></a><figcaption>自動表情の割り当て設定</figcaption></figure>
 <p>動き → 自動表情でオンにします。笑顔・驚き・ウインクなど検知する表情ごとにマイ表情で保存した表情を紐づけておくと、実際に笑ったり驚いたりしたときに自動でその表情が出ます。</p>
-<h2 id="頭">頭<a class="anchor" href="#頭" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-motion-body.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-motion-body.webp" width="499" height="983" style="--image-width:499px" alt="頭と体の動きの設定" loading="lazy" decoding="async"></a><figcaption>頭と体の動きの設定</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h2 id="頭">頭</h2>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-motion-body.webp?v=3e69268bb0" aria-label="拡大して見る: 頭と体の動きの設定"><img src="../assets/shots/ja/guide-motion-body.webp?v=3e69268bb0" width="499" height="983" alt="頭と体の動きの設定" loading="lazy" decoding="async"></a><figcaption>頭と体の動きの設定</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -166,8 +171,8 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="体">体<a class="anchor" href="#体" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h2 id="体">体</h2>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -193,9 +198,9 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="手">手<a class="anchor" href="#手" aria-hidden="true" tabindex="-1">#</a></h2>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-motion-hands.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-motion-hands.webp" width="499" height="983" style="--image-width:499px" alt="腕・手のトラッキングとデスク動作" loading="lazy" decoding="async"></a><figcaption>腕・手のトラッキングとデスク動作</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h2 id="手">手</h2>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-motion-hands.webp?v=0769c9ef4e" aria-label="拡大して見る: 腕・手のトラッキングとデスク動作"><img src="../assets/shots/ja/guide-motion-hands.webp?v=0769c9ef4e" width="499" height="983" alt="腕・手のトラッキングとデスク動作" loading="lazy" decoding="async"></a><figcaption>腕・手のトラッキングとデスク動作</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -225,7 +230,7 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="デスク">デスク<a class="anchor" href="#デスク" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="デスク">デスク</h2>
 <p>手がカメラに映らないとき、キーボードやマウスの操作に合わせてアバターの手を動かします。</p>
 <ul>
 <li>手の基本姿勢：机の高さ・手の間隔・手首の角度を調整します。</li>
@@ -233,10 +238,10 @@
 <li>マウスの反応：マウスを動かしたときに手が追従する大きさを調整します。</li>
 <li>手を再びカメラに映すと通常のハンドトラッキングに戻ります。</li>
 </ul>
-<h2 id="手に持つポーズ-pro">手に持つポーズ (Pro)<a class="anchor" href="#手に持つポーズ-pro" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="手に持つポーズ-pro">手に持つポーズ (Pro)</h2>
 <p>アバターがゲームコントローラー・レーシングホイール・アーケードコントローラー・操縦桿・ペンタブレット・音ゲーコントローラーを手に持ち、この PC に接続されたコントローラーの入力に合わせて指やパーツがリアルタイムに動きます。動き → 手 → 手を見失ったときで任意のコントローラーを選ぶと、すぐ上の手の基本姿勢カードがそのコントローラー専用の設定に切り替わります。</p>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-held-pose.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-held-pose.webp" srcset="../assets/shots/ja/guide-held-pose-960.webp 960w, ../assets/shots/ja/guide-held-pose.webp 1370w" sizes="(max-width: 900px) 100vw, 860px" width="1370" height="983" style="--image-width:1370px" alt="ゲームコントローラーを選んだ手に持つポーズ設定" loading="lazy" decoding="async"></a><figcaption>ゲームコントローラーを選んだ手に持つポーズ設定</figcaption></figure>
-<div class="table-wrap" tabindex="0"><table>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-held-pose.webp?v=97f3f0b60f" aria-label="拡大して見る: ゲームコントローラーを選んだ手に持つポーズ設定"><img src="../assets/shots/ja/guide-held-pose.webp?v=97f3f0b60f" srcset="../assets/shots/ja/guide-held-pose@960.webp?v=39eb4cc4da 960w, ../assets/shots/ja/guide-held-pose.webp?v=97f3f0b60f 1370w" sizes="(max-width: 780px) 92vw, 740px" width="1370" height="983" alt="ゲームコントローラーを選んだ手に持つポーズ設定" loading="lazy" decoding="async"></a><figcaption>ゲームコントローラーを選んだ手に持つポーズ設定</figcaption></figure>
+<div class="table many" tabindex="0"><table>
 <thead>
 <tr>
 <th>分類</th>
@@ -246,53 +251,72 @@
 </thead>
 <tbody>
 <tr>
-<td>ゲームコントローラー</td>
-<td>Xbox 配置・PlayStation 配置</td>
-<td>ボタン配置、スティック上の親指（左手・右手別）</td>
+<td data-name="
+
+分類">ゲームコントローラー</td>
+<td data-name="対応タイプ（全 9 種）">Xbox 配置・PlayStation 配置</td>
+<td data-name="専用設定">ボタン配置、スティック上の親指（左手・右手別）</td>
 </tr>
 <tr>
-<td>レーシングホイール</td>
-<td>レーシングホイール</td>
-<td>回転角度（<code>270°</code>・<code>540°</code>・<code>900°</code>）、大きく回すと自動で持ち替え</td>
+<td data-name="
+
+分類">レーシングホイール</td>
+<td data-name="対応タイプ（全 9 種）">レーシングホイール</td>
+<td data-name="専用設定">回転角度（<code>270°</code>・<code>540°</code>・<code>900°</code>）、大きく回すと自動で持ち替え</td>
 </tr>
 <tr>
-<td>アーケードコントローラー</td>
-<td>レバー・ボタン (レバーレス)</td>
-<td>移動操作、レバーの側（左・右）</td>
+<td data-name="
+
+分類">アーケードコントローラー</td>
+<td data-name="対応タイプ（全 9 種）">レバー・ボタン (レバーレス)</td>
+<td data-name="専用設定">移動操作、レバーの側（左・右）</td>
 </tr>
 <tr>
-<td>操縦桿</td>
-<td>操縦桿（スロットル選択可）</td>
-<td>操縦桿の手（左・右）、スロットルのオン・オフとサイズ・位置</td>
+<td data-name="
+
+分類">操縦桿</td>
+<td data-name="対応タイプ（全 9 種）">操縦桿（スロットル選択可）</td>
+<td data-name="専用設定">操縦桿の手（左・右）、スロットルのオン・オフとサイズ・位置</td>
 </tr>
 <tr>
-<td>ペンタブレット</td>
-<td>板タブ・液タブ</td>
-<td>ペンを持つ手、タブレット種別、もう片方の手（<code>キーボードの上</code>・<code>タブレットの端</code>）、ペンサイズ</td>
+<td data-name="
+
+分類">ペンタブレット</td>
+<td data-name="対応タイプ（全 9 種）">板タブ・液タブ</td>
+<td data-name="専用設定">ペンを持つ手、タブレット種別、もう片方の手（<code>キーボードの上</code>・<code>タブレットの端</code>）、ペンサイズ</td>
 </tr>
 <tr>
-<td>音ゲーコントローラー</td>
-<td>鍵盤 + ターンテーブル・ノブ + ボタン</td>
-<td>配置、ターンテーブルの側（左・右）</td>
+<td data-name="
+
+分類">音ゲーコントローラー</td>
+<td data-name="対応タイプ（全 9 種）">鍵盤 + ターンテーブル・ノブ + ボタン</td>
+<td data-name="専用設定">配置、ターンテーブルの側（左・右）</td>
 </tr>
 </tbody>
 </table></div>
-<h3 id="サイズ位置手の形の調整">サイズ・位置・手の形の調整<a class="anchor" href="#サイズ位置手の形の調整" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="サイズ位置手の形の調整">サイズ・位置・手の形の調整</h3>
 <ul>
 <li>位置とサイズ：高さ、体からの距離、左右位置、サイズ（目安の cm 表示）、傾き、左右回転、横の傾き、手首の角度、指の握りを種類ごとに個別保存します。</li>
 <li>コントローラー表示・入力連動：コントローラーを表示、指の動き、このPCのコントローラーに反応スイッチで、実際のゲームパッド・ホイール・スティック・ペン・マウス入力を反映します。</li>
 <li>スティック上の親指（ゲームコントローラー）：左手・右手ごとに親指の前後、親指の左右、高さ（浮かせる・押す）を調整でき、自動に戻すで復元できます。</li>
 <li>手の形を細かく調整（ポージングモード）：手の形を細かく調整（ポージングモード）を押すと、コントローラーを持ったまま手・指の角度と肘の向き（<code>Alt + ドラッグ</code>）を調整して保存できます。保存した調整は全体・片手・指・肘・親指ごとにリセットできます。</li>
 <li>座り姿勢への対応：アバターが座っているときは、太ももと重ならないようにコントローラーと手を膝の上へ自然に持ち上げます。</li>
-</ul></article><nav class="pager" aria-label="Pager"><a class="prev" href="06-devices.html"><span>前へ</span>デバイス</a><a class="next" href="08-scene.html"><span>次へ</span>スタジオ</a></nav><p class="updated">最終更新: 2026-11-30</p></main>
-  <nav class="toc" aria-label="このページ"><p class="toc-h">このページ</p><ul><li><a href="#顔">顔</a></li><li class="sub"><a href="#顔を自動設定">顔を自動設定</a></li><li class="sub"><a href="#顔の調整">顔の調整</a></li><li class="sub"><a href="#表情が出ないとき">表情が出ないとき</a></li><li><a href="#目視線">目・視線</a></li><li><a href="#口表情">口・表情</a></li><li class="sub"><a href="#自動表情">自動表情</a></li><li><a href="#頭">頭</a></li><li><a href="#体">体</a></li><li><a href="#手">手</a></li><li><a href="#デスク">デスク</a></li><li><a href="#手に持つポーズ-pro">手に持つポーズ (Pro)</a></li><li class="sub"><a href="#サイズ位置手の形の調整">サイズ・位置・手の形の調整</a></li></ul></nav>
+</ul>
+    </article>
+    
+    <nav class="pager" aria-label="目次"><a class="prev" href="06-devices.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>デバイス</span></a><a class="next" href="08-scene.html"><small>次へ</small><span>スタジオ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">最終更新: 2026-12-29</p>
+  </main>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#顔">顔</a></li><li class="sub"><a href="#顔を自動設定">顔を自動設定</a></li><li class="sub"><a href="#顔の調整">顔の調整</a></li><li class="sub"><a href="#表情が出ないとき">表情が出ないとき</a></li><li><a href="#目視線">目・視線</a></li><li><a href="#口表情">口・表情</a></li><li class="sub"><a href="#自動表情">自動表情</a></li><li><a href="#頭">頭</a></li><li><a href="#体">体</a></li><li><a href="#手">手</a></li><li><a href="#デスク">デスク</a></li><li><a href="#手に持つポーズ-pro">手に持つポーズ (Pro)</a></li><li class="sub"><a href="#サイズ位置手の形の調整">サイズ・位置・手の形の調整</a></li></ul></nav>
 </div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="fbrand"><a class="brand" href="index.html"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a><p>Curious Bobby Co.</p></div>
-    <div class="fcol"><h2>製品</h2><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#how">使い方</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新履歴</a></li></ul></div><div class="fcol"><h2>ガイド</h2><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></div><div class="fcol"><h2>規約・ポリシー</h2><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></div><div class="fcol"><h2>リンク</h2><ul><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="https://x.com/hiria_user">X (Twitter)</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li></ul></div>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "3eff8754a8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">ユーザガイド</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>顔と体を動かす</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>動き</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">アップデート</a></li></ul></details><details class="foot-col" open><summary>ユーザガイド<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details><details class="foot-col" open><summary>規約とポリシー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></details><details class="foot-col" open><summary>お知らせとお問い合わせ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/07-motion.html" lang="ko">한국어</a><a href="../en/07-motion.html" lang="en">English</a><a href="../ja/07-motion.html" lang="ja" aria-current="true">日本語</a><a href="../zh/07-motion.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
-  <div class="wrap fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p>© 2026 Curious Bobby Co. All rights reserved.</p></div>
 </footer>
 </body>
 </html>

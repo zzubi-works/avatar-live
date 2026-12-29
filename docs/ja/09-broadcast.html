@@ -2,14 +2,14 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>配信 — AVATAR LIVE</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>配信 — Avatar Live ユーザガイド</title>
 <meta name="description" content="Twitch・CHZZK・SOOP の視聴者イベントや Discord のフレンドのリアクションを受け取り、アバターを反応させます。配信連携は Pro 機能で、現在はベータ版です。実際の配信で問題が起きた場合は エラーレポート からお知らせください。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/09-broadcast.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/09-broadcast.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/09-broadcast.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/09-broadcast.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/09-broadcast.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AVATAR LIVE">
-<meta property="og:title" content="配信 — AVATAR LIVE">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="配信 — Avatar Live ユーザガイド">
 <meta property="og:description" content="Twitch・CHZZK・SOOP の視聴者イベントや Discord のフレンドのリアクションを受け取り、アバターを反応させます。配信連携は Pro 機能で、現在はベータ版です。実際の配信で問題が起きた場合は エラーレポート からお知らせください。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ja/09-broadcast.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ja.jpg">
@@ -17,37 +17,42 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
-<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<script src="../assets/site.js?v=dd342080d5" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body class="doc">
+<body class="doc p-guide">
 <a class="skip" href="#main">本文へスキップ</a>
-<header class="site-header" data-header>
-  <div class="bar">
-    <a class="brand" href="index.html" aria-label="AVATAR LIVE"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a>
-    <nav class="primary" aria-label="Primary"><a href="index.html#overview">概要</a><a href="index.html#features">機能</a><a href="index.html#how">使い方</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ガイド</a><a href="updates.html">更新履歴</a></nav>
-    <div class="tools">
-      <details class="lang"><summary aria-label="言語"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>日本語</span></summary><div class="lang-menu" role="menu"><a href="../ko/09-broadcast.html" lang="ko">한국어</a><a href="../en/09-broadcast.html" lang="en">English</a><a href="../ja/09-broadcast.html" lang="ja" aria-current="true">日本語</a><a href="../zh/09-broadcast.html" lang="zh-Hans">简体中文</a></div></details>
-      <button class="icon-btn theme-toggle" type="button" aria-label="テーマ切り替え" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg></button>
-      <a class="btn btn-primary btn-sm get" href="https://curiousbobby.booth.pm/items/8953441">購入する</a>
-      <button class="icon-btn menu-toggle" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">機能</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ユーザガイド</a><a href="updates.html">アップデート</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="言語"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/09-broadcast.html" lang="ko" hreflang="ko">한국어</a><a href="../en/09-broadcast.html" lang="en" hreflang="en">English</a><a href="../ja/09-broadcast.html" lang="ja" hreflang="ja" aria-current="true">日本語</a><a href="../zh/09-broadcast.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="ライトとダークを切り替える" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="メニュー" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">購入する</a>
     </div>
   </div>
-  <div class="mobile-nav" id="mobile-nav" hidden><a href="index.html#overview">概要</a><a href="index.html#features">機能</a><a href="index.html#how">使い方</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ガイド</a><a href="updates.html">更新履歴</a><a class="btn btn-primary" href="https://curiousbobby.booth.pm/items/8953441">購入する</a></div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">機能</a><a href="index.html#editions">エディション</a><a href="01-getting-started.html" aria-current="page">ユーザガイド</a><a href="updates.html">アップデート</a></div></div>
 </header>
-<div class="docs">
-  <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>ガイド目次</button>
-  <aside class="docs-side" id="docs-side"><nav aria-label="ガイド目次"><p class="side-h">ガイド</p><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="05-avatar-menu.html">アバターメニュー</a></li><li><a href="06-devices.html">デバイス</a></li><li><a href="07-motion.html">動き</a></li><li><a href="08-scene.html">スタジオ</a></li><li><a href="09-output.html">出力</a></li><li><a href="09-broadcast.html" aria-current="page">配信</a></li><li><a href="10-settings.html">設定</a></li></ul><p class="side-h">ヘルプ</p><ul><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul><p class="side-h">規約・ポリシー</p><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul><p class="side-h">更新履歴</p><ul><li><a href="updates.html">更新履歴</a></li></ul></nav></aside>
-  <main id="main" class="docs-main"><article class="prose"><h1 id="配信">配信<a class="anchor" href="#配信" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>Twitch・CHZZK・SOOP の視聴者イベントや Discord のフレンドのリアクションを受け取り、アバターを反応させます。配信連携は Pro 機能で、現在はベータ版です。実際の配信で問題が起きた場合は <a href="12-troubleshooting.html#配信連携がうまくいかないとき">エラーレポート</a> からお知らせください。</p>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>目次</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live ユーザガイド</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>ガイドを検索</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="目次"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>はじめに</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">はじめに</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>アバター</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">アバターメニュー</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>顔と体を動かす</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">デバイス</a></li><li><a href="07-motion.html">動き</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>スタジオを作る</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">スタジオ</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>配信に映す</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">出力</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>視聴者に反応する</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html" aria-current="page">配信</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>設定</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">設定</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>ヘルプ</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><h1 id="配信">配信</h1></header>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#接続">接続</a></li><li class="sub"><a href="#twitchchzzksoop-の接続">Twitch・CHZZK・SOOP の接続</a></li><li class="sub"><a href="#discord-接続">Discord 接続</a></li><li class="sub"><a href="#websocket">WebSocket</a></li><li class="sub"><a href="#リモートコラボ配信">リモートコラボ配信</a></li><li><a href="#インタラクション">インタラクション</a></li><li class="sub"><a href="#かんたん設定">かんたん設定</a></li><li class="sub"><a href="#倒れる起き上がる">倒れる・起き上がる</a></li><li class="sub"><a href="#寄付表示">寄付表示</a></li><li class="sub"><a href="#ノードエディター">ノードエディター</a></li><li class="sub"><a href="#テスト">テスト</a></li><li><a href="#basic-と-pro">Basic と Pro</a></li></ul></details><p>Twitch・CHZZK・SOOP の視聴者イベントや Discord のフレンドのリアクションを受け取り、アバターを反応させます。配信連携は Pro 機能で、現在はベータ版です。実際の配信で問題が起きた場合は <a href="12-troubleshooting.html#配信連携がうまくいかないとき">エラーレポート</a> からお知らせください。</p>
 <p>配信ページには2つのタブがあります。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>タブ</th>
@@ -65,17 +70,17 @@
 </tr>
 </tbody>
 </table></div>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-broadcast-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-broadcast-connect.webp" width="499" height="578" style="--image-width:499px" alt="配信 › 接続タブのプラットフォーム一覧" loading="lazy" decoding="async"></a><figcaption>配信 › 接続タブのプラットフォーム一覧</figcaption></figure>
-<h2 id="接続">接続<a class="anchor" href="#接続" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="twitchchzzksoop-の接続">Twitch・CHZZK・SOOP の接続<a class="anchor" href="#twitchchzzksoop-の接続" aria-hidden="true" tabindex="-1">#</a></h3>
-<ol>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-broadcast-connect.webp?v=3a036a46d4" aria-label="拡大して見る: 配信 › 接続タブのプラットフォーム一覧"><img src="../assets/shots/ja/guide-broadcast-connect.webp?v=3a036a46d4" width="499" height="578" alt="配信 › 接続タブのプラットフォーム一覧" loading="lazy" decoding="async"></a><figcaption>配信 › 接続タブのプラットフォーム一覧</figcaption></figure>
+<h2 id="接続">接続</h2>
+<h3 id="twitchchzzksoop-の接続">Twitch・CHZZK・SOOP の接続</h3>
+<ol class="steps">
 <li>配信 → 接続を開きます。</li>
 <li>接続したいプラットフォームのスイッチをオンにします。</li>
 <li>ブラウザーに開いたログイン画面で配信用アカウントにログインし、権限を許可します。</li>
 <li>カードに接続済みと表示されればイベント受信の準備は完了です。</li>
 </ol>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-twitch.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-twitch.webp" width="499" height="227" style="--image-width:499px" alt="Twitch カードのウィスパー・デバッグログ設定" loading="lazy" decoding="async"></a><figcaption>Twitch カードのウィスパー・デバッグログ設定</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-twitch.webp?v=a6e9aa6e4d" aria-label="拡大して見る: Twitch カードのウィスパー・デバッグログ設定"><img src="../assets/shots/ja/guide-twitch.webp?v=a6e9aa6e4d" width="499" height="227" alt="Twitch カードのウィスパー・デバッグログ設定" loading="lazy" decoding="async"></a><figcaption>Twitch カードのウィスパー・デバッグログ設定</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>プラットフォーム</th>
@@ -98,14 +103,14 @@
 </tbody>
 </table></div>
 <p>スイッチをオフにするとイベント受信を停止します。保存済みのログイン情報やルールは消えません。デバッグログをオンにすると、受信したイベントが診断ログに詳しく記録されます。</p>
-<blockquote class="callout privacy"><p>Twitch・CHZZK・SOOP のログインは Avatar Live サーバーを経由して接続されます。ログイン情報はご自身の PC にのみ保存され、サーバー側には残りません。</p>
-</blockquote>
-<h3 id="discord-接続">Discord 接続<a class="anchor" href="#discord-接続" aria-hidden="true" tabindex="-1">#</a></h3>
+<div class="callout privacy" role="note"><span class="callout-i" aria-label="プライバシー"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>Twitch・CHZZK・SOOP のログインは Avatar Live サーバーを経由して接続されます。ログイン情報はご自身の PC にのみ保存され、サーバー側には残りません。</p>
+</div></div>
+<h3 id="discord-接続">Discord 接続</h3>
 <p>配信を見ていないフレンドでも、Discord チャンネル上のボタンや <code>/リアクション</code> コマンドからアバターを動かせます。Avatar Live アプリが起動している間のみ動作します。</p>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-discord.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-discord.webp" width="499" height="852" style="--image-width:499px" alt="Discord カードのリアクション一覧" loading="lazy" decoding="async"></a><figcaption>Discord カードのリアクション一覧</figcaption></figure>
-<h4 id="1-discord-アプリを追加する">1. Discord アプリを追加する<a class="anchor" href="#1-discord-アプリを追加する" aria-hidden="true" tabindex="-1">#</a></h4>
-<p><a href="https://discord.com/oauth2/authorize?client_id=1563157504995754014">Avatar Live Discord アプリを追加する</a> を開き、追加先を選びます。アプリが要求するのはコマンド（<code>applications.commands</code>）の権限のみで、メッセージの読み取りやサーバー管理は行いません。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-discord.webp?v=373bbb6c6e" aria-label="拡大して見る: Discord カードのリアクション一覧"><img src="../assets/shots/ja/guide-discord.webp?v=373bbb6c6e" width="499" height="852" alt="Discord カードのリアクション一覧" loading="lazy" decoding="async"></a><figcaption>Discord カードのリアクション一覧</figcaption></figure>
+<h4 id="1-discord-アプリを追加する">1. Discord アプリを追加する</h4>
+<p><a href="https://discord.com/oauth2/authorize?client_id=1563157504995754014" rel="noopener">Avatar Live Discord アプリを追加する</a> を開き、追加先を選びます。アプリが要求するのはコマンド（<code>applications.commands</code>）の権限のみで、メッセージの読み取りやサーバー管理は行いません。</p>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>追加先</th>
@@ -123,8 +128,8 @@
 </tr>
 </tbody>
 </table></div>
-<h4 id="2-チャンネルを接続する">2. チャンネルを接続する<a class="anchor" href="#2-チャンネルを接続する" aria-hidden="true" tabindex="-1">#</a></h4>
-<ol>
+<h4 id="2-チャンネルを接続する">2. チャンネルを接続する</h4>
+<ol class="steps">
 <li>アプリで配信 → 接続 → Discord のスイッチをオンにします。</li>
 <li>接続コードを作るを押します。8 桁のコードが 10 分間表示されます。</li>
 <li>接続したい Discord チャンネルで <code>/接続</code> コマンドを選び、コード欄にそのコードを入力して送信します。</li>
@@ -132,15 +137,15 @@
 <li>接続済みチャンネル一覧にそのチャンネルが表示されます。</li>
 </ol>
 <p>コードは1回限り有効です。すでに別の人が接続しているチャンネルには重複接続できません。</p>
-<h4 id="3-リアクションボタンを投稿する">3. リアクションボタンを投稿する<a class="anchor" href="#3-リアクションボタンを投稿する" aria-hidden="true" tabindex="-1">#</a></h4>
-<ol>
+<h4 id="3-リアクションボタンを投稿する">3. リアクションボタンを投稿する</h4>
+<ol class="steps">
 <li>接続したチャンネルで <code>/パネル</code> を送信します。リアクション一覧の項目がボタンとして投稿されます。</li>
 <li>フレンドがボタンを押すか <code>/リアクション</code> で選ぶと、対応するルールが実行されます。</li>
 <li>Discord のメッセージ上に、誰が何を実行したかが表示されます。</li>
 </ol>
 <p>リアクション一覧ではボタンごとに名前・絵文字・値（最大 1,000,000）・処理ルールを設定します。値はルールの最小・最大個数条件で参照される数値です。処理ルールをクリックするとルールが順に切り替わり、選んだルールの Discord リアクショントリガーがオンになります。</p>
-<h4 id="discord-のコマンド">Discord のコマンド<a class="anchor" href="#discord-のコマンド" aria-hidden="true" tabindex="-1">#</a></h4>
-<div class="table-wrap" tabindex="0"><table>
+<h4 id="discord-のコマンド">Discord のコマンド</h4>
+<div class="table many" tabindex="0"><table>
 <thead>
 <tr>
 <th>コマンド</th>
@@ -150,56 +155,68 @@
 </thead>
 <tbody>
 <tr>
-<td><code>/接続 コード:</code></td>
-<td>自分</td>
-<td>このチャンネルを自分の Avatar Live に接続します。</td>
+<td data-name="
+
+コマンド"><code>/接続 コード:</code></td>
+<td data-name="誰が">自分</td>
+<td data-name="できること">このチャンネルを自分の Avatar Live に接続します。</td>
 </tr>
 <tr>
-<td><code>/接続解除</code></td>
-<td>自分・サーバー管理者</td>
-<td>このチャンネルの接続を解除します。</td>
+<td data-name="
+
+コマンド"><code>/接続解除</code></td>
+<td data-name="誰が">自分・サーバー管理者</td>
+<td data-name="できること">このチャンネルの接続を解除します。</td>
 </tr>
 <tr>
-<td><code>/パネル</code></td>
-<td>自分・サーバー管理者</td>
-<td>リアクションボタンを投稿します。グループ DM でも使えます。</td>
+<td data-name="
+
+コマンド"><code>/パネル</code></td>
+<td data-name="誰が">自分・サーバー管理者</td>
+<td data-name="できること">リアクションボタンを投稿します。グループ DM でも使えます。</td>
 </tr>
 <tr>
-<td><code>/リアクション</code></td>
-<td>フレンド</td>
-<td>リアクションを1つ選びます。指定しない場合は先頭のリアクションが実行されます。</td>
+<td data-name="
+
+コマンド"><code>/リアクション</code></td>
+<td data-name="誰が">フレンド</td>
+<td data-name="できること">リアクションを1つ選びます。指定しない場合は先頭のリアクションが実行されます。</td>
 </tr>
 <tr>
-<td><code>/ポイント</code> <code>/出席</code> <code>/ギフト</code> <code>/ランキング</code></td>
-<td>フレンド</td>
-<td>ポイントゲームのポイント確認・獲得・譲渡を行います。</td>
+<td data-name="
+
+コマンド"><code>/ポイント</code> <code>/出席</code> <code>/ギフト</code> <code>/ランキング</code></td>
+<td data-name="誰が">フレンド</td>
+<td data-name="できること">ポイントゲームのポイント確認・獲得・譲渡を行います。</td>
 </tr>
 <tr>
-<td><code>/ルーレット</code> <code>/スロット</code> <code>/ハイアンドロー</code> <code>/ブラックジャック</code> <code>/対決</code> <code>/予想</code> <code>/宝くじ</code> <code>/レース</code> <code>/クイズ</code> <code>/ボス戦</code></td>
-<td>フレンド</td>
-<td>ポイントゲームのミニゲームです。</td>
+<td data-name="
+
+コマンド"><code>/ルーレット</code> <code>/スロット</code> <code>/ハイアンドロー</code> <code>/ブラックジャック</code> <code>/対決</code> <code>/予想</code> <code>/宝くじ</code> <code>/レース</code> <code>/クイズ</code> <code>/ボス戦</code></td>
+<td data-name="誰が">フレンド</td>
+<td data-name="できること">ポイントゲームのミニゲームです。</td>
 </tr>
 </tbody>
 </table></div>
 <p>Discord の表示言語が英語の場合、コマンドも <code>/link</code>、<code>/unlink</code>、<code>/panel</code>、<code>/react</code> のような英語名で表示されます。</p>
 <p>ポイントゲームのルールや付与ポイントは Discord カードのポイントゲームから設定します。ポイントはチャンネルごとにこの PC へ保存されます。</p>
-<blockquote class="callout privacy"><p>Discord とアプリの間は開発者サーバーが中継します。フレンドの Discord 名とプロフィール画像がアプリへ届き、表示やステッカーに使われます。アプリから Discord へ勝手に投稿することはなく、フレンドのコマンドにのみ応答します。</p>
-</blockquote>
-<h3 id="websocket">WebSocket<a class="anchor" href="#websocket" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-websocket.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-websocket.webp" width="499" height="172" style="--image-width:499px" alt="WebSocket カードのポート設定" loading="lazy" decoding="async"></a><figcaption>WebSocket カードのポート設定</figcaption></figure>
+<div class="callout privacy" role="note"><span class="callout-i" aria-label="プライバシー"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>Discord とアプリの間は開発者サーバーが中継します。フレンドの Discord 名とプロフィール画像がアプリへ届き、表示やステッカーに使われます。アプリから Discord へ勝手に投稿することはなく、フレンドのコマンドにのみ応答します。</p>
+</div></div>
+<h3 id="websocket">WebSocket</h3>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-websocket.webp?v=02db0de878" aria-label="拡大して見る: WebSocket カードのポート設定"><img src="../assets/shots/ja/guide-websocket.webp?v=02db0de878" width="499" height="172" alt="WebSocket カードのポート設定" loading="lazy" decoding="async"></a><figcaption>WebSocket カードのポート設定</figcaption></figure>
 <p>同じ PC 内の別プログラムと Avatar Live の間でイベントを送受信します。初期設定はオフで、ポートは 19190 です。同一 PC 上のプログラムだけが <code>ws://127.0.0.1:ポート</code> へ接続でき、送受信内容は <a href="#ノードエディター">ノードエディター</a> の WebSocket ノードで扱います。</p>
-<h3 id="リモートコラボ配信">リモートコラボ配信<a class="anchor" href="#リモートコラボ配信" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="リモートコラボ配信">リモートコラボ配信</h3>
 <p>別々の PC で動かしているアバターを1つのシーンに集めます。参加者全員が Pro エディションかつ同じバージョンである必要があります。</p>
 <p>配信 → 接続の一番下にあるセッションカードを開きます。ホスト1人がサーバーを立て、ほかの参加者は案内されたアドレスで参加します。ホストが用意した部屋や小道具も一緒に共有されます（ただし、ホストがファイルから直接追加した自分の部屋は送信されません）。</p>
-<h4 id="ホスト部屋を開く">ホスト：部屋を開く<a class="anchor" href="#ホスト部屋を開く" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-session.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-session.webp" width="499" height="818" style="--image-width:499px" alt="接続アドレスの例を入力したセッション設定" loading="lazy" decoding="async"></a><figcaption>接続アドレスの例を入力したセッション設定</figcaption></figure>
-<ol>
+<h4 id="ホスト部屋を開く">ホスト：部屋を開く</h4>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-session.webp?v=79788b30d3" aria-label="拡大して見る: 接続アドレスの例を入力したセッション設定"><img src="../assets/shots/ja/guide-session.webp?v=79788b30d3" width="499" height="818" alt="接続アドレスの例を入力したセッション設定" loading="lazy" decoding="async"></a><figcaption>接続アドレスの例を入力したセッション設定</figcaption></figure>
+<ol class="steps">
 <li>サーバーを開くを展開します。</li>
 <li>自分の名前・パスワード・最大人数を設定します。</li>
 <li>サーバースイッチをオンにします。</li>
 <li>参加者へ接続先アドレスとパスワードを伝えます。</li>
 </ol>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -230,8 +247,8 @@
 </tbody>
 </table></div>
 <p>フレンドが参加できない場合は、下の <a href="#接続できない場合">接続できない場合</a> を確認してください。</p>
-<h4 id="参加者部屋に入る">参加者：部屋に入る<a class="anchor" href="#参加者部屋に入る" aria-hidden="true" tabindex="-1">#</a></h4>
-<ol>
+<h4 id="参加者部屋に入る">参加者：部屋に入る</h4>
+<ol class="steps">
 <li>参加を展開します。</li>
 <li>アドレス欄にホストから案内された <code>アドレス:ポート</code> を入力します。</li>
 <li>自分の名前とパスワードを入力します。</li>
@@ -239,9 +256,9 @@
 <li>参加者一覧にお互いの名前が表示されるか確認します。</li>
 </ol>
 <p>退出するときは接続スイッチをオフにします。</p>
-<h4 id="アバターの表示と配置">アバターの表示と配置<a class="anchor" href="#アバターの表示と配置" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-session-options.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-session-options.webp" width="499" height="570" style="--image-width:499px" alt="参加者表示・アバター共有・配置設定" loading="lazy" decoding="async"></a><figcaption>参加者表示・アバター共有・配置設定</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h4 id="アバターの表示と配置">アバターの表示と配置</h4>
+<figure class="fig square"><a class="zoom" href="../assets/shots/ja/guide-session-options.webp?v=60125e3a6d" aria-label="拡大して見る: 参加者表示・アバター共有・配置設定"><img src="../assets/shots/ja/guide-session-options.webp?v=60125e3a6d" width="499" height="570" alt="参加者表示・アバター共有・配置設定" loading="lazy" decoding="async"></a><figcaption>参加者表示・アバター共有・配置設定</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -280,20 +297,20 @@
 </tbody>
 </table></div>
 <p>手動で変えた相手の位置は自分の画面だけに反映されることがあります。全員で同じ配置を共有したい場合は配置の同期を併用してください。</p>
-<h4 id="アバターを送信する前に">アバターを送信する前に<a class="anchor" href="#アバターを送信する前に" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="アバターを送信する前に">アバターを送信する前に</h4>
 <p>アバター・衣装・小道具の送信が許可されているかは、各制作者の利用規約に従います。Pro の購入や通信の暗号化は共有許諾の代わりにはなりません。再配布が禁止されている VRM は送信しないでください。</p>
 <p>送信できない場合はモデル送信スイッチをオフにし、代替アバターを使ってください。責任と権限については <a href="13-license.html#アバターと小道具">アバターと小道具</a> を確認してください。</p>
-<h4 id="接続できない場合">接続できない場合<a class="anchor" href="#接続できない場合" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="接続できない場合">接続できない場合</h4>
 <p>まず、ホストのサーバーが起動しているか、アドレス・ポート・パスワードが正しいか、参加者のバージョンが一致しているかを確認してください。</p>
 <details>
 <summary>別の家のフレンドが接続できない — ポート開放</summary>
 <p>ホスト側のルーターで、外部からの接続をホスト PC へ転送するように設定します。</p>
-<ol>
+<ol class="steps">
 <li>ホスト PC の IPv4 アドレスを確認します。</li>
 <li>ルーターの管理画面からポート転送・ポートマッピングを開きます。</li>
 <li>次のルールを作成します。</li>
 </ol>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>設定</th>
@@ -331,7 +348,7 @@
 <p>ルーターの WAN 側アドレスがプライベート IP になっている場合や、プロバイダーが CGNAT を使用している場合は、手元のルーター設定だけでは外部接続を受けられないことがあります。上位ルーターの設定や、プロバイダーのグローバル IP 提供状況を確認してください。</p>
 <p>同じ Wi-Fi 内からグローバル IP へ接続テストすると、ルーターの NAT ループバック非対応により失敗することがあります。別ネットワークの参加者と接続テストしてください。</p>
 </details>
-<h4 id="セッションデータについて">セッションデータについて<a class="anchor" href="#セッションデータについて" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="セッションデータについて">セッションデータについて</h4>
 <ul>
 <li>参加者のうち1人の PC がホストサーバーになります。Avatar Live の運営サーバーにアバターを保存することはありません。</li>
 <li>同意のうえ送信されたアバターデータは AES-256-GCM で暗号化され、ホストと受信側 PC にセッション用の一時キャッシュとして保存されます。</li>
@@ -339,12 +356,12 @@
 <li>リアルタイムの姿勢・表情・制御メッセージはアバターファイル転送とは別経路であり、同じエンドツーエンド暗号化は適用されません。</li>
 <li>ファイル転送の暗号化によって、アバター・衣装・小道具の再配布権が発生するわけではありません。</li>
 </ul>
-<h2 id="インタラクション">インタラクション<a class="anchor" href="#インタラクション" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="かんたん設定">かんたん設定<a class="anchor" href="#かんたん設定" aria-hidden="true" tabindex="-1">#</a></h3>
+<h2 id="インタラクション">インタラクション</h2>
+<h3 id="かんたん設定">かんたん設定</h3>
 <p>かんたん設定は「このイベントが来たらこう反応する」を1行で作れる一覧です。たとえばフォローが来たら物を投げ、1 万ウォン以上のドネーションが来たらアバターに水をかける、といった設定ができます。配信連携機能のため Pro が必要で、現在はベータ版です。</p>
 <p>配信 → インタラクションのかんたん設定カードで作成します。</p>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-interactions.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-interactions.webp" width="499" height="818" style="--image-width:499px" alt="かんたん設定一覧とインタラクションタブ" loading="lazy" decoding="async"></a><figcaption>かんたん設定一覧とインタラクションタブ</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-interactions.webp?v=0bb22432a1" aria-label="拡大して見る: かんたん設定一覧とインタラクションタブ"><img src="../assets/shots/ja/guide-interactions.webp?v=0bb22432a1" width="499" height="818" alt="かんたん設定一覧とインタラクションタブ" loading="lazy" decoding="async"></a><figcaption>かんたん設定一覧とインタラクションタブ</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>行に表示される項目</th>
@@ -378,8 +395,8 @@
 </tr>
 </tbody>
 </table></div>
-<h4 id="新しい項目を作る">新しい項目を作る<a class="anchor" href="#新しい項目を作る" aria-hidden="true" tabindex="-1">#</a></h4>
-<ol>
+<h4 id="新しい項目を作る">新しい項目を作る</h4>
+<ol class="steps">
 <li>かんたん設定カードの <code>+</code> を押します。</li>
 <li>プラットフォームのステップでイベントを受け取るプラットフォームをオンにします。複数を同時に選べます。</li>
 <li>次へを押します。</li>
@@ -387,11 +404,11 @@
 <li>投げる・ステッカー・液体のステップで、それぞれどのイベントに反応させるかを選びます。イベントを選ばないステップは作成されません。</li>
 <li>作成を押すと一覧にルールが追加されます。</li>
 </ol>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-simple-setup.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-simple-setup.webp" width="499" height="469" style="--image-width:499px" alt="かんたん設定のプラットフォーム選択ステップ" loading="lazy" decoding="async"></a><figcaption>かんたん設定のプラットフォーム選択ステップ</figcaption></figure>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-simple-setup-connect.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-simple-setup-connect.webp" width="499" height="327" style="--image-width:499px" alt="接続ステップのログイン案内" loading="lazy" decoding="async"></a><figcaption>接続ステップのログイン案内</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/ja/guide-simple-setup.webp?v=95dcc1958f" aria-label="拡大して見る: かんたん設定のプラットフォーム選択ステップ"><img src="../assets/shots/ja/guide-simple-setup.webp?v=95dcc1958f" width="499" height="469" alt="かんたん設定のプラットフォーム選択ステップ" loading="lazy" decoding="async"></a><figcaption>かんたん設定のプラットフォーム選択ステップ</figcaption></figure>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-simple-setup-connect.webp?v=830c21cb29" aria-label="拡大して見る: 接続ステップのログイン案内"><img src="../assets/shots/ja/guide-simple-setup-connect.webp?v=830c21cb29" width="499" height="327" alt="接続ステップのログイン案内" loading="lazy" decoding="async"></a><figcaption>接続ステップのログイン案内</figcaption></figure>
 <p>空欄のままにした項目は標準の小道具・音・エフェクト・ステッカーフォルダーが自動設定され、そのまま動きます。細かい設定は作成後にルールを展開して調整します。</p>
-<h4 id="例">例<a class="anchor" href="#例" aria-hidden="true" tabindex="-1">#</a></h4>
-<div class="table-wrap" tabindex="0"><table>
+<h4 id="例">例</h4>
+<div class="table many" tabindex="0"><table>
 <thead>
 <tr>
 <th>やりたいこと</th>
@@ -401,39 +418,49 @@
 </thead>
 <tbody>
 <tr>
-<td>フォローされたら物を投げる</td>
-<td>Twitch フォロー</td>
-<td>投げる</td>
+<td data-name="
+
+やりたいこと">フォローされたら物を投げる</td>
+<td data-name="トリガー">Twitch フォロー</td>
+<td data-name="アクション">投げる</td>
 </tr>
 <tr>
-<td>1 万ウォン以上のドネーションで水をかける</td>
-<td>CHZZK ドネーション、最小金額 10000</td>
-<td>液体</td>
+<td data-name="
+
+やりたいこと">1 万ウォン以上のドネーションで水をかける</td>
+<td data-name="トリガー">CHZZK ドネーション、最小金額 10000</td>
+<td data-name="アクション">液体</td>
 </tr>
 <tr>
-<td>スターバルーン 100 個以上で水をかける</td>
-<td>SOOP スターバルーン、最小個数 100</td>
-<td>液体</td>
+<td data-name="
+
+やりたいこと">スターバルーン 100 個以上で水をかける</td>
+<td data-name="トリガー">SOOP スターバルーン、最小個数 100</td>
+<td data-name="アクション">液体</td>
 </tr>
 <tr>
-<td>Discord のフレンドのリアクションで投げる</td>
-<td>Discord リアクション</td>
-<td>投げる</td>
+<td data-name="
+
+やりたいこと">Discord のフレンドのリアクションで投げる</td>
+<td data-name="トリガー">Discord リアクション</td>
+<td data-name="アクション">投げる</td>
 </tr>
 <tr>
-<td>チャンネルポイントでライティングを変える</td>
-<td>Twitch 報酬、報酬タイトル</td>
-<td>照明</td>
+<td data-name="
+
+やりたいこと">チャンネルポイントでライティングを変える</td>
+<td data-name="トリガー">Twitch 報酬、報酬タイトル</td>
+<td data-name="アクション">照明</td>
 </tr>
 </tbody>
 </table></div>
 <p>例にあるアクションの細かな設定は <a href="#投げる">投げる</a> 以降で説明しています。</p>
-<h4 id="項目を開く">項目を開く<a class="anchor" href="#項目を開く" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="項目を開く">項目を開く</h4>
 <p>行の右端にある矢印を押すとルールが展開されます。</p>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-trigger.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-trigger.webp" width="499" height="905" style="--image-width:499px" alt="チャンネルポイント報酬トリガーを開いた項目" loading="lazy" decoding="async"></a><figcaption>チャンネルポイント報酬トリガーを開いた項目</figcaption></figure>
-<h5 id="トリガー">トリガー<a class="anchor" href="#トリガー" aria-hidden="true" tabindex="-1">#</a></h5>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-rule-trigger.webp?v=c66ec0a2b5" aria-label="拡大して見る: チャンネルポイント報酬トリガーを開いた項目"><img src="../assets/shots/ja/guide-rule-trigger.webp?v=c66ec0a2b5" width="499" height="905" alt="チャンネルポイント報酬トリガーを開いた項目" loading="lazy" decoding="async"></a><figcaption>チャンネルポイント報酬トリガーを開いた項目</figcaption></figure>
+<h5 id="トリガー">トリガー</h5>
 <p>トリガーはプラットフォームごとにまとまっています。プラットフォーム横の <code>+</code> でトリガーを追加でき、1つのルールに複数プラットフォームのトリガーを混在させられます。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>トリガー</th>
@@ -468,9 +495,9 @@
 </tbody>
 </table></div>
 <p>テスト値を展開すると、<code>▶</code> テストで送るニックネーム・金額・メッセージを指定できます。</p>
-<h5 id="アクション">アクション<a class="anchor" href="#アクション" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-throw.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-throw.webp" width="499" height="905" style="--image-width:499px" alt="投げるアクションの物・出発・到着設定" loading="lazy" decoding="async"></a><figcaption>投げるアクションの物・出発・到着設定</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h5 id="アクション">アクション</h5>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-rule-throw.webp?v=9ed949cc88" aria-label="拡大して見る: 投げるアクションの物・出発・到着設定"><img src="../assets/shots/ja/guide-rule-throw.webp?v=9ed949cc88" width="499" height="905" alt="投げるアクションの物・出発・到着設定" loading="lazy" decoding="async"></a><figcaption>投げるアクションの物・出発・到着設定</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>アクション</th>
@@ -509,9 +536,9 @@
 </tbody>
 </table></div>
 <p><a href="#かんたん設定">かんたん設定</a> と <a href="#ノードエディター">ノードエディター</a> で動かすリアクションは、どのアバター・カメラでも利用できます。</p>
-<h5 id="投げる">投げる<a class="anchor" href="#投げる" aria-hidden="true" tabindex="-1">#</a></h5>
+<h5 id="投げる">投げる</h5>
 <p>小道具ライブラリの物をアバターへ投げます。当たるとアバターが立ったまま少し押されて元に戻ります。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>設定</th>
@@ -557,10 +584,10 @@
 </tr>
 </tbody>
 </table></div>
-<h5 id="液体">液体<a class="anchor" href="#液体" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-liquid.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-liquid.webp" width="499" height="905" style="--image-width:499px" alt="液体アクションの速さ・量・停止設定" loading="lazy" decoding="async"></a><figcaption>液体アクションの速さ・量・停止設定</figcaption></figure>
+<h5 id="液体">液体</h5>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-rule-liquid.webp?v=87d8e9970d" aria-label="拡大して見る: 液体アクションの速さ・量・停止設定"><img src="../assets/shots/ja/guide-rule-liquid.webp?v=87d8e9970d" width="499" height="905" alt="液体アクションの速さ・量・停止設定" loading="lazy" decoding="async"></a><figcaption>液体アクションの速さ・量・停止設定</figcaption></figure>
 <p>水・ジュース・ミルク・はちみつ・スライム・インク・金から液体の種類を選び、アバターへかけます。液体は当たった位置から体に沿って流れ落ち、アバターはしばらく濡れた見た目になったあと乾きます。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>設定</th>
@@ -598,13 +625,13 @@
 </tr>
 </tbody>
 </table></div>
-<h5 id="ステッカー">ステッカー<a class="anchor" href="#ステッカー" aria-hidden="true" tabindex="-1">#</a></h5>
+<h5 id="ステッカー">ステッカー</h5>
 <p>自分の画像ファイルやフォルダー（ランダム選択）、オンライン画像、アニメーション GIF・APNG・WebP をアバターに貼ります。視聴者のプロフィール画像を選ぶと、イベントを送った視聴者のアイコンを取得して貼ります。詳細から軌跡の量と軌跡の大きさ（0.25〜3 倍）も調整できます。</p>
-<h5 id="照明">照明<a class="anchor" href="#照明" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-rule-light.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-rule-light.webp" width="499" height="905" style="--image-width:499px" alt="照明アクションのオン・オフと継続時間" loading="lazy" decoding="async"></a><figcaption>照明アクションのオン・オフと継続時間</figcaption></figure>
+<h5 id="照明">照明</h5>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-rule-light.webp?v=fcb6efe10c" aria-label="拡大して見る: 照明アクションのオン・オフと継続時間"><img src="../assets/shots/ja/guide-rule-light.webp?v=fcb6efe10c" width="499" height="905" alt="照明アクションのオン・オフと継続時間" loading="lazy" decoding="async"></a><figcaption>照明アクションのオン・オフと継続時間</figcaption></figure>
 <p>ライト1灯のオン・オフ・反転や、色・明るさ・エフェクト・プリセットの一時適用を行います。継続時間が過ぎると元のライティングに戻ります（最短 1 秒）。</p>
-<h5 id="クールダウンと視聴者ごとの制限">クールダウンと視聴者ごとの制限<a class="anchor" href="#クールダウンと視聴者ごとの制限" aria-hidden="true" tabindex="-1">#</a></h5>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h5 id="クールダウンと視聴者ごとの制限">クールダウンと視聴者ごとの制限</h5>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>項目</th>
@@ -630,16 +657,16 @@
 </tr>
 </tbody>
 </table></div>
-<h4 id="テストと問題の確認">テストと問題の確認<a class="anchor" href="#テストと問題の確認" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="テストと問題の確認">テストと問題の確認</h4>
 <ul>
 <li><code>▶</code> を押すと配信せずにルールをテストできます。</li>
 <li>実際のイベントに反応しないときは、プラットフォーム接続、ルールのスイッチ、クールダウン、最小金額を順に確認してください。</li>
 <li>それでも直らない場合は <a href="12-troubleshooting.html#配信連携がうまくいかないとき">配信連携がうまくいかないとき</a> を確認し、エラーレポートを送ってください。</li>
 </ul>
-<h3 id="倒れる起き上がる">倒れる・起き上がる<a class="anchor" href="#倒れる起き上がる" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-fall.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-fall.webp" width="499" height="392" style="--image-width:499px" alt="倒れる・起き上がる設定" loading="lazy" decoding="async"></a><figcaption>倒れる・起き上がる設定</figcaption></figure>
+<h3 id="倒れる起き上がる">倒れる・起き上がる</h3>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-fall.webp?v=97296af799" aria-label="拡大して見る: 倒れる・起き上がる設定"><img src="../assets/shots/ja/guide-fall.webp?v=97296af799" width="499" height="392" alt="倒れる・起き上がる設定" loading="lazy" decoding="async"></a><figcaption>倒れる・起き上がる設定</figcaption></figure>
 <p>強い衝撃を受けたり倒すアクションが実行されたりすると、アバターが床に倒れてからゆっくり起き上がります。配信 → インタラクション → 倒れる・起き上がるで調整します。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>設定</th>
@@ -662,10 +689,10 @@
 </tbody>
 </table></div>
 <p>倒れる機能に対応していないアバターでは、テスト時に「このアバターは倒れられません」と表示されます。</p>
-<h3 id="寄付表示">寄付表示<a class="anchor" href="#寄付表示" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-donation.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-donation.webp" width="499" height="869" style="--image-width:499px" alt="寄付表示ボックスの設定" loading="lazy" decoding="async"></a><figcaption>寄付表示ボックスの設定</figcaption></figure>
+<h3 id="寄付表示">寄付表示</h3>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-donation.webp?v=4bee3a9447" aria-label="拡大して見る: 寄付表示ボックスの設定"><img src="../assets/shots/ja/guide-donation.webp?v=4bee3a9447" width="499" height="869" alt="寄付表示ボックスの設定" loading="lazy" decoding="async"></a><figcaption>寄付表示ボックスの設定</figcaption></figure>
 <p>寄付者の名前とメッセージを、シーン内のボックスにカード形式で表示します。初期設定はオフです。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>設定</th>
@@ -699,12 +726,12 @@
 </tr>
 </tbody>
 </table></div>
-<h3 id="ノードエディター">ノードエディター<a class="anchor" href="#ノードエディター" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="ノードエディター">ノードエディター</h3>
 <p>ノードを線でつなぎ、「どのイベントが届いたときに、どんな条件なら何をするか」を自由に組み立てます。<a href="#かんたん設定">かんたん設定</a> では表現しきれない演出に使います。編集と実行は Pro で利用でき、Basic では閲覧・移動・拡大縮小のみ行えます。</p>
-<blockquote class="callout tip"><p>AI アプリと一緒にノードグラフやライティング・ルールを作りたい場合は <a href="10-settings.html#mcp自分の-ai-を接続">設定 › MCP（自分の AI を接続）</a> を参考にしてください。</p>
-</blockquote>
-<h4 id="かんたん設定と何が違いますか">かんたん設定と何が違いますか？<a class="anchor" href="#かんたん設定と何が違いますか" aria-hidden="true" tabindex="-1">#</a></h4>
-<div class="table-wrap" tabindex="0"><table>
+<div class="callout tip" role="note"><span class="callout-i" aria-label="ヒント"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 17.6h5.6M10 20.6h4M12 3.2a6.2 6.2 0 0 0-3.7 11.2c.6.5.9 1.2.9 2v1.2h5.6v-1.2c0-.8.3-1.5.9-2A6.2 6.2 0 0 0 12 3.2z"/></svg></span><div><p>AI アプリと一緒にノードグラフやライティング・ルールを作りたい場合は <a href="10-settings.html#mcp自分の-ai-を接続">設定 › MCP（自分の AI を接続）</a> を参考にしてください。</p>
+</div></div>
+<h4 id="かんたん設定と何が違いますか">かんたん設定と何が違いますか？</h4>
+<div class="table many" tabindex="0"><table>
 <thead>
 <tr>
 <th></th>
@@ -714,32 +741,38 @@
 </thead>
 <tbody>
 <tr>
-<td>作り方</td>
-<td>一覧からトリガーとアクションを選びます。</td>
-<td>ノードを並べて線でつなぎます。</td>
+<td data-name="
+
+">作り方</td>
+<td data-name="かんたん設定">一覧からトリガーとアクションを選びます。</td>
+<td data-name="ノードエディター">ノードを並べて線でつなぎます。</td>
 </tr>
 <tr>
-<td>できること</td>
-<td>投げる・液体・ステッカー・照明・アバター動作など定番の反応</td>
-<td>計算・変数・分岐・ループ、音を再生、カメラ・ライト・表情・ブレンドシェイプ・ボーン・アバターの表示/非表示・配信画面をキャプチャ・WebSocket など約 400 種類</td>
+<td data-name="
+
+">できること</td>
+<td data-name="かんたん設定">投げる・液体・ステッカー・照明・アバター動作など定番の反応</td>
+<td data-name="ノードエディター">計算・変数・分岐・ループ、音を再生、カメラ・ライト・表情・ブレンドシェイプ・ボーン・アバターの表示/非表示・配信画面をキャプチャ・WebSocket など約 400 種類</td>
 </tr>
 <tr>
-<td>向いているケース</td>
-<td>1つのイベントに対して1つの反応</td>
-<td>複数条件を組み合わせたり、演出を順番に連動させたりしたいとき</td>
+<td data-name="
+
+">向いているケース</td>
+<td data-name="かんたん設定">1つのイベントに対して1つの反応</td>
+<td data-name="ノードエディター">複数条件を組み合わせたり、演出を順番に連動させたりしたいとき</td>
 </tr>
 </tbody>
 </table></div>
 <p>かんたん設定のルールも内部ではグラフとして動いています。ルールを展開してノードエディターで開く…を押すと、そのルールから作られたグラフを確認できます。</p>
-<h4 id="エディターを開く">エディターを開く<a class="anchor" href="#エディターを開く" aria-hidden="true" tabindex="-1">#</a></h4>
-<ol>
+<h4 id="エディターを開く">エディターを開く</h4>
+<ol class="steps">
 <li>配信 → インタラクションを開きます。</li>
 <li>ノードエディターカードのノードエディターを開く…を押します。</li>
 <li>アプリ内にエディターが開きます。上部の別ウィンドウで開くを押すと、独立した Windows ウィンドウとして切り離し、移動・リサイズ・最大化しながら編集できます。</li>
 </ol>
 <p>メインウィンドウと別ウィンドウはリアルタイムに同期され、実行中のグラフを編集しても進行中の待機・クールダウン・ポーズや変数の値がそのまま引き継がれます。両方のウィンドウで同じグラフを同時に編集した場合は、上書きせず案内を出して保留中の編集を守ります。ウィンドウを閉じてもグラフはバックグラウンドで動き続けます。</p>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-node-editor-lists.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-node-editor-lists.webp" srcset="../assets/shots/ja/guide-node-editor-lists-960.webp 960w, ../assets/shots/ja/guide-node-editor-lists.webp 1860w" sizes="(max-width: 900px) 100vw, 860px" width="1860" height="1020" style="--image-width:1860px" alt="グラフ一覧とノード一覧を開いたノードエディター" loading="lazy" decoding="async"></a><figcaption>グラフ一覧とノード一覧を開いたノードエディター</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-node-editor-lists.webp?v=2a8b351173" aria-label="拡大して見る: グラフ一覧とノード一覧を開いたノードエディター"><img src="../assets/shots/ja/guide-node-editor-lists.webp?v=2a8b351173" srcset="../assets/shots/ja/guide-node-editor-lists@960.webp?v=c6cc82f33c 960w, ../assets/shots/ja/guide-node-editor-lists.webp?v=2a8b351173 1860w" sizes="(max-width: 780px) 92vw, 740px" width="1860" height="1020" alt="グラフ一覧とノード一覧を開いたノードエディター" loading="lazy" decoding="async"></a><figcaption>グラフ一覧とノード一覧を開いたノードエディター</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>場所</th>
@@ -778,7 +811,7 @@
 </tbody>
 </table></div>
 <p>新しく作成したグラフはオフの状態で追加されます。組み終えたら目のアイコンでオンにすると実行されます。</p>
-<h4 id="ノードと接続">ノードと接続<a class="anchor" href="#ノードと接続" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="ノードと接続">ノードと接続</h4>
 <ul>
 <li>ノード一覧からノードをキャンバスへドラッグ＆ドロップして配置します。</li>
 <li>ノードの右側の丸（出力）を、別のノードの左側の丸（入力）へドラッグしてつなぎます。</li>
@@ -788,9 +821,9 @@
 <li>入力欄の右クリックから値をコピー・値を貼り付けができ、数値ラベルを左右にドラッグして素早く調整できます（<code>Shift</code> で 10 倍、<code>Alt</code> で 0.1 倍）。一覧の項目は左側のハンドルでドラッグで並べ替えができます。</li>
 <li>主なノード：音を再生（区間再生・フェードイン/アウト・音声フォルダーを開く）、変数の読み書き、カメラのディレクターを切り替える、シーンのオブジェクトの値を設定（シーン画面エフェクトのオン・オフ含む）、アバターの表示・非表示 / アバターが表示されているか（非表示のアバターは描画と物理計算を止めて PC 負荷を軽減）、配信画面をキャプチャ・共有画面をキャプチャ、アニメーションを再生（モーションシーケンサーの <code>.anim</code> と表情シェイプキーに対応）。</li>
 </ul>
-<h4 id="例1万ウォン以上のドネーションで水をかける">例：1万ウォン以上のドネーションで水をかける<a class="anchor" href="#例1万ウォン以上のドネーションで水をかける" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-node-editor.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-node-editor.webp" srcset="../assets/shots/ja/guide-node-editor-960.webp 960w, ../assets/shots/ja/guide-node-editor.webp 1860w" sizes="(max-width: 900px) 100vw, 860px" width="1860" height="1020" style="--image-width:1860px" alt="CHZZK ドネーション → 整数比較 → 条件分岐 → 液体をかけるグラフ" loading="lazy" decoding="async"></a><figcaption>CHZZK ドネーション → 整数比較 → 条件分岐 → 液体をかけるグラフ</figcaption></figure>
-<ol>
+<h4 id="例1万ウォン以上のドネーションで水をかける">例：1万ウォン以上のドネーションで水をかける</h4>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/ja/guide-node-editor.webp?v=8b27249406" aria-label="拡大して見る: CHZZK ドネーション → 整数比較 → 条件分岐 → 液体をかけるグラフ"><img src="../assets/shots/ja/guide-node-editor.webp?v=8b27249406" srcset="../assets/shots/ja/guide-node-editor@960.webp?v=6eacce1b1b 960w, ../assets/shots/ja/guide-node-editor.webp?v=8b27249406 1860w" sizes="(max-width: 780px) 92vw, 740px" width="1860" height="1020" alt="CHZZK ドネーション → 整数比較 → 条件分岐 → 液体をかけるグラフ" loading="lazy" decoding="async"></a><figcaption>CHZZK ドネーション → 整数比較 → 条件分岐 → 液体をかけるグラフ</figcaption></figure>
+<ol class="steps">
 <li>グラフ一覧の <code>+</code> で新しいグラフを作成します。</li>
 <li>ノード一覧の CHZZK 分類から CHZZK ドネーションをドラッグして配置します。ドネーションが届くと EXIT からフローが流れ、金額（ウォン）が出力されます。</li>
 <li>演算・文字列分類から整数: A ≥ B を置き、ドネーションノードの金額（ウォン）を A につなぎます。B に 10000 を入力します。</li>
@@ -800,18 +833,18 @@
 <li>ドネーションノードのテスト金額に 15000 を入れてテストを押し、水がかかるか確認します。5000 に変えてテストしたときはかからないことを確認します。</li>
 </ol>
 <p>イベントノードにはすべてテスト入力欄とテストボタンがあり、配信せずに試せます。グラフがオフの状態ではテストも実行されません。</p>
-<h4 id="かんたん設定の項目をノードエディターで変更すると">かんたん設定の項目をノードエディターで変更すると<a class="anchor" href="#かんたん設定の項目をノードエディターで変更すると" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="かんたん設定の項目をノードエディターで変更すると">かんたん設定の項目をノードエディターで変更すると</h4>
 <ul>
 <li>そのルールには編集済みと表示され、以降はかんたん設定側からグラフが自動再生成されなくなります。動作はグラフ側の内容で決まり、かんたん設定一覧のオン・オフスイッチはそのまま使えます。</li>
 <li>ルールメニューのかんたん設定に戻すを押すと、かんたん設定の内容からグラフを作り直します。ノードエディターで加えた編集内容は破棄されます。</li>
 <li>自動生成されたグラフでノードが重なって見える場合は、<code>⋯</code> メニューの自動整列を押してください。</li>
 </ul>
-<h4 id="グラフを共有する">グラフを共有する<a class="anchor" href="#グラフを共有する" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="グラフを共有する">グラフを共有する</h4>
 <p><code>⋯</code> メニューのクリップボードに書き出しでグラフをテキストとしてコピーし、クリップボードから読み込み・ファイルから読み込み…で取り込めます。読み込んだグラフはオフの状態で追加されるため、ほかの人からもらったグラフは内容を確認してからオンにしてください。</p>
-<h3 id="テスト">テスト<a class="anchor" href="#テスト" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/ja/guide-interaction-test.webp" target="_blank" rel="noopener"><img src="../assets/shots/ja/guide-interaction-test.webp" width="499" height="818" style="--image-width:499px" alt="インタラクションのテストカード" loading="lazy" decoding="async"></a><figcaption>インタラクションのテストカード</figcaption></figure>
+<h3 id="テスト">テスト</h3>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/ja/guide-interaction-test.webp?v=b7d9381e6d" aria-label="拡大して見る: インタラクションのテストカード"><img src="../assets/shots/ja/guide-interaction-test.webp?v=b7d9381e6d" width="499" height="818" alt="インタラクションのテストカード" loading="lazy" decoding="async"></a><figcaption>インタラクションのテストカード</figcaption></figure>
 <p>配信 → インタラクションの一番下にあるテストカードで、ルールやイベントなしでリアクションをすぐ試せます。ボタン1回で1回実行されます。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>ボタン</th>
@@ -845,8 +878,8 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="basic-と-pro">Basic と Pro<a class="anchor" href="#basic-と-pro" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap edition-table" tabindex="0"><table>
+<h2 id="basic-と-pro">Basic と Pro</h2>
+<div class="table many" tabindex="0"><table>
 <thead>
 <tr>
 <th>機能</th>
@@ -856,36 +889,51 @@
 </thead>
 <tbody>
 <tr>
-<td>配信ページの表示</td>
-<td>利用可</td>
-<td>利用可</td>
+<td data-name="
+
+機能">配信ページの表示</td>
+<td data-name="Basic">利用可</td>
+<td data-name="Pro">利用可</td>
 </tr>
 <tr>
-<td>プラットフォーム・Discord・WebSocket 接続</td>
-<td>ロック</td>
-<td>利用可</td>
+<td data-name="
+
+機能">プラットフォーム・Discord・WebSocket 接続</td>
+<td data-name="Basic">ロック</td>
+<td data-name="Pro">利用可</td>
 </tr>
 <tr>
-<td>かんたん設定・寄付表示・テスト</td>
-<td>ロック</td>
-<td>利用可</td>
+<td data-name="
+
+機能">かんたん設定・寄付表示・テスト</td>
+<td data-name="Basic">ロック</td>
+<td data-name="Pro">利用可</td>
 </tr>
 <tr>
-<td>ノードエディター</td>
-<td>閲覧・移動・拡大縮小のみ</td>
-<td>編集・実行</td>
+<td data-name="
+
+機能">ノードエディター</td>
+<td data-name="Basic">閲覧・移動・拡大縮小のみ</td>
+<td data-name="Pro">編集・実行</td>
 </tr>
 </tbody>
 </table></div>
-<p>Basic でも保存済みのログイン情報・ルール・グラフは消えず、ロックされた状態で保持されます。</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="09-output.html"><span>前へ</span>出力</a><a class="next" href="10-settings.html"><span>次へ</span>設定</a></nav><p class="updated">最終更新: 2026-11-30</p></main>
-  <nav class="toc" aria-label="このページ"><p class="toc-h">このページ</p><ul><li><a href="#接続">接続</a></li><li class="sub"><a href="#twitchchzzksoop-の接続">Twitch・CHZZK・SOOP の接続</a></li><li class="sub"><a href="#discord-接続">Discord 接続</a></li><li class="sub"><a href="#websocket">WebSocket</a></li><li class="sub"><a href="#リモートコラボ配信">リモートコラボ配信</a></li><li><a href="#インタラクション">インタラクション</a></li><li class="sub"><a href="#かんたん設定">かんたん設定</a></li><li class="sub"><a href="#倒れる起き上がる">倒れる・起き上がる</a></li><li class="sub"><a href="#寄付表示">寄付表示</a></li><li class="sub"><a href="#ノードエディター">ノードエディター</a></li><li class="sub"><a href="#テスト">テスト</a></li><li><a href="#basic-と-pro">Basic と Pro</a></li></ul></nav>
+<p>Basic でも保存済みのログイン情報・ルール・グラフは消えず、ロックされた状態で保持されます。</p>
+    </article>
+    
+    <nav class="pager" aria-label="目次"><a class="prev" href="09-output.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>出力</span></a><a class="next" href="10-settings.html"><small>次へ</small><span>設定<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">最終更新: 2026-12-29</p>
+  </main>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#接続">接続</a></li><li class="sub"><a href="#twitchchzzksoop-の接続">Twitch・CHZZK・SOOP の接続</a></li><li class="sub"><a href="#discord-接続">Discord 接続</a></li><li class="sub"><a href="#websocket">WebSocket</a></li><li class="sub"><a href="#リモートコラボ配信">リモートコラボ配信</a></li><li><a href="#インタラクション">インタラクション</a></li><li class="sub"><a href="#かんたん設定">かんたん設定</a></li><li class="sub"><a href="#倒れる起き上がる">倒れる・起き上がる</a></li><li class="sub"><a href="#寄付表示">寄付表示</a></li><li class="sub"><a href="#ノードエディター">ノードエディター</a></li><li class="sub"><a href="#テスト">テスト</a></li><li><a href="#basic-と-pro">Basic と Pro</a></li></ul></nav>
 </div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="fbrand"><a class="brand" href="index.html"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a><p>Curious Bobby Co.</p></div>
-    <div class="fcol"><h2>製品</h2><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#how">使い方</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新履歴</a></li></ul></div><div class="fcol"><h2>ガイド</h2><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></div><div class="fcol"><h2>規約・ポリシー</h2><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></div><div class="fcol"><h2>リンク</h2><ul><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="https://x.com/hiria_user">X (Twitter)</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li></ul></div>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "3eff8754a8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">ユーザガイド</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>視聴者に反応する</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>配信</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">機能</a></li><li><a href="index.html#editions">エディション</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">アップデート</a></li></ul></details><details class="foot-col" open><summary>ユーザガイド<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">はじめに</a></li><li><a href="12-troubleshooting.html">問題解決</a></li><li><a href="13-license.html">エディションとライセンス</a></li></ul></details><details class="foot-col" open><summary>規約とポリシー<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 利用規約</a></li><li><a href="legal-privacy.html">プライバシーポリシー</a></li><li><a href="legal-refund.html">返金ポリシー</a></li><li><a href="legal-seller.html">販売者情報</a></li></ul></details><details class="foot-col" open><summary>お知らせとお問い合わせ<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/09-broadcast.html" lang="ko">한국어</a><a href="../en/09-broadcast.html" lang="en">English</a><a href="../ja/09-broadcast.html" lang="ja" aria-current="true">日本語</a><a href="../zh/09-broadcast.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
-  <div class="wrap fine"><p>AVATAR LIVE は VRChat Inc. の公式製品ではなく、VRChat Inc. とは提携していません。VRChat は VRChat Inc. の商標です。</p><p>© 2026 Curious Bobby Co. All rights reserved.</p></div>
 </footer>
 </body>
 </html>

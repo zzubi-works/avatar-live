@@ -2,14 +2,14 @@
 <html lang="zh-Hans">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>演播室 — AVATAR LIVE</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>演播室 — Avatar Live 使用指南</title>
 <meta name="description" content="布置背景、灯光、房间与道具，配置拍摄相机并保存场景。画面色彩与镜头效果请参阅 效果。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/zh/08-scene.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/08-scene.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/08-scene.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/08-scene.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/08-scene.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AVATAR LIVE">
-<meta property="og:title" content="演播室 — AVATAR LIVE">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="演播室 — Avatar Live 使用指南">
 <meta property="og:description" content="布置背景、灯光、房间与道具，配置拍摄相机并保存场景。画面色彩与镜头效果请参阅 效果。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/zh/08-scene.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-zh.jpg">
@@ -17,39 +17,44 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="zh_CN">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
-<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<script src="../assets/site.js?v=dd342080d5" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body class="doc">
+<body class="doc p-guide">
 <a class="skip" href="#main">跳到正文</a>
-<header class="site-header" data-header>
-  <div class="bar">
-    <a class="brand" href="index.html" aria-label="AVATAR LIVE"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a>
-    <nav class="primary" aria-label="Primary"><a href="index.html#overview">概览</a><a href="index.html#features">功能</a><a href="index.html#how">使用方法</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">指南</a><a href="updates.html">更新记录</a></nav>
-    <div class="tools">
-      <details class="lang"><summary aria-label="语言"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>简体中文</span></summary><div class="lang-menu" role="menu"><a href="../ko/08-scene.html" lang="ko">한국어</a><a href="../en/08-scene.html" lang="en">English</a><a href="../ja/08-scene.html" lang="ja">日本語</a><a href="../zh/08-scene.html" lang="zh-Hans" aria-current="true">简体中文</a></div></details>
-      <button class="icon-btn theme-toggle" type="button" aria-label="切换主题" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg></button>
-      <a class="btn btn-primary btn-sm get" href="https://curiousbobby.booth.pm/items/8953441">购买</a>
-      <button class="icon-btn menu-toggle" type="button" aria-label="菜单" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">功能</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">使用指南</a><a href="updates.html">更新</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="语言"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/08-scene.html" lang="ko" hreflang="ko">한국어</a><a href="../en/08-scene.html" lang="en" hreflang="en">English</a><a href="../ja/08-scene.html" lang="ja" hreflang="ja">日本語</a><a href="../zh/08-scene.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="切换浅色和深色" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="菜单" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">购买</a>
     </div>
   </div>
-  <div class="mobile-nav" id="mobile-nav" hidden><a href="index.html#overview">概览</a><a href="index.html#features">功能</a><a href="index.html#how">使用方法</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">指南</a><a href="updates.html">更新记录</a><a class="btn btn-primary" href="https://curiousbobby.booth.pm/items/8953441">购买</a></div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">功能</a><a href="index.html#editions">版本</a><a href="01-getting-started.html" aria-current="page">使用指南</a><a href="updates.html">更新</a></div></div>
 </header>
-<div class="docs">
-  <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>指南目录</button>
-  <aside class="docs-side" id="docs-side"><nav aria-label="指南目录"><p class="side-h">指南</p><ul><li><a href="01-getting-started.html">开始使用</a></li><li><a href="05-avatar-menu.html">角色菜单</a></li><li><a href="06-devices.html">设备</a></li><li><a href="07-motion.html">动作</a></li><li><a href="08-scene.html" aria-current="page">演播室</a></li><li><a href="09-output.html">输出</a></li><li><a href="09-broadcast.html">直播</a></li><li><a href="10-settings.html">设置</a></li></ul><p class="side-h">帮助</p><ul><li><a href="12-troubleshooting.html">问题排查</a></li><li><a href="13-license.html">版本与许可证</a></li></ul><p class="side-h">条款与政策</p><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul><p class="side-h">更新记录</p><ul><li><a href="updates.html">更新记录</a></li></ul></nav></aside>
-  <main id="main" class="docs-main"><article class="prose"><h1 id="演播室">演播室<a class="anchor" href="#演播室" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>布置背景、灯光、房间与道具，配置拍摄相机并保存场景。画面色彩与镜头效果请参阅 <a href="#效果">效果</a>。</p>
-<h2 id="场景">场景<a class="anchor" href="#场景" aria-hidden="true" tabindex="-1">#</a></h2>
-<h3 id="角色布局">角色布局<a class="anchor" href="#角色布局" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-studio-avatar.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-studio-avatar.webp" width="499" height="262" style="--image-width:499px" alt="角色的位置、旋转与大小设置" loading="lazy" decoding="async"></a><figcaption>角色的位置、旋转与大小设置</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>目录</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live 使用指南</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>搜索指南</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="目录"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>快速入门</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">开始使用</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>角色</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">角色菜单</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>让角色动起来</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">设备</a></li><li><a href="07-motion.html">动作</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>布置演播室</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html" aria-current="page">演播室</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>输出到直播</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">输出</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>回应观众</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">直播</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>设置</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">设置</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>帮助</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html">问题排查</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><h1 id="演播室">演播室</h1></header>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#场景">场景</a></li><li class="sub"><a href="#角色布局">角色布局</a></li><li class="sub"><a href="#摆姿势-pro">摆姿势 (Pro)</a></li><li class="sub"><a href="#物体-pro">物体 (Pro)</a></li><li class="sub"><a href="#房间">房间</a></li><li class="sub"><a href="#dlc-房间包">DLC 房间包</a></li><li class="sub"><a href="#相机-pro">相机 (Pro)</a></li><li class="sub"><a href="#场景保存">场景保存</a></li><li class="sub"><a href="#背景">背景</a></li><li class="sub"><a href="#灯光">灯光</a></li><li class="sub"><a href="#效果">效果</a></li><li class="sub"><a href="#我的表情">我的表情</a></li><li><a href="#照片与录制">照片与录制</a></li></ul></details><p>布置背景、灯光、房间与道具，配置拍摄相机并保存场景。画面色彩与镜头效果请参阅 <a href="#效果">效果</a>。</p>
+<h2 id="场景">场景</h2>
+<h3 id="角色布局">角色布局</h3>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-studio-avatar.webp?v=12a247f64c" aria-label="查看大图: 角色的位置、旋转与大小设置"><img src="../assets/shots/zh/guide-studio-avatar.webp?v=12a247f64c" width="499" height="262" alt="角色的位置、旋转与大小设置" loading="lazy" decoding="async"></a><figcaption>角色的位置、旋转与大小设置</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>调节项</th>
@@ -87,7 +92,7 @@
 </tr>
 </tbody>
 </table></div>
-<h4 id="多个角色-pro">多个角色 (Pro)<a class="anchor" href="#多个角色-pro" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="多个角色-pro">多个角色 (Pro)</h4>
 <p>点击添加角色即可在同一场景中放置多名角色。选中角色并切换控制对象，即可改变接收追踪输入的目标角色。</p>
 <ul>
 <li>相同动作：多名角色同步使用同一份追踪输入一起动作。</li>
@@ -95,15 +100,15 @@
 <li>口型同步主角色：仅主控制角色的嘴部随声音动作。</li>
 <li>关闭口型同步：不使用共享口型同步。</li>
 </ul>
-<h3 id="摆姿势-pro">摆姿势 (Pro)<a class="anchor" href="#摆姿势-pro" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-posing.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-posing.webp" width="499" height="739" style="--image-width:499px" alt="手动制作姿势的摆姿势设置" loading="lazy" decoding="async"></a><figcaption>手动制作姿势的摆姿势设置</figcaption></figure>
-<ol>
+<h3 id="摆姿势-pro">摆姿势 (Pro)</h3>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-posing.webp?v=89d9fd4488" aria-label="查看大图: 手动制作姿势的摆姿势设置"><img src="../assets/shots/zh/guide-posing.webp?v=89d9fd4488" width="499" height="739" alt="手动制作姿势的摆姿势设置" loading="lazy" decoding="async"></a><figcaption>手动制作姿势的摆姿势设置</figcaption></figure>
+<ol class="steps">
 <li>在演播室 → 摆姿势中开启摆姿势模式。</li>
 <li>选中骨骼后用旋转环转动，或使用移动工具（<code>W</code>）拖动坐标轴箭头移动。</li>
 <li>点击完成保存姿势。</li>
 <li>在角色菜单的姿势卡片中点击应用。</li>
 </ol>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>操作·按钮</th>
@@ -154,18 +159,18 @@
 </tbody>
 </table></div>
 <p>保持已保存的姿势期间，躯干与四肢仍会随呼吸与轻微晃动设置呈现自然微动，同时手脚位置保持稳定。</p>
-<h4 id="姿势库-pro">姿势库 (Pro)<a class="anchor" href="#姿势库-pro" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-pose-library.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-pose-library.webp" width="475" height="738" style="--image-width:475px" alt="浏览并应用姿势文件的姿势库" loading="lazy" decoding="async"></a><figcaption>浏览并应用姿势文件的姿势库</figcaption></figure>
-<ol>
+<h4 id="姿势库-pro">姿势库 (Pro)</h4>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-pose-library.webp?v=0e6b6045db" aria-label="查看大图: 浏览并应用姿势文件的姿势库"><img src="../assets/shots/zh/guide-pose-library.webp?v=0e6b6045db" width="475" height="738" alt="浏览并应用姿势文件的姿势库" loading="lazy" decoding="async"></a><figcaption>浏览并应用姿势文件的姿势库</figcaption></figure>
+<ol class="steps">
 <li>打开演播室 → 摆姿势 → 姿势库。</li>
 <li>选择存放 <code>.anim</code> 文件的文件夹。</li>
 <li>点击姿势缩略图即可应用。</li>
 <li>点击取消即可恢复原状。</li>
 </ol>
 <p>可通过搜索与收藏快速找到常用姿势，并用允许追踪开关按姿势保存追踪许可状态（尚无追踪输入时会显示提示）。点击编辑动作时，不会覆盖原文件，而是在动作序列器中作为新动作编辑并保存。</p>
-<h4 id="动作序列器与动作播放器-pro">动作序列器与动作播放器 (Pro)<a class="anchor" href="#动作序列器与动作播放器-pro" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="动作序列器与动作播放器-pro">动作序列器与动作播放器 (Pro)</h4>
 <p>通过演播室 → 摆姿势卡片中的动作序列器与动作播放器按钮，可以制作时间轴动画，并让场景中的多名角色同步播放。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-motion-sequencer.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-motion-sequencer.webp" srcset="../assets/shots/zh/guide-motion-sequencer-960.webp 960w, ../assets/shots/zh/guide-motion-sequencer.webp 1920w" sizes="(max-width: 900px) 100vw, 860px" width="1920" height="1080" style="--image-width:1920px" alt="在时间轴中编辑动作的动作序列器" loading="lazy" decoding="async"></a><figcaption>在时间轴中编辑动作的动作序列器</figcaption></figure>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-motion-sequencer.webp?v=e148c17f98" aria-label="查看大图: 在时间轴中编辑动作的动作序列器"><img src="../assets/shots/zh/guide-motion-sequencer.webp?v=e148c17f98" srcset="../assets/shots/zh/guide-motion-sequencer@960.webp?v=27562308bf 960w, ../assets/shots/zh/guide-motion-sequencer.webp?v=e148c17f98 1920w" sizes="(max-width: 780px) 92vw, 740px" width="1920" height="1080" alt="在时间轴中编辑动作的动作序列器" loading="lazy" decoding="async"></a><figcaption>在时间轴中编辑动作的动作序列器</figcaption></figure>
 <ul>
 <li>新建动作（<code>+</code> 按钮）：以新名称创建一段空白的 30 秒序列，并为已加载的每位角色自动建立一条轨道（不会覆盖现有文件，且可用 <code>Ctrl+Z</code> 返回上一个动作）。</li>
 <li>导出 <code>.anim</code> · <code>.vmd</code>：在可播放的文件中支持导出 .anim（适用于 Unity 及节点编辑器的动画节点，包含面部形态键）和导出 .vmd（适用于 MMD，自动将 VRM 表情转换为 MMD 标准表情并将首个平行光转换为灯光动画）。</li>
@@ -173,9 +178,9 @@
 <li>表情与时间轴编辑：支持按网格分组查看混合形状滑块与形态键搜索、<code>Alt + ←/→</code> 逐帧微调选中关键帧、在标尺上拖动循环区间端点和标记（<code>Alt + 点击</code> 或右键删除）、倒放（<code>Shift+Space</code>）、同时保存房间，以及灯光轨道与道具动作轨道。</li>
 <li>动作播放器：让场景中的多名角色按照同一时钟同步播放已保存的序列（<code>.avsequence</code>），同样支持倒放。按角色开启实时表情后，连同眼球与下巴都会跟随实时面部追踪，关闭则严格按序列数值播放。选择注视目标后播放期间也会持续注视对方，并可通过保存的位置、相机轨道与使用序列的房间按钮一键套用序列的整体配置。</li>
 </ul>
-<h3 id="物体-pro">物体 (Pro)<a class="anchor" href="#物体-pro" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="物体-pro">物体 (Pro)</h3>
 <p>可在场景或角色身上放置文字、图片、图形以及 <code>.vprop</code> 3D 模型。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-props.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-props.webp" width="499" height="859" style="--image-width:499px" alt="物体与道具库" loading="lazy" decoding="async"></a><figcaption>物体与道具库</figcaption></figure>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-props.webp?v=d72fd00e47" aria-label="查看大图: 物体与道具库"><img src="../assets/shots/zh/guide-props.webp?v=d72fd00e47" width="499" height="859" alt="物体与道具库" loading="lazy" decoding="async"></a><figcaption>物体与道具库</figcaption></figure>
 <ul>
 <li>添加物体：放置文字、图片、图形或 3D 道具。</li>
 <li>固定在世界：角色移动时物体仍停留在原处。</li>
@@ -185,17 +190,17 @@
 <li>归属演播室：保留在当前场景中。</li>
 </ul>
 <p>道具与角色的使用权限遵循各原作者的条款，详情请参阅 <a href="13-license.html#角色与道具">角色与道具</a>。</p>
-<h3 id="房间">房间<a class="anchor" href="#房间" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-room.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-room.webp" width="499" height="523" style="--image-width:499px" alt="房间预设与布局设置" loading="lazy" decoding="async"></a><figcaption>房间预设与布局设置</figcaption></figure>
+<h3 id="房间">房间</h3>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-room.webp?v=9f43d5ef8e" aria-label="查看大图: 房间预设与布局设置"><img src="../assets/shots/zh/guide-room.webp?v=9f43d5ef8e" width="499" height="523" alt="房间预设与布局设置" loading="lazy" decoding="async"></a><figcaption>房间预设与布局设置</figcaption></figure>
 <p>在素材包下拉菜单中选择内置、已购买的 DLC 房间包或我的房间，再从网格列表中点选房间，并用位置、旋转和大小调整舞台与角色的相对位置。</p>
 <ul>
 <li>我的房间 (Pro)：点击素材包下拉框旁的 <code>+</code>（添加房间）按钮，可导入 <code>.fbx</code> 或 <code>.vprop</code> 模型文件作为专属房间（也可在物体菜单中点击用作房间进行登记）。自行添加的我的房间不会发送给远程联播的参与者。</li>
 <li>房间天空：打开自带天空的房间时，会自动应用与该房间配套的房间天空；也可在演播室 → 背景 → 天空中手动选用各房间的天空。</li>
 </ul>
 <p>在 BOOTH 购买的扩展房间请参阅 <a href="#dlc-房间包">DLC 房间包</a>。</p>
-<h3 id="dlc-房间包">DLC 房间包<a class="anchor" href="#dlc-房间包" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="dlc-房间包">DLC 房间包</h3>
 <p>在 BOOTH 购买追加内容（DLC）房间包后，演播室的房间列表中会增加新房间，包含日本小巷（白天·夜晚）、日本公寓、学校泳池、展厅画廊、教室、联合办公室等场景。</p>
-<div class="table-wrap edition-table" tabindex="0"><table>
+<div class="table many" tabindex="0"><table>
 <thead>
 <tr>
 <th>版本</th>
@@ -205,35 +210,39 @@
 </thead>
 <tbody>
 <tr>
-<td>Basic + DLC</td>
-<td>可以使用</td>
-<td>不可使用</td>
+<td data-name="
+
+版本">Basic + DLC</td>
+<td data-name="DLC 房间">可以使用</td>
+<td data-name="内置房间·我的房间（FBX）·房间编辑">不可使用</td>
 </tr>
 <tr>
-<td>Pro + DLC</td>
-<td>可以使用</td>
-<td>可以使用</td>
+<td data-name="
+
+版本">Pro + DLC</td>
+<td data-name="DLC 房间">可以使用</td>
+<td data-name="内置房间·我的房间（FBX）·房间编辑">可以使用</td>
 </tr>
 </tbody>
 </table></div>
 <p>在应用中登记 DLC 前，房间列表不会显示 DLC 房间。</p>
-<h4 id="购买并在应用中登记">购买并在应用中登记<a class="anchor" href="#购买并在应用中登记" aria-hidden="true" tabindex="-1">#</a></h4>
-<ol>
+<h4 id="购买并在应用中登记">购买并在应用中登记</h4>
+<ol class="steps">
 <li>在 BOOTH 购买 DLC 商品（与软件许可证分开销售）。</li>
 <li>在应用中打开设置 → 许可证。</li>
 <li>点击输入其他代码并输入 BOOTH 订单号。</li>
 <li>出现房间已解锁提示即完成登记，原有许可证不受影响。</li>
 </ol>
 <p>单次购买限 1 台电脑使用，支持迁移至另一台电脑 1 次。</p>
-<h4 id="下载房间">下载房间<a class="anchor" href="#下载房间" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-room.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-room.webp" width="499" height="523" style="--image-width:499px" alt="房间列表与布局设置" loading="lazy" decoding="async"></a><figcaption>房间列表与布局设置</figcaption></figure>
-<ol>
+<h4 id="下载房间">下载房间</h4>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-room.webp?v=9f43d5ef8e" aria-label="查看大图: 房间列表与布局设置"><img src="../assets/shots/zh/guide-room.webp?v=9f43d5ef8e" width="499" height="523" alt="房间列表与布局设置" loading="lazy" decoding="async"></a><figcaption>房间列表与布局设置</figcaption></figure>
+<ol class="steps">
 <li>打开演播室 → 房间。</li>
 <li>未下载的房间卡片上会显示下载与文件大小，点击卡片即开始下载。</li>
 <li>进度条完成后，该房间会自动载入场景。</li>
 </ol>
 <p>下载过程中点击 <code>×</code> 可暂停，再次点击即可断点续传。下载完成后用法与内置房间完全一致。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>在已下载的房间卡片上</th>
@@ -251,7 +260,7 @@
 </tr>
 </tbody>
 </table></div>
-<h4 id="选择房间后会改变的内容">选择房间后会改变的内容<a class="anchor" href="#选择房间后会改变的内容" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="选择房间后会改变的内容">选择房间后会改变的内容</h4>
 <p>DLC 房间自带原场景的灯光与氛围设置。</p>
 <ul>
 <li>选中房间时，演播室的环境光、反射强度、雾效与房间天空会自动切换为该房间的预设值，之后你仍可在场景设置中自由修改。</li>
@@ -260,26 +269,26 @@
 <li>房间氛围：叠加房间包设定的辉光、边角接触阴影与反射。房间氛围的接触阴影仅作用于墙面、地板与家具，不会在角色脸部或皮肤上造成发黑阴影。</li>
 <li>房间的灯光设置会随房间一同保存到场景中。</li>
 </ul>
-<h4 id="遮挡相机的墙">遮挡相机的墙<a class="anchor" href="#遮挡相机的墙" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="遮挡相机的墙">遮挡相机的墙</h4>
 <p>开启隐藏挡住相机的墙和物件后，位于直播相机与角色之间的墙体及其悬挂物会仅从画面中隐藏，阴影和光照效果保持不变。该项默认开启。</p>
-<h4 id="提示">提示<a class="anchor" href="#提示" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="提示">提示</h4>
 <ul>
 <li>像日本小巷这类较大型的房间，首次打开时可能需要稍等片刻。</li>
 <li>联合办公室进入后默认位于办公桌区域之间。</li>
 <li>角色在房间内的初始站位由房间包指定，之后可用位置、旋转和大小自由移动。</li>
 </ul>
-<h3 id="相机-pro">相机 (Pro)<a class="anchor" href="#相机-pro" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-studio-camera.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-studio-camera.webp" width="499" height="815" style="--image-width:499px" alt="相机列表与所选相机设置" loading="lazy" decoding="async"></a><figcaption>相机列表与所选相机设置</figcaption></figure>
-<ol>
+<h3 id="相机-pro">相机 (Pro)</h3>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-studio-camera.webp?v=8a19f8bd6c" aria-label="查看大图: 相机列表与所选相机设置"><img src="../assets/shots/zh/guide-studio-camera.webp?v=8a19f8bd6c" width="499" height="815" alt="相机列表与所选相机设置" loading="lazy" decoding="async"></a><figcaption>相机列表与所选相机设置</figcaption></figure>
+<ol class="steps">
 <li>在相机 → 演播室摄像机中点击 <code>+</code> 创建新相机。</li>
 <li>点击相机名称展开详细设置。</li>
 <li>依次调整跟随目标、位置、朝向与镜头。</li>
 <li>在输出中将该相机设为推流对象。</li>
 </ol>
 <p>开启直接抓取后，相机实体会显示在场景视图中，可以像物体一样拖动和旋转。直接抓取与设为当前画面位于相机设置第一行及相机的 <code>⋯</code> 菜单中；若想直接采用当前工作视角，点击设为当前画面即可。通过预览开关可随时显示或隐藏直播预览小窗。</p>
-<h4 id="位置方式">位置方式<a class="anchor" href="#位置方式" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-camera-position.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-camera-position.webp" width="499" height="983" style="--image-width:499px" alt="相机位置方式与跟随目标" loading="lazy" decoding="async"></a><figcaption>相机位置方式与跟随目标</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h4 id="位置方式">位置方式</h4>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-camera-position.webp?v=253ae07b99" aria-label="查看大图: 相机位置方式与跟随目标"><img src="../assets/shots/zh/guide-camera-position.webp?v=253ae07b99" width="499" height="983" alt="相机位置方式与跟随目标" loading="lazy" decoding="async"></a><figcaption>相机位置方式与跟随目标</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>选项</th>
@@ -310,8 +319,8 @@
 <li>距离 X·Y·Z：设置相机相对目标在左右、高度与前后方向上的距离。</li>
 <li>平滑：调高后跟随更平缓、抖动更少；调低则响应更迅速。</li>
 </ul>
-<h4 id="旋转基准">旋转基准<a class="anchor" href="#旋转基准" aria-hidden="true" tabindex="-1">#</a></h4>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h4 id="旋转基准">旋转基准</h4>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>选项</th>
@@ -342,9 +351,9 @@
 </tbody>
 </table></div>
 <p>此项仅决定相机所在的位置基准。如需让镜头持续对准角色面部，请同时配合下方的视线方式。</p>
-<h4 id="视线方式">视线方式<a class="anchor" href="#视线方式" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-camera-aim.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-camera-aim.webp" width="499" height="983" style="--image-width:499px" alt="相机朝向与镜头设置" loading="lazy" decoding="async"></a><figcaption>相机朝向与镜头设置</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h4 id="视线方式">视线方式</h4>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-camera-aim.webp?v=b32477a4ff" aria-label="查看大图: 相机朝向与镜头设置"><img src="../assets/shots/zh/guide-camera-aim.webp?v=b32477a4ff" width="499" height="983" alt="相机朝向与镜头设置" loading="lazy" decoding="async"></a><figcaption>相机朝向与镜头设置</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>选项</th>
@@ -379,8 +388,8 @@
 <li>画面位置：水平与垂直 0.5 为画面正中，修改数值可将角色摆放到画面任意构图位。</li>
 <li>视线平滑度：调高时镜头转向更柔和，调低时立刻跟上。</li>
 </ul>
-<h4 id="镜头与切换">镜头与切换<a class="anchor" href="#镜头与切换" aria-hidden="true" tabindex="-1">#</a></h4>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h4 id="镜头与切换">镜头与切换</h4>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -426,8 +435,8 @@
 </tr>
 </tbody>
 </table></div>
-<h4 id="导演与多视图">导演与多视图<a class="anchor" href="#导演与多视图" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-camera-multiview.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-camera-multiview.webp" width="499" height="815" style="--image-width:499px" alt="导演模式与多视图设置" loading="lazy" decoding="async"></a><figcaption>导演模式与多视图设置</figcaption></figure>
+<h4 id="导演与多视图">导演与多视图</h4>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-camera-multiview.webp?v=cb9cd7d778" aria-label="查看大图: 导演模式与多视图设置"><img src="../assets/shots/zh/guide-camera-multiview.webp?v=cb9cd7d778" width="499" height="815" alt="导演模式与多视图设置" loading="lazy" decoding="async"></a><figcaption>导演模式与多视图设置</figcaption></figure>
 <ul>
 <li>导演模式：切换不同机位编排直播画面。导演模式推流期间，工作窗口的场景视图会自动以轻量模式绘制以降低电脑负载，而输出给 Spout2、虚拟摄像头、录制与屏幕共享的画质和帧率不受任何影响。</li>
 <li>多视图：在一个面板中同时预览多个机位，由独立开关控制开启。</li>
@@ -437,15 +446,15 @@
 <li>自动切换：按标签与权重自动挑选下一个机位，权重为 0 的相机不会被自动选中。</li>
 <li>分机位 Spout2：将选定相机的画面以独立名称发送到 OBS，最多可额外输出 3 路。</li>
 </ul>
-<h3 id="场景保存">场景保存<a class="anchor" href="#场景保存" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-scenes.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-scenes.webp" width="499" height="311" style="--image-width:499px" alt="场景列表与保存按钮" loading="lazy" decoding="async"></a><figcaption>场景列表与保存按钮</figcaption></figure>
-<ol>
+<h3 id="场景保存">场景保存</h3>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-scenes.webp?v=82e376b550" aria-label="查看大图: 场景列表与保存按钮"><img src="../assets/shots/zh/guide-scenes.webp?v=82e376b550" width="499" height="311" alt="场景列表与保存按钮" loading="lazy" decoding="async"></a><figcaption>场景列表与保存按钮</figcaption></figure>
+<ol class="steps">
 <li>将背景、灯光、角色与相机调至理想状态。</li>
 <li>在场景卡片中点击保存，或直接按 <code>Ctrl+S</code>。</li>
 <li>下次点击对应缩略图即可一键还原整个场景配置。</li>
 </ol>
 <p>场景会一并记住角色的位置与姿势，重新打开时原样恢复。在场景中更换角色后，新角色即成为该场景关联的角色；若有未保存的更改，覆盖或离开前会弹出确认提示。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -475,9 +484,9 @@
 </tr>
 </tbody>
 </table></div>
-<h3 id="背景">背景<a class="anchor" href="#背景" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-background.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-background.webp" width="499" height="544" style="--image-width:499px" alt="背景类型设置" loading="lazy" decoding="async"></a><figcaption>背景类型设置</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h3 id="背景">背景</h3>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-background.webp?v=581a0211f8" aria-label="查看大图: 背景类型设置"><img src="../assets/shots/zh/guide-background.webp?v=581a0211f8" width="499" height="544" alt="背景类型设置" loading="lazy" decoding="async"></a><figcaption>背景类型设置</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>选项</th>
@@ -509,10 +518,10 @@
 </table></div>
 <p>图片的缩放调节大小，左右与上下偏移调节摆放位置；开启填充后会保持原比例并裁剪边缘铺满画面。</p>
 <p>手机或摄像机样式的拍摄取景框装饰位于演播室 → <a href="#照片与录制">照片与录制</a> 选项卡。</p>
-<h3 id="灯光">灯光<a class="anchor" href="#灯光" aria-hidden="true" tabindex="-1">#</a></h3>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-lighting.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-lighting.webp" width="499" height="764" style="--image-width:499px" alt="灯光预设与单灯设置" loading="lazy" decoding="async"></a><figcaption>灯光预设与单灯设置</figcaption></figure>
+<h3 id="灯光">灯光</h3>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-lighting.webp?v=fdb618f4e7" aria-label="查看大图: 灯光预设与单灯设置"><img src="../assets/shots/zh/guide-lighting.webp?v=fdb618f4e7" width="499" height="764" alt="灯光预设与单灯设置" loading="lazy" decoding="async"></a><figcaption>灯光预设与单灯设置</figcaption></figure>
 <p>先通过预设选定整体光影氛围，再点选单盏灯光微调细节。切换灯光预设只会改变灯光本身，不会覆盖场景的环境光、效果或天空设置。预设列表按分类折叠，自行保存的预设显示在最上方。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>项目</th>
@@ -555,8 +564,8 @@
 </tbody>
 </table></div>
 <p>每一项参数旁都可通过 <code>↺</code> 仅重置该项数值；灯光卡片内的更改支持 <code>Ctrl+Z</code> 撤销和 <code>Ctrl+Y</code> 重做。</p>
-<h4 id="位置与目标">位置与目标<a class="anchor" href="#位置与目标" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-light-detail.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-light-detail.webp" width="499" height="983" style="--image-width:499px" alt="灯光的位置、朝向与目标设置" loading="lazy" decoding="async"></a><figcaption>灯光的位置、朝向与目标设置</figcaption></figure>
+<h4 id="位置与目标">位置与目标</h4>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-light-detail.webp?v=6241dac5c3" aria-label="查看大图: 灯光的位置、朝向与目标设置"><img src="../assets/shots/zh/guide-light-detail.webp?v=6241dac5c3" width="499" height="983" alt="灯光的位置、朝向与目标设置" loading="lazy" decoding="async"></a><figcaption>灯光的位置、朝向与目标设置</figcaption></figure>
 <ul>
 <li>跟随位置：角色或骨骼移动时灯光同步跟随。</li>
 <li>朝向目标：让光源始终对准目标方向。</li>
@@ -564,10 +573,10 @@
 <li>灯光组：将多盏灯编组，统一调整位置、旋转和亮度。</li>
 <li>体积聚光 · 灯光效果 (Pro)：在空气中呈现光束，或添加屏幕联动与动画效果。每个效果均可在 <code>⋯</code> 或右键菜单中点击重置效果，单独还原为默认值。</li>
 </ul>
-<h3 id="效果">效果<a class="anchor" href="#效果" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="效果">效果</h3>
 <p>打开演播室 → 效果。点击效果标题可展开参数，开启右侧开关即可生效。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-effects.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-effects.webp" width="499" height="448" style="--image-width:499px" alt="效果卡片中的后期效果、环境光遮蔽与后期处理" loading="lazy" decoding="async"></a><figcaption>效果卡片中的后期效果、环境光遮蔽与后期处理</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-effects.webp?v=585d3d8de7" aria-label="查看大图: 效果卡片中的后期效果、环境光遮蔽与后期处理"><img src="../assets/shots/zh/guide-effects.webp?v=585d3d8de7" width="499" height="448" alt="效果卡片中的后期效果、环境光遮蔽与后期处理" loading="lazy" decoding="async"></a><figcaption>效果卡片中的后期效果、环境光遮蔽与后期处理</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>效果组</th>
@@ -594,12 +603,12 @@
 <p><a href="#抗锯齿">抗锯齿</a> · <a href="#辉光">辉光</a> · <a href="#色彩校正">色彩校正</a> · <a href="#暗角">暗角</a> · <a href="#胶片颗粒">胶片颗粒</a> · <a href="#色差">色差</a> · <a href="#景深">景深</a> · <a href="#动态模糊">动态模糊</a></p>
 <p>Pro：<a href="#颜色与色调">颜色与色调</a> · <a href="#锐化与抖动">锐化与抖动</a> · <a href="#变形镜头光斑">光斑</a> · <a href="#镜头污渍">镜头污渍</a> · <a href="#夜视">夜视</a> · <a href="#全屏模糊">全屏模糊</a> · <a href="#像素化">像素化</a> · <a href="#环境光遮蔽-pro">环境光遮蔽</a></p>
 </nav>
-<h4 id="后期处理">后期处理<a class="anchor" href="#后期处理" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="后期处理">后期处理</h4>
 <p>调节基础的画面色彩、亮部辉光与镜头效果。</p>
-<h5 id="抗锯齿">抗锯齿<a class="anchor" href="#抗锯齿" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-post-aa.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-post-aa.webp" width="499" height="630" style="--image-width:499px" alt="抗锯齿方式选择" loading="lazy" decoding="async"></a><figcaption>抗锯齿方式选择</figcaption></figure>
+<h5 id="抗锯齿">抗锯齿</h5>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-post-aa.webp?v=602f86c586" aria-label="查看大图: 抗锯齿方式选择"><img src="../assets/shots/zh/guide-post-aa.webp?v=602f86c586" width="499" height="630" alt="抗锯齿方式选择" loading="lazy" decoding="async"></a><figcaption>抗锯齿方式选择</figcaption></figure>
 <p>平滑头发与服装边缘的锯齿感。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>选项</th>
@@ -625,10 +634,10 @@
 </tr>
 </tbody>
 </table></div>
-<h5 id="辉光">辉光<a class="anchor" href="#辉光" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-post-bloom.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-post-bloom.webp" width="499" height="450" style="--image-width:499px" alt="辉光的强度、阈值与扩散设置" loading="lazy" decoding="async"></a><figcaption>辉光的强度、阈值与扩散设置</figcaption></figure>
+<h5 id="辉光">辉光</h5>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-post-bloom.webp?v=5b9326fe7b" aria-label="查看大图: 辉光的强度、阈值与扩散设置"><img src="../assets/shots/zh/guide-post-bloom.webp?v=5b9326fe7b" width="499" height="450" alt="辉光的强度、阈值与扩散设置" loading="lazy" decoding="async"></a><figcaption>辉光的强度、阈值与扩散设置</figcaption></figure>
 <p>让高亮发丝和发光饰品周围泛起柔和光晕。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>调节项</th>
@@ -662,9 +671,9 @@
 </tr>
 </tbody>
 </table></div>
-<h5 id="色彩校正">色彩校正<a class="anchor" href="#色彩校正" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-post-color.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-post-color.webp" width="499" height="365" style="--image-width:499px" alt="曝光、对比度、饱和度、色温与色调设置" loading="lazy" decoding="async"></a><figcaption>曝光、对比度、饱和度、色温与色调设置</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h5 id="色彩校正">色彩校正</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-post-color.webp?v=de1ecdb25a" aria-label="查看大图: 曝光、对比度、饱和度、色温与色调设置"><img src="../assets/shots/zh/guide-post-color.webp?v=de1ecdb25a" width="499" height="365" alt="曝光、对比度、饱和度、色温与色调设置" loading="lazy" decoding="async"></a><figcaption>曝光、对比度、饱和度、色温与色调设置</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>调节项</th>
@@ -694,8 +703,8 @@
 </tr>
 </tbody>
 </table></div>
-<h5 id="暗角">暗角<a class="anchor" href="#暗角" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-post-vignette.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-post-vignette.webp" width="499" height="365" style="--image-width:499px" alt="暗角的强度、平滑度与形状设置" loading="lazy" decoding="async"></a><figcaption>暗角的强度、平滑度与形状设置</figcaption></figure>
+<h5 id="暗角">暗角</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-post-vignette.webp?v=34ae536de9" aria-label="查看大图: 暗角的强度、平滑度与形状设置"><img src="../assets/shots/zh/guide-post-vignette.webp?v=34ae536de9" width="499" height="365" alt="暗角的强度、平滑度与形状设置" loading="lazy" decoding="async"></a><figcaption>暗角的强度、平滑度与形状设置</figcaption></figure>
 <p>压暗画面四周边缘，将视线自然聚焦到画面中心。</p>
 <ul>
 <li>强度：调高使边缘更暗。</li>
@@ -703,21 +712,21 @@
 <li>圆度：改变暗角边缘的轮廓形状。</li>
 <li>颜色：设定边缘混入的颜色。</li>
 </ul>
-<h5 id="胶片颗粒">胶片颗粒<a class="anchor" href="#胶片颗粒" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-post-grain.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-post-grain.webp" width="499" height="310" style="--image-width:499px" alt="胶片颗粒的强度与颗粒大小设置" loading="lazy" decoding="async"></a><figcaption>胶片颗粒的强度与颗粒大小设置</figcaption></figure>
+<h5 id="胶片颗粒">胶片颗粒</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-post-grain.webp?v=c7f0bf1d85" aria-label="查看大图: 胶片颗粒的强度与颗粒大小设置"><img src="../assets/shots/zh/guide-post-grain.webp?v=c7f0bf1d85" width="499" height="310" alt="胶片颗粒的强度与颗粒大小设置" loading="lazy" decoding="async"></a><figcaption>胶片颗粒的强度与颗粒大小设置</figcaption></figure>
 <p>为画面增添类似胶片摄影的细微颗粒质感。</p>
 <ul>
 <li>强度：调高使颗粒感更明显。</li>
 <li>大小：调高使颗粒更粗大。</li>
 <li>彩色颗粒：开启后呈现彩色颗粒。</li>
 </ul>
-<h5 id="色差">色差<a class="anchor" href="#色差" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-post-chromatic.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-post-chromatic.webp" width="499" height="145" style="--image-width:499px" alt="色差设置" loading="lazy" decoding="async"></a><figcaption>色差设置</figcaption></figure>
+<h5 id="色差">色差</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-post-chromatic.webp?v=9642dc0371" aria-label="查看大图: 色差设置"><img src="../assets/shots/zh/guide-post-chromatic.webp?v=9642dc0371" width="499" height="145" alt="色差设置" loading="lazy" decoding="async"></a><figcaption>色差设置</figcaption></figure>
 <p>在物体边缘制造红、绿、蓝轻微分离的光学色散效果，强度越高色偏越明显。</p>
-<h5 id="景深">景深<a class="anchor" href="#景深" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-post-dof.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-post-dof.webp" width="499" height="360" style="--image-width:499px" alt="自动对焦、光圈与镜头设置" loading="lazy" decoding="async"></a><figcaption>自动对焦、光圈与镜头设置</figcaption></figure>
+<h5 id="景深">景深</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-post-dof.webp?v=2599b5d2aa" aria-label="查看大图: 自动对焦、光圈与镜头设置"><img src="../assets/shots/zh/guide-post-dof.webp?v=2599b5d2aa" width="499" height="360" alt="自动对焦、光圈与镜头设置" loading="lazy" decoding="async"></a><figcaption>自动对焦、光圈与镜头设置</figcaption></figure>
 <p>保持对焦处的脸部清晰锐利，同时虚化前景与背景。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>调节项</th>
@@ -748,18 +757,18 @@
 </tbody>
 </table></div>
 <p>光圈值设得过低或对焦距离未对准脸部时，脸部本身也可能变糊。</p>
-<h5 id="动态模糊">动态模糊<a class="anchor" href="#动态模糊" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-post-motion.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-post-motion.webp" width="499" height="200" style="--image-width:499px" alt="动态模糊的快门角度与采样数设置" loading="lazy" decoding="async"></a><figcaption>动态模糊的快门角度与采样数设置</figcaption></figure>
+<h5 id="动态模糊">动态模糊</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-post-motion.webp?v=5d77e43f7f" aria-label="查看大图: 动态模糊的快门角度与采样数设置"><img src="../assets/shots/zh/guide-post-motion.webp?v=5d77e43f7f" width="499" height="200" alt="动态模糊的快门角度与采样数设置" loading="lazy" decoding="async"></a><figcaption>动态模糊的快门角度与采样数设置</figcaption></figure>
 <p>为快速运动添加自然拖影。</p>
 <ul>
 <li>快门角度：调高使运动拖影更长。</li>
 <li>采样数：调高使拖影更细腻，同时增加电脑负载。</li>
 </ul>
-<h4 id="后期效果-pro">后期效果 (Pro)<a class="anchor" href="#后期效果-pro" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="后期效果-pro">后期效果 (Pro)</h4>
 <p>基于 Beautify 的独立相机效果组，在应用内显示为后期效果。</p>
-<h5 id="颜色与色调">颜色与色调<a class="anchor" href="#颜色与色调" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-color.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-color.webp" width="499" height="475" style="--image-width:499px" alt="后期效果中的颜色与色调设置" loading="lazy" decoding="async"></a><figcaption>后期效果中的颜色与色调设置</figcaption></figure>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h5 id="颜色与色调">颜色与色调</h5>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-fx-color.webp?v=4ed77036d9" aria-label="查看大图: 后期效果中的颜色与色调设置"><img src="../assets/shots/zh/guide-fx-color.webp?v=4ed77036d9" width="499" height="475" alt="后期效果中的颜色与色调设置" loading="lazy" decoding="async"></a><figcaption>后期效果中的颜色与色调设置</figcaption></figure>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>调节项</th>
@@ -797,14 +806,14 @@
 </tr>
 </tbody>
 </table></div>
-<h5 id="锐化与抖动">锐化与抖动<a class="anchor" href="#锐化与抖动" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-sharpen.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-sharpen.webp" width="499" height="200" style="--image-width:499px" alt="锐化与抖动设置" loading="lazy" decoding="async"></a><figcaption>锐化与抖动设置</figcaption></figure>
+<h5 id="锐化与抖动">锐化与抖动</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-fx-sharpen.webp?v=a98d780ba4" aria-label="查看大图: 锐化与抖动设置"><img src="../assets/shots/zh/guide-fx-sharpen.webp?v=a98d780ba4" width="499" height="200" alt="锐化与抖动设置" loading="lazy" decoding="async"></a><figcaption>锐化与抖动设置</figcaption></figure>
 <ul>
 <li>锐化：增强画面轮廓清晰度，设为 0 表示关闭；过高会使边缘显得生硬粗糙。</li>
 <li>抖动：加入细微噪点，缓解背景渐变中的色彩断层（色带）。</li>
 </ul>
-<h5 id="辉光-1">辉光<a class="anchor" href="#辉光-1" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-bloom.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-bloom.webp" width="499" height="679" style="--image-width:499px" alt="后期效果辉光的距离衰减与高质量设置" loading="lazy" decoding="async"></a><figcaption>后期效果辉光的距离衰减与高质量设置</figcaption></figure>
+<h5 id="辉光-1">辉光</h5>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-fx-bloom.webp?v=e28e042123" aria-label="查看大图: 后期效果辉光的距离衰减与高质量设置"><img src="../assets/shots/zh/guide-fx-bloom.webp?v=e28e042123" width="499" height="679" alt="后期效果辉光的距离衰减与高质量设置" loading="lazy" decoding="async"></a><figcaption>后期效果辉光的距离衰减与高质量设置</figcaption></figure>
 <ul>
 <li>强度：控制光晕的浓淡程度。</li>
 <li>阈值：调高则仅更亮的区域产生辉光。</li>
@@ -813,8 +822,8 @@
 <li>近距离衰减：设定靠近镜头区域的辉光减弱范围。</li>
 <li>高质量：提升辉光画质，同时增加电脑负载。</li>
 </ul>
-<h5 id="变形镜头光斑">变形镜头光斑<a class="anchor" href="#变形镜头光斑" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-flares.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-flares.webp" width="499" height="475" style="--image-width:499px" alt="变形镜头光斑的强度、扩散与方向设置" loading="lazy" decoding="async"></a><figcaption>变形镜头光斑的强度、扩散与方向设置</figcaption></figure>
+<h5 id="变形镜头光斑">变形镜头光斑</h5>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-fx-flares.webp?v=157ef62f36" aria-label="查看大图: 变形镜头光斑的强度、扩散与方向设置"><img src="../assets/shots/zh/guide-fx-flares.webp?v=157ef62f36" width="499" height="475" alt="变形镜头光斑的强度、扩散与方向设置" loading="lazy" decoding="async"></a><figcaption>变形镜头光斑的强度、扩散与方向设置</figcaption></figure>
 <p>在高亮处拉出类似电影变形镜头的细长光束。</p>
 <ul>
 <li>强度：增强光束亮度。</li>
@@ -823,8 +832,8 @@
 <li>垂直：开启后沿垂直方向延伸，关闭则沿水平方向延伸。</li>
 <li>色调·强度：设定光束的颜色与强度。</li>
 </ul>
-<h5 id="景深-1">景深<a class="anchor" href="#景深-1" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-dof.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-dof.webp" width="499" height="530" style="--image-width:499px" alt="后期效果景深的对焦与散景设置" loading="lazy" decoding="async"></a><figcaption>后期效果景深的对焦与散景设置</figcaption></figure>
+<h5 id="景深-1">景深</h5>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-fx-dof.webp?v=cf8ff73956" aria-label="查看大图: 后期效果景深的对焦与散景设置"><img src="../assets/shots/zh/guide-fx-dof.webp?v=cf8ff73956" width="499" height="530" alt="后期效果景深的对焦与散景设置" loading="lazy" decoding="async"></a><figcaption>后期效果景深的对焦与散景设置</figcaption></figure>
 <ul>
 <li>头部自动对焦：随角色头部移动自动跟焦。</li>
 <li>对焦距离：关闭自动对焦后手动指定清晰距离。</li>
@@ -835,41 +844,41 @@
 <li>散景强度：调整光斑的明亮度。</li>
 </ul>
 <p>开启下方的全屏模糊后，此景深效果会自动关闭。</p>
-<h5 id="色差-1">色差<a class="anchor" href="#色差-1" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-chromatic.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-chromatic.webp" width="499" height="200" style="--image-width:499px" alt="后期效果色差的强度与平滑度设置" loading="lazy" decoding="async"></a><figcaption>后期效果色差的强度与平滑度设置</figcaption></figure>
+<h5 id="色差-1">色差</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-fx-chromatic.webp?v=51dcce3874" aria-label="查看大图: 后期效果色差的强度与平滑度设置"><img src="../assets/shots/zh/guide-fx-chromatic.webp?v=51dcce3874" width="499" height="200" alt="后期效果色差的强度与平滑度设置" loading="lazy" decoding="async"></a><figcaption>后期效果色差的强度与平滑度设置</figcaption></figure>
 <ul>
 <li>强度：加大边缘的色彩分离幅度。</li>
 <li>平滑度：让色彩错位的过渡更平缓柔和。</li>
 </ul>
 <p>使用透明背景时，此效果会自动关闭。</p>
-<h5 id="镜头污渍">镜头污渍<a class="anchor" href="#镜头污渍" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-dirt.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-dirt.webp" width="499" height="255" style="--image-width:499px" alt="镜头污渍的纹理与强度设置" loading="lazy" decoding="async"></a><figcaption>镜头污渍的纹理与强度设置</figcaption></figure>
+<h5 id="镜头污渍">镜头污渍</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-fx-dirt.webp?v=a7e7078c8b" aria-label="查看大图: 镜头污渍的纹理与强度设置"><img src="../assets/shots/zh/guide-fx-dirt.webp?v=a7e7078c8b" width="499" height="255" alt="镜头污渍的纹理与强度设置" loading="lazy" decoding="async"></a><figcaption>镜头污渍的纹理与强度设置</figcaption></figure>
 <p>在高亮区域叠加模拟真实镜头灰尘与光渍的质感。</p>
 <ul>
 <li>纹理：选择污渍贴图，选择无则关闭。</li>
 <li>强度：调高使污渍更明显。</li>
 <li>阈值：设定触发污渍显示的亮度门槛。</li>
 </ul>
-<h5 id="暗角-1">暗角<a class="anchor" href="#暗角-1" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-vignette.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-vignette.webp" width="499" height="255" style="--image-width:499px" alt="后期效果暗角设置" loading="lazy" decoding="async"></a><figcaption>后期效果暗角设置</figcaption></figure>
+<h5 id="暗角-1">暗角</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-fx-vignette.webp?v=c15ab4a82d" aria-label="查看大图: 后期效果暗角设置"><img src="../assets/shots/zh/guide-fx-vignette.webp?v=c15ab4a82d" width="499" height="255" alt="后期效果暗角设置" loading="lazy" decoding="async"></a><figcaption>后期效果暗角设置</figcaption></figure>
 <ul>
 <li>颜色：设定画面四周暗角的颜色。</li>
 <li>边缘渐隐：调节边缘压暗的程度。</li>
 <li>眨眼效果：模拟闭眼时画面上下收合遮罩的程度。</li>
 </ul>
-<h5 id="夜视">夜视<a class="anchor" href="#夜视" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-night.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-night.webp" width="499" height="145" style="--image-width:499px" alt="夜视效果与颜色设置" loading="lazy" decoding="async"></a><figcaption>夜视效果与颜色设置</figcaption></figure>
+<h5 id="夜视">夜视</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-fx-night.webp?v=9bc973ca05" aria-label="查看大图: 夜视效果与颜色设置"><img src="../assets/shots/zh/guide-fx-night.webp?v=9bc973ca05" width="499" height="145" alt="夜视效果与颜色设置" loading="lazy" decoding="async"></a><figcaption>夜视效果与颜色设置</figcaption></figure>
 <p>以所选颜色营造夜视仪般的监控镜头质感。打开开关并在颜色中调整色调即可。</p>
-<h5 id="全屏模糊">全屏模糊<a class="anchor" href="#全屏模糊" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-blur.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-blur.webp" width="499" height="145" style="--image-width:499px" alt="全屏模糊设置" loading="lazy" decoding="async"></a><figcaption>全屏模糊设置</figcaption></figure>
+<h5 id="全屏模糊">全屏模糊</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-fx-blur.webp?v=c51890970f" aria-label="查看大图: 全屏模糊设置"><img src="../assets/shots/zh/guide-fx-blur.webp?v=c51890970f" width="499" height="145" alt="全屏模糊设置" loading="lazy" decoding="async"></a><figcaption>全屏模糊设置</figcaption></figure>
 <p>模糊整个画面，强度越高画面越模糊。如果只想保持面部清晰而虚化背景，请改用景深。</p>
-<h5 id="像素化">像素化<a class="anchor" href="#像素化" aria-hidden="true" tabindex="-1">#</a></h5>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-pixelate.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-pixelate.webp" width="499" height="145" style="--image-width:499px" alt="像素化与像素大小设置" loading="lazy" decoding="async"></a><figcaption>像素化与像素大小设置</figcaption></figure>
+<h5 id="像素化">像素化</h5>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-fx-pixelate.webp?v=3bfd55a0af" aria-label="查看大图: 像素化与像素大小设置"><img src="../assets/shots/zh/guide-fx-pixelate.webp?v=3bfd55a0af" width="499" height="145" alt="像素化与像素大小设置" loading="lazy" decoding="async"></a><figcaption>像素化与像素大小设置</figcaption></figure>
 <p>将画面转化为方块像素风格，像素大小越高马赛克颗粒越粗。</p>
-<h4 id="环境光遮蔽-pro">环境光遮蔽 (Pro)<a class="anchor" href="#环境光遮蔽-pro" aria-hidden="true" tabindex="-1">#</a></h4>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-fx-hbao.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-fx-hbao.webp" width="499" height="365" style="--image-width:499px" alt="环境光遮蔽的半径、强度与质量设置" loading="lazy" decoding="async"></a><figcaption>环境光遮蔽的半径、强度与质量设置</figcaption></figure>
+<h4 id="环境光遮蔽-pro">环境光遮蔽 (Pro)</h4>
+<figure class="fig wide"><a class="zoom" href="../assets/shots/zh/guide-fx-hbao.webp?v=fc9eb805b6" aria-label="查看大图: 环境光遮蔽的半径、强度与质量设置"><img src="../assets/shots/zh/guide-fx-hbao.webp?v=fc9eb805b6" width="499" height="365" alt="环境光遮蔽的半径、强度与质量设置" loading="lazy" decoding="async"></a><figcaption>环境光遮蔽的半径、强度与质量设置</figcaption></figure>
 <p>基于 HBAO 算法，在下巴下方、衣物褶皱与房间墙角等相近表面间增添细腻的接触阴影。腮红表情与透明饰品周围会自动避开，不会发黑变脏。</p>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>调节项</th>
@@ -900,52 +909,59 @@
 </tbody>
 </table></div>
 <p>如果眼睛或鼻翼周围显得过暗，可适当降低强度或半径。</p>
-<h4 id="效果前后对比">效果前后对比<a class="anchor" href="#效果前后对比" aria-hidden="true" tabindex="-1">#</a></h4>
+<h4 id="效果前后对比">效果前后对比</h4>
 <p>以下样张均在同一角色与同一构图下仅调整对应效果参数实拍而成。</p>
 <div class="effect-pair">
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-bloom-off.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-bloom-off.webp" srcset="../assets/shots/zh/guide-example-bloom-off-960.webp 960w, ../assets/shots/zh/guide-example-bloom-off.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="辉光关闭" loading="lazy" decoding="async"></a><figcaption>辉光关闭</figcaption></figure>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-bloom-on.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-bloom-on.webp" srcset="../assets/shots/zh/guide-example-bloom-on-960.webp 960w, ../assets/shots/zh/guide-example-bloom-on.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="辉光开启" loading="lazy" decoding="async"></a><figcaption>辉光开启</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-bloom-off.webp?v=67dfa38bfc" aria-label="查看大图: 辉光关闭"><img src="../assets/shots/zh/guide-example-bloom-off.webp?v=67dfa38bfc" srcset="../assets/shots/zh/guide-example-bloom-off@960.webp?v=a3199452db 960w, ../assets/shots/zh/guide-example-bloom-off.webp?v=67dfa38bfc 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="辉光关闭" loading="lazy" decoding="async"></a><figcaption>辉光关闭</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-bloom-on.webp?v=8d3ffb6acb" aria-label="查看大图: 辉光开启"><img src="../assets/shots/zh/guide-example-bloom-on.webp?v=8d3ffb6acb" srcset="../assets/shots/zh/guide-example-bloom-on@960.webp?v=053535556d 960w, ../assets/shots/zh/guide-example-bloom-on.webp?v=8d3ffb6acb 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="辉光开启" loading="lazy" decoding="async"></a><figcaption>辉光开启</figcaption></figure>
 </div>
 <div class="effect-pair">
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-dof-off.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-dof-off.webp" srcset="../assets/shots/zh/guide-example-dof-off-960.webp 960w, ../assets/shots/zh/guide-example-dof-off.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="景深关闭" loading="lazy" decoding="async"></a><figcaption>景深关闭</figcaption></figure>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-dof-on.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-dof-on.webp" srcset="../assets/shots/zh/guide-example-dof-on-960.webp 960w, ../assets/shots/zh/guide-example-dof-on.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="强景深效果示例" loading="lazy" decoding="async"></a><figcaption>强景深效果示例</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-dof-off.webp?v=67d609639a" aria-label="查看大图: 景深关闭"><img src="../assets/shots/zh/guide-example-dof-off.webp?v=67d609639a" srcset="../assets/shots/zh/guide-example-dof-off@960.webp?v=5fc9ff723c 960w, ../assets/shots/zh/guide-example-dof-off.webp?v=67d609639a 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="景深关闭" loading="lazy" decoding="async"></a><figcaption>景深关闭</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-dof-on.webp?v=06740fb75f" aria-label="查看大图: 强景深效果示例"><img src="../assets/shots/zh/guide-example-dof-on.webp?v=06740fb75f" srcset="../assets/shots/zh/guide-example-dof-on@960.webp?v=69a0beb2d0 960w, ../assets/shots/zh/guide-example-dof-on.webp?v=06740fb75f 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="强景深效果示例" loading="lazy" decoding="async"></a><figcaption>强景深效果示例</figcaption></figure>
 </div>
 <div class="effect-pair">
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-vignette-off.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-vignette-off.webp" srcset="../assets/shots/zh/guide-example-vignette-off-960.webp 960w, ../assets/shots/zh/guide-example-vignette-off.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="暗角关闭" loading="lazy" decoding="async"></a><figcaption>暗角关闭</figcaption></figure>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-vignette-on.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-vignette-on.webp" srcset="../assets/shots/zh/guide-example-vignette-on-960.webp 960w, ../assets/shots/zh/guide-example-vignette-on.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="暗角开启" loading="lazy" decoding="async"></a><figcaption>暗角开启</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-vignette-off.webp?v=5eb00b3bc6" aria-label="查看大图: 暗角关闭"><img src="../assets/shots/zh/guide-example-vignette-off.webp?v=5eb00b3bc6" srcset="../assets/shots/zh/guide-example-vignette-off@960.webp?v=74e67b98c9 960w, ../assets/shots/zh/guide-example-vignette-off.webp?v=5eb00b3bc6 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="暗角关闭" loading="lazy" decoding="async"></a><figcaption>暗角关闭</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-vignette-on.webp?v=4184d376ac" aria-label="查看大图: 暗角开启"><img src="../assets/shots/zh/guide-example-vignette-on.webp?v=4184d376ac" srcset="../assets/shots/zh/guide-example-vignette-on@960.webp?v=eaf33f4256 960w, ../assets/shots/zh/guide-example-vignette-on.webp?v=4184d376ac 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="暗角开启" loading="lazy" decoding="async"></a><figcaption>暗角开启</figcaption></figure>
 </div>
 <div class="effect-pair">
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-color-off.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-color-off.webp" srcset="../assets/shots/zh/guide-example-color-off-960.webp 960w, ../assets/shots/zh/guide-example-color-off.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="默认色彩校正" loading="lazy" decoding="async"></a><figcaption>默认色彩校正</figcaption></figure>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-color-on.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-color-on.webp" srcset="../assets/shots/zh/guide-example-color-on-960.webp 960w, ../assets/shots/zh/guide-example-color-on.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="降低饱和度后的色彩校正" loading="lazy" decoding="async"></a><figcaption>降低饱和度后的色彩校正</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-color-off.webp?v=37b1cbe1f7" aria-label="查看大图: 默认色彩校正"><img src="../assets/shots/zh/guide-example-color-off.webp?v=37b1cbe1f7" srcset="../assets/shots/zh/guide-example-color-off@960.webp?v=f7e11a6a3c 960w, ../assets/shots/zh/guide-example-color-off.webp?v=37b1cbe1f7 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="默认色彩校正" loading="lazy" decoding="async"></a><figcaption>默认色彩校正</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-color-on.webp?v=9a1e94212b" aria-label="查看大图: 降低饱和度后的色彩校正"><img src="../assets/shots/zh/guide-example-color-on.webp?v=9a1e94212b" srcset="../assets/shots/zh/guide-example-color-on@960.webp?v=5e1b289279 960w, ../assets/shots/zh/guide-example-color-on.webp?v=9a1e94212b 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="降低饱和度后的色彩校正" loading="lazy" decoding="async"></a><figcaption>降低饱和度后的色彩校正</figcaption></figure>
 </div>
 <div class="effect-pair">
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-pixel-off.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-pixel-off.webp" srcset="../assets/shots/zh/guide-example-pixel-off-960.webp 960w, ../assets/shots/zh/guide-example-pixel-off.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="像素化关闭" loading="lazy" decoding="async"></a><figcaption>像素化关闭</figcaption></figure>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-example-pixel-on.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-example-pixel-on.webp" srcset="../assets/shots/zh/guide-example-pixel-on-960.webp 960w, ../assets/shots/zh/guide-example-pixel-on.webp 1080w" sizes="(max-width: 900px) 100vw, 860px" width="1080" height="960" style="--image-width:1080px" alt="像素化开启" loading="lazy" decoding="async"></a><figcaption>像素化开启</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-pixel-off.webp?v=8ca6eb749b" aria-label="查看大图: 像素化关闭"><img src="../assets/shots/zh/guide-example-pixel-off.webp?v=8ca6eb749b" srcset="../assets/shots/zh/guide-example-pixel-off@960.webp?v=e99c59df42 960w, ../assets/shots/zh/guide-example-pixel-off.webp?v=8ca6eb749b 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="像素化关闭" loading="lazy" decoding="async"></a><figcaption>像素化关闭</figcaption></figure>
+<figure class="fig square"><a class="zoom" href="../assets/shots/zh/guide-example-pixel-on.webp?v=b1a1bf615a" aria-label="查看大图: 像素化开启"><img src="../assets/shots/zh/guide-example-pixel-on.webp?v=b1a1bf615a" srcset="../assets/shots/zh/guide-example-pixel-on@960.webp?v=db3a3e7fc8 960w, ../assets/shots/zh/guide-example-pixel-on.webp?v=b1a1bf615a 1080w" sizes="(max-width: 780px) 92vw, 740px" width="1080" height="960" alt="像素化开启" loading="lazy" decoding="async"></a><figcaption>像素化开启</figcaption></figure>
 </div>
-<h3 id="我的表情">我的表情<a class="anchor" href="#我的表情" aria-hidden="true" tabindex="-1">#</a></h3>
+<h3 id="我的表情">我的表情</h3>
 <p>角色菜单中的我的表情卡片在此处同样可用，制作方法请参阅 <a href="05-avatar-menu.html#我的表情">我的表情</a>。</p>
-<h2 id="照片与录制">照片与录制<a class="anchor" href="#照片与录制" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="照片与录制">照片与录制</h2>
 <p>演播室 → 照片与录制选项卡中依次集中了拍摄画面、照片、工作室录制与直播画面录制。</p>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-photo-record.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-photo-record.webp" width="499" height="704" style="--image-width:499px" alt="照片保存与截取直播画面设置" loading="lazy" decoding="async"></a><figcaption>照片保存与截取直播画面设置</figcaption></figure>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-photo-record.webp?v=7a3d6a77bb" aria-label="查看大图: 照片保存与截取直播画面设置"><img src="../assets/shots/zh/guide-photo-record.webp?v=7a3d6a77bb" width="499" height="704" alt="照片保存与截取直播画面设置" loading="lazy" decoding="async"></a><figcaption>照片保存与截取直播画面设置</figcaption></figure>
 <ul>
 <li>拍摄画面 (Pro)：选择模拟手机或摄像机取景器的画面装饰、比例与样式。即使开启取景框样式，拍出的照片仍保持窗口中的构图与姿势。</li>
 <li>照片：将当前画面保存为 PNG 图片。Basic 支持最高 1080p，Pro 支持 1440p、4K、8K（<code>7680×4320</code>）及自定义尺寸，即使二次裁剪依然清晰锐利。</li>
 <li>截取直播画面：点击照片卡片下方的按钮（或使用快捷键截取直播画面），即可将当前正在输出的直播画面保存为 PNG（存放在 <code>图片/Avatar Live</code> 文件夹）。窗口最小化到托盘时同样可用，Basic 与 Pro 均支持。</li>
 </ul>
-<figure><a class="zoomable" href="../assets/shots/zh/guide-broadcast-record.webp" target="_blank" rel="noopener"><img src="../assets/shots/zh/guide-broadcast-record.webp" width="499" height="983" style="--image-width:499px" alt="工作室录制与直播画面录制设置" loading="lazy" decoding="async"></a><figcaption>工作室录制与直播画面录制设置</figcaption></figure>
+<figure class="fig tall"><a class="zoom" href="../assets/shots/zh/guide-broadcast-record.webp?v=9666f75698" aria-label="查看大图: 工作室录制与直播画面录制设置"><img src="../assets/shots/zh/guide-broadcast-record.webp?v=9666f75698" width="499" height="983" alt="工作室录制与直播画面录制设置" loading="lazy" decoding="async"></a><figcaption>工作室录制与直播画面录制设置</figcaption></figure>
 <ul>
 <li>工作室录制 (Pro)：将演播室画面录制成标准 MP4 视频，可分别开关麦克风声音与应用声音（投掷、泼水、声音节点等 Avatar Live 音效，默认开启）。</li>
 <li>直播画面录制 (Pro)：将游戏、角色与叠加图层合成后的共享画面录制成标准 MP4 视频。如果尚未捕获到游戏画面，会先显示等待中，画面一旦进入便立即开始录制。</li>
 <li>截取共享画面 (Pro)：点击直播画面录制卡片下方的按钮（或使用快捷键截取共享画面），即可将与录制画面相同尺寸与构成的共享画面（游戏、角色与图层）保存为 PNG（存放在 <code>视频/Avatar Live</code> 文件夹），窗口隐藏在托盘时同样可用。</li>
-</ul></article><nav class="pager" aria-label="Pager"><a class="prev" href="07-motion.html"><span>上一页</span>动作</a><a class="next" href="09-output.html"><span>下一页</span>输出</a></nav><p class="updated">最后更新: 2026-11-30</p></main>
-  <nav class="toc" aria-label="本页内容"><p class="toc-h">本页内容</p><ul><li><a href="#场景">场景</a></li><li class="sub"><a href="#角色布局">角色布局</a></li><li class="sub"><a href="#摆姿势-pro">摆姿势 (Pro)</a></li><li class="sub"><a href="#物体-pro">物体 (Pro)</a></li><li class="sub"><a href="#房间">房间</a></li><li class="sub"><a href="#dlc-房间包">DLC 房间包</a></li><li class="sub"><a href="#相机-pro">相机 (Pro)</a></li><li class="sub"><a href="#场景保存">场景保存</a></li><li class="sub"><a href="#背景">背景</a></li><li class="sub"><a href="#灯光">灯光</a></li><li class="sub"><a href="#效果">效果</a></li><li class="sub"><a href="#我的表情">我的表情</a></li><li><a href="#照片与录制">照片与录制</a></li></ul></nav>
+</ul>
+    </article>
+    
+    <nav class="pager" aria-label="目录"><a class="prev" href="07-motion.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>动作</span></a><a class="next" href="09-output.html"><small>下一页</small><span>输出<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">最后更新: 2026-12-29</p>
+  </main>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#场景">场景</a></li><li class="sub"><a href="#角色布局">角色布局</a></li><li class="sub"><a href="#摆姿势-pro">摆姿势 (Pro)</a></li><li class="sub"><a href="#物体-pro">物体 (Pro)</a></li><li class="sub"><a href="#房间">房间</a></li><li class="sub"><a href="#dlc-房间包">DLC 房间包</a></li><li class="sub"><a href="#相机-pro">相机 (Pro)</a></li><li class="sub"><a href="#场景保存">场景保存</a></li><li class="sub"><a href="#背景">背景</a></li><li class="sub"><a href="#灯光">灯光</a></li><li class="sub"><a href="#效果">效果</a></li><li class="sub"><a href="#我的表情">我的表情</a></li><li><a href="#照片与录制">照片与录制</a></li></ul></nav>
 </div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="fbrand"><a class="brand" href="index.html"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a><p>Curious Bobby Co.</p></div>
-    <div class="fcol"><h2>产品</h2><ul><li><a href="index.html#features">功能</a></li><li><a href="index.html#how">使用方法</a></li><li><a href="index.html#editions">版本</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新记录</a></li></ul></div><div class="fcol"><h2>指南</h2><ul><li><a href="01-getting-started.html">开始使用</a></li><li><a href="12-troubleshooting.html">问题排查</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></div><div class="fcol"><h2>条款与政策</h2><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul></div><div class="fcol"><h2>链接</h2><ul><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="https://x.com/hiria_user">X (Twitter)</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li></ul></div>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "3eff8754a8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">使用指南</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>布置演播室</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>演播室</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">功能</a></li><li><a href="index.html#editions">版本</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">更新</a></li></ul></details><details class="foot-col" open><summary>使用指南<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">开始使用</a></li><li><a href="12-troubleshooting.html">问题排查</a></li><li><a href="13-license.html">版本与许可证</a></li></ul></details><details class="foot-col" open><summary>条款与政策<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 使用条款</a></li><li><a href="legal-privacy.html">隐私政策</a></li><li><a href="legal-refund.html">退款政策</a></li><li><a href="legal-seller.html">卖家信息</a></li></ul></details><details class="foot-col" open><summary>动态与联系<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE 不是 VRChat Inc. 的官方产品，与 VRChat Inc. 无关联。VRChat 是 VRChat Inc. 的商标。</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/08-scene.html" lang="ko">한국어</a><a href="../en/08-scene.html" lang="en">English</a><a href="../ja/08-scene.html" lang="ja">日本語</a><a href="../zh/08-scene.html" lang="zh-Hans" aria-current="true">简体中文</a></span></p></div>
   </div>
-  <div class="wrap fine"><p>AVATAR LIVE 不是 VRChat Inc. 的官方产品，与 VRChat Inc. 无关联。VRChat 是 VRChat Inc. 的商标。</p><p>© 2026 Curious Bobby Co. All rights reserved.</p></div>
 </footer>
 </body>
 </html>

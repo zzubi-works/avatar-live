@@ -43,7 +43,9 @@ def describe(body, title):
 
 def build(out, preview):
     if os.path.isdir(out):
-        shutil.rmtree(out)
+        for name in os.listdir(out):  # the folder itself stays: another program may be holding it
+            path = os.path.join(out, name)
+            shutil.rmtree(path) if os.path.isdir(path) else os.remove(path)
     shutil.copytree(ASSETS, os.path.join(out, "assets"))
     texts = {lang: guide.pages(lang) for lang in LANGS}
     moved = {lang: {old: guide.moved_anchors(t) for old, t in load(lang, "redirects.json").items()} for lang in LANGS}

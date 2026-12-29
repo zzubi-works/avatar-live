@@ -8,7 +8,7 @@ from .frame import footer, head, header
 SHOP = "https://curiousbobby.booth.pm/"
 # The chapters in the owner's order: the app's menu icon, and what the edition marks say.
 CHAPTERS = [("convert", "App", ()), ("outfit", "Avatar", ("pro", "beta")), ("tracking", "Input", ()), ("output", "Output", ()), ("light", "Lights", ("some_pro",)),
-            ("react", "Broadcast", ("pro",)), ("photo", "PhotoEditor", ("pro",)), ("motion", "Sequencer", ("pro",)), ("video", "VideoEditor", ("pro", "soon")), ("ai", "Settings", ())]
+            ("react", "Broadcast", ("pro",)), ("photo", "PhotoEditor", ("pro", "soon")), ("motion", "Sequencer", ("pro",)), ("video", "VideoEditor", ("pro", "soon")), ("ai", "Settings", ())]
 waiting = set()  # scenes of the filming list that are not there yet: their place is left out of the page, not drawn empty
 BLANKS = os.environ.get("SITE_BLANKS") == "1"  # a preview that shows those places with their numbers
 

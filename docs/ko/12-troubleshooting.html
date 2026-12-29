@@ -2,14 +2,14 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>문제 해결 — AVATAR LIVE</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>문제 해결 — Avatar Live 사용 가이드</title>
 <meta name="description" content="증상에 맞는 항목부터 확인하세요. 설정을 찾기 어렵다면 상단 돋보기(Ctrl+F)에서 이름을 검색할 수 있습니다.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ko/12-troubleshooting.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/12-troubleshooting.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/12-troubleshooting.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/12-troubleshooting.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/12-troubleshooting.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="AVATAR LIVE">
-<meta property="og:title" content="문제 해결 — AVATAR LIVE">
+<meta property="og:site_name" content="Avatar Live">
+<meta property="og:title" content="문제 해결 — Avatar Live 사용 가이드">
 <meta property="og:description" content="증상에 맞는 항목부터 확인하세요. 설정을 찾기 어렵다면 상단 돋보기(Ctrl+F)에서 이름을 검색할 수 있습니다.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ko/12-troubleshooting.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ko.jpg">
@@ -17,37 +17,42 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0b0f" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#fafafb" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="light dark"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=0fbc482ed2">
-<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
-<script src="../assets/site.js?v=dd342080d5" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=9e4a91bb7e"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=99d1c5cdb7" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
+<script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
-<body class="doc">
+<body class="doc p-guide">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<header class="site-header" data-header>
-  <div class="bar">
-    <a class="brand" href="index.html" aria-label="AVATAR LIVE"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a>
-    <nav class="primary" aria-label="Primary"><a href="index.html#overview">개요</a><a href="index.html#features">기능</a><a href="index.html#how">사용 방법</a><a href="index.html#editions">에디션</a><a href="01-getting-started.html" aria-current="page">가이드</a><a href="updates.html">업데이트 내역</a></nav>
-    <div class="tools">
-      <details class="lang"><summary aria-label="언어"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span>한국어</span></summary><div class="lang-menu" role="menu"><a href="../ko/12-troubleshooting.html" lang="ko" aria-current="true">한국어</a><a href="../en/12-troubleshooting.html" lang="en">English</a><a href="../ja/12-troubleshooting.html" lang="ja">日本語</a><a href="../zh/12-troubleshooting.html" lang="zh-Hans">简体中文</a></div></details>
-      <button class="icon-btn theme-toggle" type="button" aria-label="테마 전환" data-theme-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a7 7 0 1 0 10.5 10.5z"/></svg></button>
-      <a class="btn btn-primary btn-sm get" href="https://curiousbobby.booth.pm/items/8953441">구매하기</a>
-      <button class="icon-btn menu-toggle" type="button" aria-label="메뉴" aria-expanded="false" aria-controls="mobile-nav" data-menu-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+<header class="nav" data-nav>
+  <div class="nav-in">
+    <a class="nav-name" href="index.html"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="28" height="28" alt="" decoding="async"><span>Avatar Live</span></a>
+    <nav class="nav-links" aria-label="Avatar Live"><a href="index.html#features">기능</a><a href="index.html#editions">에디션</a><a href="01-getting-started.html" aria-current="page">사용 가이드</a><a href="updates.html">업데이트</a></nav>
+    <div class="nav-tools">
+      <details class="nav-lang"><summary aria-label="언어"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M3.2 12h17.6M12 3.2c2.4 2.5 3.6 5.5 3.6 8.8s-1.2 6.3-3.6 8.8c-2.4-2.5-3.6-5.5-3.6-8.8S9.6 5.7 12 3.2z"/></svg></summary><div class="nav-pop"><a href="../ko/12-troubleshooting.html" lang="ko" hreflang="ko" aria-current="true">한국어</a><a href="../en/12-troubleshooting.html" lang="en" hreflang="en">English</a><a href="../ja/12-troubleshooting.html" lang="ja" hreflang="ja">日本語</a><a href="../zh/12-troubleshooting.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></div></details><button class="nav-btn nav-theme" type="button" aria-label="밝게, 어둡게 바꾸기" data-theme-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2z"/></svg></button>
+      <button class="nav-btn nav-more" type="button" aria-label="메뉴" aria-expanded="false" aria-controls="nav-sheet" data-nav-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8.6h16"/><path d="M4 15.4h16"/></svg></button>
+      <a class="nav-buy" href="https://curiousbobby.booth.pm/items/8953441">구입하기</a>
     </div>
   </div>
-  <div class="mobile-nav" id="mobile-nav" hidden><a href="index.html#overview">개요</a><a href="index.html#features">기능</a><a href="index.html#how">사용 방법</a><a href="index.html#editions">에디션</a><a href="01-getting-started.html" aria-current="page">가이드</a><a href="updates.html">업데이트 내역</a><a class="btn btn-primary" href="https://curiousbobby.booth.pm/items/8953441">구매하기</a></div>
+  <div class="nav-sheet" id="nav-sheet"><div class="nav-sheet-in"><a href="index.html#features">기능</a><a href="index.html#editions">에디션</a><a href="01-getting-started.html" aria-current="page">사용 가이드</a><a href="updates.html">업데이트</a></div></div>
 </header>
-<div class="docs">
-  <button class="docs-menu-btn" type="button" aria-expanded="false" aria-controls="docs-side" data-docs-toggle><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>가이드 목차</button>
-  <aside class="docs-side" id="docs-side"><nav aria-label="가이드 목차"><p class="side-h">가이드</p><ul><li><a href="01-getting-started.html">시작하기</a></li><li><a href="05-avatar-menu.html">아바타 메뉴</a></li><li><a href="06-devices.html">장치</a></li><li><a href="07-motion.html">동작</a></li><li><a href="08-scene.html">스튜디오</a></li><li><a href="09-output.html">출력</a></li><li><a href="09-broadcast.html">방송</a></li><li><a href="10-settings.html">설정</a></li></ul><p class="side-h">도움말</p><ul><li><a href="12-troubleshooting.html" aria-current="page">문제 해결</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul><p class="side-h">약관 · 정책</p><ul><li><a href="legal-terms.html">Avatar Live 이용약관</a></li><li><a href="legal-privacy.html">개인정보처리방침</a></li><li><a href="legal-refund.html">환불 정책</a></li><li><a href="legal-seller.html">판매자 정보</a></li></ul><p class="side-h">업데이트 내역</p><ul><li><a href="updates.html">업데이트 내역</a></li></ul></nav></aside>
-  <main id="main" class="docs-main"><article class="prose"><h1 id="문제-해결">문제 해결<a class="anchor" href="#문제-해결" aria-hidden="true" tabindex="-1">#</a></h1>
-<p>증상에 맞는 항목부터 확인하세요. 설정을 찾기 어렵다면 상단 돋보기(<code>Ctrl+F</code>)에서 이름을 검색할 수 있습니다.</p>
-<h2 id="시작과-아바타">시작과 아바타<a class="anchor" href="#시작과-아바타" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<div class="guidebar"><div class="guidebar-in">
+  <button class="guidebar-toc" type="button" aria-expanded="false" aria-controls="side" data-side-toggle><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 6.5h12M8.5 12h12M8.5 17.5h12M3.8 6.5h.9M3.8 12h.9M3.8 17.5h.9"/></svg><span>목차</span></button>
+  <a class="guidebar-name" href="01-getting-started.html">Avatar Live 사용 가이드</a>
+  <button class="guidebar-search" type="button" data-search><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.5 15.5L20.5 20.5"/></svg><span>사용 가이드 검색</span><kbd>Ctrl K</kbd></button>
+</div></div>
+<div class="guide">
+  <aside class="side" id="side"><nav aria-label="목차"><details class="side-group" open><summary><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="26" height="26" alt="" decoding="async"><span>시작하기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">시작하기</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="26" height="26" alt="" decoding="async"><span>아바타</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="05-avatar-menu.html">아바타 메뉴</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Input.webp?v=05f451d83c" width="26" height="26" alt="" decoding="async"><span>얼굴과 몸 움직이기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="06-devices.html">장치</a></li><li><a href="07-motion.html">동작</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Studio.webp?v=e21d58d786" width="26" height="26" alt="" decoding="async"><span>스튜디오 꾸미기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="08-scene.html">스튜디오</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="26" height="26" alt="" decoding="async"><span>방송에 내보내기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-output.html">출력</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="26" height="26" alt="" decoding="async"><span>시청자에게 반응하기</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="09-broadcast.html">방송</a></li></ul></details><details class="side-group" open><summary><img class="appicon" src="../assets/icons/Settings.webp?v=3068df7f09" width="26" height="26" alt="" decoding="async"><span>설정</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="10-settings.html">설정</a></li></ul></details><details class="side-group" open><summary><span class="appicon lineicon" style="width:26px;height:26px"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M9.4 9.5a2.7 2.7 0 1 1 3.8 2.5c-.8.4-1.2.9-1.2 1.8v.4M12 16.9v.1"/></svg></span><span>도움말</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="12-troubleshooting.html" aria-current="page">문제 해결</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul></details></nav></aside>
+  <div class="side-shade" data-side-close></div>
+  <main id="main" class="page">
+    <article class="text">
+      <header class="page-head"><h1 id="문제-해결">문제 해결</h1></header>
+      <details class="toc-small"><summary>이 페이지에서<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#시작과-아바타">시작과 아바타</a></li><li><a href="#얼굴과-손">얼굴과 손</a></li><li><a href="#obs와-영상-출력">OBS와 영상 출력</a></li><li><a href="#화면-공유">화면 공유</a></li><li><a href="#원격-합방">원격 합방</a></li><li><a href="#방송-연동이-안-될-때">방송 연동이 안 될 때</a></li><li><a href="#화면이-느리거나-흐릴-때">화면이 느리거나 흐릴 때</a></li><li><a href="#해결되지-않으면">해결되지 않으면</a></li><li><a href="#지원-범위">지원 범위</a></li></ul></details><p>증상에 맞는 항목부터 확인하세요. 설정을 찾기 어렵다면 상단 돋보기(<code>Ctrl+F</code>)에서 이름을 검색할 수 있습니다.</p>
+<h2 id="시작과-아바타">시작과 아바타</h2>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>증상</th>
@@ -77,8 +82,8 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="얼굴과-손">얼굴과 손<a class="anchor" href="#얼굴과-손" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h2 id="얼굴과-손">얼굴과 손</h2>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>증상</th>
@@ -136,8 +141,8 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="obs와-영상-출력">OBS와 영상 출력<a class="anchor" href="#obs와-영상-출력" aria-hidden="true" tabindex="-1">#</a></h2>
-<div class="table-wrap settings-table" tabindex="0"><table>
+<h2 id="obs와-영상-출력">OBS와 영상 출력</h2>
+<div class="table two"><table>
 <thead>
 <tr>
 <th>증상</th>
@@ -172,19 +177,19 @@
 </tbody>
 </table></div>
 <p>자세한 설치 순서는 <a href="09-output.html">출력</a>을 확인하세요.</p>
-<h2 id="화면-공유">화면 공유<a class="anchor" href="#화면-공유" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="화면-공유">화면 공유</h2>
 <ul>
 <li>Discord 목록에 없음: 화면 공유를 켜고 애플리케이션 탭에서 Avatar Live Share Output을 찾습니다.</li>
 <li>게임 화면이 검음: 게임을 테두리 없는 창 모드로 바꿔 봅니다.</li>
 <li>공유 소리 없음: 가상 오디오 장치가 Windows 기본 장치나 기본 통신 장치로 되어 있으면 출력 → 화면 공유 상단에 안내와 소리 설정 열기… 버튼이 뜹니다. 평소 쓰는 헤드폰·스피커를 기본 장치와 기본 통신 장치로 모두 지정하세요. 가상 오디오 장치 안내가 있으면 <a href="13-license.html#vb-cable">VB-CABLE 안내</a>를 확인합니다.</li>
 <li>통화 소리가 다시 들림: 공유할 앱에 Discord가 포함되어 있는지 확인합니다.</li>
 </ul>
-<h2 id="원격-합방">원격 합방<a class="anchor" href="#원격-합방" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="원격-합방">원격 합방</h2>
 <p>합방 세션은 방송 → 연결 맨 아래에 있습니다. 방장이 서버를 켰는지, 참가 주소·포트·비밀번호가 맞는지부터 확인합니다. 외부 친구가 접속되지 않으면 <a href="09-broadcast.html#연결이-안-될-때">연결이 안 될 때</a>의 포트포워딩·방화벽 안내를 펼쳐 보세요.</p>
 <p>상대가 대체 아바타로 보이면 아바타 보기와 데이터 전송 동의를 확인합니다. 전송이 허용되지 않는 모델은 대체 아바타로 사용하세요.</p>
-<h2 id="방송-연동이-안-될-때">방송 연동이 안 될 때<a class="anchor" href="#방송-연동이-안-될-때" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="방송-연동이-안-될-때">방송 연동이 안 될 때</h2>
 <p>방송 연동은 베타입니다. 이벤트가 와도 아바타가 반응하지 않으면 차례로 확인합니다.</p>
-<ol>
+<ol class="steps">
 <li>방송 → 연결에서 그 플랫폼의 카드가 연결됨인지 봅니다. 로그인이 풀렸으면 스위치를 껐다 켜서 다시 로그인합니다.</li>
 <li>방송 → 인터랙션에서 그 규칙의 스위치가 켜져 있는지, 트리거의 최소 금액·보상 제목이 맞는지 봅니다.</li>
 <li>규칙의 <code>▶</code> 테스트로 반응이 나오는지 봅니다. 테스트도 안 되면 동작 설정(물건·그림이 비었는지)을 확인합니다.</li>
@@ -196,17 +201,17 @@
 <li>플랫폼·디스코드 연결별 상태 기록(끊긴 이유와 코드), 로그인 권한, 구독 응답, 실패한 요청</li>
 <li>최근 이벤트 16개와, 간편 설정 규칙·그래프가 각 이벤트에 무엇을 했는지 또는 왜 하지 않았는지</li>
 </ul>
-<blockquote class="callout privacy"><p>진단 자료에서는 토큰·인증 헤더·쿠키·코드·세션 키·주문번호·이메일·파일 경로가 가려집니다. 보고서는 사용자가 보내기를 고를 때만 전송됩니다.</p>
-</blockquote>
-<h2 id="화면이-느리거나-흐릴-때">화면이 느리거나 흐릴 때<a class="anchor" href="#화면이-느리거나-흐릴-때" aria-hidden="true" tabindex="-1">#</a></h2>
-<ol>
+<div class="callout privacy" role="note"><span class="callout-i" aria-label="개인정보"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>진단 자료에서는 토큰·인증 헤더·쿠키·코드·세션 키·주문번호·이메일·파일 경로가 가려집니다. 보고서는 사용자가 보내기를 고를 때만 전송됩니다.</p>
+</div></div>
+<h2 id="화면이-느리거나-흐릴-때">화면이 느리거나 흐릴 때</h2>
+<ol class="steps">
 <li>출력 해상도와 FPS를 낮춰 봅니다.</li>
 <li>멀티뷰의 갱신률과 칸 수를 줄입니다.</li>
 <li>사용하지 않는 카메라별 Spout2 출력을 끕니다.</li>
 <li>환경 광 차폐·피사계 심도·볼류메트릭 조명 등 효과를 하나씩 꺼 봅니다.</li>
 <li>전체가 뿌옇다면 블룸 세기·임계값과 블러를 확인합니다.</li>
 </ol>
-<h2 id="해결되지-않으면">해결되지 않으면<a class="anchor" href="#해결되지-않으면" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="해결되지-않으면">해결되지 않으면</h2>
 <p>설정 → 진단 → 오류 리포트 보내기에서 다음 내용을 적습니다.</p>
 <ul>
 <li>어떤 버튼을 누르거나 설정을 바꿨는지</li>
@@ -214,22 +219,29 @@
 <li>사용하는 장치와 아바타 종류</li>
 <li>다시 같은 문제가 생기는 순서</li>
 </ul>
-<h2 id="지원-범위">지원 범위<a class="anchor" href="#지원-범위" aria-hidden="true" tabindex="-1">#</a></h2>
+<h2 id="지원-범위">지원 범위</h2>
 <ul>
 <li><code>.vavatar</code>와 VRM 0.x·1.0 아바타</li>
 <li>아바타의 표정 메뉴·애니메이터·PhysBone 등 지원된 기능</li>
 <li>아바타에 포함된 얼굴 추적 설정과 표정</li>
 <li>웹캠(60/120fps)·마이크·iPhone·VMC·SteamVR·Ultraleap·컨트롤러(Pro)·VR 헤드셋 얼굴 추적(VRCFT · 실험적)</li>
 </ul>
-<p>일부 VRM 0.x의 특수 셰이더는 지원되지 않을 수 있습니다. 앱에서 실험적으로 표시한 기능은 장치와 환경에 따라 결과가 다를 수 있습니다.</p></article><nav class="pager" aria-label="Pager"><a class="prev" href="10-settings.html"><span>이전</span>설정</a><a class="next" href="13-license.html"><span>다음</span>에디션과 라이선스</a></nav><p class="updated">최종 업데이트: 2026-11-30</p></main>
-  <nav class="toc" aria-label="이 페이지"><p class="toc-h">이 페이지</p><ul><li><a href="#시작과-아바타">시작과 아바타</a></li><li><a href="#얼굴과-손">얼굴과 손</a></li><li><a href="#obs와-영상-출력">OBS와 영상 출력</a></li><li><a href="#화면-공유">화면 공유</a></li><li><a href="#원격-합방">원격 합방</a></li><li><a href="#방송-연동이-안-될-때">방송 연동이 안 될 때</a></li><li><a href="#화면이-느리거나-흐릴-때">화면이 느리거나 흐릴 때</a></li><li><a href="#해결되지-않으면">해결되지 않으면</a></li><li><a href="#지원-범위">지원 범위</a></li></ul></nav>
+<p>일부 VRM 0.x의 특수 셰이더는 지원되지 않을 수 있습니다. 앱에서 실험적으로 표시한 기능은 장치와 환경에 따라 결과가 다를 수 있습니다.</p>
+    </article>
+    
+    <nav class="pager" aria-label="목차"><a class="prev" href="10-settings.html"><small>이전</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>설정</span></a><a class="next" href="13-license.html"><small>다음</small><span>에디션과 라이선스<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
+    <p class="updated">최종 업데이트: 2026-12-29</p>
+  </main>
+  <nav class="toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ul><li><a href="#시작과-아바타">시작과 아바타</a></li><li><a href="#얼굴과-손">얼굴과 손</a></li><li><a href="#obs와-영상-출력">OBS와 영상 출력</a></li><li><a href="#화면-공유">화면 공유</a></li><li><a href="#원격-합방">원격 합방</a></li><li><a href="#방송-연동이-안-될-때">방송 연동이 안 될 때</a></li><li><a href="#화면이-느리거나-흐릴-때">화면이 느리거나 흐릴 때</a></li><li><a href="#해결되지-않으면">해결되지 않으면</a></li><li><a href="#지원-범위">지원 범위</a></li></ul></nav>
 </div>
-<footer class="site-footer">
-  <div class="wrap">
-    <div class="fbrand"><a class="brand" href="index.html"><img src="../assets/brand/icon-64.png" width="28" height="28" alt=""><span>AVATAR LIVE</span></a><p>Curious Bobby Co.</p></div>
-    <div class="fcol"><h2>제품</h2><ul><li><a href="index.html#features">기능</a></li><li><a href="index.html#how">사용 방법</a></li><li><a href="index.html#editions">에디션</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">업데이트 내역</a></li></ul></div><div class="fcol"><h2>가이드</h2><ul><li><a href="01-getting-started.html">시작하기</a></li><li><a href="12-troubleshooting.html">문제 해결</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul></div><div class="fcol"><h2>약관 · 정책</h2><ul><li><a href="legal-terms.html">Avatar Live 이용약관</a></li><li><a href="legal-privacy.html">개인정보처리방침</a></li><li><a href="legal-refund.html">환불 정책</a></li><li><a href="legal-seller.html">판매자 정보</a></li></ul></div><div class="fcol"><h2>링크</h2><ul><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="https://x.com/hiria_user">X (Twitter)</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li></ul></div>
+<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "3eff8754a8"}</script>
+<footer class="foot">
+  <div class="foot-in">
+    
+    <nav class="crumbs" aria-label="Avatar Live"><a href="index.html" aria-label="Avatar Live"><img class="appicon" src="../assets/icons/App.webp?v=89bc70102d" width="20" height="20" alt="" decoding="async"></a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><a href="01-getting-started.html">사용 가이드</a><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>도움말</span><span class="crumb-sep"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span><span>문제 해결</span></nav>
+    <div class="foot-cols"><details class="foot-col" open><summary>Avatar Live<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="index.html#features">기능</a></li><li><a href="index.html#editions">에디션</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li><li><a href="updates.html">업데이트</a></li></ul></details><details class="foot-col" open><summary>사용 가이드<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="01-getting-started.html">시작하기</a></li><li><a href="12-troubleshooting.html">문제 해결</a></li><li><a href="13-license.html">에디션과 라이선스</a></li></ul></details><details class="foot-col" open><summary>약관 및 정책<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="legal-terms.html">Avatar Live 이용약관</a></li><li><a href="legal-privacy.html">개인정보처리방침</a></li><li><a href="legal-refund.html">환불 정책</a></li><li><a href="legal-seller.html">판매자 정보</a></li></ul></details><details class="foot-col" open><summary>소식과 문의<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="https://x.com/hiria_user">X</a></li><li><a href="https://github.com/zzubi-works/avatar-live">GitHub</a></li><li><a href="https://curiousbobby.booth.pm/items/8953441">BOOTH</a></li></ul></details></div>
+    <div class="foot-fine"><p>AVATAR LIVE는 VRChat Inc.의 공식 제품이 아니며, VRChat Inc.와 제휴 관계가 없습니다. VRChat은 VRChat Inc.의 상표입니다.</p><p class="foot-last"><span>© 2026 Curious Bobby Co. All rights reserved.</span><span class="foot-langs"><a href="../ko/12-troubleshooting.html" lang="ko" aria-current="true">한국어</a><a href="../en/12-troubleshooting.html" lang="en">English</a><a href="../ja/12-troubleshooting.html" lang="ja">日本語</a><a href="../zh/12-troubleshooting.html" lang="zh-Hans">简体中文</a></span></p></div>
   </div>
-  <div class="wrap fine"><p>AVATAR LIVE는 VRChat Inc.의 공식 제품이 아니며, VRChat Inc.와 제휴 관계가 없습니다. VRChat은 VRChat Inc.의 상표입니다.</p><p>© 2026 Curious Bobby Co. All rights reserved.</p></div>
 </footer>
 </body>
 </html>
