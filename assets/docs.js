@@ -31,6 +31,20 @@
     spy();
   }
 
+  // An address into a folded part (an old version) opens it first.
+  function unfold() {
+    var to; try { to = document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch (e) {}
+    var fold = to && to.closest("details");
+    if (fold && !fold.open) { fold.open = true; to.scrollIntoView({ behavior: "instant" }); }
+  }
+  addEventListener("hashchange", unfold); unfold();
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (a && a.getAttribute("href") === location.hash) unfold();
+    var small = a && a.closest(".toc-small"); if (small) small.open = false;
+    all(".tabs-small[open]").forEach(function (d) { if (!d.contains(e.target)) d.open = false; });
+  });
+
   all("[data-copy]").forEach(function (b) {
     var words = b.textContent;
     b.addEventListener("click", function () {

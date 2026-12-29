@@ -21,9 +21,9 @@
     "outfit": {
       "label": "Outfits and colors",
       "title": ["Bought a new outfit, and it’s back to Unity?", "Just throw it on the screen."],
-      "body": "Drop in the outfit file (.unitypackage or .zip) and **it’s fitted to your avatar’s body.** Recolor hair, touch up makeup, and switch looks right there.[^2]",
+      "body": "Drop in an outfit file made for your avatar (.unitypackage or .zip) and **it’s fitted to your avatar’s body.** Recolor hair, touch up makeup, and switch looks right there.[^2]",
       "file": "New outfit.unitypackage", "again": "Put it on again", "wheel": "Outfit color", "colours": ["Original", "Red", "Yellow", "Green", "Cyan", "Blue", "Pink"],
-      "alt": "An avatar wearing the new outfit after its file was dropped in"
+      "alt": "An avatar wearing the new outfit after its file was dropped in", "alt_colour": "An avatar whose hair and outfit change color one after another"
     },
     "tracking": {
       "label": "Tracking and nine controllers",
@@ -55,25 +55,25 @@
     "photo": {
       "label": "Photo editing",
       "title": ["A photo editor? Why buy one?", "It’s in the app."],
-      "body": "Shoot in 8K, then **fix light, color, blemishes, and masks on the spot.** The Lightroom presets you already use open right up.[^7]",
+      "body": "Shoot in 8K, then **adjust light and color, clear blemishes, and mask just the part you want,** right there. It opens the Lightroom presets you already use, too.[^7]",
       "before": "Original", "after": "Edited", "slide": "Drag the line to compare with the original", "alt": "An avatar photo taken and edited in Avatar Live", "screen": "The photo editor"
     },
     "motion": {
       "label": "Motion editing",
       "title": ["Feet floating through the dance?", "Fix it here, from fingertips to toes."],
-      "body": "Bring in an MMD motion (.vmd), smooth its curves, and **pin down sliding feet.** No separate 3D tool to open.",
+      "body": "Bring in an MMD motion (.vmd), smooth its curves, and **pin down sliding feet.** No separate 3D tool to open.[^8]",
       "before": "Before", "after": "After", "alt": "An avatar’s feet stepping on the floor", "screen": "The motion sequencer"
     },
     "video": {
       "label": "Video editing",
-      "title": ["Done recording? Don’t move the file.", "Cut it here and get it out there."],
-      "body": "No sending it to another editor. **Trim it, add captions and effects,** and export right away.[^8]",
+      "title": ["Done recording? Don’t move the file.", "Cut it and export it right here."],
+      "body": "No sending it to another editor. **Trim it, add captions and effects,** and your video is ready.[^9]",
       "screen": "The video editor"
     },
     "ai": {
       "label": "Directing with AI (MCP)",
       "title": ["Can’t find the menu? Just say it.", "“Give me a room at sunset.”"],
-      "body": "The AI you connect sets up the lights and cameras and shows you the change. **Press Apply,** and it’s done.[^9]",
+      "body": "The AI you connect sets up the lights and cameras and shows you the change. **Press Apply,** and it’s done.[^10]",
       "prompt": "Give me a room at sunset.", "apply": "Try Apply", "again": "Start over", "alt": "An avatar in a room filled with sunset light", "screen": "The app’s window asking whether to apply the AI’s change"
     }
   },
@@ -82,16 +82,16 @@
     "sub": "DLC sold separately, so you add only what you want. Works with both Basic and Pro.",
     "more": "See it on BOOTH",
     "cards": [
-      {"id": "deco", "name": "Live Deco", "title": "Doodle right on your avatar. Slap on stickers. And yes, it goes out live.", "body": "Draw on the screen or on the character itself, with stickers, 21 particles, photo cards, and four-cut frames.", "alt": "An avatar with neon doodles on its cheeks and around it"},
+      {"id": "deco", "name": "Live Deco", "title": "Doodle right on your avatar. Slap on stickers. And yes, it goes out live.", "body": "Draw on the screen or on the character itself, with stickers, 21 particles, photo cards, and photo strip frames.", "alt": "An avatar with neon doodles on its cheeks and around it"},
       {"id": "rooms", "name": "Room Packs and 2D Rooms", "title": "Tired of building rooms? Dozens are ready, from a classroom to a Christmas living room.", "body": "3D room packs, the Christmas Studio, and eleven 2D rooms.", "alt": "An avatar’s background changing from room to room"},
-      {"id": "reactions", "name": "17 Live Reactions", "title": "Pat it, freeze it, drop plushies on it with a claw. Seventeen toys for your viewers.", "body": "Buy them one by one. Starting them from stream events requires Pro.", "alt": "An avatar being patted by a viewer’s hands"},
-      {"id": "frames", "name": "6 Moving Frame Packs", "title": "TV-station quality in a second, even on Basic. Six frame packs you simply put on.", "body": "Works on Basic and Pro, without Live Deco.", "alt": "An avatar’s picture in a moving frame"}
+      {"id": "reactions", "name": "17 Live Reactions", "title": "Pat it, freeze it, drop plushies on it with a claw. Seventeen toys for your viewers.", "body": "Buy them one by one. Setting them off with donations or chat requires Pro.", "alt": "An avatar being patted by a viewer’s hands"},
+      {"id": "frames", "name": "6 Moving Frame Packs", "title": "Broadcast quality in a second, even on Basic. Six frame packs you simply put on.", "body": "46 frames in six packs. Works on Basic and Pro, without Live Deco.", "alt": "An avatar’s picture in a moving frame"}
     ]
   },
   "value": {
     "title": ["About ¥39,000 bought separately.* $660 in engines alone.", "So why is it ¥6,990 here?"],
     "body": "Outfits, recoloring, a photo studio, posing, walking, even a bucket of water: **the work of 13 tools** and **11 commercial engines** with list prices totaling over $660, running in a single app. No monthly fee.",
-    "apart": "Bought separately*", "here": "Avatar Live Pro", "sum": "¥39,270", "price": "¥6,990",
+    "apart": "Bought separately*", "here": "Avatar Live Pro", "total": "Total", "sum": "¥39,270", "price": "¥6,990",
     "tools": [["Dressing", "¥2,500"], ["Recoloring", "¥3,500"], ["Outfit switching", "¥2,200"], ["Photo studio", "¥8,900"], ["Photo filters", "¥5,900"], ["Pose editing", "¥2,180"], ["Walking", "¥2,900"], ["Water and wet clothes", "¥4,900"], ["Transparent output with effects", "¥2,650"], ["Heart rate", "¥840"], ["Webcam hand tracking", "¥1,000"], ["Cloth grabbing", "¥1,200"], ["Automatic camera", "¥600"]],
     "engines": ["$660+", "11 commercial engines", "Engines for body movement, cloth, water, light, and shadow, all running inside the app."],
     "note": "* The sum of the prices shown on BOOTH on December 29, 2026 for 13 separately sold tools with the same purpose. It includes a discounted price, and prices may change. The range of features differs from tool to tool; some of these features are also in Basic, and some are in beta. The engine figure is the sum of Unity Asset Store list prices on the same day ($668.86). The engines run inside the app and are not supplied separately."
@@ -100,7 +100,7 @@
     "title": "Buy it once. That’s it.",
     "pick": "Recommended",
     "plans": [
-      {"name": "Basic", "price": "¥1,990", "for": "For personal use and Discord screen sharing.", "cta": "Buy"},
+      {"name": "Basic", "price": "¥1,990", "for": "For personal use and Discord screen sharing with friends.", "cta": "Buy", "small": "Streaming and publishing videos require Pro"},
       {"name": "Pro", "price": "¥6,990", "for": "Streaming, video, and commercial use, 4K/8K, motion, outfit fitting, stream events. All of it.", "cta": "Buy", "small": "Upgrade from Basic ¥5,000 · Extra PC ¥3,490"}
     ],
     "compare": "Compare Basic and Pro",
@@ -143,8 +143,9 @@
     "Multiple cameras are a Pro feature. Six kinds of lights, bloom, and depth of field are also in Basic.",
     "A Pro feature. YouTube and Bilibili connections are in beta. The events you can receive differ by platform. Speech recognition for voice reactions is a separate download in the app.",
     "8K shooting and photo editing are Pro features, and the photo editor is a separate download in the app. Lightroom presets bring their values over, so results may differ from Lightroom.",
-    "Video editing is planned for the 5.1 update and is not in the version on sale now. It will be a separate download for Pro. The screen shown is still in development.",
-    "There is no AI in the app itself. You connect an external AI app that supports MCP, such as Claude, and its suggestions depend on that AI. Opening rooms and using several cameras are Pro features."
+    "Motion editing is a Pro feature.",
+    "Video editing is planned for the 5.1 update and is not in the version on sale now. It will be a separate download for Pro.",
+    "There is no AI in the app itself. You connect an external AI app that supports MCP, such as Claude, and its suggestions depend on that AI. Opening the built-in rooms and using several cameras are Pro features. The room shown is a 2D room sold separately."
   ],
-  "trademarks": "Motion editing is a Pro feature. Reading .meligo, .vsfavatar, .warudo, and .vrm files is our own independent implementation and may behave differently from the original programs. Product names and trademarks belong to their respective owners."
+  "trademarks": "Reading .meligo, .vsfavatar, .warudo, and .vrm files is our own independent implementation and may behave differently from the original programs. Product names and trademarks belong to their respective owners."
 }

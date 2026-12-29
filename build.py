@@ -11,6 +11,7 @@ assets/                       -> assets/
 """
 import argparse
 import functools
+import hashlib
 import http.server
 import json
 import os
@@ -47,6 +48,7 @@ def build(out, preview):
     texts = {lang: guide.pages(lang) for lang in LANGS}
     moved = {lang: {old: guide.moved_anchors(t) for old, t in load(lang, "redirects.json").items()} for lang in LANGS}
     pages_of = {lang: {"index.html"} | {n + ".html" for n in texts[lang]} for lang in LANGS}
+    guide.SEARCH_VERSION = hashlib.sha256("".join(p.title + str(p.meta) + p.text for l in LANGS for p in texts[l].values()).encode()).hexdigest()[:10]
     groups = {p: g for g in guide.contents() for p in g["pages"]}
     addresses = []
     for lang in ONLY or LANGS:
@@ -83,15 +85,17 @@ def build(out, preview):
                 raise SystemExit("%s/redirects.json: %s has no page and no \"to\"" % (lang, old))
             write(os.path.join(folder, old + ".html"), moved_page(lang, to, anchors, titles[to.partition(".html")[0]]))
     write(os.path.join(out, "index.html"), root_page())
-    write(os.path.join(out, "404.html"), missing_page("" if preview else BASE_PATH))
+    write(os.path.join(out, "404.html"), missing_page("" if preview else BASE_PATH, {k: {n: p.title for n, p in texts[k].items()} for k in LANGS}, pages_of, guide.SEARCH_VERSION))
     write(os.path.join(out, "sitemap.xml"), '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' %
           "".join("<url><loc>%s/%s</loc><lastmod>%s</lastmod></url>\n" % (BASE, a, UPDATED) for a in addresses))
     write(os.path.join(out, "robots.txt"), "User-agent: *\nAllow: /\nSitemap: %s/sitemap.xml\n" % BASE)
     write(os.path.join(out, ".nojekyll"), "")
-    for lang, page, src in sorted(guide.missing | home.missing):
+    if home.waiting:
+        print("  the homepage goes without, until they are filmed: %s" % " ".join(sorted(home.waiting)))
+    for lang, page, src in sorted(guide.missing):
         print("  no picture yet: %s/%s %s" % (lang, page, src))
-    print("built %d pages into %s, %d pictures missing" % (len(addresses), os.path.relpath(out, ROOT), len(guide.missing | home.missing)))
-    return not (guide.missing | home.missing)
+    print("built %d pages into %s, %d pictures missing" % (len(addresses), os.path.relpath(out, ROOT), len(guide.missing)))
+    return not guide.missing
 
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
