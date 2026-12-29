@@ -1,0 +1,83 @@
+// Avatar Live — the homepage's scenes. Everything is readable and shown without this file.
+(function () {
+  "use strict";
+  var all = function (q, from) { return [].slice.call((from || document).querySelectorAll(q)); };
+  var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function once(el, at, run) {
+    if (!("IntersectionObserver" in window)) return run();
+    var o = new IntersectionObserver(function (l) { if (l[0].isIntersecting) { o.disconnect(); run(); } }, { threshold: at }); o.observe(el);
+  }
+
+  var rising = all(".ch-head, .ch-show > *, .dlc-card, .value-in > *, .plan");
+  if (!still && "IntersectionObserver" in window) {
+    var up = new IntersectionObserver(function (l) { l.forEach(function (e) { if (e.isIntersecting) { up.unobserve(e.target); e.target.classList.add("in"); } }); }, { rootMargin: "0px 0px -8% 0px" });
+    rising.forEach(function (el) { el.classList.add("rise"); up.observe(el); });
+  }
+
+  // Two pictures with a line between: the line is a range input, so keys and touch work by themselves.
+  all("[data-compare]").forEach(function (box) {
+    var input = box.querySelector("input"), touched = false;
+    function put(v) { box.style.setProperty("--at", v + "%"); }
+    input.addEventListener("input", function () { touched = true; put(input.value); });
+    if (!still) once(box, .6, function () {
+      var t0 = performance.now();
+      (function step(t) {
+        if (touched) return;
+        var p = Math.min((t - t0) / 2400, 1), v = 50 + 32 * Math.sin(p * Math.PI * 2) * (1 - p * .2);
+        put(v); input.value = v; if (p < 1) requestAnimationFrame(step); else { put(50); input.value = 50; }
+      })(t0);
+    });
+  });
+
+  // The outfit: the file drops, the new clothes are on, and the dots change their colour.
+  all("[data-dress]").forEach(function (box) {
+    var looks = all(":scope > div[class^=look-]", box), dots = all("[data-look]", box), wait;
+    function show(n) { looks.forEach(function (d, i) { d.toggleAttribute("data-on", i === n || (n > 0 && i === 1)); }); dots.forEach(function (d) { d.setAttribute("aria-pressed", String(+d.dataset.look === n)); }); }
+    function run() {
+      clearTimeout(wait); show(0);
+      if (still) return show(1);
+      box.classList.remove("drop"); void box.offsetWidth; box.classList.add("drop");
+      wait = setTimeout(function () { show(1); }, 1250);
+    }
+    dots.forEach(function (d) { d.addEventListener("click", function () { clearTimeout(wait); show(+d.dataset.look); }); });
+    box.querySelector("[data-again]").addEventListener("click", run);
+    once(box, .55, run);
+  });
+
+  // The light on the map: 36 pictures, one for every ten degrees around the avatar.
+  all("[data-lamp]").forEach(function (box) {
+    var urls = box.dataset.frames.split(" "), img = box.querySelector("img"), map = box.querySelector(".map-in"), kept = [], at = 4, busy = false;
+    img.removeAttribute("srcset");
+    function put(deg) {
+      deg = (Math.round(deg) + 360) % 360; map.style.setProperty("--a", deg + "deg");
+      var n = Math.round(deg / 10) % 36; map.setAttribute("aria-valuenow", n * 10);
+      if (n !== at) { at = n; img.src = urls[n]; }
+    }
+    function angle(e) { var r = map.getBoundingClientRect(); return Math.atan2(e.clientX - r.left - r.width / 2, e.clientY - r.top - r.height / 2) * 180 / Math.PI; }
+    map.addEventListener("pointerdown", function (e) { busy = true; map.setPointerCapture(e.pointerId); put(angle(e)); });
+    map.addEventListener("pointermove", function (e) { if (map.hasPointerCapture(e.pointerId)) put(angle(e)); });
+    map.addEventListener("keydown", function (e) { var d = { ArrowRight: 10, ArrowUp: 10, ArrowLeft: -10, ArrowDown: -10 }[e.key]; if (d) { e.preventDefault(); busy = true; put(at * 10 + d); } });
+    once(box, .01, function () { urls.forEach(function (u) { var i = new Image(); i.src = u; kept.push(i); }); });
+    if (!still) once(box, .6, function () {
+      Promise.all(kept.map(function (i) { return i.decode().catch(function () {}); })).then(function () {
+        var t0 = performance.now();
+        (function step(t) { if (busy) return; var p = Math.min((t - t0) / 5200, 1); put(40 + 360 * (p < .5 ? 2 * p * p : 1 - Math.pow(2 - 2 * p, 2) / 2)); if (p < 1) requestAnimationFrame(step); })(t0);
+      });
+    });
+  });
+
+  all("[data-ask]").forEach(function (box) {
+    var b = box.querySelector("[data-apply]");
+    b.addEventListener("click", function () { b.textContent = b.dataset[box.classList.toggle("done") ? "againText" : "applyText"]; });
+  });
+
+  // A DLC card's pictures take turns while it is seen.
+  if (!still && "IntersectionObserver" in window) all("[data-turn]").forEach(function (box) {
+    var list = all(":scope > div", box), n = 0, timer;
+    if (list.length < 2) return;
+    new IntersectionObserver(function (l) {
+      clearInterval(timer);
+      if (l[0].isIntersecting) timer = setInterval(function () { n = (n + 1) % list.length; list.forEach(function (d, i) { d.toggleAttribute("data-on", i === n); }); }, 2600);
+    }, { threshold: .3 }).observe(box);
+  });
+})();
