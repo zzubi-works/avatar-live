@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Effective date: October 9, 2026 (Last updated: December 23, 2026)
+Effective date: October 9, 2026 (Last updated: December 29, 2026)
 
 In providing Avatar Live and Curious Bobby - Avatar Exporter (the "Software"), Curious Bobby Co. (the "Company") processes only the minimum information necessary.
 
@@ -41,6 +41,9 @@ The Company does not use this information for any purpose other than those state
 ## 4. Outsourcing of processing and transfer abroad
 
 The license and update servers are operated using a cloud service (Cloudflare, Inc.), and information may be processed on that provider's servers outside Japan. Transmission takes place only over encrypted communication (HTTPS).
+
+When you connect Kick, your login token and channel information are stored on the Company's server (Cloudflare), and the token is encrypted. This information is used only to receive donation, subscription and channel point alerts and to start your stream. It is deleted once Kick is disconnected on every linked PC.
+
 The Company does not provide personal information to third parties except as required by laws and regulations.
 
 ## 5. Google / YouTube API Data (Google API Services User Data Policy)
