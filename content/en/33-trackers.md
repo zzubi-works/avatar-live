@@ -36,7 +36,7 @@ You can receive from any app that sends VMC. We have confirmed that ReboCap, HTC
     ![VMC input](img/g-057.png#3x4)
 
 3. In “Tracking sources”, set the parts you want to move to VMC.
-4. Look straight ahead and click “Align”. If the arms are off, stand in a T-pose and click “T-pose”.
+4. Open “VMC settings” under “VMC input”, look straight ahead, and click “Align”. If the arms are off, stand in a T-pose and click “T-pose”.
 
 ## Receive from several devices {#vmc-more}
 
@@ -80,6 +80,6 @@ If you run VRChat at the same time, the ports clash. In that case, change to ano
 ## If something goes wrong {#trouble}
 
 - Data is coming in but nothing moves: In “Tracking sources”, check that the part is set to that device.
-- Data from another device doesn't arrive: Turn on “Local network”, and if you see “Allow in firewall”, click it.
+- VMC data from another device doesn't arrive: Turn on “Local network” in “VMC settings”, and if you see “Allow in firewall”, click it.
 - The body is twisted: Calibrate again in a T-pose.
 - You see “Start SteamVR?”: SteamVR isn't running. Start it and the app continues.
