@@ -53,12 +53,12 @@
       <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>输出</span></p><h1 id="选择画面送到哪里">选择画面送到哪里</h1></header>
       <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#choose">送到哪里</a></li><li><a href="#what-is-sent">查看正在送出的画面</a></li><li><a href="#picture">设置尺寸和画质</a></li><li><a href="#background">把背景设为透明</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>把角色画面送到 OBS、Discord、CHZZK 等地方。在这里选择去向，并设置画质和背景。</p>
 <h2 id="choose">送到哪里</h2>
-<p>在快捷栏点按 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，会出现“发送到”。按想做的事来选。</p>
+<p>在快捷栏点按 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，会出现可以发送的去向。打开符合需要的那一项的开关。可以同时开启多个。</p>
 <div class="table two"><table>
 <thead>
 <tr>
 <th>想做的事</th>
-<th>选什么</th>
+<th>打开什么</th>
 </tr>
 </thead>
 <tbody>
@@ -84,15 +84,15 @@
 </tr>
 <tr>
 <td>把直播画面存成视频</td>
-<td><a href="81-record.html">“直播录制”</a> <span class="badge badge-pro">Pro</span></td>
+<td><a href="81-record.html#broadcast">“直播录制”</a> <span class="badge badge-pro">Pro</span></td>
 </tr>
 </tbody>
 </table></div>
-<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-090</b><small>输出窗口里的发送到</small></span></figure>
+<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-090</b><small>输出窗口</small></span></figure>
 <ul>
-<li>点按名称，会打开一步步引导的设置窗口。</li>
-<li>设置过的去向，用左边的圆点直接开关。</li>
-<li>可以同时开启多个。</li>
+<li>开关旁边的小字，是送到那里的画面。</li>
+<li>点按名称，会展开那个去向的设置。</li>
+<li>第一次使用 OBS、Discord、虚拟摄像头或 NDI® 时，展开后点按“设置方法”，会显示在接收软件里要做的事。</li>
 </ul>
 <p>想让 VRChat 角色一起动，用同一窗口下方的<a href="47-send-motion.html">“仅发送动作”</a>。</p>
 <div class="callout note" role="note"><span class="callout-i" aria-label="说明"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>直播或公开发布视频需要 <span class="badge badge-pro">Pro</span>。<span class="badge badge-basic">Basic</span> 是供个人、非公开使用的版本。</p>
@@ -113,7 +113,7 @@
 <tr>
 <td data-name="
 
-画面">“我的画面”</td>
+画面">“角色画面”</td>
 <td data-name="看到的内容">应用里看到的角色和房间</td>
 <td data-name="用在哪里">OBS、虚拟摄像头、NDI®</td>
 </tr>
@@ -126,32 +126,32 @@
 </tr>
 </tbody>
 </table></div>
-<p>OBS、虚拟摄像头和 NDI® 的设置窗口里也可以选“直播画面”。直播画面在<a href="46-broadcast-studio.html">直播工作室</a>里布置。</p>
-<div class="callout note" role="note"><span class="callout-i" aria-label="说明"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>如果放了多台摄像机并用于直播，送出的是<a href="66-many-cameras.html">正在播出的摄像机</a>画面，而不是我的画面。</p>
+<p>OBS、虚拟摄像头和 NDI® 也可以送出直播画面。点按名称展开，在“发送的画面”里选“直播画面”。直播画面在<a href="46-broadcast-studio.html">直播工作室</a>里布置。</p>
+<div class="callout note" role="note"><span class="callout-i" aria-label="说明"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>如果放了多台摄像机并用于直播，“角色画面”送出的是<a href="66-many-cameras.html">正在播出的摄像机</a>看到的画面。</p>
 </div></div>
 <h2 id="picture">设置尺寸和画质</h2>
 <ol class="steps">
 <li>点按“输出”窗口里的“画质”。</li>
-<li>分别选择“我的画面”和“直播画面”的“分辨率”。两个画面是分开设置的。</li>
+<li>分别选择“角色画面”和“直播画面”的“分辨率”。两个画面是分开设置的。</li>
 <li>
 <p>选择“FPS”。不确定就保持 60。</p>
 <figure class="fig square"><a class="zoom" href="../assets/guide/g-092-zh.webp?v=8bd110dcd7" aria-label="查看大图: 画质卡片"><img src="../assets/guide/g-092-zh.webp?v=8bd110dcd7" width="340" height="386" alt="画质卡片" loading="lazy" decoding="async"></a></figure>
 </li>
 </ol>
+<p>“直接开播”的画质要<a href="45-go-live.html#quality">单独设置</a>。</p>
 <p>默认是 1080p。要送出比 1080p 更大的画面需要 <span class="badge badge-pro">Pro</span>，<span class="badge badge-basic">Basic</span> 的画面带水印。各版本能做什么，请看<a href="13-license.html#editions">版本与许可证</a>。</p>
 <h2 id="background">把背景设为透明</h2>
 <ol class="steps">
-<li>点按“输出”窗口里的“背景”。</li>
 <li>
-<p>选择“仅角色”。房间消失，只送出角色。</p>
+<p>在“输出”窗口最上方的“背景”里选择“仅角色”。房间消失，只送出角色。选一次，就会应用到所有去向。</p>
 <div class="pair"><figure class="fig"><span class="blank" style="aspect-ratio:16/9"><b>G-093</b><small>包含房间</small></span><figcaption>包含房间</figcaption></figure><figure class="fig"><span class="blank" style="aspect-ratio:16/9"><b>G-094</b><small>仅角色</small></span><figcaption>仅角色</figcaption></figure></div>
 </li>
 <li>
-<p>在“与角色一起保留”里打开想一起显示的内容，例如物体、图片、特效。</p>
+<p>想连物体、图片、特效一起显示，就点按下方的“移除背景”，在“与角色一起保留”里打开。</p>
 </li>
 </ol>
-<p>打开“在我的画面中显示房间”后，送出的画面是透明的，应用里仍能看到房间。要重新连房间一起送出，选“包含房间”。</p>
-<div class="callout warn" role="note"><span class="callout-i" aria-label="注意"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.2l8.8 15.3H3.2zM12 10.2v4.3M12 17v.1"/></svg></span><div><p>在这里修改，其他输出也会一起改变。如果只想在 Discord 屏幕共享和直接开播中去掉房间，请在<a href="46-broadcast-studio.html">直播工作室</a>里选中角色，把“背景”改成“仅角色”。</p>
+<p>在“移除背景”里打开“在我的画面中显示房间”后，送出的画面是透明的，应用里仍能看到房间。要重新连房间一起送出，选“包含房间”。</p>
+<div class="callout tip" role="note"><span class="callout-i" aria-label="提示"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.2 17.6h5.6M10 20.6h4M12 3.2a6.2 6.2 0 0 0-3.7 11.2c.6.5.9 1.2.9 2v1.2h5.6v-1.2c0-.8.3-1.5.9-2A6.2 6.2 0 0 0 12 3.2z"/></svg></span><div><p>在直播画面里加入游戏或显示器后，角色的房间会自动去掉。想在游戏上连房间一起显示，请在<a href="46-broadcast-studio.html">直播工作室</a>里选中角色，把“背景”改成“包含房间”。</p>
 </div></div>
 <h2 id="trouble">出问题时</h2>
 <ul>
@@ -166,7 +166,7 @@
   </main>
   <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#choose">送到哪里</a></li><li><a href="#what-is-sent">查看正在送出的画面</a></li><li><a href="#picture">设置尺寸和画质</a></li><li><a href="#background">把背景设为透明</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "7f148e2a2a"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "ca04ca36eb"}</script>
 <footer class="foot">
   <div class="foot-in">
     

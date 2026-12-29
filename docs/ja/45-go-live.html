@@ -50,32 +50,45 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="開く場所"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>出力<i>›</i>そのまま配信</span></p><h1 id="obsなしでそのまま配信する">OBSなしでそのまま配信する</h1></header>
-      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#start">配信を始める</a></li><li><a href="#many">複数の場所へ同時に配信する</a></li><li><a href="#quality">画質を調整する</a></li><li><a href="#delay">配信を遅らせて送る</a></li><li><a href="#replay">直前の場面を保存する</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>Avatar LiveからCHZZK、SOOP、Twitch、YouTube、Kickへ直接配信します。複数の場所へ同時に配信することもできます。</p>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#start">配信を始める</a></li><li class="sub"><a href="#edit-key">キーやサーバーのアドレスを変える</a></li><li><a href="#many">複数の場所へ同時に配信する</a></li><li><a href="#quality">画質を調整する</a></li><li><a href="#delay">配信を遅らせて送る</a></li><li><a href="#replay">直前の場面を保存する</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>Avatar LiveからCHZZK、SOOP、Twitch、YouTube、Kickへ直接配信します。複数の場所へ同時に配信することもできます。</p>
 <div class="callout note" role="note"><span class="callout-i" aria-label="参考"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>配信するには<span class="badge badge-pro">Pro</span>が必要です。<span class="badge badge-basic">Basic</span>は個人的で非公開の利用のためのエディションです。</p>
 </div></div>
 <h2 id="start">配信を始める</h2>
 <ol class="steps">
+<li>ホットバーで<img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 出力を開き、「そのまま配信」をクリックして開きます。</li>
 <li>
-<p>ホットバーで<img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 出力を開き、「そのまま配信」をクリックします。</p>
-<figure class="fig wide"><span class="blank" style="aspect-ratio:16/9"><b>G-106</b><small>そのまま配信の設定ウィンドウ</small></span></figure>
+<p>配信するプラットフォームのスイッチをオンにします。すぐ下に「ストリームキー」欄が表示されます。</p>
+<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-106</b><small>出力ウィンドウで開いたそのまま配信</small></span></figure>
 </li>
 <li>
-<p>左側で、配信する場所をオンにします。</p>
+<p>「CHZZK を開く…」のようにプラットフォーム名が書かれたボタンをクリックしてその設定画面を開き、ストリームキーをコピーします。</p>
 </li>
-<li>ストリームキーを取得するボタンをクリックして配信プラットフォームの設定画面を開き、ストリームキーをコピーします。</li>
-<li>「ストリームキー」欄に貼り付けて、「キーを確認」をクリックします。「このキーは使えます」と表示されれば完了です。この時点では配信は始まりません。</li>
-<li>「送る画面」をクリックして、<a href="46-broadcast-studio.html">配信スタジオ</a>で視聴者が見る画面を作ります。</li>
-<li>声も送るには、「マイクの音」をオンにします。</li>
-<li>「配信を開始」をクリックします。</li>
+<li>「ストリームキー」欄に貼り付けて、「保存」をクリックします。</li>
+<li>ゲームも見せるには、ウィンドウの下のほうの「ゲーム・モニターを追加」をクリックし、見せたいものをダブルクリックします。アバターの位置と大きさは、<a href="46-broadcast-studio.html">配信スタジオ</a>で変えます。</li>
+<li>声も送るには、「マイクの音」がオンになっているか確認します。</li>
+<li>「そのまま配信」のスイッチをオンにし、表示されるウィンドウで「配信を開始」をクリックします。</li>
 </ol>
 <div class="callout privacy" role="note"><span class="callout-i" aria-label="プライバシー"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>ストリームキーはパスワードと同じです。配信画面に映したり、他人に教えたりしないでください。</p>
 </div></div>
-<p>配信を終えるには、アプリの上にある配信の表示をクリックして、「配信を終了」をクリックします。</p>
+<p><a href="50-connect-channels.html#connect">配信ウィンドウでKickにログインしていれば</a>、「Kick から取得」をクリックするだけでキーが入ります。</p>
+<p>配信を終えるには、「そのまま配信」のスイッチをオフにして、「配信を終了」をクリックします。アプリの上にある配信の表示をクリックしても終了できます。</p>
+<h3 id="edit-key">キーやサーバーのアドレスを変える</h3>
+<ol class="steps">
+<li>「そのまま配信」を開き、変えたいプラットフォームの名前をクリックします。</li>
+<li>「詳細」を開き、「サーバー URL」や「ストリームキー」を変えます。</li>
+<li>「保存」をクリックします。保存かキャンセルをするまで、配信は始められません。</li>
+</ol>
+<p>保存したキーが使えるか先に確かめるには、「詳細」で「キーを確認」をクリックします。「このキーは使えます」と表示されれば大丈夫です。この時点では配信は始まりません。</p>
 <h2 id="many">複数の場所へ同時に配信する</h2>
-<p>左側で配信する場所を追加でオンにして、キーを入力します。一覧にない場所は「別のサーバー — RTMP」で追加し、配信先が指定する「サーバー URL」と「ストリームキー」を入力してください。</p>
+<p>配信するプラットフォームのスイッチを追加でオンにして、キーを入力します。一覧にない場所は、次のように追加します。</p>
+<ol class="steps">
+<li>「別のサーバー — RTMP」をクリックし、新しくできた行のスイッチをオンにします。</li>
+<li>「詳細」を開き、配信先が指定する「サーバー URL」を入力します。</li>
+<li>新しい行の下の「ストリームキー」欄にキーを入力し、「保存」をクリックします。</li>
+</ol>
 <p>送り先が増えるほど、インターネットのアップロード速度が必要になります。同時配信ができるかどうかは、プラットフォームごとに規約が異なるので、先に確認してください。</p>
 <h2 id="quality">画質を調整する</h2>
-<p>「画質」を開いて変更します。最初の値は1080p、60FPS、6000です。</p>
+<p>「そのまま配信」の「画質」を開いて変更します。最初の値は1080p、60FPS、6000です。</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -119,10 +132,10 @@
 <p>動画は<code>ビデオ\Avatar Live</code>フォルダーに保存されます。配信中にすぐ押せるようにするには、<a href="91-hotkeys.html">ショートカットキー</a>に「リプレイ保存」を設定しておいてください。</p>
 <h2 id="trouble">うまくいかないとき</h2>
 <ul>
-<li>「配信先がこのキーを受け付けません」: キーをもう一度コピーして入力します。プラットフォームでキーを作り直した場合は、新しいキーを入力してください。</li>
-<li>「配信先に接続できませんでした」: インターネット接続とサーバー URLを確認します。</li>
-<li>「配信を開始」が押せない: 左側で配信する場所を1つ以上オンにします。</li>
-<li>クリックしても始まらない: オンにした場所すべてにストリームキーがあるか確認します。</li>
+<li>「配信先がこのキーを受け付けません」「サーバーに拒否されました。ストリームキーを確認してください。」: キーをもう一度コピーして入力します。プラットフォームでキーを作り直した場合は、新しいキーを入力してください。</li>
+<li>「配信先に接続できませんでした」「サーバーに接続できませんでした。インターネットとサーバーアドレスを確認してください。」: インターネット接続とサーバー URLを確認します。</li>
+<li>スイッチをクリックしても設定が開くだけで、配信が始まらない: プラットフォームを1つ以上オンにしたか確認し、「キー未設定」と表示されているところにキーを入力します。</li>
+<li>変更を保存またはキャンセルするように表示される: 「詳細」で「保存」か「キャンセル」をクリックします。</li>
 <li>配信が途切れる: 「映像レート」を下げます。</li>
 </ul>
     </article>
@@ -130,9 +143,9 @@
     <nav class="pager" aria-label="目次"><a class="prev" href="44-discord-share.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Discordでゲームとアバターを見せる</span></a><a class="next" href="46-broadcast-studio.html"><small>次へ</small><span>配信画面を作る<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最終更新: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#start">配信を始める</a></li><li><a href="#many">複数の場所へ同時に配信する</a></li><li><a href="#quality">画質を調整する</a></li><li><a href="#delay">配信を遅らせて送る</a></li><li><a href="#replay">直前の場面を保存する</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#start">配信を始める</a></li><li class="sub"><a href="#edit-key">キーやサーバーのアドレスを変える</a></li><li><a href="#many">複数の場所へ同時に配信する</a></li><li><a href="#quality">画質を調整する</a></li><li><a href="#delay">配信を遅らせて送る</a></li><li><a href="#replay">直前の場面を保存する</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "7f148e2a2a"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "ca04ca36eb"}</script>
 <footer class="foot">
   <div class="foot-in">
     

@@ -54,16 +54,15 @@
 <h2 id="connect">连接</h2>
 <p>只需做一次。OBS 和 Avatar Live 要在同一台电脑上。</p>
 <ol class="steps">
+<li>在快捷栏打开 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，打开“OBS”的开关。从这时起开始送出画面。</li>
+<li>要叠在游戏上，就在窗口最上方的“背景”里选择“仅角色”。</li>
 <li>
-<p>在快捷栏打开 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，点按“OBS”。</p>
-<figure class="fig wide"><span class="blank" style="aspect-ratio:16/9"><b>G-095</b><small>OBS 设置窗口</small></span></figure>
+<p>点按“OBS”展开，再点按“设置方法”。</p>
+<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-095</b><small>在输出窗口里展开的 OBS</small></span></figure>
 </li>
 <li>
-<p>在最上方选择要送出的画面。要叠在游戏上，就选“仅角色”。</p>
+<p>点按“打开下载页面”，安装 OBS 用的 Spout2 插件，然后退出 OBS 再重新打开。如果显示“OBS 已有 Spout2”，说明已经装好了，直接跳过。</p>
 </li>
-<li>点按“打开下载页面”，安装 OBS 用的 Spout2 插件。如果显示“OBS 已有 Spout2”，说明已经装好了，直接跳过。</li>
-<li>退出 OBS 再重新打开。</li>
-<li>回到应用，点按“完成了”。从这时起开始送出画面。</li>
 <li>
 <p>在 OBS 的来源列表点按 <code>+</code>，选择 Spout2 Capture。</p>
 <figure class="fig wide"><span class="blank" style="aspect-ratio:16/9"><b>G-096</b><small>OBS 的添加来源列表</small></span></figure>
@@ -72,12 +71,12 @@
 <p>在发送端名称里选 Avatar Live。OBS 里就会出现角色。</p>
 </li>
 </ol>
-<p>以后只要打开“OBS”的圆圈开关即可。</p>
+<p>以后只要打开“OBS”的开关即可。</p>
 <h2 id="alpha">透明叠加</h2>
 <p>如果角色后面是黑色的，检查三处。</p>
 <ol class="steps">
-<li>看看送出的画面是不是“仅角色”。</li>
-<li>看看同一窗口下方的“发送透明度”是否打开。</li>
+<li>看看“输出”窗口最上方的“背景”是不是“仅角色”。</li>
+<li>点按“OBS”展开，看看“发送透明度”是否打开。</li>
 <li>在 OBS 里双击 Spout2 Capture，把合成方式（Composite mode）改为使用 Alpha 的方式。</li>
 </ol>
 <div class="pair"><figure class="fig"><span class="blank" style="aspect-ratio:16/9"><b>G-097</b><small>黑色背景</small></span><figcaption>黑色背景</figcaption></figure><figure class="fig"><span class="blank" style="aspect-ratio:16/9"><b>G-098</b><small>透明背景</small></span><figcaption>透明背景</figcaption></figure></div>
@@ -93,7 +92,7 @@
 <h2 id="trouble">出问题时</h2>
 <ul>
 <li>来源列表里没有 Spout2 Capture：安装插件后，完全退出 OBS 再打开。</li>
-<li>发送端名称里没有 Avatar Live：确认在应用里点按过“完成了”，并且“OBS”的圆圈开关是打开的。</li>
+<li>发送端名称里没有 Avatar Live：确认应用里“OBS”的开关是打开的。</li>
 <li>改过“发送端名称”后不显示了：在 OBS 里重新选择新名称。</li>
 </ul>
 <p>Spout2 的使用条款见 <a href="13-license.html#spout2">Spout2 声明</a>。</p>
@@ -104,7 +103,7 @@
   </main>
   <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#connect">连接</a></li><li><a href="#alpha">透明叠加</a></li><li><a href="#per-camera">分别送出各个摄像机 Pro</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "7f148e2a2a"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "ca04ca36eb"}</script>
 <footer class="foot">
   <div class="foot-in">
     

@@ -50,32 +50,45 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="Where to find it"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>Output<i>›</i>Go live</span></p><h1 id="go-live-without-obs">Go live without OBS</h1></header>
-      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#start">Start your stream</a></li><li><a href="#many">Stream to several places at once</a></li><li><a href="#quality">Set the quality</a></li><li><a href="#delay">Delay your stream</a></li><li><a href="#replay">Save what just happened</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Stream to CHZZK, SOOP, Twitch, YouTube, or Kick right from Avatar Live. You can also stream to several places at once.</p>
+      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#start">Start your stream</a></li><li class="sub"><a href="#edit-key">Change a key or server address</a></li><li><a href="#many">Stream to several places at once</a></li><li><a href="#quality">Set the quality</a></li><li><a href="#delay">Delay your stream</a></li><li><a href="#replay">Save what just happened</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Stream to CHZZK, SOOP, Twitch, YouTube, or Kick right from Avatar Live. You can also stream to several places at once.</p>
 <div class="callout note" role="note"><span class="callout-i" aria-label="Note"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>You need <span class="badge badge-pro">Pro</span> to stream. <span class="badge badge-basic">Basic</span> is the edition for personal, private use.</p>
 </div></div>
 <h2 id="start">Start your stream</h2>
 <ol class="steps">
+<li>Open <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> Output in the hotbar and click “Go live” to open its settings.</li>
 <li>
-<p>Open <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> Output in the hotbar and click “Go live”.</p>
-<figure class="fig wide"><span class="blank" style="aspect-ratio:16/9"><b>G-106</b><small>The Go live setup window</small></span></figure>
+<p>Turn on the switch for the platform you want to stream to. A “Stream key” field appears right below it.</p>
+<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-106</b><small>Go live opened in the Output window</small></span></figure>
 </li>
 <li>
-<p>On the left, turn on the place you want to stream to.</p>
+<p>Click the button with the platform's name, such as “Open CHZZK…”, to open that platform's settings page. Then copy your stream key.</p>
 </li>
-<li>Click the button for getting a stream key to open that platform's settings page, then copy your stream key.</li>
-<li>Paste it into the “Stream key” field and click “Check the key”. You're set when you see “The platform takes this key”. This doesn't start your stream.</li>
-<li>Click “Picture sent” and make the screen your viewers will see in the <a href="46-broadcast-studio.html">Broadcast studio</a>.</li>
-<li>To send your voice too, turn on “Microphone sound”.</li>
-<li>Click “Go live”.</li>
+<li>Paste it into the “Stream key” field and click “Save”.</li>
+<li>To show a game too, click “Add a game or monitor” near the bottom of the window and double-click what you want to show. Change the avatar's position and size in the <a href="46-broadcast-studio.html">Broadcast studio</a>.</li>
+<li>To send your voice too, check that “Microphone sound” is on.</li>
+<li>Turn on the switch for “Go live”, then click “Go live” in the window that appears.</li>
 </ol>
 <div class="callout privacy" role="note"><span class="callout-i" aria-label="Privacy"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>A stream key is like a password. Don't let it show on your stream or give it to anyone.</p>
 </div></div>
-<p>To end your stream, click the stream indicator at the top of the app and click “End stream”.</p>
+<p><a href="50-connect-channels.html#connect">If you're logged in to Kick in the Broadcast window</a>, just click “Get it from Kick” to fill in the key.</p>
+<p>To end your stream, turn off the switch for “Go live” and click “End stream”. You can also end it by clicking the stream indicator at the top of the app.</p>
+<h3 id="edit-key">Change a key or server address</h3>
+<ol class="steps">
+<li>Open “Go live” and click the name of the platform you want to change.</li>
+<li>Open “Advanced” and change the “Server URL” or “Stream key”.</li>
+<li>Click “Save”. You need to save or cancel your changes before you can go live.</li>
+</ol>
+<p>To check a saved key ahead of time, click “Check the key” under “Advanced”. You're set when you see “The platform takes this key”. This doesn't start your stream.</p>
 <h2 id="many">Stream to several places at once</h2>
-<p>Turn on more places on the left and enter their keys. To add a place that isn't in the list, use “Another server — RTMP” and enter the “Server URL” and “Stream key” that place gave you.</p>
+<p>Turn on the switch for each extra platform and enter its key. To add a place that isn't in the list:</p>
+<ol class="steps">
+<li>Click “Another server — RTMP” and turn on the switch on the new line.</li>
+<li>Open “Advanced” and enter the “Server URL” that place gave you.</li>
+<li>Enter the key in the “Stream key” field below the new line, and click “Save”.</li>
+</ol>
 <p>The more places you add, the more internet upload speed you need. Each platform has its own rules about streaming to several places, so check them first.</p>
 <h2 id="quality">Set the quality</h2>
-<p>Open “Quality” to change it. It starts at 1080p, 60 FPS, and 6000.</p>
+<p>Open “Quality” under “Go live” to change it. It starts at 1080p, 60 FPS, and 6000.</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -119,10 +132,10 @@
 <p>The video is saved in the <code>Videos\Avatar Live</code> folder. To save while you're streaming, set “Save replay” as a <a href="91-hotkeys.html">hotkey</a>.</p>
 <h2 id="trouble">If something goes wrong</h2>
 <ul>
-<li>“The platform does not take this key”: Copy the key again and paste it in. If you made a new key on the platform, enter the new one.</li>
-<li>“The platform could not be reached”: Check your internet connection and the server URL.</li>
-<li>You can't click “Go live”: Turn on at least one place on the left.</li>
-<li>You clicked it but the stream doesn't start: Check that every place you turned on has a stream key.</li>
+<li>“The platform does not take this key” or “The server refused it. Check the stream key.”: Copy the key again and paste it in. If you made a new key on the platform, enter the new one.</li>
+<li>“The platform could not be reached” or “Could not reach the server. Check the internet and the server address.”: Check your internet connection and the server URL.</li>
+<li>Turning on the switch only opens the settings and the stream doesn't start: Check that at least one platform is on, and enter a key where you see “Key needed”.</li>
+<li>You're asked to save or cancel your changes: Click “Save” or “Cancel” under “Advanced”.</li>
 <li>The stream keeps cutting out: Lower the “Video bitrate”.</li>
 </ul>
     </article>
@@ -130,9 +143,9 @@
     <nav class="pager" aria-label="Table of Contents"><a class="prev" href="44-discord-share.html"><small>Previous</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Show your game and avatar on Discord</span></a><a class="next" href="46-broadcast-studio.html"><small>Next</small><span>Design your stream screen<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">Last updated: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#start">Start your stream</a></li><li><a href="#many">Stream to several places at once</a></li><li><a href="#quality">Set the quality</a></li><li><a href="#delay">Delay your stream</a></li><li><a href="#replay">Save what just happened</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#start">Start your stream</a></li><li class="sub"><a href="#edit-key">Change a key or server address</a></li><li><a href="#many">Stream to several places at once</a></li><li><a href="#quality">Set the quality</a></li><li><a href="#delay">Delay your stream</a></li><li><a href="#replay">Save what just happened</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "7f148e2a2a"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "ca04ca36eb"}</script>
 <footer class="foot">
   <div class="foot-in">
     

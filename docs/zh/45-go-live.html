@@ -50,32 +50,45 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>输出<i>›</i>直接开播</span></p><h1 id="不用-obs-直接开播">不用 OBS 直接开播</h1></header>
-      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#start">开始直播</a></li><li><a href="#many">同时推到多个平台</a></li><li><a href="#quality">调整画质</a></li><li><a href="#delay">延迟播出</a></li><li><a href="#replay">保存刚刚的画面</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>在 Avatar Live 里直接向 CHZZK、SOOP、Twitch、YouTube、Kick 开播，也可以同时推到多个平台。</p>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#start">开始直播</a></li><li class="sub"><a href="#edit-key">更改推流码或服务器地址</a></li><li><a href="#many">同时推到多个平台</a></li><li><a href="#quality">调整画质</a></li><li><a href="#delay">延迟播出</a></li><li><a href="#replay">保存刚刚的画面</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>在 Avatar Live 里直接向 CHZZK、SOOP、Twitch、YouTube、Kick 开播，也可以同时推到多个平台。</p>
 <div class="callout note" role="note"><span class="callout-i" aria-label="说明"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.8"/><path d="M12 11v5.4M12 7.7v.1"/></svg></span><div><p>开播需要 <span class="badge badge-pro">Pro</span>。<span class="badge badge-basic">Basic</span> 是供个人、非公开使用的版本。</p>
 </div></div>
 <h2 id="start">开始直播</h2>
 <ol class="steps">
+<li>在快捷栏打开 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，点按“直接开播”展开。</li>
 <li>
-<p>在快捷栏打开 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，点按“直接开播”。</p>
-<figure class="fig wide"><span class="blank" style="aspect-ratio:16/9"><b>G-106</b><small>直接开播设置窗口</small></span></figure>
+<p>打开要开播的平台的开关。下面会出现“推流码”栏。</p>
+<figure class="fig tall"><span class="blank" style="aspect-ratio:3/4"><b>G-106</b><small>在输出窗口里展开的直接开播</small></span></figure>
 </li>
 <li>
-<p>在左侧打开要开播的平台。</p>
+<p>点按写着平台名称的按钮，例如“打开 CHZZK…”，打开该平台的设置页面，复制推流码。</p>
 </li>
-<li>点按获取推流码的按钮，打开该平台的设置页面，复制推流码。</li>
-<li>粘贴到“推流码”栏，点按“检查推流码”。显示“此密钥可用”就可以了。这时直播还没有开始。</li>
-<li>点按“发送的画面”，在<a href="46-broadcast-studio.html">直播工作室</a>里制作观众看到的画面。</li>
-<li>想把声音也送出去，就打开“麦克风声音”。</li>
-<li>点按“开始直播”。</li>
+<li>粘贴到“推流码”栏，点按“保存”。</li>
+<li>想把游戏也展示出来，就点按窗口下方的“添加游戏或显示器”，双击要展示的内容。角色的位置和大小在<a href="46-broadcast-studio.html">直播工作室</a>里更改。</li>
+<li>想把声音也送出去，确认“麦克风声音”是打开的。</li>
+<li>打开“直接开播”的开关，在弹出的窗口里点按“开始直播”。</li>
 </ol>
 <div class="callout privacy" role="note"><span class="callout-i" aria-label="隐私"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.4" width="14" height="10" rx="2.4"/><path d="M8.2 10.4V7.8a3.8 3.8 0 0 1 7.6 0v2.6"/></svg></span><div><p>推流码相当于密码。不要让它出现在直播画面里，也不要告诉别人。</p>
 </div></div>
-<p>要结束直播，点按应用顶部的直播提示，再点按“结束直播”。</p>
+<p><a href="50-connect-channels.html#connect">如果在直播窗口里登录了 Kick</a>，只要点按“从 Kick 获取”就会自动填好推流码。</p>
+<p>要结束直播，关闭“直接开播”的开关，再点按“结束直播”。点按应用顶部的直播提示也可以结束。</p>
+<h3 id="edit-key">更改推流码或服务器地址</h3>
+<ol class="steps">
+<li>展开“直接开播”，点按要更改的平台的名称。</li>
+<li>展开“高级”，更改“服务器地址”或“推流码”。</li>
+<li>点按“保存”。保存或取消之后才能开始直播。</li>
+</ol>
+<p>想提前确认保存的推流码能不能用，在“高级”里点按“检查推流码”。显示“此密钥可用”就可以了。这时直播还没有开始。</p>
 <h2 id="many">同时推到多个平台</h2>
-<p>在左侧再打开其他平台，并填入推流码即可。列表里没有的平台，用“其他服务器 — RTMP”添加，填入该平台给出的“服务器地址”和“推流码”。</p>
+<p>再打开其他平台的开关，并填入推流码即可。列表里没有的平台这样添加。</p>
+<ol class="steps">
+<li>点按“其他服务器 — RTMP”，打开新出现的那一行的开关。</li>
+<li>展开“高级”，填入该平台给出的“服务器地址”。</li>
+<li>在新的那一行下面的“推流码”栏填入推流码，点按“保存”。</li>
+</ol>
 <p>平台越多，需要的上传网速越高。能否同时推流，各平台规定不同，请先确认。</p>
 <h2 id="quality">调整画质</h2>
-<p>展开“画质”来修改。默认值是 1080p、60 FPS、6000。</p>
+<p>在“直接开播”里展开“画质”来修改。默认值是 1080p、60 FPS、6000。</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -119,10 +132,10 @@
 <p>视频保存在 <code>视频\Avatar Live</code> 文件夹里。想在直播中直接按键保存，就在<a href="91-hotkeys.html">快捷键</a>里设置“保存刚刚的片段”。</p>
 <h2 id="trouble">出问题时</h2>
 <ul>
-<li>“平台不接受此密钥”：重新复制推流码再填入。如果在平台上生成了新密钥，请填新的。</li>
-<li>“无法连接到平台”：检查网络和服务器地址。</li>
-<li>“开始直播”点不动：在左侧至少打开一个平台。</li>
-<li>点了却没有开始：确认每个打开的平台都填了推流码。</li>
+<li>“平台不接受此密钥”“服务器已拒绝。请检查推流码。”：重新复制推流码再填入。如果在平台上重新生成了推流码，请填新的。</li>
+<li>“无法连接到平台”“无法连接服务器。请检查网络和服务器地址。”：检查网络和服务器地址。</li>
+<li>点按开关后只展开了设置，直播没有开始：确认至少打开了一个平台，并在显示“需要推流码”的地方填入推流码。</li>
+<li>提示保存或取消更改：在“高级”里点按“保存”或“取消”。</li>
 <li>直播断断续续：降低“视频码率”。</li>
 </ul>
     </article>
@@ -130,9 +143,9 @@
     <nav class="pager" aria-label="目录"><a class="prev" href="44-discord-share.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>在 Discord 上展示游戏和角色</span></a><a class="next" href="46-broadcast-studio.html"><small>下一页</small><span>布置直播画面<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最后更新: 2026-12-29</p>
   </main>
-  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#start">开始直播</a></li><li><a href="#many">同时推到多个平台</a></li><li><a href="#quality">调整画质</a></li><li><a href="#delay">延迟播出</a></li><li><a href="#replay">保存刚刚的画面</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#start">开始直播</a></li><li class="sub"><a href="#edit-key">更改推流码或服务器地址</a></li><li><a href="#many">同时推到多个平台</a></li><li><a href="#quality">调整画质</a></li><li><a href="#delay">延迟播出</a></li><li><a href="#replay">保存刚刚的画面</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "7f148e2a2a"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "ca04ca36eb"}</script>
 <footer class="foot">
   <div class="foot-in">
     
