@@ -1,6 +1,7 @@
 {
   "01-getting-started": {
     "anchors": {
+      "getting-started": "01-getting-started",
       "installing-and-running": "02-install#install",
       "export-avatar": "02-avatar-exporter",
       "install-the-exporter": "02-avatar-exporter#install",
@@ -29,6 +30,7 @@
   },
   "05-avatar-menu": {
     "anchors": {
+      "avatar-menu": "05-avatar-menu",
       "changing-outfits-and-expressions": "05-avatar-menu#menu",
       "quick-access-to-frequent-items": "05-avatar-menu#pin",
       "poses-and-tracking-pro": "05-avatar-menu#poses",
@@ -45,6 +47,7 @@
   "06-devices": {
     "to": "30-webcam",
     "anchors": {
+      "devices": "30-webcam",
       "camera-and-microphone": "30-webcam#connect",
       "advanced-tracking-quality-and-webcam-sharing": "30-webcam#quality",
       "tracking": "30-webcam#sources",
@@ -61,6 +64,7 @@
   "07-motion": {
     "to": "36-tune-body",
     "anchors": {
+      "motion": "36-tune-body",
       "face": "35-tune-face",
       "automatic-face-setup": "35-tune-face#auto",
       "face-adjustment": "35-tune-face#adjust",
@@ -79,6 +83,7 @@
   "08-scene": {
     "to": "60-scenes",
     "anchors": {
+      "studio": "60-scenes",
       "scene": "60-scenes",
       "avatar-placement": "60-scenes#avatar-place",
       "multiple-avatars-pro": "68-several-avatars#add",
@@ -134,6 +139,7 @@
   "09-broadcast": {
     "to": "50-connect-channels",
     "anchors": {
+      "broadcast": "50-connect-channels",
       "connections": "50-connect-channels#connect",
       "connecting-twitch-chzzk-and-soop": "50-connect-channels#connect",
       "connecting-discord": "51-discord-friends",
@@ -177,6 +183,7 @@
   },
   "09-output": {
     "anchors": {
+      "output": "09-output",
       "which-method-should-you-use": "09-output#choose",
       "stream": "09-output",
       "output-image": "09-output#picture",
@@ -192,6 +199,7 @@
   },
   "10-settings": {
     "anchors": {
+      "settings": "10-settings",
       "general": "10-settings",
       "language-and-ui-scale": "10-settings#language",
       "hotkeys": "91-hotkeys#hotkeys",
@@ -207,6 +215,7 @@
   },
   "12-troubleshooting": {
     "anchors": {
+      "troubleshooting": "12-troubleshooting",
       "startup-and-avatars": "12-troubleshooting#start",
       "face-and-hands": "12-troubleshooting#tracking",
       "obs-and-video-output": "12-troubleshooting#output",

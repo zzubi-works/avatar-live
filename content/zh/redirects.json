@@ -1,6 +1,7 @@
 {
   "01-getting-started": {
     "anchors": {
+      "开始使用": "01-getting-started",
       "安装与运行": "02-install#install",
       "导出角色": "02-avatar-exporter",
       "安装-exporter": "02-avatar-exporter#install",
@@ -29,6 +30,7 @@
   },
   "05-avatar-menu": {
     "anchors": {
+      "角色菜单": "05-avatar-menu",
       "切换服装与表情": "05-avatar-menu#menu",
       "快速调用常用项目": "05-avatar-menu#pin",
       "姿势与追踪-pro": "05-avatar-menu#poses",
@@ -45,6 +47,7 @@
   "06-devices": {
     "to": "30-webcam",
     "anchors": {
+      "设备": "30-webcam",
       "摄像头--麦克风": "30-webcam#connect",
       "追踪质量高级设置与摄像头共享": "30-webcam#quality",
       "追踪": "30-webcam#sources",
@@ -61,6 +64,7 @@
   "07-motion": {
     "to": "36-tune-body",
     "anchors": {
+      "动作": "36-tune-body",
       "面部": "35-tune-face",
       "自动面部设置": "35-tune-face#auto",
       "面部调整": "35-tune-face#adjust",
@@ -79,6 +83,7 @@
   "08-scene": {
     "to": "60-scenes",
     "anchors": {
+      "演播室": "60-scenes",
       "场景": "60-scenes",
       "角色布局": "60-scenes#avatar-place",
       "多个角色-pro": "68-several-avatars#add",
@@ -134,6 +139,7 @@
   "09-broadcast": {
     "to": "50-connect-channels",
     "anchors": {
+      "直播": "50-connect-channels",
       "连接": "50-connect-channels#connect",
       "连接-twitch--chzzk--soop": "50-connect-channels#connect",
       "连接-discord": "51-discord-friends",
@@ -177,6 +183,7 @@
   },
   "09-output": {
     "anchors": {
+      "输出": "09-output",
       "该使用哪种方式": "09-output#choose",
       "推流输出": "09-output",
       "输出画面": "09-output#picture",
@@ -192,6 +199,7 @@
   },
   "10-settings": {
     "anchors": {
+      "设置": "10-settings",
       "常规": "10-settings",
       "语言与界面大小": "10-settings#language",
       "快捷键": "91-hotkeys#hotkeys",
@@ -209,6 +217,7 @@
   },
   "12-troubleshooting": {
     "anchors": {
+      "问题排查": "12-troubleshooting",
       "启动与角色": "12-troubleshooting#start",
       "面部与手部": "12-troubleshooting#tracking",
       "obs-与画面输出": "12-troubleshooting#output",

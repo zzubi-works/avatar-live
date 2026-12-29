@@ -1,6 +1,7 @@
 {
   "01-getting-started": {
     "anchors": {
+      "はじめに": "01-getting-started",
       "インストールして起動する": "02-install#install",
       "アバターをエクスポート": "02-avatar-exporter",
       "exporter-のインストール": "02-avatar-exporter#install",
@@ -29,6 +30,7 @@
   },
   "05-avatar-menu": {
     "anchors": {
+      "アバターメニュー": "05-avatar-menu",
       "衣装と表情を変える": "05-avatar-menu#menu",
       "よく使う項目をすぐ呼び出す": "05-avatar-menu#pin",
       "ポーズとトラッキング-pro": "05-avatar-menu#poses",
@@ -45,6 +47,7 @@
   "06-devices": {
     "to": "30-webcam",
     "anchors": {
+      "デバイス": "30-webcam",
       "カメラマイク": "30-webcam#connect",
       "トラッキング品質の詳細と-web-カメラ共有": "30-webcam#quality",
       "トラッキング": "30-webcam#sources",
@@ -61,6 +64,7 @@
   "07-motion": {
     "to": "36-tune-body",
     "anchors": {
+      "動き": "36-tune-body",
       "顔": "35-tune-face",
       "顔を自動設定": "35-tune-face#auto",
       "顔の調整": "35-tune-face#adjust",
@@ -79,6 +83,7 @@
   "08-scene": {
     "to": "60-scenes",
     "anchors": {
+      "スタジオ": "60-scenes",
       "シーン": "60-scenes",
       "アバター配置": "60-scenes#avatar-place",
       "複数アバター-pro": "68-several-avatars#add",
@@ -134,6 +139,7 @@
   "09-broadcast": {
     "to": "50-connect-channels",
     "anchors": {
+      "配信": "50-connect-channels",
       "接続": "50-connect-channels#connect",
       "twitchchzzksoop-の接続": "50-connect-channels#connect",
       "discord-接続": "51-discord-friends",
@@ -177,6 +183,7 @@
   },
   "09-output": {
     "anchors": {
+      "出力": "09-output",
       "どの方法を使えばよいですか": "09-output#choose",
       "配信出力": "09-output",
       "出力映像": "09-output#picture",
@@ -192,6 +199,7 @@
   },
   "10-settings": {
     "anchors": {
+      "設定": "10-settings",
       "一般": "10-settings",
       "言語と画面サイズ": "10-settings#language",
       "ショートカット": "91-hotkeys#hotkeys",
@@ -209,6 +217,7 @@
   },
   "12-troubleshooting": {
     "anchors": {
+      "問題解決": "12-troubleshooting",
       "起動とアバター": "12-troubleshooting#start",
       "顔と手": "12-troubleshooting#tracking",
       "obsと映像出力": "12-troubleshooting#output",
