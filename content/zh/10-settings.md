@@ -13,7 +13,7 @@ related: 04-main-window, 91-hotkeys, 92-performance
 1. 在快捷栏打开 {icon:Settings} 设置。
 2. 在“语言”里选择，马上生效。
 
-有韩语、English、日语、简体中文、繁体中文。
+可以选择 한국어、English、日本語、简体中文、繁體中文。
 
 ## 颜色与大小 {#theme}
 
