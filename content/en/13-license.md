@@ -1,8 +1,13 @@
-# Editions and Licenses
+---
+icon: License
+keywords: price Basic Pro upgrade activation order number PC transfer copyright commercial use streaming NDI Spout2 open source
+related: 02-install, 08-rooms, 93-updates-and-backup
+---
+# Editions and licenses
 
 Usage rights for Avatar Live itself, third-party tools, and your avatars or props are governed separately.
 
-## Editions
+## Editions {#editions}
 
 | Feature | Basic | Pro |
 |---|---|---|
@@ -16,6 +21,7 @@ Usage rights for Avatar Live itself, third-party tools, and your avatars or prop
 | Watermark | Shown | None |
 | Held controller poses (9 controller types) | — | Supported |
 | Posing, Pose library, Motion Sequencer, Motion Player | — | Supported |
+| Dressing, colors, body shape (beta) | — | Supported |
 | Objects and extra screen-share sources (including images and text) | — | Supported |
 | Multiple avatars and Studio cameras | — | Supported |
 | Remote sessions, MP4 recording, Capture shared screen | — | Supported |
@@ -29,18 +35,18 @@ Prices and sales terms follow the BOOTH product page.
 
 OBS and camera output include Spout2, NDI, and Virtual camera. Basic screen effects refer to Post-processing; additional screen effects refer to Post effect and Ambient occlusion. MCP can be connected on Basic as well, though Pro-only capabilities (such as editing node graphs or Pro lighting) require Pro.
 
-## Activation and Upgrades
+## Activation and upgrades {#activation}
 
 - Each license is for one user on one PC.
 - An internet connection is required for activation and license verification.
 - Self-service transfer to another PC is available once; additional transfers are reviewed upon request.
-- Basic → Pro: After buying the upgrade, enter the code under Settings → License → Enter another code.
-- Buying during a trial: Enter your license code under Settings → License → Enter another code.
+- Basic → Pro: After buying the upgrade, enter the code under Settings › License › Enter another code.
+- Buying during a trial: Enter your license code under Settings › License › Enter another code.
 - DLC room packs: Enter your BOOTH order number in the same Enter another code field. Your license stays unchanged and that PC gains download access to the room pack. Transfer to another PC is available once.
 
 Redistributing, renting, sharing, modifying, or circumventing protection on the software or license codes is prohibited. See the [Terms of Use](legal-terms.md) for full details.
 
-## NDI
+## NDI {#ndi}
 
 NDI® is a registered trademark of Vizrt NDI AB. [Official NDI website](https://ndi.video/)
 
@@ -51,9 +57,9 @@ An external technology used to transmit video over a network.
 - [NDI Tools](https://ndi.video/tools/) is downloaded separately and is not bundled with Avatar Live.
 - [DistroAV](https://github.com/DistroAV/DistroAV) for OBS is an independent project governed by its own license.
 
-[NDI SDK licensing terms](https://docs.ndi.video/all/developing-with-ndi/sdk/licensing) · [How to connect NDI](09-output.md#ndi)
+[NDI SDK licensing terms](https://docs.ndi.video/all/developing-with-ndi/sdk/licensing) · [How to connect NDI](42-another-pc.md)
 
-## Spout2
+## Spout2 {#spout2}
 
 An external technology for sharing video frames between applications on the same Windows PC.
 
@@ -61,18 +67,18 @@ An external technology for sharing video frames between applications on the same
 - The [OBS Spout2 Capture plugin](https://github.com/Off-World-Live/obs-spout2-plugin) is installed separately and is governed by the GPL v2 license.
 - Purchasing Avatar Live does not transfer copyrights or separate rights to the OBS plugin.
 
-[How to connect Spout2](09-output.md#spout2)
+[How to connect Spout2](41-obs.md)
 
-## VB-CABLE
+## VB-CABLE {#vb-cable}
 
 A separate virtual audio driver developed by [VB-Audio Software](https://vb-audio.com/Cable/).
 
 - VB-CABLE is donationware; usage, distribution, and licensing terms are set by VB-Audio.
-- The in-app install button runs VB-Audio's original driver installer — it is not a driver developed by Avatar Live.
+- The in-app install button runs VB-Audio's original driver installer. It is not a driver developed by Avatar Live.
 - Check the [VB-Audio official licensing page](https://vb-audio.com/Services/licensing.htm) for licensing and donation terms.
 - Purchasing Avatar Live or upgrading to Pro does not include a separate license for VB-CABLE.
 
-## Avatars and Props
+## Avatars and props {#avatars}
 
 Rights to avatars, outfits, textures, shaders, poses, and 3D props belong to their respective original creators.
 
@@ -89,25 +95,25 @@ Always check each original creator's rights and license terms before using avata
 
 Purchasing or using Avatar Live does not substitute for permission to use third-party content. Avatar Live and its developers accept no liability for copyright infringement or disputes arising from your use, modification, transmission, or distribution of content.
 
-## NiloToon Compatible Shader (Independent MIT Open-Source Based Implementation)
+## NiloToon compatible shader (independent implementation based on MIT open source) {#nilotoon}
 
 Avatar Live does not bundle or redistribute the commercial NiloToon Pro asset. To render NiloToon-style avatars in URP without requiring a separate paid shader license, Avatar Live includes an independent compatible shader forked and adapted from the MIT-licensed [UnityURPToonLitShaderExample](https://github.com/ColinLeung-NiloCat/UnityURPToonLitShaderExample) open-source example.
 
 - Rendering appearance, special parameters, and features may differ from commercial NiloToon Pro or original applications, and Avatar Live is not officially affiliated with or endorsed by the original author.
-- Avatar Live plans to replace this compatibility shader with its own original shader, **BobbyToon**, in a future release.
-- Compatibility with `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` formats and PotaToon URP passes is an independent implementation for interoperability. All trademarks and product names belong to their respective owners, and some shaders, physics, or components may differ from the original applications.
+- Avatar Live plans to replace this compatibility shader with its own original shader, BobbyToon, in a future release.
+- Compatibility with `.meligo`, `.vsfavatar`, `.warudo`, `.vrm`, `.glb`/`.gltf` formats and PotaToon is an independent implementation for interoperability. All trademarks and product names belong to their respective owners, and some shaders, physics, or components may differ from the original applications.
 - Attribution: `Copyright (c) 2020 ColinLeung-NiloCat` (MIT License). See `THIRD_PARTY_NOTICES.md` bundled with the app for the full license text.
 
-## Open Source and Independence
+## Open source and independence {#open-source}
 
 Included open-source components remain subject to their respective licenses; refer to the notices bundled with Avatar Live and Avatar Exporter.
 
 Avatar Live and Avatar Exporter are independent products of Curious Bobby Co. They do not distribute VRChat SDK, NDMF, Modular Avatar, or VRCFury, are not official or endorsed products of those developers, and do not connect to VRChat accounts or servers.
 
-## Experimental Features
+## Experimental features {#experimental}
 
-Features marked experimental in the app may behave differently depending on your hardware and environment. Review hardware requirements and [Supported Scope](12-troubleshooting.md#supported-scope) before purchasing.
+Features marked experimental in the app may behave differently depending on your hardware and environment. Review hardware requirements and [Supported Scope](12-troubleshooting.md#support) before purchasing.
 
-## Related Documents
+## Related documents {#documents}
 
 [Terms of Use](legal-terms.md) · [Privacy Policy](legal-privacy.md) · [Refund Policy](legal-refund.md) · [Seller Information](legal-seller.md)

@@ -1,136 +1,78 @@
-# Output
+---
+where: Output
+icon: Output
+keywords: OBS send streaming Discord Zoom capture resolution transparent background chroma key watermark
+related: 41-obs, 44-discord-share, 45-go-live
+---
+# Choose where to send your avatar
 
-Send your avatar feed to OBS, Discord, Zoom, or VRChat, or set up Screen share.
+Send your avatar to places like OBS, Discord, or CHZZK. Here you choose where it goes and set the quality and background.
 
-## Which Method Should You Use?
+## Where do you want to send it? {#choose}
 
-| What you want to do | Feature to use |
+Click {icon:Output} Output in the hotbar to see “Send to”. Choose what fits what you want to do.
+
+| What you want to do | What to choose |
 |---|---|
-| Add a transparent avatar to OBS on this PC | Spout2 |
-| Send video to another PC over the network | NDI® |
-| Use your avatar as a camera in video calls | Virtual camera |
-| Send avatar arms and expressions to VRChat | VRChat OSC |
-| Share a game and your avatar together | Screen share |
-| Stream with a friend's avatar in one scene | [Remote Collaboration](09-broadcast.md#remote-collaboration) (Broadcast → Connections) |
-| Save photos or MP4 recordings | [Photo & Recording](08-scene.md#photo--recording) (Studio → Photo & Recording) |
+| Put your avatar in your OBS screen | [“Broadcast program”](41-obs.md) |
+| Stream to CHZZK, SOOP, YouTube, Twitch, or Kick without OBS | [“Go live”](45-go-live.md) |
+| Show your game and avatar together to Discord friends | [“Discord screen share”](44-discord-share.md) |
+| Use it as a camera in Discord or Zoom | [“Virtual camera”](43-virtual-camera.md) |
+| Send the picture to another PC | [“NDI®”](42-another-pc.md) |
+| Keep your stream screen as a video | [“Broadcast recording”](81-record.md) {pro} |
 
-NDI® is a registered trademark of Vizrt NDI AB. [Official NDI website](https://ndi.video/)
+![Send to in the Output window](img/g-090.png#3x4)
 
-## Stream
+- Click a name to open a setup window that takes you through it step by step.
+- Once a place is set up, turn it on and off with the circle on its left.
+- You can turn on more than one at a time.
 
-### Output Image
+To move your VRChat avatar along with this one, use [“Movement only”](47-send-motion.md) near the bottom of the same window.
 
-![Output resolution and frame-rate settings](img/guide-output-image.png)
+> ℹ️ You need {pro} to stream or publish videos. {basic} is the edition for personal, private use.
 
-| Setting | What it changes |
-|---|---|
-| Resolution | Pick from 720p, 1080p, 1440p, 4K, vertical, 21:9, or a custom size. Higher resolutions look sharper but demand more GPU power. |
-| FPS | Controls the app's rendering frame rate. Spout2 and NDI output at this FPS; Virtual camera is fixed at 30fps; Screen share sets its own FPS on the Screen share tab. |
-| Output target | Chooses whether to send your workspace Scene view or a specific studio camera. |
+## See what's being sent {#what-is-sent}
 
-Basic outputs up to 1080p with a watermark; Pro outputs up to 4K with no watermark.
+While your picture is being sent somewhere, a red dot and the name of the place appear at the top of the app. Click it to see the outgoing picture. You can click “Stop” for each place.
 
-### Spout2
+![The window opened from the indicator at the top](img/g-091.png)
 
-Sends video directly from Avatar Live to OBS on the same Windows PC.
+There are two kinds of outgoing picture.
 
-![Spout2 Capture settings](img/guide-spout.png)
+| Picture | What it shows | Used by |
+|---|---|---|
+| “My view” | The avatar and room you see in the app | Broadcast program, Virtual camera, NDI® |
+| “Broadcast picture” | Your avatar, text, and pictures placed over a game | Discord screen share, Go live, Broadcast recording |
 
-1. Close OBS and install the [OBS Spout2 plugin](https://github.com/Off-World-Live/obs-spout2-plugin/releases).
-2. Reopen OBS.
-3. In Avatar Live, enable Output → Stream → Spout2 Capture.
-4. In OBS, open Sources → `+` → Spout2 Capture and pick Avatar Live.
-5. For a transparent background, set Studio → Background → Transparent, and enable Composite with alpha in OBS.
+You can also choose “Broadcast picture” in the setup windows for Broadcast program, Virtual camera, and NDI®. Design it in the [Broadcast studio](46-broadcast-studio.md).
 
-| Control | What it does |
-|---|---|
-| Spout2 switch | Starts or stops Spout2 output. |
-| Sender name | Sets the source name shown in OBS. |
-| Send transparency | Includes background alpha transparency in the feed. |
+> ℹ️ If you've placed several cameras and use them on your stream, the picture from the [camera on air](66-many-cameras.md) is sent instead of My view.
 
-Licensing terms for Spout2 and the OBS plugin are listed in the [Spout2 Notice](13-license.md#spout2).
+## Set the size and quality {#picture}
 
-### NDI
+1. In the “Output” window, open “Quality”.
+2. Choose the “Resolution” for “My view” and for “Broadcast picture”. You set each one separately.
+3. Choose the “FPS”. If you're not sure, leave it at 60.
 
-Streams video over your network to OBS or another app on a second PC. Supported on both Basic and Pro.
+    ![The Quality card](img/g-092.png#3x4)
 
-![NDI output settings](img/guide-ndi.png)
+It starts at 1080p. You need {pro} to send larger than 1080p, and the {basic} picture has a watermark. See [Editions and licenses](13-license.md#editions) for what each edition can do.
 
-1. Close OBS on the receiving PC.
-2. Install [DistroAV](https://github.com/DistroAV/DistroAV/releases) and the matching NDI Runtime version it requires.
-3. In Avatar Live, turn on Output → Stream → NDI®.
-4. On the receiving PC's OBS, open Sources → `+` → NDI Source and choose Avatar Live.
+## Make the background transparent {#background}
 
-To preview without OBS, use [Studio Monitor from NDI Tools](https://ndi.video/tools/). Both PCs must be able to reach each other on the network.
+1. In the “Output” window, open “Background”.
+2. Choose “Avatar only”. The room disappears and only the avatar is sent.
 
-Review license terms for NDI Runtime, NDI Tools, and DistroAV in the [NDI Notice](13-license.md#ndi).
+    ![With the room](img/g-093.png) ![Avatar only](img/g-094.png)
 
-### Virtual Camera
+3. Under “Keep with the avatar”, turn on what you still want to show, such as objects, pictures, and effects.
 
-Exposes your avatar as a standard webcam inside apps such as Discord and Zoom.
+Turn on “Show the room in My view” to send a transparent picture while you still see the room in the app. To send the room again, choose “With the room”.
 
-![Virtual camera installation and output controls](img/guide-virtual-camera.png)
+> ⚠️ A change here also changes your other outputs. To leave out the room only in Discord screen share and Go live, select the avatar in the [Broadcast studio](46-broadcast-studio.md) and change “Background” to “Avatar only”.
 
-1. Click Install the virtual camera… to register the device (requires Windows administrator approval).
-2. Turn on the Virtual camera switch.
-3. Choose Avatar Live Camera from the camera list in your call app.
+## If something goes wrong {#trouble}
 
-Virtual camera outputs steadily at up to 1920×1080, 30fps, without background transparency. If you moved the app folder or your folder path contains non-ASCII characters and apps cannot open the camera, click Register again as 'Avatar Live Camera'… on the card once, then completely quit the receiving app from the system tray and reopen it.
-
-### VRChat OSC
-
-Send the selected avatar's arms, upper body, and facial expressions to VRChat from Output → Stream → External output. Supported on both Basic and Pro.
-
-![VRChat OSC and VMC output settings in External output](img/guide-vrchat-osc.png)
-
-1. Turn on the VRChat OSC switch under Output → Stream → External output.
-2. Confirm the address (`127.0.0.1`) and port (`9000`).
-3. Enable OSC inside VRChat to receive motion from Avatar Live.
-
-| Option | What it does |
-|---|---|
-| Use with VRChat Selfie Expression | When on, reveals Upper body, head and pelvis so Avatar Live works alongside VRChat Selfie Expression. When off, choose Arms and wrists and Packed arms, head and fingers. |
-| Face expressions | Sends your avatar's facial expression parameters. |
-| VRCFaceTracking (FT/v2) | Sends face parameters in VRCFaceTracking (FT/v2) format. |
-| Fast updates (60 Hz) | Sends updates at 60 Hz when on, or 30 Hz when off. |
-
-VRChat listens on port 9000. If Avatar Live's OSC input or [VRCFT face input](06-devices.md#vr-headset-face-tracking-vrcft) is using port 9000, turn it off or change its input port to 9002. In the same External output card, you can also enable VMC output (default port 39540) to send bones and blendshapes to other apps.
-
-## Screen Share
-
-Overlay your avatar, images, and text on top of a game or window to share in Discord and other apps. HDR displays are automatically tone-mapped to SDR brightness.
-
-![Share status, sources, audio, and layout presets in Screen share](img/guide-share.png)
-
-1. Open Output → Screen share.
-2. Under Share status, pick your resolution, FPS (30 or 60), and the game or display to capture.
-3. Arrange your avatar and sources under Sources and layout, then turn on the share switch.
-4. In Discord's Screen Share → Applications tab, select Avatar Live Share Output.
-
-### Layout Editor Workspace and Presets
-
-Click the expand button at the top right of the Sources and layout preview (Edit the layout in a large view) to open the full Share layout workspace for sources, audio, precise placement, and layout presets.
-
-![Share layout editor workspace](img/guide-share-workspace.png)
-
-| Feature | What it does |
-|---|---|
-| Sources · Add source (Pro) | Drag the base screen, avatar, and extra sources (windows, displays, Image…, Text — up to 8 total) within one list to change layer order. Higher items appear in front. |
-| Lock / Unlock | Click a row's lock icon or right-click and choose Lock so you do not accidentally drag or resize it in the preview. You can still adjust locked sources via numeric fields and alignment buttons. |
-| Precise placement | In the large editor, set an Anchor point (3×3 grid) and enter exact `X`, `Y`, `W`, and `H` coordinates in output pixels. |
-| Layout presets | Click `+ New preset` to save and recall avatar/source layouts and lock states in one click. Enable Include capture sources to save the source list as well. |
-| Audio · Avatar Live sound | Mix game, desktop, or selected app audio together with Avatar Live sound (throws, liquid splashes, sound nodes, etc.) and adjust volume from 0% to 200%. |
-
-To record the shared screen as an MP4 or capture it as a PNG, use Broadcast recording and Capture shared screen (Pro) under [Studio › Photo & Recording](08-scene.md#photo--recording).
-
-### If Shared Audio Does Not Play
-
-Shared audio cannot reach Discord if a virtual audio device is set as Windows' default playback or default communication device. When this happens, Avatar Live alerts you upon starting Screen share and displays the conflicting device name along with an Open Sound settings… button at the top of Output → Screen share. In Windows Sound settings, right-click your everyday headphones or speakers and set them as both Default Device and Default Communication Device.
-
-If you see a prompt that no virtual audio device is installed, click Install virtual audio driver to install VB-Audio's VB-CABLE. VB-CABLE is third-party donationware; see the [VB-CABLE Notice](13-license.md#vb-cable) for licensing terms.
-
-## Troubleshooting
-
-- [Source missing in OBS or output looks black](12-troubleshooting.md#obs-and-video-output)
-- [Shared game screen is black or has no audio](12-troubleshooting.md#screen-share)
-- [Cannot connect to a remote collaboration session](09-broadcast.md#troubleshooting-connections)
+- If the indicator at the top says “Check”, click it. It shows what's wrong and gives you a button to start again.
+- If the picture stutters, lower the “Resolution” by one step.
+- If that doesn't help, see [Stream and recording problems](12-troubleshooting.md#output).
