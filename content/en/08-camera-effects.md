@@ -26,7 +26,7 @@ Hold “Original” at the top of the window to see how it looked before, or cli
 
 ## Adjust brightness and color {#grading}
 
-Use the sliders under “Adjust” to set brightness, contrast, saturation, and color temperature. You add color files (LUTs) here too, and you can use `.cube` files. Click “More” for finer settings such as color wheels.
+Use the sliders under “Adjust” to set brightness, contrast, saturation, and color temperature. With {pro}, you can also add a color file (LUT, `.cube`) and click “More” to change finer settings such as color wheels.
 
 ## Add effects {#add}
 

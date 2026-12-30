@@ -60,7 +60,7 @@ In the same place, raise “Wait” so that looking away for a moment doesn't sw
 
 ## Change expressions with hand gestures {#gestures}
 
-Under “Hand gestures”, choose a shape for your left and right hands to show the expression set on your avatar. Turn on “Gestures from webcam hands” to change it by making a fist or a peace sign in front of the camera.
+Under “Hand gestures”, choose a shape for your left and right hands to show the expression set on your avatar. Turn on “Gestures from webcam hands” to change it by making a fist or a peace sign in front of the camera. A shape you chose yourself comes first. Choose “Neutral” to follow your hands on camera again.
 
 ## Go back to the start {#reset}
 

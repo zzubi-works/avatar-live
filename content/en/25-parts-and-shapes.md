@@ -42,7 +42,7 @@ Make the head bigger or give your avatar cute proportions.
 
 To make your own shape, click “New shape”, turn on “Edit points in the view”, and drag the points. Right-click a point to send only that point back to where it started.
 
-> ⚠️ After you make a shape, don't change “Detail”. Your shape turns back into the starting shape. To be safe, make a copy with “Export” first.
+> ⚠️ If your shape can't stay as it is when you change “Detail”, the app asks “Change the detail?”. If you click “Change”, the shape may change or disappear, and you can't undo it. To be safe, make a copy with “Export” first.
 
 ## If something goes wrong {#trouble}
 

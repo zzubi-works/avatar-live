@@ -28,7 +28,7 @@ Put furniture and text in the room, and show your game screen or chat. You can a
 ## Move an object {#move}
 
 1. Double-click the object on screen.
-2. Drag the arrows to move it, and drag the rings to turn it.
+2. Drag the arrows to move it. To turn it, choose “Rotate” in the tools on the camera bar and drag the rings.
 
     ![Moving an object](video/g-169.mp4)
 
@@ -49,7 +49,7 @@ To have it appear with that avatar in other scenes too, change “Belongs to” 
 - “Hand pose”: Choose the shape of the hand holding the thing.
 - “Eat or drink”: Food gets smaller bit by bit when brought to the mouth, and reappears when you take it away.
 - “Follow softly”: The thing follows a little behind and sways.
-- “Face the camera”: Text or a picture keeps facing front even when your avatar turns.
+- “Face the camera”: A picture or object keeps facing front even when your avatar turns. Text always faces front, even with this off.
 
 ## Show a screen {#screen}
 
@@ -71,7 +71,7 @@ Under “Look”, you can curve the screen or round its corners. If the video ha
 ## If something goes wrong {#trouble}
 
 - One click doesn't select it: Double-click it, or choose it in the list.
-- The object is buried inside your avatar: Pull it forward with the arrows, or turn on the switch that always shows it in front.
+- The object is buried inside your avatar: Pull it forward with the arrows. For text and screens, you can also turn on “Always in front”.
 - You hear sound from a web page: Turn on mute in the screen's settings.
 
 Whether you may use a prop in your stream depends on its creator's terms. Check [Avatars and props](13-license.md#avatars).

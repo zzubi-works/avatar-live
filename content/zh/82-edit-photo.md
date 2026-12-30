@@ -61,7 +61,7 @@ related: 83-edit-photo-mask, 80-take-photo, 08-camera-effects
 ## 保存 {#save}
 
 1. 点按右上角的导出图标。
-2. 点按“保存到同一文件夹（PNG）”。需要 JPEG、TIFF、WebP、AVIF 或 Photoshop 文件时，点按“另存为”。
+2. 点按“保存到同一文件夹（PNG）”。需要 JPEG、TIFF、WebP、AVIF 或 Photoshop 文件时，在“另存为”下方点按格式。
 
 不会覆盖原图。
 

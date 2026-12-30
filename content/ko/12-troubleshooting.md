@@ -158,7 +158,7 @@ Avatar Live가 켜져 있고 「연결」의 「디스코드」가 켜져 있어
 
 <details markdown="1"><summary>친구의 방에 들어가지지 않습니다</summary>
 
-방을 연 사람이 서버를 켰는지, 주소와 포트, 비밀번호가 맞는지 봅니다. 집 밖의 친구라면 [연결이 안 될 때](09-session.md#trouble)의 안내를 따라 하세요.
+먼저 모두 최신 버전인지 봅니다. 5.0.2 이하는 5.1.0과 연결되지 않습니다. 그다음 방을 연 사람이 서버를 켰는지, 주소와 포트, 비밀번호가 맞는지 봅니다. 집 밖의 친구라면 [연결이 안 될 때](09-session.md#trouble)의 안내를 따라 하세요.
 
 </details>
 
@@ -195,6 +195,6 @@ Avatar Live가 켜져 있고 「연결」의 「디스코드」가 켜져 있어
 |---|---|
 | 아바타 | `.vavatar`, `.vrm`(0.x와 1.0), `.warudo`, `.vsfavatar`, `.meligo` |
 | 아바타의 기능 | 표정 메뉴, 애니메이터, PhysBone, 얼굴 추적 표정 |
-| 장비 | 웹캠, 마이크, iPhone, VMC, SteamVR, Ultraleap, 게임 컨트롤러 {pro}, VR 헤드셋 얼굴 추적(실험적) |
+| 장비 | 웹캠, 마이크, iPhone, VMC, SteamVR, Ultraleap, 게임 컨트롤러(손에 들기는 {pro}), VR 헤드셋 얼굴 추적(실험적) |
 
 `.warudo`, `.vsfavatar`, `.meligo` 파일과 VRM 0.x의 특수한 셰이더는 원래 앱과 다르게 보일 수 있습니다. 앱에 실험적이라고 적힌 기능은 장비와 환경에 따라 결과가 다를 수 있습니다.

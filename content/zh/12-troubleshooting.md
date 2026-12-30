@@ -158,7 +158,7 @@ Avatar Live 要处于运行状态，“连接”里的“Discord”也要打开�
 
 <details markdown="1"><summary>进不了好友的房间</summary>
 
-确认开房的人已开启服务器，地址、端口和密码正确。如果是家庭网络以外的好友，请按照[连接不上时](09-session.md#trouble)的说明操作。
+先看大家是否都是最新版本。5.0.2 及更早的版本无法和 5.1.0 连接。再确认开房的人已开启服务器，地址、端口和密码正确。如果是家庭网络以外的好友，请按照[连接不上时](09-session.md#trouble)的说明操作。
 
 </details>
 
@@ -195,6 +195,6 @@ Avatar Live 要处于运行状态，“连接”里的“Discord”也要打开�
 |---|---|
 | 角色 | `.vavatar`、`.vrm`（0.x 和 1.0）、`.warudo`、`.vsfavatar`、`.meligo` |
 | 角色的功能 | 表情菜单、动画控制器、PhysBone、面部追踪表情 |
-| 设备 | 摄像头、麦克风、iPhone、VMC、SteamVR、Ultraleap、游戏手柄 {pro}、VR 头显面部追踪（实验性） |
+| 设备 | 摄像头、麦克风、iPhone、VMC、SteamVR、Ultraleap、游戏手柄（拿在手里需要 {pro}）、VR 头显面部追踪（实验性） |
 
 `.warudo`、`.vsfavatar`、`.meligo` 文件，以及 VRM 0.x 的特殊着色器，看起来可能和原应用不同。应用里标为实验性的功能，结果可能因设备和环境而异。

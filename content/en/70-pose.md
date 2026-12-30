@@ -45,7 +45,7 @@ Blue dots are parts that are following your webcam right now, so you can't selec
 
 ## Look at the camera {#gaze}
 
-Under “Eyes” in “Pose”, turn on “Face camera”. Choose whether only the eyes look or the head turns too.
+Under “Eyes” in “Pose”, click “Head and eyes” or “Eyes only” below “Face camera”.
 
 ## Left, right, and floor {#mirror}
 

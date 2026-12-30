@@ -86,10 +86,10 @@ To keep the room as well, turn on “Save the room too” when you save.
 
 ## Check as you edit {#compare}
 
-Turn these on in the tools on the left.
+“Compare original” is the eye icon in the tools on the left. For the other two, click the gear below it.
 
 - “Poses before and after”: The poses before and after show faintly at the same time.
-- “The bone's path”: A line shows where a hand or foot travels. Drag a large dot on the line to change the key.
+- “The bone's path”: A line shows where a hand or foot travels. Select a bone to see it. Drag a large dot on the line to change the key.
 - “Compare original”: Compares with the motion as it was before your changes.
 
 To show a picture or video to copy from, use “Reference picture or video” under “Add”. It doesn't appear in your stream or saved videos.
@@ -124,4 +124,4 @@ With nothing selected, open “Shortcuts” at the bottom of “Properties” to
 
 - It says no planted foot was found: Raise the speed or height under “Feet and floor”.
 - Keys snap to odd places: Hold [[Shift]] while dragging to stop snapping.
-- Light and camera keys don't move: Check that “Follow the keys in playback” is on.
+- The camera doesn't move: Click the camera's row and check that “Follow the keys in playback” is on under “Properties”.

@@ -61,7 +61,7 @@ related: 83-edit-photo-mask, 80-take-photo, 08-camera-effects
 ## 保存する {#save}
 
 1. 右上の書き出しアイコンをクリックします。
-2. 「同じフォルダーに保存（PNG）」をクリックします。JPEG、TIFF、WebP、AVIF、Photoshopのファイルが必要な場合は、「別の形式で保存」をクリックします。
+2. 「同じフォルダーに保存（PNG）」をクリックします。JPEG、TIFF、WebP、AVIF、Photoshopのファイルが必要な場合は、「別の形式で保存」の下で形式をクリックします。
 
 元の写真は上書きしません。
 

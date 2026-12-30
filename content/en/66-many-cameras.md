@@ -26,7 +26,7 @@ Moving My view doesn't change the stream. So you can set up the next shot while 
 
 ### Set how it changes {#blend}
 
-Choose under “Transition” in the camera's settings. “Cut” changes at once, and “Crossfade” blends the two pictures. Set the length with “Transition time”. You can change them all at once under “Transition for every camera”.
+Choose under “Transition” in the camera's settings. “Cut (at once)” changes right away. “Smooth” and “Linear” move over during the “Transition time”. With two or more cameras, you can change them all at once under “Transition for every camera”.
 
 ### See them all {#multiview}
 
@@ -40,11 +40,11 @@ The easiest way is the [camera sets](#sets) above. Click one and the cameras swi
 
 To set it up yourself, do this.
 
-1. Type a name under “Tags” in each camera's settings.
-2. Turn on “Auto switching” under “Switch by itself”.
-3. Put tags into the rule with “Add tag”.
+1. In each camera's settings, open “Advanced” and type a name under “Tags”.
+2. Turn on “Auto switching” under “Switch by itself”, and click “Add rule”.
+3. Open the rule, put tags in with “Add tag”, and type a number next to each. A tag with 0 never comes up, and a higher number comes up more often.
 
-When the current camera's animation ends, it moves to the next camera. A tag with a higher weight comes up more often.
+When the current camera's animation ends, it moves to the next camera. So keep “Animation” on for each camera.
 
 ### Make one camera move {#animate}
 

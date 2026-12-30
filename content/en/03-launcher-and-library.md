@@ -28,7 +28,7 @@ You can also open `.warudo`, `.vsfavatar`, and `.meligo` files. They may look or
 
 - “Recent”, “Folders”, “Imported”: See avatars you used before, avatars in folders you chose, and avatars imported into the app.
 - If you have saved scenes, choose which scene to open at startup.
-- Right-click an avatar to see “Set as default”, “Show file”, and “Remove”. Removing it from the list keeps the file.
+- Right-click an avatar to see “Set as default”, “Show file”, and “Remove”. Removing it from the list keeps the file. Avatars imported into the app also have “Delete imported avatar…”. It deletes the copy in the app, and you can't undo it. The settings and the original file stay.
 
 ## Devices to turn on at startup {#start-devices}
 
@@ -51,13 +51,11 @@ To change this while you use the app, open “Start-up” under {icon:Settings} 
 ## Switch while using the app {#switch}
 
 1. Click the avatar picture at the top of the hotbar.
-2. In the list, click the avatar you want. To open a new file, use “Add an avatar file…”.
+2. In the list, click the avatar you want. It changes right away, and the background and lights stay as they are. To open a new file, use “Add an avatar file…”.
 
     ![The avatar list](img/g-021.png#3x4)
 
-3. Click “Replace in this scene”. The background and lights stay as they are.
-
-To place them together on one screen, click “Add to this scene” {pro}.
+To place several avatars on one screen, see [Stand several avatars together](68-several-avatars.md).
 
 ### Copy another avatar's settings {#copy-settings}
 
@@ -67,6 +65,8 @@ Move the values you set up for an earlier avatar to the current one.
 2. Click “Copy settings to the avatar in use”.
 3. From face tracking, hands and desk, mouse hand, motion, graphs, and hotkeys, keep only the ones you want to copy.
 4. Click “Copy settings”.
+
+If the avatar still has its default settings, a line such as “(avatar name)'s settings” appears under “Avatar” in {icon:Studio} Scene. You can click “Copy…” next to it instead.
 
 > ⚠️ This changes the current avatar's settings, and you can't undo it.
 

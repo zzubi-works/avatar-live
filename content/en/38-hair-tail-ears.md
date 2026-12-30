@@ -39,7 +39,7 @@ This is handy when you take photos or videos.
 
     ![Hair blowing in the wind](video/g-066.mp4)
 
-You can leave out parts that look strange when the wind pushes them, like the chest or ears. Turn on “Pick PhysBones in My view” and click the part. You can also drag to pick several. When you're done, press [[Esc]]. To let the wind reach everything again, click “All on” under “PhysBones in the wind”.
+You can leave out parts that look strange when the wind pushes them, like the chest or ears. Turn on “Pick PhysBones in My view” and click the part. You can also drag to pick several. When you're done, press [[Esc]]. To let the wind reach everything again, point to the “PhysBones in the wind” line, click `↺`, and click “All on” in the window that appears.
 
 ## Pull with your mouse {#grab}
 

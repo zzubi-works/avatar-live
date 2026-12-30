@@ -61,7 +61,7 @@ Open “Versions” in the tools on the right. Click “Save a version” to kee
 ## Save {#save}
 
 1. Click the export icon at the top right.
-2. Click “Save to same folder (PNG)”. If you need a JPEG, TIFF, WebP, AVIF, or Photoshop file, click “Save as”.
+2. Click “Save to same folder (PNG)”. If you need a JPEG, TIFF, WebP, AVIF, or Photoshop file, click the format under “Save as”.
 
 The original is never overwritten.
 

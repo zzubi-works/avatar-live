@@ -20,7 +20,7 @@ If the height or distance of the hands is off, adjust “Desk height” and “H
 
 ## Hold a gamepad and other objects {pro} {#held}
 
-1. Choose an object under “Pose when lost” in “When the hands are lost”.
+1. Choose an object under “Mode” in “When the hands are lost”.
 2. Connect your controller to the PC. There are nine shapes, and the avatar's hands and the object move as you press.
 
     ![An avatar holding a gamepad](video/g-064.mp4)

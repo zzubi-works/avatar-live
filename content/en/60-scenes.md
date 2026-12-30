@@ -36,7 +36,7 @@ The tools to turn or resize are next to it. Right-click a tool to return to the 
 
 ## Move a scene to another PC {#share}
 
-Right-click a scene and save it to a file to get an `.alscene` file. On the other PC, click “Import from file…”.
+Right-click a scene and save it to a file to get an `.alscene` file. On the other PC, open `⋯` next to the title of the scene list and click “Add from a file…”.
 
 The avatar and room aren't in the file, only their names. The other PC needs the same avatar and room.
 

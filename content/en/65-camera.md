@@ -64,13 +64,12 @@ If you need a camera that moves by itself, make one.
 
 1. In the hotbar, open {icon:Camera} Camera.
 2. Click `+` under “Studio cameras” and choose “The view as it is now”.
-3. Click the new camera's picture to look through it and adjust it.
+3. Click the new camera's picture to open its settings. Click “Control this camera” and drag the screen to frame the shot. Press [[Esc]] to return to your view.
 4. To use it on stream, click “Put on air”.
 
     ![Studio cameras](img/g-181.png)
 
-- To move a studio camera, click “Control this camera” and drag the screen. Press [[Esc]] to return to your view.
-- You can choose what each camera shows. Under “What it shows · shape”, leave out the room or props, or change to another shape such as 9:16.
+You can choose what each camera shows. Under “What it shows · shape”, leave out the room or props, or change to another shape such as 9:16.
 
 ## Follow your avatar {pro} {#follow}
 
@@ -89,7 +88,7 @@ Whether the camera turns when your avatar turns is set by “Turn style” under
 
 ## Choose where it looks {pro} {#aim}
 
-Choose the face or body under “Where it looks” to keep it in the picture as your avatar moves. If following feels abrupt, raise the smoothing.
+Open “Where it looks”, choose “Look at it” or “Frame it”, then choose the face or body under “Part”. It stays in the picture as your avatar moves. If “Frame it” follows too abruptly, raise “Smoothing” under “Advanced”.
 
 To make it feel like it's filmed by hand, turn on handheld.
 

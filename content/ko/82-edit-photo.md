@@ -61,7 +61,7 @@ related: 83-edit-photo-mask, 80-take-photo, 08-camera-effects
 ## 저장하기 {#save}
 
 1. 오른쪽 위의 내보내기 아이콘을 누릅니다.
-2. 「같은 폴더에 저장(PNG)」을 누릅니다. JPEG, TIFF, WebP, AVIF, Photoshop 파일이 필요하면 「다른 형식으로 저장」을 누릅니다.
+2. 「같은 폴더에 저장(PNG)」을 누릅니다. JPEG, TIFF, WebP, AVIF, Photoshop 파일이 필요하면 「다른 형식으로 저장」 아래에서 형식을 누릅니다.
 
 원본을 덮어쓰지 않습니다.
 

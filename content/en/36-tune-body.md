@@ -38,7 +38,7 @@ With one camera, it's hard to tell how far forward your hand is. Measure it once
 
     ![Calibrating distance](video/g-062.mp4)
 
-If your arms look short or long, adjust “Side scale”, “Height scale”, and “Depth scale”.
+If your arms look short or long, adjust “Side scale”, “Height scale”, and “Depth scale”. To set “Depth scale” yourself, turn off “Fit forward reach” first.
 
 ## Reduce shaking {#hands}
 
@@ -49,7 +49,7 @@ Raise “Steadiness” in “Tracking sources” in {icon:Input} Devices. If you
 Choose what happens when your hands leave the camera.
 
 1. Open “When the hands are lost”.
-2. Choose one under “Pose when lost”.
+2. Choose one under “Mode”.
 
 | Choose | What the hands do |
 |---|---|
@@ -64,7 +64,7 @@ If the hands keep changing pose, raise “Wait”.
 
 ### Set your own pose {#my-rest}
 
-1. Under “Pose when lost”, choose “My pose”.
+1. Under “Mode”, choose “My pose”.
 2. Put your hands where you want them, and click “Save the current pose as my pose” under “Hand default pose”.
 
 ### Rest when you lower your hands {#lowered}

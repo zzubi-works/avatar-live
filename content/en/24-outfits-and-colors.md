@@ -49,7 +49,7 @@ Under “Body”, change head size, shoulders, waist, and the length and thickne
 ## Make clothes sway without clipping {#cloth}
 
 - Stiff skirts or straps: Choose them under “Add sway”. Set the feel with “Softness” and “Bounce”.
-- When clothes go through the body: Turn on “Collide with the body” and “Keep from clipping”.
+- When clothes go through the body: Turn on “Collide with the body”. Then open “Keep from clipping” and raise “Distance from the body”, or turn on “Cover the gaps”.
 - If it still goes through: Click `+` under “Colliders” and choose where to attach one. Drag the shape that appears on the body to cover the spot that goes through. Turn on “Both sides together” to change the other side too.
 
 ## Make an on and off button {#toggle}

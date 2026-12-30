@@ -61,7 +61,7 @@ If you turned on more than one device, drag the one to use first to the top unde
 
 ## Hand tracker (Ultraleap) {#ultraleap}
 
-In “Tracking sources”, set the arms, hands, or fingers to Ultraleap, and its settings appear below. Choose “Device mounting”, hold both hands over your keyboard with palms down, then click “Calibrate”.
+In “Tracking sources”, set the arms, hands, or fingers to Ultraleap, and its settings appear below. Choose “Device mounting” and open “Calibration”. Hold both hands over your keyboard with palms down and fingers pointing forward, then click “Calibrate”.
 
 ## Trackers on objects {pro} {#prop-tracker}
 

@@ -12,7 +12,7 @@ Put two or more avatars on one screen. Move just one, or have them all follow yo
 ## Add more {#add}
 
 1. In the hotbar, open {icon:Studio} Scene and open “Avatar”.
-2. Choose one from the “Library” or open a file with “Add avatar”. It stands next to the others.
+2. Choose an avatar in the “Library” and click “Add to this scene”. If you have it as a file, open it with “Add avatar”. It stands next to the others.
 3. Click an avatar on screen and drag the arrows to place it.
 
     ![Avatars standing side by side](img/g-191.png)
@@ -30,9 +30,9 @@ Under “On hand-over”, choose what an avatar does after you move control to a
 
 ### Each avatar on its own {#each}
 
-These buttons appear when you open an avatar.
+These appear when you open an avatar. You choose the first three under “Mode”.
 
-| Button | That avatar |
+| Choose | That avatar |
 |---|---|
 | “Hold” | Stops in its current pose. |
 | “Rest” | Takes a resting pose. |

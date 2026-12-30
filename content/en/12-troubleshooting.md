@@ -158,7 +158,7 @@ Avatar Live needs to be open and “Discord” under “Connections” needs to 
 
 <details markdown="1"><summary>I can't join my friend's room</summary>
 
-Check that the person who made the room turned on the server, and that the address, port, and password are right. If your friend is outside your home network, follow [When it won't connect](09-session.md#trouble).
+First check that everyone has the latest version. Version 5.0.2 and earlier can't connect to 5.1.0. Then check that the person who made the room turned on the server, and that the address, port, and password are right. If your friend is outside your home network, follow [When it won't connect](09-session.md#trouble).
 
 </details>
 
@@ -195,6 +195,6 @@ If the picture looks hazy, weaken the glow and blur effects in {icon:Effects} Ef
 |---|---|
 | Avatars | `.vavatar`, `.vrm` (0.x and 1.0), `.warudo`, `.vsfavatar`, `.meligo` |
 | Avatar features | Expression menus, Animators, PhysBones, face tracking expressions |
-| Equipment | Webcam, microphone, iPhone, VMC, SteamVR, Ultraleap, game controllers {pro}, VR headset face tracking (experimental) |
+| Equipment | Webcam, microphone, iPhone, VMC, SteamVR, Ultraleap, game controllers (holding one needs {pro}), VR headset face tracking (experimental) |
 
 `.warudo`, `.vsfavatar`, and `.meligo` files and special VRM 0.x shaders may look different from the original app. Features that the app marks as experimental may give different results depending on your equipment and setup.

@@ -17,7 +17,7 @@ Usage rights for Avatar Live itself, third-party tools, and your avatars or prop
 | OBS, Virtual camera, VRChat OSC, Stream Deck, MCP | Supported | Supported |
 | Basic screen effects | Supported | Supported |
 | Photo saving · Capture broadcast | Up to 1080p | Up to 8K |
-| Maximum output | 1080p | 4K |
+| Maximum output | 1080p (2714×762 at 32:9) | 4K (5120×1440 at 32:9) |
 | Watermark | Shown | None |
 | Held controller poses (9 controller types) | — | Supported |
 | Posing, Pose library, Motion Sequencer, Motion Player | — | Supported |
@@ -34,7 +34,7 @@ Usage rights for Avatar Live itself, third-party tools, and your avatars or prop
 
 Prices and sales terms follow the BOOTH product page.
 
-OBS and camera output include Spout2, NDI, and Virtual camera. Basic screen effects refer to Post-processing; additional screen effects refer to Post effect and Ambient occlusion. MCP can be connected on Basic as well, though Pro-only capabilities (such as editing node graphs or Pro lighting) require Pro.
+OBS and camera output include Spout2, NDI, and Virtual camera. Basic screen effects refer to Post-processing; additional screen effects refer to Advanced post-processing, Photo filters, and Ambient occlusion. MCP can be connected on Basic as well, though Pro-only capabilities (such as editing node graphs or Pro lighting) require Pro.
 
 ## Activation and upgrades {#activation}
 

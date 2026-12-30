@@ -61,7 +61,7 @@ mocopi、Rokoko、OptiTrack (NatNet)、Xsens MVN 无需经过其他应用即可�
 
 ## 手部追踪器（Ultraleap） {#ultraleap}
 
-在“追踪来源”里把手臂、手、手指选为 Ultraleap 后，下面会出现设置。选好“安装位置”，把双手掌心朝下放在键盘上方，然后点按“校准”。
+在“追踪来源”里把手臂、手、手指选为 Ultraleap 后，下面会出现设置。选好“安装位置”，展开“校准”。把双手放在键盘上方，掌心朝下，手指朝前，然后点按里面的“校准”。
 
 ## 装在物件上的追踪器 {pro} {#prop-tracker}
 

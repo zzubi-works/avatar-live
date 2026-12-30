@@ -83,7 +83,7 @@ Click a light's row and open “Aim and follow”. Turn on “Follow position”
 
 ### Spread and shadows {#shape}
 
-- “Shape of the light”: Sets how far the light reaches, and the “Cone angle” of a spotlight.
+- “Shape of the light”: Changes the kind of light: Directional, Point, or Spot. You also set the “Range” the light reaches and the “Cone angle” of a spot here. You can't change the kind of a light that has keys in the Motion Sequencer.
 - “Shadow details”: Sets how dark shadows are and how soft their edges are.
 
 ### Group lights {#group}

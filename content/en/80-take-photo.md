@@ -23,7 +23,7 @@ You can also take one by clicking the shutter on the camera bar without opening 
 
 ## Make the background transparent {#transparent}
 
-Under “Photo of”, choose the option that makes only the background transparent. It's good for placing on a thumbnail or poster. To keep stickers and light rays too, turn them on in [“Keep with the avatar”](09-output.md#background) in {icon:Output} Output.
+Under “Photo of”, choose the option that makes only the background transparent. It's good for placing on a thumbnail or poster. Stickers and drawings are included as they are. To keep objects, effects, and light rays too, turn them on in [“Keep with the avatar”](09-output.md#background) in {icon:Output} Output.
 
 ![A photo with a transparent background](img/g-221.png)
 
@@ -60,4 +60,4 @@ Keep the pose, expression, camera, and effects all together. The background and 
 
 - The large resolutions are locked: Photos larger than 1080p need {pro}.
 - It says graphics card memory is low: Lower the resolution, or close your game and try again.
-- You don't see “Capture broadcast”: It appears when [Output](09-output.md) is on.
+- You can't click “Capture broadcast”: Turn on [Output](09-output.md) first.
