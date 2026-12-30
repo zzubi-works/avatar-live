@@ -40,7 +40,7 @@ If it's too fast or too slow, change the sensitivity in the same place.
 
 Use the camera bar on screen. Point to a button to see its name.
 
-1. Click one of the first three small pictures. From the left, they are “Face”, “Upper body”, and “Full body”. [[Ctrl+1]], [[Ctrl+2]], and [[Ctrl+3]] work too.
+1. Among the small pictures of your avatar, click one of the first three. From the left, they are “Face”, “Upper body”, and “Full body”. [[Ctrl+1]], [[Ctrl+2]], and [[Ctrl+3]] work too.
 2. Set the angle with your mouse.
 3. Click `+` (“Save framing”) next to the pictures. A new picture appears on the bar, and clicking it returns you to that framing.
 
