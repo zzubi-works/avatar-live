@@ -17,7 +17,7 @@ related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
 
 3. 「Discord」のスイッチをオンにします。
 
-    ![出力ウィンドウでオンにしたDiscord](img/g-102.png#3x4)
+    ![出力ウィンドウで開いたDiscordの項目](img/g-102.png#3x4)
 
 4. Discordの通話画面で、画面共有をクリックします。
 5. アプリケーションの欄でAvatar Live Share Outputを選び、音声の共有をオンにします。
