@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>VRChat과 다른 앱으로 움직임 보내기 — Avatar Live 사용 가이드</title>
-<meta name="description" content="화면 대신 움직임만 보냅니다. 웹캠으로 VRChat 아바타의 팔과 표정을 움직일 수 있습니다.">
+<meta name="description" content="화면 대신 움직임만 보냅니다. 웹캠으로 얼굴 추적용 VRChat 아바타의 표정을 움직일 수 있습니다.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ko/47-send-motion.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/47-send-motion.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/47-send-motion.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/47-send-motion.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/47-send-motion.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
 <meta property="og:title" content="VRChat과 다른 앱으로 움직임 보내기 — Avatar Live 사용 가이드">
-<meta property="og:description" content="화면 대신 움직임만 보냅니다. 웹캠으로 VRChat 아바타의 팔과 표정을 움직일 수 있습니다.">
+<meta property="og:description" content="화면 대신 움직임만 보냅니다. 웹캠으로 얼굴 추적용 VRChat 아바타의 표정을 움직일 수 있습니다.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ko/47-send-motion.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ko.jpg">
 <meta property="og:image:width" content="1200">
@@ -50,13 +50,13 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="여는 곳"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>출력<i>›</i>움직임만 보내기</span></p><h1 id="vrchat과-다른-앱으로-움직임-보내기">VRChat과 다른 앱으로 움직임 보내기</h1></header>
-      <details class="toc-small"><summary>이 페이지에서<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#osc">VRChat 아바타 움직이기</a></li><li><a href="#vmc">다른 앱으로 보내기</a></li><li><a href="#trouble">잘 안될 때</a></li></ul></details><p>화면 대신 움직임만 보냅니다. 웹캠으로 VRChat 아바타의 팔과 표정을 움직일 수 있습니다.</p>
-<h2 id="osc">VRChat 아바타 움직이기</h2>
+      <details class="toc-small"><summary>이 페이지에서<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#osc">VRChat 아바타의 표정 움직이기</a></li><li><a href="#vmc">다른 앱으로 보내기</a></li><li><a href="#trouble">잘 안될 때</a></li></ul></details><p>화면 대신 움직임만 보냅니다. 웹캠으로 얼굴 추적용 VRChat 아바타의 표정을 움직일 수 있습니다.</p>
+<h2 id="osc">VRChat 아바타의 표정 움직이기</h2>
 <ol class="steps">
 <li>VRChat에서 액션 메뉴를 열고 Options → OSC → Enabled를 켭니다.</li>
 <li>Avatar Live의 핫바에서 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 출력을 열고, 아래쪽 「움직임만 보내기」에서 「VRChat OSC」의 스위치를 켭니다.</li>
 <li>
-<p>「VRChat OSC」를 눌러 펼치고 보낼 것을 고릅니다.</p>
+<p>「VRChat OSC」를 눌러 펼치고 「VRCFaceTracking (FT/v2)」를 켭니다. 「얼굴 표정」도 켜 둡니다.</p>
 
 </li>
 </ol>
@@ -69,16 +69,12 @@
 </thead>
 <tbody>
 <tr>
-<td>「VRChat 셀카 표현과 함께 사용」</td>
-<td>VRChat의 셀카 표현과 겹치지 않게 상체, 고개, 골반을 보냅니다.</td>
-</tr>
-<tr>
 <td>「얼굴 표정」</td>
 <td>표정을 보냅니다.</td>
 </tr>
 <tr>
 <td>「VRCFaceTracking (FT/v2)」</td>
-<td>얼굴 추적용으로 만든 아바타의 표정을 움직입니다.</td>
+<td>얼굴 추적용으로 만든 아바타의 표정을 움직입니다. Avatar Live에도 같은 아바타를 불러와야 합니다.</td>
 </tr>
 <tr>
 <td>「빠른 갱신 (60 Hz)」</td>
@@ -92,7 +88,7 @@
 <h2 id="trouble">잘 안될 때</h2>
 <ul>
 <li>VRChat이 포트를 쓴다고 나옵니다: Avatar Live의 「OSC 입력」을 끄거나 그 포트를 <code>9002</code>로 바꿉니다.</li>
-<li>아바타가 안 움직입니다: VRChat에서 OSC가 켜져 있는지, 그 아바타에 얼굴 추적이 들어 있는지 봅니다.</li>
+<li>표정이 안 움직입니다: VRChat에서 OSC가, Avatar Live에서 「VRCFaceTracking (FT/v2)」가 켜져 있는지, 그 아바타에 얼굴 추적이 들어 있는지 봅니다.</li>
 <li>「자신에게 전송하지 않도록 다른 포트를 고르세요.」: 받는 포트와 보내는 포트를 다르게 넣습니다.</li>
 </ul>
     </article>
@@ -100,9 +96,9 @@
     <nav class="pager" aria-label="목차"><a class="prev" href="46-broadcast-studio.html"><small>이전</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>방송 화면 꾸미기</span></a><a class="next" href="48-desktop-avatar.html"><small>다음</small><span>바탕화면에 아바타 띄우기<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">최종 업데이트: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ul><li><a href="#osc">VRChat 아바타 움직이기</a></li><li><a href="#vmc">다른 앱으로 보내기</a></li><li><a href="#trouble">잘 안될 때</a></li></ul></nav>
+  <nav class="toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ul><li><a href="#osc">VRChat 아바타의 표정 움직이기</a></li><li><a href="#vmc">다른 앱으로 보내기</a></li><li><a href="#trouble">잘 안될 때</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "1aff2d4c1b"}</script>
+<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "7b805d4421"}</script>
 <footer class="foot">
   <div class="foot-in">
     

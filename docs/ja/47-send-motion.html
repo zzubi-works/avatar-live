@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>VRChatやほかのアプリへ動きを送る — Avatar Live ユーザガイド</title>
-<meta name="description" content="画面の代わりに、動きだけを送ります。Web カメラでVRChatのアバターの腕と表情を動かせます。">
+<meta name="description" content="画面の代わりに、動きだけを送ります。Web カメラで、顔トラッキングに対応したVRChatアバターの表情を動かせます。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/ja/47-send-motion.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/47-send-motion.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/47-send-motion.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/47-send-motion.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/47-send-motion.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
 <meta property="og:title" content="VRChatやほかのアプリへ動きを送る — Avatar Live ユーザガイド">
-<meta property="og:description" content="画面の代わりに、動きだけを送ります。Web カメラでVRChatのアバターの腕と表情を動かせます。">
+<meta property="og:description" content="画面の代わりに、動きだけを送ります。Web カメラで、顔トラッキングに対応したVRChatアバターの表情を動かせます。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/ja/47-send-motion.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-ja.jpg">
 <meta property="og:image:width" content="1200">
@@ -50,13 +50,13 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="開く場所"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>出力<i>›</i>動きだけ送る</span></p><h1 id="vrchatやほかのアプリへ動きを送る">VRChatやほかのアプリへ動きを送る</h1></header>
-      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#osc">VRChatのアバターを動かす</a></li><li><a href="#vmc">ほかのアプリへ送る</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>画面の代わりに、動きだけを送ります。Web カメラでVRChatのアバターの腕と表情を動かせます。</p>
-<h2 id="osc">VRChatのアバターを動かす</h2>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#osc">VRChatアバターの表情を動かす</a></li><li><a href="#vmc">ほかのアプリへ送る</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>画面の代わりに、動きだけを送ります。Web カメラで、顔トラッキングに対応したVRChatアバターの表情を動かせます。</p>
+<h2 id="osc">VRChatアバターの表情を動かす</h2>
 <ol class="steps">
 <li>VRChatでアクションメニューを開き、Options → OSC → Enabledをオンにします。</li>
 <li>Avatar Liveのホットバーで<img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 出力を開き、下のほうの「動きだけ送る」で「VRChat OSC」のスイッチをオンにします。</li>
 <li>
-<p>「VRChat OSC」をクリックして開き、送るものを選びます。</p>
+<p>「VRChat OSC」をクリックして開き、「VRCFaceTracking (FT/v2)」をオンにします。「表情」もオンのままにします。</p>
 
 </li>
 </ol>
@@ -69,16 +69,12 @@
 </thead>
 <tbody>
 <tr>
-<td>「VRChatセルフィーと併用」</td>
-<td>VRChatのセルフィー表現とぶつからないように、上半身、首、腰を送ります。</td>
-</tr>
-<tr>
 <td>「表情」</td>
 <td>表情を送ります。</td>
 </tr>
 <tr>
 <td>「VRCFaceTracking (FT/v2)」</td>
-<td>顔トラッキング用に作られたアバターの表情を動かします。</td>
+<td>顔トラッキング用に作られたアバターの表情を動かします。Avatar Liveでも同じアバターを開いておきます。</td>
 </tr>
 <tr>
 <td>「高速更新 (60 Hz)」</td>
@@ -92,7 +88,7 @@
 <h2 id="trouble">うまくいかないとき</h2>
 <ul>
 <li>VRChatがポートを使用していると表示される: Avatar Liveの「OSC 入力」をオフにするか、そのポートを<code>9002</code>に変えます。</li>
-<li>アバターが動かない: VRChatでOSCがオンになっているか、そのアバターが顔トラッキングに対応しているか確認します。</li>
+<li>表情が動かない: VRChatでOSCが、Avatar Liveで「VRCFaceTracking (FT/v2)」がオンになっているか、そのアバターが顔トラッキングに対応しているか確認します。</li>
 <li>「自分自身で受信しないよう、別のポートを選んでください。」: 受け取るポートと送るポートに、別の番号を入力します。</li>
 </ul>
     </article>
@@ -100,9 +96,9 @@
     <nav class="pager" aria-label="目次"><a class="prev" href="46-broadcast-studio.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>配信画面を作る</span></a><a class="next" href="48-desktop-avatar.html"><small>次へ</small><span>デスクトップにアバターを表示する<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最終更新: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#osc">VRChatのアバターを動かす</a></li><li><a href="#vmc">ほかのアプリへ送る</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#osc">VRChatアバターの表情を動かす</a></li><li><a href="#vmc">ほかのアプリへ送る</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "1aff2d4c1b"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "7b805d4421"}</script>
 <footer class="foot">
   <div class="foot-in">
     

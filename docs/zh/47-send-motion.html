@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>把动作发送到 VRChat 和其他应用 — Avatar Live 使用指南</title>
-<meta name="description" content="不发画面，只发动作。用摄像头就能让 VRChat 角色的手臂和表情动起来。">
+<meta name="description" content="不发画面，只发动作。用摄像头就能让支持面部追踪的 VRChat 角色做出表情。">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/zh/47-send-motion.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/47-send-motion.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/47-send-motion.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/47-send-motion.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/47-send-motion.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
 <meta property="og:title" content="把动作发送到 VRChat 和其他应用 — Avatar Live 使用指南">
-<meta property="og:description" content="不发画面，只发动作。用摄像头就能让 VRChat 角色的手臂和表情动起来。">
+<meta property="og:description" content="不发画面，只发动作。用摄像头就能让支持面部追踪的 VRChat 角色做出表情。">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/zh/47-send-motion.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-zh.jpg">
 <meta property="og:image:width" content="1200">
@@ -50,13 +50,13 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>输出<i>›</i>仅发送动作</span></p><h1 id="把动作发送到-vrchat-和其他应用">把动作发送到 VRChat 和其他应用</h1></header>
-      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#osc">让 VRChat 角色动起来</a></li><li><a href="#vmc">发送到其他应用</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>不发画面，只发动作。用摄像头就能让 VRChat 角色的手臂和表情动起来。</p>
-<h2 id="osc">让 VRChat 角色动起来</h2>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#osc">让 VRChat 角色做出表情</a></li><li><a href="#vmc">发送到其他应用</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>不发画面，只发动作。用摄像头就能让支持面部追踪的 VRChat 角色做出表情。</p>
+<h2 id="osc">让 VRChat 角色做出表情</h2>
 <ol class="steps">
 <li>在 VRChat 里打开动作菜单，开启 Options → OSC → Enabled。</li>
 <li>在 Avatar Live 的快捷栏打开 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，在下方的“仅发送动作”里打开“VRChat OSC”的开关。</li>
 <li>
-<p>点按“VRChat OSC”展开，选择要发送的内容。</p>
+<p>点按“VRChat OSC”展开，打开“VRCFaceTracking (FT/v2)”。“面部表情”也保持打开。</p>
 
 </li>
 </ol>
@@ -69,16 +69,12 @@
 </thead>
 <tbody>
 <tr>
-<td>“配合VRChat自拍追踪”</td>
-<td>发送上半身、头部和骨盆，避免和 VRChat 的自拍追踪冲突。</td>
-</tr>
-<tr>
 <td>“面部表情”</td>
 <td>发送表情。</td>
 </tr>
 <tr>
 <td>“VRCFaceTracking (FT/v2)”</td>
-<td>让为面部追踪制作的角色做出表情。</td>
+<td>让为面部追踪制作的角色做出表情。在 Avatar Live 里也要打开同一个角色。</td>
 </tr>
 <tr>
 <td>“快速更新 (60 Hz)”</td>
@@ -92,7 +88,7 @@
 <h2 id="trouble">出问题时</h2>
 <ul>
 <li>提示 VRChat 占用了端口：关闭 Avatar Live 的“OSC 输入”，或把它的端口改成 <code>9002</code>。</li>
-<li>角色不动：确认 VRChat 里开启了 OSC，并且那个角色带有面部追踪。</li>
+<li>表情不动：确认 VRChat 里开启了 OSC，Avatar Live 里打开了“VRCFaceTracking (FT/v2)”，并且那个角色带有面部追踪。</li>
 <li>“请更换端口，以免接收自己发出的数据。”：把接收端口和发送端口设成不同的值。</li>
 </ul>
     </article>
@@ -100,9 +96,9 @@
     <nav class="pager" aria-label="目录"><a class="prev" href="46-broadcast-studio.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>布置直播画面</span></a><a class="next" href="48-desktop-avatar.html"><small>下一页</small><span>把角色放到桌面上<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最后更新: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#osc">让 VRChat 角色动起来</a></li><li><a href="#vmc">发送到其他应用</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#osc">让 VRChat 角色做出表情</a></li><li><a href="#vmc">发送到其他应用</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "1aff2d4c1b"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "7b805d4421"}</script>
 <footer class="foot">
   <div class="foot-in">
     

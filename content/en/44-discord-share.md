@@ -17,7 +17,7 @@ Put your avatar over your game and show it with Discord screen share. The game s
 
 3. Turn on the switch for “Discord”.
 
-    ![Discord turned on in the Output window](img/g-102.png#3x4)
+    ![Discord opened in the Output window](img/g-102.png#3x4)
 
 4. In a Discord call, click screen share.
 5. Under Applications, choose Avatar Live Share Output and turn on sound sharing.

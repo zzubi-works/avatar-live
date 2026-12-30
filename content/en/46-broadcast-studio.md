@@ -57,6 +57,7 @@ If you add a game or monitor over “Scene”, the room goes away and only your 
 | “Text” | A title or an announcement |
 | “Clock · time left” | The current time, or the time left until the stream starts |
 | “Web page” | A donation alert or chat widget |
+| “Color” | A background or a box in one color |
 
 On each line, click the eye to hide it, or click the lock to keep it from moving.
 

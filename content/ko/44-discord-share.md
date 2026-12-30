@@ -17,7 +17,7 @@ related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
 
 3. 「디스코드」의 스위치를 켭니다.
 
-    ![출력 창에서 켠 디스코드](img/g-102.png#3x4)
+    ![출력 창에서 펼친 디스코드](img/g-102.png#3x4)
 
 4. 디스코드의 통화 화면에서 화면 공유를 누릅니다.
 5. 애플리케이션 칸에서 Avatar Live Share Output을 고르고, 소리 공유를 켭니다.

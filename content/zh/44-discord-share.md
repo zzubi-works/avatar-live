@@ -17,7 +17,7 @@ related: 46-broadcast-studio, 43-virtual-camera, 48-desktop-avatar
 
 3. 打开“Discord”的开关。
 
-    ![在输出窗口里打开的 Discord](img/g-102.png#3x4)
+    ![在输出窗口里展开的 Discord](img/g-102.png#3x4)
 
 4. 在 Discord 的通话画面点按屏幕共享。
 5. 在应用程序一栏选择 Avatar Live Share Output，打开声音共享。
