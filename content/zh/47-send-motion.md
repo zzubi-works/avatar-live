@@ -33,5 +33,6 @@ related: 34-vr-face, 33-trackers, 09-output
 ## 出问题时 {#trouble}
 
 - 提示 VRChat 占用了端口：关闭 Avatar Live 的“OSC 输入”，或把它的端口改成 `9002`。
-- 角色不动：确认 VRChat 里开启了 OSC，Avatar Live 里打开了“VRCFaceTracking (FT/v2)”，并且那个角色带有面部追踪。
+- 表情不动：确认 VRChat 里开启了 OSC，Avatar Live 里打开了“VRCFaceTracking (FT/v2)”，并且那个角色带有面部追踪。
+- 手臂或身体不动：只有带有手臂和身体接收设置的角色才会动。没有这个设置时，支持面部追踪的角色也只有表情会动。
 - “请更换端口，以免接收自己发出的数据。”：把接收端口和发送端口设成不同的值。
