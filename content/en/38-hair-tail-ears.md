@@ -13,9 +13,12 @@ Blow wind through hair, wag a tail, and make ears perk up.
 Open {icon:Motion} Motion in the hotbar and turn these on under physics.
 
 - “Tail motion”: The tail swishes on its own. You can make it speed up when happy and stand up when surprised.
+
+    ![Tail motion](video/g-065.mp4)
+
 - “Ear motion”: The ears twitch now and then and move with your expression.
 
-![Tail and ears](video/g-065.mp4)
+    ![Ear motion](video/g-068.mp4)
 
 It may look odd on some avatars. If the tail isn't found, choose its first bone yourself.
 
