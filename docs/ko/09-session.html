@@ -52,7 +52,7 @@
     <article class="text">
       <header class="page-head"><p class="where" title="여는 곳"><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="24" height="24" alt="" decoding="async"><span>방송<i>›</i>연결<i>›</i>세션</span></p><h1 id="멀리-있는-친구와-한-화면에서-방송하기">멀리 있는 친구와 한 화면에서 방송하기<span class="tags"><span class="badge badge-pro">Pro</span></span></h1></header>
       <details class="toc-small"><summary>이 페이지에서<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#host">방 열기</a></li><li><a href="#join">들어가기</a></li><li><a href="#place">서로의 아바타 보기</a></li><li><a href="#before-sending">아바타를 보내기 전에</a></li><li><a href="#trouble">연결이 안 될 때</a></li><li><a href="#data">주고받는 것</a></li></ul></details><p>서로 다른 PC에 있는 아바타를 한 방에 모읍니다. 친구의 움직임이 내 화면에 그대로 나옵니다.</p>
-<p>모두 <span class="badge badge-pro">Pro</span>이고 Avatar Live 버전이 같아야 합니다. 한 명이 방을 열고 나머지가 들어갑니다.</p>
+<p>모두 <span class="badge badge-pro">Pro</span>여야 하고, 모두 최신 버전으로 업데이트해야 합니다. 5.0.2 이하는 5.1.0과 연결되지 않습니다. 한 명이 방을 열고 나머지가 들어갑니다.</p>
 <h2 id="host">방 열기</h2>
 <ol class="steps">
 <li>핫바에서 <img class="appicon in-text" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="20" height="20" alt="" decoding="async"> 방송을 열고 「연결」 맨 아래의 「세션」을 누릅니다.</li>
@@ -63,7 +63,7 @@
 
 </li>
 </ol>
-<p>친구가 같은 집에 있으면 「같은 공유기 주소」를, 다른 집에 있으면 「내 주소」를 알려 주세요. 다른 집에서 들어오려면 <a href="#trouble">공유기 설정</a>이 필요합니다.</p>
+<p>친구가 같은 집에 있으면 「같은 공유기 주소」를 알려 주세요. 다른 집에 있으면 공유기 설정 화면에 나오는 공인 IP(외부 IP)와 포트 <code>47700</code>을 알려 주고, <a href="#trouble">공유기 설정</a>을 합니다.</p>
 <h2 id="join">들어가기</h2>
 <ol class="steps">
 <li>「세션」의 「참가」를 펼칩니다.</li>
@@ -73,9 +73,11 @@
 <p>나올 때는 「연결」을 끕니다.</p>
 <h2 id="place">서로의 아바타 보기</h2>
 <ul>
-<li>「데이터 주고받기」를 켜면 서로의 아바타가 그대로 보입니다. 꺼 두면 다른 아바타로 보입니다.</li>
+<li>「데이터 주고받기」를 켜면 서로의 아바타가 그대로 보입니다. 처음에는 바로 아래에 나오는 동의 칸을 체크해야 켜집니다. 꺼 두면 다른 아바타로 보입니다.</li>
 <li>「배치 동기화」를 켜면 방을 연 사람이 정한 자리대로 섭니다.</li>
 <li>「방장 씬 동기화」를 켜면 방과 조명도 같아집니다. 따로 산 방은 받는 사람도 갖고 있어야 합니다.</li>
+<li>방을 연 사람이 방의 화면에 튼 동영상도 함께 보입니다. 모두 「데이터 주고받기」에 동의하고, 들어간 사람은 「방장 씬 동기화」를 켜야 합니다. 파일 하나에 384MB까지입니다.</li>
+<li>그 동영상의 소리를 들으려면 「개별 설정」의 「방장 영상 소리」를 켭니다. 내 방송에도 들릴 수 있습니다.</li>
 <li>「참가자」에서 사람마다 자리를 옮기거나 대신 보일 아바타를 고릅니다. 직접 옮긴 자리는 내 화면에서만 바뀝니다.</li>
 <li>「자리 잠금」을 켜면 방을 연 사람만 자리를 옮깁니다.</li>
 <li>「개별 설정」에서 내 아바타와 방을 보낼지, 상대의 것을 받을지 따로 고릅니다.</li>
@@ -85,7 +87,7 @@
 <h2 id="before-sending">아바타를 보내기 전에</h2>
 <p>내 아바타를 다른 사람의 PC로 보내도 되는지, 만든 사람의 규약을 먼저 확인하세요. 허락되지 않으면 「내 아바타 데이터 보내기」를 끕니다. 재배포가 금지된 VRM은 보내지지 않습니다. 자세한 것은 <a href="13-license.html#avatars">아바타와 소품</a>에 있습니다.</p>
 <h2 id="trouble">연결이 안 될 때</h2>
-<p>먼저 서버가 켜져 있는지, 주소와 비밀번호가 맞는지, 버전이 같은지 봅니다.</p>
+<p>먼저 서버가 켜져 있는지, 주소와 비밀번호가 맞는지, 모두 최신 버전인지 봅니다.</p>
 <details>
 <summary>다른 집의 친구가 못 들어옵니다</summary>
 <p>방을 연 사람의 공유기에서 포트를 열어야 합니다.</p>
@@ -143,7 +145,7 @@
   </main>
   <nav class="toc" aria-label="이 페이지에서"><p>이 페이지에서</p><ul><li><a href="#host">방 열기</a></li><li><a href="#join">들어가기</a></li><li><a href="#place">서로의 아바타 보기</a></li><li><a href="#before-sending">아바타를 보내기 전에</a></li><li><a href="#trouble">연결이 안 될 때</a></li><li><a href="#data">주고받는 것</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "3b10fda198"}</script>
+<script type="application/json" id="find-words">{"search": "사용 가이드 검색", "hint": "하려는 일이나 메뉴 이름을 적어 보세요.", "none": "찾는 말이 들어 있는 페이지가 없습니다.", "close": "닫기", "v": "1aff2d4c1b"}</script>
 <footer class="foot">
   <div class="foot-in">
     

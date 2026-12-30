@@ -50,7 +50,7 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>输出<i>›</i>直播工作室</span></p><h1 id="布置直播画面">布置直播画面</h1></header>
-      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#make">制作画面</a></li><li><a href="#sources">添加文字、图片和摄像头 Pro</a></li><li><a href="#place">精确调整位置和大小</a></li><li><a href="#switch">切换画面</a></li><li class="sub"><a href="#each">每个构成单独设置</a></li><li><a href="#monitor">在另一台显示器上放大看</a></li><li><a href="#mixer">调整声音</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>在游戏上叠放角色、文字和图片，做出观众看到的画面。Discord 屏幕共享、直接开播、直播画面录制用的都是它。</p>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#make">制作画面</a></li><li><a href="#format">选择比例、画质和 FPS</a></li><li><a href="#sources">添加文字、图片和摄像头 Pro</a></li><li><a href="#place">精确调整位置和大小</a></li><li><a href="#switch">切换画面</a></li><li class="sub"><a href="#each">每个构成单独设置</a></li><li><a href="#monitor">在另一台显示器上放大看</a></li><li><a href="#mixer">调整声音</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>在游戏上叠放角色、文字和图片，做出观众看到的画面。Discord 屏幕共享、直接开播、直播画面录制用的都是它。</p>
 <h2 id="make">制作画面</h2>
 <ol class="steps">
 <li>
@@ -58,12 +58,42 @@
 
 </li>
 <li>
-<p>在左侧的“来源”里，点按“仅我的场景”旁边的箭头。选择“游戏或窗口”或“显示器”，再双击要展示的内容。只展示角色的话，保持原样即可。</p>
+<p>在左侧的“来源”里点按“窗口”或“显示器”。出现列表时，双击要展示的内容。不放游戏、只展示自己的场景，就点按“场景”。</p>
 </li>
 <li>拖动画面里的角色决定位置，拖动角改变大小。</li>
 <li>点按下方“构成”旁边的 <code>+</code>，输入名称，再点按“保存”。下次只要点按那个缩略图，就会出现这个画面。</li>
 </ol>
 <p>做完后按 <kbd>Esc</kbd>，或点按“关闭”退出。</p>
+<p>选过一次之后，点按“窗口”“显示器”“场景”就会马上切换。想换成别的游戏或显示器，点按正下方出现的名称。</p>
+<h2 id="format">选择比例、画质和 FPS</h2>
+<p>点按上方写着当前数值的按钮，例如“16:9 · 1080p · 60”。</p>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>可以选什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“画面比例”</td>
+<td>16:9、21:9、32:9，以及竖屏直播用的 9:16。点按“匹配显示器”或“匹配游戏”，就会变成和正在展示的画面一样的大小。其他大小在“自定义尺寸”里输入。</td>
+</tr>
+<tr>
+<td>“画质”</td>
+<td>720p、1080p。1440p 和 4K 需要 <span class="badge badge-pro">Pro</span>。</td>
+</tr>
+<tr>
+<td>“FPS”</td>
+<td>30、60</td>
+</tr>
+<tr>
+<td>“比例不同时”</td>
+<td>游戏或显示器的比例和直播画面不同时使用。“完整显示”会在空余处留黑边，“铺满”会裁掉超出的部分。</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="badge badge-basic">Basic</span> 会把大于 1080p 的尺寸缩小后传出。匹配 5120×1440 的显示器时，传出的是 2714×762。</p>
 <h2 id="sources">添加文字、图片和摄像头 <span class="badge badge-pro">Pro</span></h2>
 <ol class="steps">
 <li>点按左侧“来源”旁边的 <code>+</code>。</li>
@@ -75,6 +105,8 @@
 <p>在列表里往上拖会显示在前面，往下拖会显示在后面。</p>
 </li>
 </ol>
+<p>游戏或显示器会按画面大小放到最大，位于角色、文字、图片、摄像头的下面。想显示得小一些，拖动角来缩小。只选择显示器的一部分时，会以小尺寸放在左上角。</p>
+<p>在“场景”上添加游戏或显示器时，房间会挡住游戏，所以房间会消失，只留下角色。想连房间一起显示，就点按角色，在左下方属性的“背景”里选择“包含房间”。然后在列表里把游戏拖到角色上方，再在画面里把它缩小。</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -195,9 +227,9 @@
     <nav class="pager" aria-label="目录"><a class="prev" href="45-go-live.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>不用 OBS 直接开播</span></a><a class="next" href="47-send-motion.html"><small>下一页</small><span>把动作发送到 VRChat 和其他应用<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最后更新: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#make">制作画面</a></li><li><a href="#sources">添加文字、图片和摄像头 Pro</a></li><li><a href="#place">精确调整位置和大小</a></li><li><a href="#switch">切换画面</a></li><li class="sub"><a href="#each">每个构成单独设置</a></li><li><a href="#monitor">在另一台显示器上放大看</a></li><li><a href="#mixer">调整声音</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#make">制作画面</a></li><li><a href="#format">选择比例、画质和 FPS</a></li><li><a href="#sources">添加文字、图片和摄像头 Pro</a></li><li><a href="#place">精确调整位置和大小</a></li><li><a href="#switch">切换画面</a></li><li class="sub"><a href="#each">每个构成单独设置</a></li><li><a href="#monitor">在另一台显示器上放大看</a></li><li><a href="#mixer">调整声音</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "3b10fda198"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "1aff2d4c1b"}</script>
 <footer class="foot">
   <div class="foot-in">
     

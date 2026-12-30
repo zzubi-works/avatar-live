@@ -52,7 +52,7 @@
     <article class="text">
       <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="24" height="24" alt="" decoding="async"><span>直播<i>›</i>连接<i>›</i>会话</span></p><h1 id="和远方的好友同屏直播">和远方的好友同屏直播<span class="tags"><span class="badge badge-pro">Pro</span></span></h1></header>
       <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#host">开房间</a></li><li><a href="#join">加入</a></li><li><a href="#place">看到彼此的角色</a></li><li><a href="#before-sending">发送角色之前</a></li><li><a href="#trouble">连不上时</a></li><li><a href="#data">传输的内容</a></li></ul></details><p>把不同电脑上的角色聚到一个房间里。好友的动作会直接出现在你的画面上。</p>
-<p>所有人都要是 <span class="badge badge-pro">Pro</span>，Avatar Live 版本要相同。一个人开房间，其他人加入。</p>
+<p>所有人都要是 <span class="badge badge-pro">Pro</span>，并且都要把 Avatar Live 更新到最新版本。5.0.2 及更早的版本无法和 5.1.0 连接。一个人开房间，其他人加入。</p>
 <h2 id="host">开房间</h2>
 <ol class="steps">
 <li>在快捷栏打开 <img class="appicon in-text" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="20" height="20" alt="" decoding="async"> 直播，点按“连接”最下面的“会话”。</li>
@@ -63,7 +63,7 @@
 
 </li>
 </ol>
-<p>好友和你在同一个家里，告诉他“同一路由器地址”；在别的家里，告诉他“我的地址”。从别处连进来需要<a href="#trouble">设置路由器</a>。</p>
+<p>好友和你在同一个家里，告诉他“同一路由器地址”；在别的家里，告诉他路由器设置页面上显示的公网 IP（外部 IP）和端口 <code>47700</code>，并<a href="#trouble">设置路由器</a>。</p>
 <h2 id="join">加入</h2>
 <ol class="steps">
 <li>在“会话”里展开“加入”。</li>
@@ -73,9 +73,11 @@
 <p>退出时关闭“连接”。</p>
 <h2 id="place">看到彼此的角色</h2>
 <ul>
-<li>打开“与会话共享数据”，彼此的角色会原样显示。关闭时显示为别的角色。</li>
+<li>打开“与会话共享数据”，彼此的角色会原样显示。第一次要勾选正下方出现的同意框才会打开。关闭时显示为别的角色。</li>
 <li>打开“布局同步”，大家站在开房者设定的位置上。</li>
 <li>打开“共享主持人的场景”，房间和灯光也会一致。另外购买的房间，接收方也要拥有。</li>
+<li>开房者在房间屏幕上播放的视频，大家也能一起看。所有人都要同意“与会话共享数据”，加入的人还要打开“共享主持人的场景”。每个文件最大 384MB。</li>
+<li>想听到视频的声音，在“单独设置”里打开“主持人视频声音”。这个声音也可能进入你的直播。</li>
 <li>在“参与者”里可以逐个移动位置，或选择代替显示的角色。自己移动的位置只在自己的画面上生效。</li>
 <li>打开“锁定位置”后，只有开房者能移动位置。</li>
 <li>在“单独设置”里分别选择是否发送我的角色和房间、是否接收对方的。</li>
@@ -85,7 +87,7 @@
 <h2 id="before-sending">发送角色之前</h2>
 <p>把自己的角色发到别人电脑上之前，请先确认制作者的使用规约是否允许。如果不允许，关闭“发送我的角色”。禁止再分发的 VRM 不会被发送。详情见<a href="13-license.html#avatars">角色与道具</a>。</p>
 <h2 id="trouble">连不上时</h2>
-<p>先看服务器是否开着、地址和密码是否正确、版本是否相同。</p>
+<p>先看服务器是否开着、地址和密码是否正确、大家是否都是最新版本。</p>
 <details>
 <summary>别的家里的好友进不来</summary>
 <p>需要在开房者的路由器上开放端口。</p>
@@ -143,7 +145,7 @@
   </main>
   <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#host">开房间</a></li><li><a href="#join">加入</a></li><li><a href="#place">看到彼此的角色</a></li><li><a href="#before-sending">发送角色之前</a></li><li><a href="#trouble">连不上时</a></li><li><a href="#data">传输的内容</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "3b10fda198"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "1aff2d4c1b"}</script>
 <footer class="foot">
   <div class="foot-in">
     

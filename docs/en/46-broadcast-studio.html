@@ -50,7 +50,7 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="Where to find it"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>Output<i>›</i>Broadcast studio</span></p><h1 id="design-your-stream-screen">Design your stream screen</h1></header>
-      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#make">Make a screen</a></li><li><a href="#sources">Add text, pictures, and your webcam Pro</a></li><li><a href="#place">Set exact position and size</a></li><li><a href="#switch">Switch screens</a></li><li class="sub"><a href="#each">Settings for each composition</a></li><li><a href="#monitor">See it large on another monitor</a></li><li><a href="#mixer">Balance the sound</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Place your avatar, text, and pictures over a game to make the screen viewers see. Discord screen share, Go live, and broadcast screen recording all use this screen.</p>
+      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#make">Make a screen</a></li><li><a href="#format">Choose the aspect ratio, quality, and FPS</a></li><li><a href="#sources">Add text, pictures, and your webcam Pro</a></li><li><a href="#place">Set exact position and size</a></li><li><a href="#switch">Switch screens</a></li><li class="sub"><a href="#each">Settings for each composition</a></li><li><a href="#monitor">See it large on another monitor</a></li><li><a href="#mixer">Balance the sound</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Place your avatar, text, and pictures over a game to make the screen viewers see. Discord screen share, Go live, and broadcast screen recording all use this screen.</p>
 <h2 id="make">Make a screen</h2>
 <ol class="steps">
 <li>
@@ -58,12 +58,42 @@
 
 </li>
 <li>
-<p>Under “Sources” on the left, click the arrows next to “My scene only”. Choose “Game or window” or “Monitor”, then double-click what you want to show. To show only your avatar, leave it as it is.</p>
+<p>Under “Sources” on the left, click “Window” or “Monitor”. If a list appears, double-click what you want to show. To show your scene without a game, click “Scene”.</p>
 </li>
 <li>Drag the avatar on the screen to place it, and drag a corner to resize it.</li>
 <li>Click <code>+</code> next to “Compositions” at the bottom, enter a name, and click “Save”. Next time, just click its picture to get this screen.</li>
 </ol>
 <p>When you finish, leave with <kbd>Esc</kbd> or “Close”.</p>
+<p>Once you've chosen, clicking “Window”, “Monitor”, or “Scene” switches right away. To change to another game or monitor, click the name that appears just below.</p>
+<h2 id="format">Choose the aspect ratio, quality, and FPS</h2>
+<p>At the top, click the button that shows the current values, such as “16:9 · 1080p · 60”.</p>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What you can choose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Aspect ratio”</td>
+<td>16:9, 21:9, 32:9, or 9:16 for vertical streams. Click “Match the monitor” or “Match the game” to use the same size as what you're showing now. Type any other size under “Custom size”.</td>
+</tr>
+<tr>
+<td>“Quality”</td>
+<td>720p or 1080p. 1440p and 4K need <span class="badge badge-pro">Pro</span>.</td>
+</tr>
+<tr>
+<td>“FPS”</td>
+<td>30 or 60</td>
+</tr>
+<tr>
+<td>“When ratio differs”</td>
+<td>For when the game or monitor has a different shape from the broadcast screen. “Show all” leaves black bars in the empty space, and “Fill” cuts off what doesn't fit.</td>
+</tr>
+</tbody>
+</table></div>
+<p>With <span class="badge badge-basic">Basic</span>, sizes larger than 1080p go out smaller. If you match a 5120×1440 monitor, 2714×762 goes out.</p>
 <h2 id="sources">Add text, pictures, and your webcam <span class="badge badge-pro">Pro</span></h2>
 <ol class="steps">
 <li>Click <code>+</code> next to “Sources” on the left.</li>
@@ -75,6 +105,8 @@
 <p>In the list, drag an item up to show it in front, or down to show it behind.</p>
 </li>
 </ol>
+<p>A game or monitor comes in as large as the screen allows, under your avatar, text, pictures, and webcam. To show it smaller, drag a corner. If you choose only part of a monitor, it comes in small at the top left.</p>
+<p>If you add a game or monitor over “Scene”, the room goes away and only your avatar stays, because the room would cover the game. To show the room too, click the avatar, then choose “With the room” under “Background” in the properties at the bottom left. Then drag the game above the avatar in the list, and make it smaller on the screen.</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -195,9 +227,9 @@
     <nav class="pager" aria-label="Table of Contents"><a class="prev" href="45-go-live.html"><small>Previous</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Go live without OBS</span></a><a class="next" href="47-send-motion.html"><small>Next</small><span>Send movement to VRChat and other apps<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">Last updated: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#make">Make a screen</a></li><li><a href="#sources">Add text, pictures, and your webcam Pro</a></li><li><a href="#place">Set exact position and size</a></li><li><a href="#switch">Switch screens</a></li><li class="sub"><a href="#each">Settings for each composition</a></li><li><a href="#monitor">See it large on another monitor</a></li><li><a href="#mixer">Balance the sound</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#make">Make a screen</a></li><li><a href="#format">Choose the aspect ratio, quality, and FPS</a></li><li><a href="#sources">Add text, pictures, and your webcam Pro</a></li><li><a href="#place">Set exact position and size</a></li><li><a href="#switch">Switch screens</a></li><li class="sub"><a href="#each">Settings for each composition</a></li><li><a href="#monitor">See it large on another monitor</a></li><li><a href="#mixer">Balance the sound</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "3b10fda198"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "1aff2d4c1b"}</script>
 <footer class="foot">
   <div class="foot-in">
     

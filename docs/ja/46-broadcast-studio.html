@@ -50,7 +50,7 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="開く場所"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>出力<i>›</i>配信スタジオ</span></p><h1 id="配信画面を作る">配信画面を作る</h1></header>
-      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#make">画面を作る</a></li><li><a href="#sources">文字、画像、Web カメラを載せる Pro</a></li><li><a href="#place">位置と大きさを正確に合わせる</a></li><li><a href="#switch">画面を切り替える</a></li><li class="sub"><a href="#each">構成ごとに変える</a></li><li><a href="#monitor">別のモニターに大きく表示する</a></li><li><a href="#mixer">音量を合わせる</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>ゲームの上にアバター、文字、画像を重ねて、視聴者に見せる画面を作ります。この画面はDiscordの画面共有、そのまま配信、配信画面の録画に使われます。</p>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#make">画面を作る</a></li><li><a href="#format">比率、画質、FPSを選ぶ</a></li><li><a href="#sources">文字、画像、Web カメラを載せる Pro</a></li><li><a href="#place">位置と大きさを正確に合わせる</a></li><li><a href="#switch">画面を切り替える</a></li><li class="sub"><a href="#each">構成ごとに変える</a></li><li><a href="#monitor">別のモニターに大きく表示する</a></li><li><a href="#mixer">音量を合わせる</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>ゲームの上にアバター、文字、画像を重ねて、視聴者に見せる画面を作ります。この画面はDiscordの画面共有、そのまま配信、配信画面の録画に使われます。</p>
 <h2 id="make">画面を作る</h2>
 <ol class="steps">
 <li>
@@ -58,12 +58,42 @@
 
 </li>
 <li>
-<p>左の「ソース」で、「自分のシーンだけ」の横にある矢印をクリックします。「ゲームやウィンドウ」か「モニター」を選び、見せたいものをダブルクリックします。アバターだけを見せる場合は、そのままにします。</p>
+<p>左の「ソース」で「アプリ」か「モニター」をクリックします。一覧が表示されたら、見せたいものをダブルクリックします。ゲームなしで自分のシーンを見せるには、「シーン」をクリックします。</p>
 </li>
 <li>画面のアバターをドラッグして位置を決め、角をドラッグして大きさを変えます。</li>
 <li>下の「構成」の横にある<code>+</code>をクリックし、名前を入力して「保存」をクリックします。次からは、保存した画像をクリックするだけでこの画面になります。</li>
 </ol>
 <p>終わったら、<kbd>Esc</kbd>か「閉じる」で戻ります。</p>
+<p>一度選んだあとは、「アプリ」「モニター」「シーン」をクリックするだけですぐに切り替わります。別のゲームやモニターに変えるには、すぐ下に表示される名前をクリックしてください。</p>
+<h2 id="format">比率、画質、FPSを選ぶ</h2>
+<p>上にある、「16:9 · 1080p · 60」のように今の値が書かれたボタンをクリックします。</p>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>項目</th>
+<th>選べるもの</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「アスペクト比」</td>
+<td>16:9、21:9、32:9、縦配信用の9:16。「モニターに合わせる」か「ゲームに合わせる」をクリックすると、今見せている画面と同じ大きさになります。ほかの大きさは「カスタムサイズ」に入力します。</td>
+</tr>
+<tr>
+<td>「画質」</td>
+<td>720p、1080p。1440pと4Kは<span class="badge badge-pro">Pro</span>で使えます。</td>
+</tr>
+<tr>
+<td>「FPS」</td>
+<td>30、60</td>
+</tr>
+<tr>
+<td>「比率が違うとき」</td>
+<td>ゲームやモニターの比率が配信画面と違うときに使います。「全体を表示」は余った部分を黒い帯にし、「全面表示」ははみ出す部分を切り取ります。</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="badge badge-basic">Basic</span>では、1080pより大きいサイズは小さくして送られます。5120×1440のモニターに合わせると、2714×762で送られます。</p>
 <h2 id="sources">文字、画像、Web カメラを載せる <span class="badge badge-pro">Pro</span></h2>
 <ol class="steps">
 <li>左の「ソース」の横にある<code>+</code>をクリックします。</li>
@@ -75,6 +105,8 @@
 <p>一覧で上へドラッグすると手前に、下へドラッグすると後ろに表示されます。</p>
 </li>
 </ol>
+<p>ゲームやモニターは画面に合わせて大きく入り、アバター、文字、画像、Webカメラの下に置かれます。小さく見せるには、角をドラッグして縮めてください。モニターの一部だけを選ぶと、左上に小さく入ります。</p>
+<p>「シーン」にゲームやモニターを載せると、部屋がゲームを隠さないように、部屋が消えてアバターだけが残ります。部屋も一緒に見せるには、アバターをクリックし、左下のプロパティの「背景」で「部屋ごと」を選んでください。そのあと、一覧でゲームをアバターの上にドラッグし、画面で小さくします。</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -195,9 +227,9 @@
     <nav class="pager" aria-label="目次"><a class="prev" href="45-go-live.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>OBSなしでそのまま配信する</span></a><a class="next" href="47-send-motion.html"><small>次へ</small><span>VRChatやほかのアプリへ動きを送る<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最終更新: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#make">画面を作る</a></li><li><a href="#sources">文字、画像、Web カメラを載せる Pro</a></li><li><a href="#place">位置と大きさを正確に合わせる</a></li><li><a href="#switch">画面を切り替える</a></li><li class="sub"><a href="#each">構成ごとに変える</a></li><li><a href="#monitor">別のモニターに大きく表示する</a></li><li><a href="#mixer">音量を合わせる</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#make">画面を作る</a></li><li><a href="#format">比率、画質、FPSを選ぶ</a></li><li><a href="#sources">文字、画像、Web カメラを載せる Pro</a></li><li><a href="#place">位置と大きさを正確に合わせる</a></li><li><a href="#switch">画面を切り替える</a></li><li class="sub"><a href="#each">構成ごとに変える</a></li><li><a href="#monitor">別のモニターに大きく表示する</a></li><li><a href="#mixer">音量を合わせる</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "3b10fda198"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "1aff2d4c1b"}</script>
 <footer class="foot">
   <div class="foot-in">
     

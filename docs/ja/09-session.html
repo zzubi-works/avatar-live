@@ -52,7 +52,7 @@
     <article class="text">
       <header class="page-head"><p class="where" title="開く場所"><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="24" height="24" alt="" decoding="async"><span>配信<i>›</i>接続<i>›</i>セッション</span></p><h1 id="離れた友達と同じ画面で配信する">離れた友達と同じ画面で配信する<span class="tags"><span class="badge badge-pro">Pro</span></span></h1></header>
       <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#host">部屋を開く</a></li><li><a href="#join">部屋に入る</a></li><li><a href="#place">お互いのアバターを見る</a></li><li><a href="#before-sending">アバターを送る前に</a></li><li><a href="#trouble">つながらないとき</a></li><li><a href="#data">やり取りするもの</a></li></ul></details><p>別々のPCにあるアバターを、1つの部屋に集めます。友達の動きが、自分の画面にそのまま表示されます。</p>
-<p>全員が<span class="badge badge-pro">Pro</span>で、Avatar Liveのバージョンが同じである必要があります。1人が部屋を開き、ほかの人が入ります。</p>
+<p>全員が<span class="badge badge-pro">Pro</span>で、Avatar Liveを最新バージョンに更新している必要があります。5.0.2以前は5.1.0とつながりません。1人が部屋を開き、ほかの人が入ります。</p>
 <h2 id="host">部屋を開く</h2>
 <ol class="steps">
 <li>ホットバーで<img class="appicon in-text" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="20" height="20" alt="" decoding="async"> 配信を開き、「接続」のいちばん下の「セッション」を開きます。</li>
@@ -63,7 +63,7 @@
 
 </li>
 </ol>
-<p>友達が同じ家にいる場合は「LAN アドレス」を、別の家にいる場合は「自分のアドレス」を伝えてください。別の家から入るには、<a href="#trouble">ルーターの設定</a>が必要です。</p>
+<p>友達が同じ家にいる場合は「LAN アドレス」を伝えてください。別の家にいる場合は、ルーターの設定画面に表示されるグローバルIPアドレス（外部IP）とポート<code>47700</code>を伝えて、<a href="#trouble">ルーターの設定</a>をします。</p>
 <h2 id="join">部屋に入る</h2>
 <ol class="steps">
 <li>「セッション」の「参加」を開きます。</li>
@@ -73,9 +73,11 @@
 <p>退出するときは、「接続」をオフにします。</p>
 <h2 id="place">お互いのアバターを見る</h2>
 <ul>
-<li>「データ共有」をオンにすると、お互いのアバターがそのまま表示されます。オフにすると、別のアバターで表示されます。</li>
+<li>「データ共有」をオンにすると、お互いのアバターがそのまま表示されます。初めての場合は、すぐ下に表示される同意欄にチェックを入れるとオンになります。オフにすると、別のアバターで表示されます。</li>
 <li>「配置の同期」をオンにすると、部屋を開いた人が決めた位置に並びます。</li>
 <li>「ホストのシーンを共有」をオンにすると、部屋と照明も同じになります。別売りの部屋は、受け取る人も持っている必要があります。</li>
+<li>部屋を開いた人が部屋の画面で流す動画も、一緒に見られます。全員が「データ共有」に同意し、入った人は「ホストのシーンを共有」をオンにする必要があります。1ファイル384MBまでです。</li>
+<li>その動画の音を聞くには、「個別設定」の「ホストの動画の音声」をオンにします。自分の配信にも入ることがあります。</li>
 <li>「参加者」で、人ごとに位置を移したり、代わりに表示するアバターを選んだりします。自分で移した位置は、自分の画面だけで変わります。</li>
 <li>「位置のロック」をオンにすると、部屋を開いた人だけが位置を移せます。</li>
 <li>「個別設定」で、自分のアバターと部屋を送るか、相手のものを受け取るかを、それぞれ選びます。</li>
@@ -85,7 +87,7 @@
 <h2 id="before-sending">アバターを送る前に</h2>
 <p>自分のアバターを他人のPCに送ってよいかは、先に制作者の利用規約を確認してください。許可されていない場合は、「自分のアバターを送る」をオフにします。再配布が禁止されているVRMは送られません。詳しくは<a href="13-license.html#avatars">アバターと小道具</a>をご覧ください。</p>
 <h2 id="trouble">つながらないとき</h2>
-<p>まず、サーバーがオンになっているか、アドレスとパスワードが正しいか、バージョンが同じかを確認します。</p>
+<p>まず、サーバーがオンになっているか、アドレスとパスワードが正しいか、全員が最新バージョンかを確認します。</p>
 <details>
 <summary>別の家の友達が入れない</summary>
 <p>部屋を開いた人のルーターで、ポートを開放する必要があります。</p>
@@ -143,7 +145,7 @@
   </main>
   <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#host">部屋を開く</a></li><li><a href="#join">部屋に入る</a></li><li><a href="#place">お互いのアバターを見る</a></li><li><a href="#before-sending">アバターを送る前に</a></li><li><a href="#trouble">つながらないとき</a></li><li><a href="#data">やり取りするもの</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "3b10fda198"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "1aff2d4c1b"}</script>
 <footer class="foot">
   <div class="foot-in">
     

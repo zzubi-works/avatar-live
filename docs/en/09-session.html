@@ -52,7 +52,7 @@
     <article class="text">
       <header class="page-head"><p class="where" title="Where to find it"><img class="appicon" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="24" height="24" alt="" decoding="async"><span>Broadcast<i>›</i>Connections<i>›</i>Session</span></p><h1 id="stream-with-a-faraway-friend-on-one-screen">Stream with a faraway friend on one screen<span class="tags"><span class="badge badge-pro">Pro</span></span></h1></header>
       <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#host">Open a room</a></li><li><a href="#join">Join a room</a></li><li><a href="#place">See each other&#x27;s avatars</a></li><li><a href="#before-sending">Before you send your avatar</a></li><li><a href="#trouble">When it won&#x27;t connect</a></li><li><a href="#data">What gets sent</a></li></ul></details><p>Bring avatars on different PCs into one room. Your friend's movements show up on your screen as they happen.</p>
-<p>Everyone needs <span class="badge badge-pro">Pro</span> and the same version of Avatar Live. One person opens the room and the others join.</p>
+<p>Everyone needs <span class="badge badge-pro">Pro</span> and the latest version of Avatar Live. Version 5.0.2 and earlier can't connect to 5.1.0. One person opens the room and the others join.</p>
 <h2 id="host">Open a room</h2>
 <ol class="steps">
 <li>In the hotbar, open <img class="appicon in-text" src="../assets/icons/Broadcast.webp?v=f06a34c769" width="20" height="20" alt="" decoding="async"> Broadcast and open “Session” at the bottom of “Connections”.</li>
@@ -63,7 +63,7 @@
 
 </li>
 </ol>
-<p>If your friend is in the same house, give them the “LAN address”. If they're elsewhere, give them “My address”. To let someone in from another home, you need to <a href="#trouble">set up your router</a>.</p>
+<p>If your friend is in the same house, give them the “LAN address”. If they're in another home, give them the public (external) IP shown in your router's settings and the port <code>47700</code>, and <a href="#trouble">set up your router</a>.</p>
 <h2 id="join">Join a room</h2>
 <ol class="steps">
 <li>Open “Join” under “Session”.</li>
@@ -73,9 +73,11 @@
 <p>To leave, turn off “Connect”.</p>
 <h2 id="place">See each other's avatars</h2>
 <ul>
-<li>Turn on “Share data” to see each other's avatars as they are. With it off, you see stand-in avatars for each other.</li>
+<li>Turn on “Share data” to see each other's avatars as they are. The first time, it turns on only after you check the consent box that appears just below. With it off, you see stand-in avatars for each other.</li>
 <li>Turn on “Layout sync” to stand where the host set.</li>
 <li>Turn on “Share the host's scene” to make the room and lights match too. A room bought separately must also be owned by the person receiving it.</li>
+<li>You also see the videos the host plays on screens in the room. Everyone must agree to “Share data”, and people who join must turn on “Share the host's scene”. Each file can be up to 384 MB.</li>
+<li>To hear those videos, turn on “Host video sound” under “Individual settings”. The sound may also go out on your stream.</li>
 <li>Under “People”, move each person or choose an avatar to show in their place. Places you move yourself change only on your screen.</li>
 <li>Turn on “Lock places” so only the host can move places.</li>
 <li>Under “Individual settings”, choose separately whether to send your avatar and room, and whether to receive theirs.</li>
@@ -85,7 +87,7 @@
 <h2 id="before-sending">Before you send your avatar</h2>
 <p>First check the creator's terms to see whether you may send your avatar to another person's PC. If it isn't allowed, turn off “Send my avatar”. VRM files that forbid redistribution aren't sent. For details, see <a href="13-license.html#avatars">Avatars and props</a>.</p>
 <h2 id="trouble">When it won't connect</h2>
-<p>First check that the server is on, the address and password are correct, and the versions match.</p>
+<p>First check that the server is on, the address and password are correct, and everyone has the latest version.</p>
 <details>
 <summary>A friend in another home can't get in</summary>
 <p>The host must open a port on their router.</p>
@@ -143,7 +145,7 @@
   </main>
   <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#host">Open a room</a></li><li><a href="#join">Join a room</a></li><li><a href="#place">See each other&#x27;s avatars</a></li><li><a href="#before-sending">Before you send your avatar</a></li><li><a href="#trouble">When it won&#x27;t connect</a></li><li><a href="#data">What gets sent</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "3b10fda198"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "1aff2d4c1b"}</script>
 <footer class="foot">
   <div class="foot-in">
     
