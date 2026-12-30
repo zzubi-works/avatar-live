@@ -25,6 +25,6 @@ For an app that receives VMC, turn on the switch for “VMC output”. Then clic
 ## If something goes wrong {#trouble}
 
 - A message says VRChat is using the port: Turn off “OSC input” in Avatar Live, or change its port to `9002`.
-- The face doesn't move: Check that OSC is on in VRChat, and that you use the same avatar in VRChat and Avatar Live.
+- The face doesn't move: First, check that the avatar's face moves in Avatar Live. Then check that OSC is on in VRChat, and that you use the same avatar in VRChat and Avatar Live.
 - “Nothing is sent: this avatar has no face tracking values.”: Open an avatar made for face tracking.
 - “Choose another port to avoid receiving yourself.”: Use different ports for receiving and sending.
