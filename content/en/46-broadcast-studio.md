@@ -44,9 +44,9 @@ With {basic}, sizes larger than 1080p go out smaller. If you match a 5120×1440 
 
 3. In the list, drag an item up to show it in front, or down to show it behind.
 
-A game or monitor comes in as large as the screen allows, under your avatar, text, pictures, and webcam. To show it smaller, drag a corner.
+A game or monitor comes in as large as the screen allows, under your avatar, text, pictures, and webcam. To show it smaller, drag a corner. If you choose only part of a monitor, it comes in small at the top left.
 
-If you add a game or monitor over “Scene”, the room goes away and only your avatar stays. To show the room too, click the avatar, then choose “With the room” under “Background” in the properties at the bottom left.
+If you add a game or monitor over “Scene”, the room goes away and only your avatar stays, because the room would cover the game. To show the room too, click the avatar, then choose “With the room” under “Background” in the properties at the bottom left. Then drag the game above the avatar in the list, and make it smaller on the screen.
 
 | Choose | When to use it |
 |---|---|
