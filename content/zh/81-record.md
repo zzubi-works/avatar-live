@@ -33,6 +33,8 @@ related: 80-take-photo, 84-edit-video, 74-motion-play
 
 在“录制声音”里打开麦克风和应用声音。请在录制前设好。
 
+这里的“应用声音”只用于工作室录制。录制直播画面时，在[直播工作室](46-broadcast-studio.md#mixer)的“声音详情”里取消 Avatar Live 的静音。
+
 ## 拍竖屏 {#vertical}
 
 1. 打开“拍摄画面”。
@@ -70,5 +72,5 @@ related: 80-take-photo, 84-edit-video, 74-motion-play
 ## 出问题时 {#trouble}
 
 - 录制无法开始：看画面上显示的原因。多半是保存盘没有空间。有时会提示更新显卡驱动。Windows N 版需要安装媒体功能包。
-- 没有声音：看看“录制声音”当时是否打开。
+- 没有声音：看看“录制声音”当时是否打开。如果是直播画面录制，也看看直播工作室里 Avatar Live 是否被静音。
 - 看起来卡顿：从 1080p60 降到 1080p30。舞蹈视频用[动作序列器](74-motion-play.md#video)制作就不会卡。

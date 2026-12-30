@@ -58,7 +58,7 @@ You can also send the broadcast picture to OBS, Virtual camera, and NDI®. Click
 
 The quality for “Go live” is [set separately](45-go-live.md#quality).
 
-It starts at 1080p. You need {pro} to send larger than 1080p, and the {basic} picture has a watermark. See [Editions and licenses](13-license.md#editions) for what each edition can do.
+It starts at 1080p. You need {pro} to send larger than 1080p, and the {basic} picture has a watermark. For a 32:9 monitor, enter 5120×1440 in “Custom size” under “Resolution”. {pro} sends it as it is, and {basic} sends 2714×762. Recordings can be up to 3840 wide. See [Editions and licenses](13-license.md#editions) for what each edition can do.
 
 ## Make the background transparent {#background}
 

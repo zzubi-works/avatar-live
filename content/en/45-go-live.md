@@ -25,14 +25,14 @@ Stream to CHZZK, SOOP, Twitch, YouTube, or Kick right from Avatar Live. You can 
 
 > 🔒 A stream key is like a password. Don't let it show on your stream or give it to anyone.
 
-[If you're logged in to Kick in the Broadcast window](50-connect-channels.md#connect), just click “Get it from Kick” to fill in the key.
+[If you're logged in to Kick in the Broadcast window](50-connect-channels.md#connect), just click “Get it from Kick” to fill in the key. The first time, Kick asks for permission in your browser.
 
 To end your stream, turn off the switch for “Go live” and click “End stream”. You can also end it by clicking the stream indicator at the top of the app.
 
 ### Change a key or server address {#edit-key}
 
-1. Open “Go live” and click the name of the platform you want to change.
-2. Open “Advanced” and change the “Server URL” or “Stream key”.
+1. Open “Go live” and click the name of the platform you want to change. “Advanced” opens.
+2. Change the “Server URL” or “Stream key”.
 3. Click “Save”. You need to save or cancel your changes before you can go live.
 
 To check a saved key ahead of time, click “Check the key” under “Advanced”. You're set when you see “The platform takes this key”. This doesn't start your stream.
@@ -42,7 +42,7 @@ To check a saved key ahead of time, click “Check the key” under “Advanced�
 Turn on the switch for each extra platform and enter its key. To add a place that isn't in the list:
 
 1. Click “Another server — RTMP” and turn on the switch on the new line.
-2. Open “Advanced” and enter the “Server URL” that place gave you.
+2. Under “Advanced”, which is already open, enter the “Server URL” that place gave you.
 3. Enter the key in the “Stream key” field below the new line, and click “Save”.
 
 The more places you add, the more internet upload speed you need. Each platform has its own rules about streaming to several places, so check them first.

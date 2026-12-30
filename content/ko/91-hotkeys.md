@@ -33,7 +33,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 
 ## 방송할 때 쓰기 좋은 것 {#streaming}
 
-「단축키 추가」에서 고릅니다. 핫바와 Stream Deck에도 넣을 수 있습니다.
+「단축키 추가」에서 고릅니다. 핫바와 Stream Deck에도 넣을 수 있습니다. 따로 산 리액션은 검색 칸에 이름을 적어 찾습니다.
 
 | 고를 것 | 하는 일 |
 |---|---|

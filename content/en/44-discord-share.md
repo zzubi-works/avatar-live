@@ -40,7 +40,7 @@ An HDR monitor's picture also goes out at the same brightness as a regular scree
 
 ![The sound area](img/g-105.png)
 
-When you show a whole monitor, choose “Desktop audio”, “Added apps only”, or “No audio” under “PC sound”. Desktop audio doesn't include the voices from your Discord call.
+When you show a whole monitor, open “Sound details” from `⋯` in the sound area, then choose “Desktop audio”, “Added apps only”, or “No audio” under “PC sound”. Desktop audio doesn't include the voices from your Discord call.
 
 ## If there's no sound {#sound}
 

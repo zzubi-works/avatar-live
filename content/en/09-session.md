@@ -9,7 +9,7 @@ related: 68-several-avatars, 51-discord-friends, 13-license
 
 Bring avatars on different PCs into one room. Your friend's movements show up on your screen as they happen.
 
-Everyone needs {pro} and the same version of Avatar Live. One person opens the room and the others join.
+Everyone needs {pro} and the latest version of Avatar Live. Version 5.0.2 and earlier can't connect to 5.1.0. One person opens the room and the others join.
 
 ## Open a room {#host}
 
@@ -20,7 +20,7 @@ Everyone needs {pro} and the same version of Avatar Live. One person opens the r
 
     ![Open a server](img/g-143.png#3x4)
 
-If your friend is in the same house, give them the “LAN address”. If they're elsewhere, give them “My address”. To let someone in from another home, you need to [set up your router](#trouble).
+If your friend is in the same house, give them the “LAN address”. If they're in another home, give them the public (external) IP shown in your router's settings and the port `47700`, and [set up your router](#trouble).
 
 ## Join a room {#join}
 
@@ -32,9 +32,11 @@ To leave, turn off “Connect”.
 
 ## See each other's avatars {#place}
 
-- Turn on “Share data” to see each other's avatars as they are. With it off, you see stand-in avatars for each other.
+- Turn on “Share data” to see each other's avatars as they are. The first time, it turns on only after you check the consent box that appears just below. With it off, you see stand-in avatars for each other.
 - Turn on “Layout sync” to stand where the host set.
 - Turn on “Share the host's scene” to make the room and lights match too. A room bought separately must also be owned by the person receiving it.
+- You also see the videos the host plays on screens in the room. Everyone must agree to “Share data”, and people who join must turn on “Share the host's scene”. Each file can be up to 384 MB.
+- To hear those videos, turn on “Host video sound” under “Individual settings”. The sound may also go out on your stream.
 - Under “People”, move each person or choose an avatar to show in their place. Places you move yourself change only on your screen.
 - Turn on “Lock places” so only the host can move places.
 - Under “Individual settings”, choose separately whether to send your avatar and room, and whether to receive theirs.
@@ -48,7 +50,7 @@ First check the creator's terms to see whether you may send your avatar to anoth
 
 ## When it won't connect {#trouble}
 
-First check that the server is on, the address and password are correct, and the versions match.
+First check that the server is on, the address and password are correct, and everyone has the latest version.
 
 <details markdown="1"><summary>A friend in another home can't get in</summary>
 

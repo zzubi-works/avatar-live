@@ -33,7 +33,7 @@ If a key is also used in your game, both react. Adding [[Ctrl]] or [[Alt]] makes
 
 ## Useful while streaming {#streaming}
 
-Choose these under “Add a hotkey”. You can also put them on the hotbar and a Stream Deck.
+Choose these under “Add a hotkey”. You can also put them on the hotbar and a Stream Deck. To find a reaction you bought, type its name in the search field.
 
 | Choose | What it does |
 |---|---|

@@ -58,10 +58,8 @@ Set the order of things by connecting a node's EXIT to the next node's ENTER. Co
 
 ## Use reactions you bought {dlc} {#reactions}
 
-Reactions such as the toy hammer and the head pat don't have a node each. You choose them inside one node, “Do a reaction”.
-
-1. In the list on the right, find “Do a reaction” and drag it out. It's under “Actions”.
-2. Under “Reaction” in the node, choose the one you want, such as the toy hammer or the head pat.
+1. In the search field of the list on the right, type a reaction's name, such as toy hammer, and drag out what appears. You get a “Do a reaction” node with that reaction chosen.
+2. To change to another one, choose it under “Reaction” in the node.
 3. Connect the donation node's EXIT to the ENTER of “Do a reaction”.
 
 > ℹ️ This node is in the list only on a PC with at least one reaction you bought. After buying one, [register your order number](08-rooms.md#packs).
@@ -87,6 +85,6 @@ Turn on “WebSocket” under “Connections” in {icon:Broadcast} Broadcast, a
 ## If something goes wrong {#trouble}
 
 - Nothing happens when you click test: Check that the graph's switch is on.
-- A reaction you bought isn't in the node list: You can't find it by a name such as toy hammer. Search for “Do a reaction”. If it still isn't there, check that you registered your order number.
+- A reaction you bought isn't in the node list: Type its name, such as toy hammer, in the search field. If it still isn't there, check that you registered your order number.
 - Nodes won't connect: The value types are different, or the line would loop back to itself.
 - Nodes overlap: Click “Format layout” in `⋯`.

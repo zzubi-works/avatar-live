@@ -36,12 +36,14 @@ It reacts to donations of 1,000 KRW or more. “Bigger with the amount” throws
 Reactions sold separately, such as the toy hammer and the head pat, work once you [register your order number](08-rooms.md#packs). You need {pro} to set them off with donations or chat.
 
 1. Under “Live Reactions” in “Simple setup”, click the picture of the reaction you want. This makes a rule that plays it for a donation of KRW 1,000 or more.
-2. To change the amount or have chat trigger it, [open the rule and edit it](#make).
+2. To change the amount or have chat trigger it, [open the rule and edit it](#rule).
 3. Click `▶` to try it.
+
+To change the face your avatar makes, open the rule and click “Expressions”. Choose one for each moment, such as “When hit” or “After the hit”. You can use My expressions too. If you choose several, they play in order. Each avatar keeps its own choices.
 
 To do it with nodes, see [Use reactions in the node editor](09-node-editor.md#reactions).
 
-In {basic}, use a hotkey. In {icon:Settings} Settings, open “Hotkeys · Hotbar”, click “Add a hotkey”, and choose “Play a reaction”.
+In {basic}, use a hotkey. In {icon:Settings} Settings, open “Hotkeys · Hotbar”, click “Add a hotkey”, then type a name such as toy hammer in the search field and choose it.
 
 ## Ideas to try {#examples}
 
@@ -112,7 +114,7 @@ Choose which light to change, and its color, brightness, or preset. You can also
 
 ### Keep it from happening too often {#cooldown}
 
-Turn on “Cooldown per viewer” so the same person has to wait the set time before the reaction happens again. Always turn it on for rules that react to chat. “Cooldown” lets it happen only once during the set time, no matter who sent it.
+Turn on “Cooldown per viewer” so the same person has to wait the set time before the reaction happens again. Always turn it on for rules that react to chat. “Shared cooldown” lets it happen only once during the set time, no matter who sent it.
 
 ## Fall down and get up {#fall}
 

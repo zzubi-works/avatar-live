@@ -33,7 +33,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 
 ## 直播时好用的功能 {#streaming}
 
-在“添加快捷键”里选择。也可以放到快捷栏和 Stream Deck 上。
+在“添加快捷键”里选择。也可以放到快捷栏和 Stream Deck 上。单独购买的反应，在搜索栏里输入名称来找。
 
 | 选什么 | 作用 |
 |---|---|

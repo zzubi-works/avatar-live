@@ -33,7 +33,7 @@ If things stutter while a game is running, try these steps from the top.
 
 ## Render mode {#render-mode}
 
-“Render mode” has Built-in and URP. Changing it restarts the app. Each avatar has a mode that suits it, so try changing it when colors look odd or something looks pink. If everything looks right, leave it as it is.
+“Render mode” has Built-in and URP. After you choose one, click “Restart in URP mode” or “Restart in Built-in mode” below it. The app restarts in that mode. Each avatar has a mode that suits it, so try changing it when colors look odd or something looks pink. If everything looks right, leave it as it is.
 
 ## If something goes wrong {#trouble}
 

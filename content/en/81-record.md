@@ -33,6 +33,8 @@ You can also record from “Broadcast recording” in {icon:Photo} Capture. For 
 
 Turn on your microphone and app sound under “Recording sound”. Set this before you record.
 
+“App sound” here applies only to studio recordings. For a recording of the broadcast screen, unmute Avatar Live under “Sound details” in the [Broadcast studio](46-broadcast-studio.md#mixer).
+
 ## Record vertically {#vertical}
 
 1. Turn on “Camera screen”.
@@ -70,5 +72,5 @@ If the lyrics are late or early, adjust “Offset”.
 ## If something goes wrong {#trouble}
 
 - Recording doesn't start: Read the reason shown on screen. Usually the drive you save to has no space. It may also ask you to update your graphics driver. Windows N editions need the Media Feature Pack.
-- There's no sound: Check that “Recording sound” was on.
+- There's no sound: Check that “Recording sound” was on. For a recording of the broadcast screen, also check that Avatar Live isn't muted in the Broadcast studio.
 - It stutters: Lower from 1080p60 to 1080p30. Dance videos made in the [Motion Sequencer](74-motion-play.md#video) don't stutter.
