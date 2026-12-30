@@ -19,7 +19,7 @@ Stream to CHZZK, SOOP, Twitch, YouTube, or Kick right from Avatar Live. You can 
 
 3. Click the button with the platform's name, such as “Open CHZZK…”, to open that platform's settings page. Then copy your stream key.
 4. Paste it into the “Stream key” field and click “Save”.
-5. To show a game too, click “Add a game or monitor” near the bottom of the window and double-click what you want to show. Change the avatar's position and size in the [Broadcast studio](46-broadcast-studio.md).
+5. To show a game too, click “Window” or “Monitor” under “Broadcast” near the bottom of the window. If a list appears, double-click what you want to show. Change the avatar's position and size in the [Broadcast studio](46-broadcast-studio.md).
 6. To send your voice too, check that “Microphone sound” is on.
 7. Turn on the switch for “Go live”, then click “Go live” in the window that appears.
 

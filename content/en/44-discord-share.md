@@ -10,8 +10,8 @@ Put your avatar over your game and show it with Discord screen share. The game s
 
 ## Share {#share}
 
-1. In the hotbar, open {icon:Output} Output and click “Add a game or monitor”.
-2. Double-click the game or monitor you want to show.
+1. In the hotbar, open {icon:Output} Output. Under “Broadcast” near the bottom, click “Window” or “Monitor”.
+2. If a list appears, double-click what you want to show.
 
     ![Choosing the window to show](img/g-103.png)
 
@@ -24,9 +24,9 @@ Put your avatar over your game and show it with Discord screen share. The game s
 
     ![Discord's screen share window](img/g-104.png)
 
-To hide the game, monitor, or avatar for a while, use the switches under “Broadcast”. Change the avatar's position and size in the [Broadcast studio](46-broadcast-studio.md).
+To change to another game or monitor, click the name that appears under “Window”. Click “Scene” to take the game away and send only your scene. To hide the avatar for a while, turn off the switch for “Avatar”. Change the avatar's position and size in the [Broadcast studio](46-broadcast-studio.md).
 
-With {basic}, you can add one game or monitor. To change it to another one, click “Change source…”.
+With {basic}, you can show one game or monitor. With {pro}, you can put more on the screen with “Add a game or monitor”.
 
 > 💡 When you choose a monitor, drag over its picture to send only that area.
 

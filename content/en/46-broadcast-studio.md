@@ -1,7 +1,7 @@
 ---
 where: Output › Broadcast studio
 icon: Output
-keywords: screen layout layer overlay source scene transition mixer chroma key subtitle clock timer webcam
+keywords: screen layout layer overlay source scene transition mixer chroma key subtitle clock timer webcam aspect ratio resolution quality FPS vertical 9:16 ultrawide 21:9 32:9 4K
 related: 45-go-live, 44-discord-share, 81-record
 ---
 # Design your stream screen
@@ -14,11 +14,26 @@ Place your avatar, text, and pictures over a game to make the screen viewers see
 
     ![The Broadcast studio](img/g-107.png)
 
-2. Under “Sources” on the left, click the arrows next to “My scene only”. Choose “Game or window” or “Monitor”, then double-click what you want to show. To show only your avatar, leave it as it is.
+2. Under “Sources” on the left, click “Window” or “Monitor”. If a list appears, double-click what you want to show. To show your scene without a game, click “Scene”.
 3. Drag the avatar on the screen to place it, and drag a corner to resize it.
 4. Click `+` next to “Compositions” at the bottom, enter a name, and click “Save”. Next time, just click its picture to get this screen.
 
 When you finish, leave with [[Esc]] or “Close”.
+
+Once you've chosen, clicking “Window”, “Monitor”, or “Scene” switches right away. To change to another game or monitor, click the name that appears just below.
+
+## Choose the aspect ratio, quality, and FPS {#format}
+
+At the top, click the button that shows the current values, such as “16:9 · 1080p · 60”.
+
+| Item | What you can choose |
+|---|---|
+| “Aspect ratio” | 16:9, 21:9, 32:9, or 9:16 for vertical streams. Click “Match the monitor” or “Match the game” to use the same size as what you're showing now. Type any other size under “Custom size”. |
+| “Quality” | 720p or 1080p. 1440p and 4K need {pro}. |
+| “FPS” | 30 or 60 |
+| “When ratio differs” | For when the game or monitor has a different shape from the broadcast screen. “Show all” leaves black bars in the empty space, and “Fill” cuts off what doesn't fit. |
+
+With {basic}, sizes larger than 1080p go out smaller. If you match a 5120×1440 monitor, 2714×762 goes out.
 
 ## Add text, pictures, and your webcam {pro} {#sources}
 
@@ -28,6 +43,10 @@ When you finish, leave with [[Esc]] or “Close”.
     ![The list of sources to add](img/g-108.png#3x4)
 
 3. In the list, drag an item up to show it in front, or down to show it behind.
+
+A game or monitor comes in as large as the screen allows, under your avatar, text, pictures, and webcam. To show it smaller, drag a corner.
+
+If you add a game or monitor over “Scene”, the room goes away and only your avatar stays. To show the room too, click the avatar, then choose “With the room” under “Background” in the properties at the bottom left.
 
 | Choose | When to use it |
 |---|---|
