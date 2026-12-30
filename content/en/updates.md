@@ -2,6 +2,45 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/31 — v5.1.0
+
+- **Video editor (Pro):** New. Cut and join the videos you recorded, add text, music, effects and transitions, and save them as one video. Open it from "Video editor" in "All Features", or with "Edit" on a saved recording. It is downloaded separately the first time.
+- **Photo editor · Video editor · Motion Sequencer:** Press "Move out of the app" at the top of an editor to put it in a window of its own. You can keep it on another monitor and watch your broadcast picture beside it.
+- **Live Reactions › Expressions:** For each reaction you own, choose the face shown at moments such as "When hit" and "After the hit". Your own expressions work too, and if you pick several they take turns. The choice is saved for each avatar.
+- **Finding Live Reactions:** In "Broadcast › Interactions › Simple setup", press a reaction's name to make a rule that answers donations with it. The hotkey list and the node list in the Node editor find reactions by name too.
+- **Broadcast studio › Base screen:** Switch between "Window", "Monitor" and "Scene" with one press.
+- **Broadcast studio › Shape, quality and FPS:** Choose them from the button at the top, which reads like "16:9 · 1080p · 60". The shapes are 16:9, 21:9, 32:9 and 9:16, and there are "Match the monitor" and "Custom size" too. When a game or monitor has another shape than the broadcast screen, choose "Show all" or "Fill". 1440p and 4K need Pro.
+- **Broadcast studio › Add source (Pro):** A monitor or game you add is now as large as the screen allows, and goes under texts, pictures, webcams and the avatar. It used to be small at the top left. With "Scene" as the base screen, adding a whole monitor or game leaves only the avatar, without the room. The room comes back when you remove all of them. If you chose "With the room", it stays.
+- **Effects:** The window has a new layout. Every effect has an example picture, with a switch on it to turn the effect on or off. Effects are grouped into "Post-processing", "Advanced post-processing" and "Photo filters", and have their widely used names again, such as Bloom, Depth of field and Vignette.
+- **Lights › Presets:** Presets are now in one place at the top. Choose what they change: "Full", "Avatar" or "Room". You choose the same when you save with "Save this light".
+- **Lights:** A light you have already placed can be changed to Directional, Point or Spot. Lights also have their widely used names again, such as Rim light and God rays.
+- **Broadcast › Session › The host's videos:** Videos playing on the screens in the host's scene are now shown to the guests too. Both the host and the guest must agree to share videos, and each file can be up to 384 MB.
+- **Everyone in a session needs 5.1.0:** It does not connect with 5.0.2 or earlier. Please ask the people you stream with to update too.
+- **Objects › Rides on › Cameras:** Attach an object such as a chat window to a camera, and it keeps its place in the picture when the camera moves.
+- **Avatar › Settings from another avatar:** An avatar that still has the default settings shows a "(name)'s settings" line. Press "Copy…" to choose what to copy.
+- **Camera and Capture windows:** They open smaller at first. Drag the bottom to make them taller. When you move the "Camera bar" and let go near one of its usual places, it snaps there.
+- **Capture › Camera screen:** You can type the time you want into "Timecode". When "Grid" was also sent to the stream, its middle lines made it look like four columns. They are now a small cross.
+- **Photo editor › Crop:** Drag outside the frame to rotate the photo.
+- **Please update the photo editor:** Fixed transparent parts being lost when a transparent photo was saved, and no file being left when the editor was closed while saving. If you already have it, press "Update" in "Settings › Add-ons" or at the top of the editor.
+- **Microphone volume:** Quiet microphones can now be raised by up to +30 dB. The limit used to be +6 dB.
+- **32:9 wide output:** A 5120×1440 picture goes out whole with Pro, and at 2714×762 on Basic. It used to be reduced to 3840×1080 and 1920×540. Recordings can be up to 3840 wide.
+- **Broadcast studio rooms:** They now open in "URP" mode too.
+- **Node editor › Time:** Switch on "Measure run time" to see which graphs and nodes take the longest.
+- **Rotation handles for posing and lights:** The rings for the three directions are always visible, with their own colors and the letters X, Y and Z, and the angle you turned is shown.
+- **Changes in saved scenes › Flying stickers:** Fixed the size so that it follows the scale you set. Stickers saved at 1× stay the same, 2× is half the old size, 3× is one third, and 0.5× is twice the old size. If you saved a scale other than 1×, please set the size again and save it.
+- **Changes in saved scenes › Colors of studio rooms:** Fixed a room losing its look as soon as a color adjustment or an effect was turned on even slightly. Scenes that use color adjustments or presets may look different from before.
+- **Changes in saved scenes › Spot lights:** Fixed spot lights not reaching an avatar that stands away from the middle of the room, which had been so since 5.0. In scenes with a spot light on, the avatar may look brighter than before. If it is too bright, please lower that light's Brightness.
+- **Thrown things › By amount:** Throwing more for a bigger amount now works with SOOP star balloons too. One star balloon counts as ₩100.
+- **Scenes, fixed:** "New scene" carried on from the last scene, so saving wrote over that scene.
+- **Streaming and recording, fixed:** The background was black when sent "With the room". "Game light sync" did not work when the game had been added as a source. A camera sent on its own had different colors from the broadcast picture. "Check the key" no longer needs the Broadcast studio to be open, and a recording that fails now tells you why.
+- **Light previews, fixed:** The preview of a lighting preset was darker than the light it gave when applied.
+- **FSR in "URP" mode, fixed:** With "Global illumination (GI)" on, switching FSR on made the picture dark for a while.
+- **Effects › Reduce overlapping light:** It can now be turned off.
+- **Tracking and expressions, fixed:** "Back to neutral", when your face is lost, and "Blend back", when it is found again, now follow the times you set.
+- **Walking (Beta), fixed:** When a table that blocked the camera was hidden, the things on it stayed in the air.
+- **Windows and menus, fixed:** Pressing a button in one window refreshed the others too, the scene list did not grow with its window, and the pictures in "Pose tools" were drawn again every second. Deleting a hotkey now asks first.
+- **Also:** Many small fixes in saving, streaming, donations, tracking, the node editor and the Motion Sequencer. The shutter sound is now that of a real camera.
+
 ## 2026/12/26 — v5.0.2
 
 - **Live Deco › Instant photo:** You can now write and draw on the white border of the instant photo frame. It shows in your stream, recordings and photos too.

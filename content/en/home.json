@@ -112,7 +112,7 @@
       ["Stream events and physical reactions", "–", "✓"],
       ["Motion and pose editing", "–", "✓"],
       ["Recording", "–", "✓"],
-      ["Photo editing (from 5.1)", "–", "✓"],
+      ["Photo editing", "–", "✓"],
       ["Outfits and colors (beta)", "–", "✓"],
       ["AI connection (MCP)", "✓", "✓"]
     ],
@@ -139,9 +139,9 @@
     "With Keep for replay turned on, up to the last 5 minutes are saved as a video file while you stream, record, or share your screen. HDR screens are sent converted to SDR. Streaming and publishing videos require Pro.",
     "Multiple cameras are a Pro feature. Six kinds of lights, bloom, and depth of field are also in Basic.",
     "A Pro feature. YouTube and Bilibili connections are in beta. The events you can receive differ by platform. Speech recognition for voice reactions is a separate download in the app.",
-    "8K shooting is a Pro feature. Photo editing can be used from the 5.1 update, as a separate download for Pro. Lightroom presets bring their values over, so results may differ from Lightroom.",
+    "8K shooting is a Pro feature. Photo editing is a separate download for Pro. Lightroom presets bring their values over, so results may differ from Lightroom.",
     "Motion editing is a Pro feature.",
-    "Video editing is planned for the 5.1 update and is not in the version on sale now. It will be a separate download for Pro.",
+    "Video editing is a separate download for Pro.",
     "There is no AI in the app itself. You connect an external AI app that supports MCP, such as Claude, and its suggestions depend on that AI. Opening the built-in rooms and using several cameras are Pro features."
   ],
   "trademarks": "Reading .meligo, .vsfavatar, .warudo, and .vrm files is our own independent implementation and may behave differently from the original programs. Product names and trademarks belong to their respective owners."
