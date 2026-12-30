@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Send movement to VRChat and other apps — Avatar Live User Guide</title>
-<meta name="description" content="Send only the movement instead of the picture. You can move your VRChat avatar&#x27;s arms and face with a webcam.">
+<meta name="description" content="Send only the movement instead of the picture. You can move the face of a VRChat avatar made for face tracking with a webcam.">
 <link rel="canonical" href="https://zzubi-works.github.io/avatar-live/en/47-send-motion.html">
 <link rel="alternate" hreflang="ko" href="https://zzubi-works.github.io/avatar-live/ko/47-send-motion.html"><link rel="alternate" hreflang="en" href="https://zzubi-works.github.io/avatar-live/en/47-send-motion.html"><link rel="alternate" hreflang="ja" href="https://zzubi-works.github.io/avatar-live/ja/47-send-motion.html"><link rel="alternate" hreflang="zh-Hans" href="https://zzubi-works.github.io/avatar-live/zh/47-send-motion.html"><link rel="alternate" hreflang="x-default" href="https://zzubi-works.github.io/avatar-live/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Avatar Live">
 <meta property="og:title" content="Send movement to VRChat and other apps — Avatar Live User Guide">
-<meta property="og:description" content="Send only the movement instead of the picture. You can move your VRChat avatar&#x27;s arms and face with a webcam.">
+<meta property="og:description" content="Send only the movement instead of the picture. You can move the face of a VRChat avatar made for face tracking with a webcam.">
 <meta property="og:url" content="https://zzubi-works.github.io/avatar-live/en/47-send-motion.html">
 <meta property="og:image" content="https://zzubi-works.github.io/avatar-live/assets/brand/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -50,13 +50,13 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="Where to find it"><img class="appicon" src="../assets/icons/Output.webp?v=d868646afd" width="24" height="24" alt="" decoding="async"><span>Output<i>›</i>Movement only</span></p><h1 id="send-movement-to-vrchat-and-other-apps">Send movement to VRChat and other apps</h1></header>
-      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#osc">Move your VRChat avatar</a></li><li><a href="#vmc">Send to other apps</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Send only the movement instead of the picture. You can move your VRChat avatar's arms and face with a webcam.</p>
-<h2 id="osc">Move your VRChat avatar</h2>
+      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#osc">Move your VRChat avatar&#x27;s face</a></li><li><a href="#vmc">Send to other apps</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Send only the movement instead of the picture. You can move the face of a VRChat avatar made for face tracking with a webcam.</p>
+<h2 id="osc">Move your VRChat avatar's face</h2>
 <ol class="steps">
 <li>In VRChat, open the Action Menu and turn on Options → OSC → Enabled.</li>
 <li>In the Avatar Live hotbar, open <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> Output. Under “Movement only” near the bottom, turn on the switch for “VRChat OSC”.</li>
 <li>
-<p>Click “VRChat OSC” to open its settings and choose what to send.</p>
+<p>Click “VRChat OSC” to open its settings and turn on “VRCFaceTracking (FT/v2)”. Keep “Face expressions” on too.</p>
 
 </li>
 </ol>
@@ -69,16 +69,12 @@
 </thead>
 <tbody>
 <tr>
-<td>“Use with Selfie Expression”</td>
-<td>Sends your upper body, head, and hips so they don't clash with VRChat's Selfie Expression.</td>
-</tr>
-<tr>
 <td>“Face expressions”</td>
 <td>Sends your expressions.</td>
 </tr>
 <tr>
 <td>“VRCFaceTracking (FT/v2)”</td>
-<td>Moves the expressions of avatars made for face tracking.</td>
+<td>Moves the expressions of avatars made for face tracking. Open the same avatar in Avatar Live too.</td>
 </tr>
 <tr>
 <td>“Fast updates (60 Hz)”</td>
@@ -92,7 +88,7 @@
 <h2 id="trouble">If something goes wrong</h2>
 <ul>
 <li>A message says VRChat is using the port: Turn off “OSC input” in Avatar Live, or change its port to <code>9002</code>.</li>
-<li>The avatar doesn't move: Check that OSC is on in VRChat, and that the avatar has face tracking.</li>
+<li>The face doesn't move: Check that OSC is on in VRChat, that “VRCFaceTracking (FT/v2)” is on in Avatar Live, and that the avatar has face tracking.</li>
 <li>“Choose another port to avoid receiving yourself.”: Use different ports for receiving and sending.</li>
 </ul>
     </article>
@@ -100,9 +96,9 @@
     <nav class="pager" aria-label="Table of Contents"><a class="prev" href="46-broadcast-studio.html"><small>Previous</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Design your stream screen</span></a><a class="next" href="48-desktop-avatar.html"><small>Next</small><span>Show your avatar on the desktop<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">Last updated: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#osc">Move your VRChat avatar</a></li><li><a href="#vmc">Send to other apps</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#osc">Move your VRChat avatar&#x27;s face</a></li><li><a href="#vmc">Send to other apps</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "1aff2d4c1b"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "7b805d4421"}</script>
 <footer class="foot">
   <div class="foot-in">
     
