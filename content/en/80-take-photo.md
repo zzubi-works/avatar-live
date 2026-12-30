@@ -23,7 +23,7 @@ You can also take one by clicking the shutter on the camera bar without opening 
 
 ## Make the background transparent {#transparent}
 
-Under “Photo of”, choose the option that makes only the background transparent. It's good for placing on a thumbnail or poster. Stickers and drawings are included as they are. To keep objects, effects, and light rays too, turn them on in [“Keep with the avatar”](09-output.md#background) in {icon:Output} Output.
+Under “Photo of”, choose the option that makes only the background transparent. It's good for placing on a thumbnail or poster. Stickers and drawings are included as they are. Objects, effects, and light rays are included at first too. To leave them out, turn them off in [“Keep with the avatar”](09-output.md#background) in {icon:Output} Output.
 
 ![A photo with a transparent background](img/g-221.png)
 

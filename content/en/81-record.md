@@ -33,7 +33,7 @@ You can also record from “Broadcast recording” in {icon:Photo} Capture. For 
 
 Turn on your microphone and app sound under “Recording sound”. Set this before you record.
 
-“App sound” here applies only to studio recordings. For a recording of the broadcast screen, unmute Avatar Live under “Sound details” in the [Broadcast studio](46-broadcast-studio.md#mixer).
+“App sound” here applies only to studio recordings. A recording of the broadcast screen includes Avatar Live's sound from the start. If you can't hear it, check whether Avatar Live is muted under “Sound details” in the [Broadcast studio](46-broadcast-studio.md#mixer).
 
 ## Record vertically {#vertical}
 

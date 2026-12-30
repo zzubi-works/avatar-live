@@ -33,7 +33,7 @@ related: 80-take-photo, 84-edit-video, 74-motion-play
 
 在“录制声音”里打开麦克风和应用声音。请在录制前设好。
 
-这里的“应用声音”只用于工作室录制。录制直播画面时，在[直播工作室](46-broadcast-studio.md#mixer)的“声音详情”里取消 Avatar Live 的静音。
+这里的“应用声音”只用于工作室录制。录制直播画面时，默认会包含 Avatar Live 的声音。听不到时，在[直播工作室](46-broadcast-studio.md#mixer)的“声音详情”里看看 Avatar Live 是否被静音。
 
 ## 拍竖屏 {#vertical}
 

@@ -26,7 +26,7 @@ Moving My view doesn't change the stream. So you can set up the next shot while 
 
 ### Set how it changes {#blend}
 
-Choose under “Transition” in the camera's settings. “Cut (at once)” changes right away. “Smooth” and “Linear” move over during the “Transition time”. With two or more cameras, you can change them all at once under “Transition for every camera”.
+Choose under “Transition” in the camera's settings. “Cut (at once)” changes right away. “Ease in-out (both ends soft)” and “Linear” move from one camera to the next over the “Transition time”. With two or more cameras, you can change them all at once under “Transition for every camera”.
 
 ### See them all {#multiview}
 
