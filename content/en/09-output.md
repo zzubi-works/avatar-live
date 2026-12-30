@@ -70,7 +70,7 @@ It starts at 1080p. You need {pro} to send larger than 1080p, and the {basic} pi
 
 Turn on “Show the room in My view” under “Background removal” to send a transparent picture while you still see the room in the app. To send the room again, choose “With the room”.
 
-> 💡 When you add a game or monitor to the broadcast picture, the avatar's room is left out automatically. To show the room too, follow the steps in [Broadcast studio](46-broadcast-studio.md#sources).
+> 💡 When you add a game or monitor to the broadcast picture, the avatar's room is left out automatically. To show the room too, select the avatar in the [Broadcast studio](46-broadcast-studio.md) and change “Background” to “With the room”. The room covers the game, so make the avatar smaller.
 
 ## If something goes wrong {#trouble}
 
