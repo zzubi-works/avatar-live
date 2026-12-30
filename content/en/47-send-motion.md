@@ -1,14 +1,14 @@
 ---
 where: Output › Movement only
 icon: Output
-keywords: VRChat OSC VMC selfie expression face facial tracking VRCFT
+keywords: VRChat OSC VMC face facial tracking VRCFT
 related: 34-vr-face, 33-trackers, 09-output
 ---
 # Send movement to VRChat and other apps
 
 Send only the movement instead of the picture. You can move the face of a VRChat avatar made for face tracking with a webcam.
 
-## Move your VRChat avatar {#osc}
+## Move your VRChat avatar's face {#osc}
 
 1. In VRChat, open the Action Menu and turn on Options → OSC → Enabled.
 2. In the Avatar Live hotbar, open {icon:Output} Output. Under “Movement only” near the bottom, turn on the switch for “VRChat OSC”.
@@ -18,8 +18,6 @@ Send only the movement instead of the picture. You can move the face of a VRChat
 
 | Item | When on |
 |---|---|
-| “Use with Selfie Expression” | Doesn't send your arms, so they don't clash with VRChat's Selfie Expression. |
-| “Torso, head, pelvis” | Sends the movement of your upper body, head, and hips. Only avatars set up to receive it move. |
 | “Face expressions” | Sends your expressions. |
 | “VRCFaceTracking (FT/v2)” | Moves the expressions of avatars made for face tracking. Open the same avatar in Avatar Live too. |
 | “Fast updates (60 Hz)” | Sends more smoothly. |
@@ -34,5 +32,4 @@ For an app that receives VMC, turn on the switch for “VMC output”. Then clic
 
 - A message says VRChat is using the port: Turn off “OSC input” in Avatar Live, or change its port to `9002`.
 - The face doesn't move: Check that OSC is on in VRChat, that “VRCFaceTracking (FT/v2)” is on in Avatar Live, and that the avatar has face tracking.
-- The arms or body don't move: They move only on avatars set up to receive that movement. Without that setup, even an avatar made for face tracking moves only its face.
 - “Choose another port to avoid receiving yourself.”: Use different ports for receiving and sending.
