@@ -38,11 +38,11 @@ If it's too fast or too slow, change the sensitivity in the same place.
 
 ## Change and save the framing {#bar}
 
-Use the camera bar on screen.
+Use the camera bar on screen. Point to a button to see its name.
 
-1. Click “Face”, “Upper body”, or “Full body”. [[Ctrl+1]], [[Ctrl+2]], and [[Ctrl+3]] work too.
+1. Click one of the first three small pictures. From the left, they are “Face”, “Upper body”, and “Full body”. [[Ctrl+1]], [[Ctrl+2]], and [[Ctrl+3]] work too.
 2. Set the angle with your mouse.
-3. Click “Save framing”. A button appears on the bar, and clicking it returns you to that framing.
+3. Click `+` (“Save framing”) next to the pictures. A new picture appears on the bar, and clicking it returns you to that framing.
 
     ![The camera bar](img/g-178.png)
 
@@ -63,7 +63,7 @@ In the same place, you can tilt the picture or switch to “Orthographic”, whe
 If you need a camera that moves by itself, make one.
 
 1. In the hotbar, open {icon:Camera} Camera.
-2. Click `+` under “Studio cameras” and choose “The view as it is now”.
+2. Click `+` at the top of the Camera window and choose “The view as it is now”.
 3. Click the new camera's picture to open its settings. Click “Control this camera” and drag the screen to frame the shot. Press [[Esc]] to return to your view.
 4. To use it on stream, click “Put on air”.
 
