@@ -24,8 +24,6 @@ If this is your first time, start here. It takes about a minute.
 
 Choose one under “Face style”. “Expressive” makes big expressions and “Smooth” keeps them calm. With “Custom”, you set strength and smoothness with sliders.
 
-![Natural](img/g-060.png) ![Expressive](img/g-061.png)
-
 ## Fine-tune each part {#adjust}
 
 1. Under “Face adjustment”, turn on “Adjust the face values”.
