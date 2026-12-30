@@ -2,6 +2,19 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2026/12/31 — v5.1.1
+
+- **Video editor (Pro):** Fixed "That does not work here." appearing although the editor was working. The editor also kept taking more graphics memory when its size was changed often: update the video editor to 1.0.2 in "Settings › Add-ons" to fix that. In 1.0.2, captions on the timeline are also named after what they say.
+- **FSR and DLSS, fixed:** With a strong "Global illumination (GI)", switching "FSR 1.0 / RCAS", "AMD FSR 3.1" or "NVIDIA DLSS" on made the room darker and darker, and it stayed dark for a while after switching it off.
+- **Broadcast studio › Colors:** Fixed the room losing its light and color in the broadcast studio, which made it look duller than in the app.
+- **Add light › Point, Spot, Volumetric:** Fixed a new light shining only on the middle of the scene and missing an avatar standing elsewhere. A new light is now placed above the avatar's head, wherever the avatar is standing when you add it. The same goes for the presets "Overhead Point", "Volumetric Spot" and "Default and Beam".
+- **Movement only › VRChat OSC:** The expressions of an avatar made for face tracking are now sent to VRChat without turning on "VRCFaceTracking (FT/v2)" separately. The settings for sending the arms and body are not ready yet, so they are hidden for now.
+- **Saved scenes › Pose:** Fixed the avatar floating above the floor when a scene with a pose saved on another avatar was opened right after the app started.
+- **Broadcast studio › Shape, quality and FPS:** Fixed the button showing only a picture in a narrow window. It now keeps its words, such as "16:9 · 1080p · 60".
+- **Lights, Effects › Presets:** Fixed the title being cut off in a narrow window.
+- **Avatar:** While the avatar in use still had the default settings, the open "Avatar" page compared the settings of every avatar in the list again each second. It no longer does.
+- **Effects › Names in English:** Fixed different settings sharing one English name, and names written with mixed capital letters.
+
 ## 2026/12/31 — v5.1.0
 
 - **Video editor (Pro):** New. Cut and join the videos you recorded, add text, music, effects and transitions, and save them as one video. Open it from "Video editor" in "All Features", or with "Edit" on a saved recording. It is downloaded separately the first time.
