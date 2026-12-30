@@ -54,41 +54,20 @@
 <h2 id="osc">Move your VRChat avatar's face</h2>
 <ol class="steps">
 <li>In VRChat, open the Action Menu and turn on Options → OSC → Enabled.</li>
-<li>In the Avatar Live hotbar, open <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> Output. Under “Movement only” near the bottom, turn on the switch for “VRChat OSC”.</li>
+<li>In Avatar Live, open the same avatar that you use in VRChat. It must be an avatar made for face tracking.</li>
 <li>
-<p>Click “VRChat OSC” to open its settings and turn on “VRCFaceTracking (FT/v2)”. Keep “Face expressions” on too.</p>
+<p>In the hotbar, open <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> Output. Under “Movement only” near the bottom, turn on the switch for “VRChat OSC”. Your expressions are sent right away.</p>
 
 </li>
 </ol>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>Item</th>
-<th>When on</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>“Face expressions”</td>
-<td>Sends your expressions.</td>
-</tr>
-<tr>
-<td>“VRCFaceTracking (FT/v2)”</td>
-<td>Moves the expressions of avatars made for face tracking. Open the same avatar in Avatar Live too.</td>
-</tr>
-<tr>
-<td>“Fast updates (60 Hz)”</td>
-<td>Sends more smoothly.</td>
-</tr>
-</tbody>
-</table></div>
-<p>Leave the address <code>127.0.0.1</code> and port <code>9000</code> as they are. Change the address only if VRChat is on another PC, and enter that PC's address.</p>
+<p>Click “VRChat OSC” to see “Address”, “Port”, and “Fast updates (60 Hz)”. Keep “Fast updates (60 Hz)” on for smoother expressions. Leave the address <code>127.0.0.1</code> and port <code>9000</code> as they are. Change the address only if VRChat is on another PC, and enter that PC's address.</p>
 <h2 id="vmc">Send to other apps</h2>
 <p>For an app that receives VMC, turn on the switch for “VMC output”. Then click its name and enter the “Port” shown in the receiving app. The default is <code>39540</code>. To send expressions too, keep “Shape keys” on.</p>
 <h2 id="trouble">If something goes wrong</h2>
 <ul>
 <li>A message says VRChat is using the port: Turn off “OSC input” in Avatar Live, or change its port to <code>9002</code>.</li>
-<li>The face doesn't move: Check that OSC is on in VRChat, that “VRCFaceTracking (FT/v2)” is on in Avatar Live, and that the avatar has face tracking.</li>
+<li>The face doesn't move: First, check that the avatar's face moves in Avatar Live. Then check that OSC is on in VRChat, and that you use the same avatar in VRChat and Avatar Live.</li>
+<li>“Nothing is sent: this avatar has no face tracking values.”: Open an avatar made for face tracking.</li>
 <li>“Choose another port to avoid receiving yourself.”: Use different ports for receiving and sending.</li>
 </ul>
     </article>
@@ -98,7 +77,7 @@
   </main>
   <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#osc">Move your VRChat avatar&#x27;s face</a></li><li><a href="#vmc">Send to other apps</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "7b805d4421"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "1f735010f6"}</script>
 <footer class="foot">
   <div class="foot-in">
     

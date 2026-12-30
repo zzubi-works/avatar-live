@@ -54,41 +54,20 @@
 <h2 id="osc">让 VRChat 角色做出表情</h2>
 <ol class="steps">
 <li>在 VRChat 里打开动作菜单，开启 Options → OSC → Enabled。</li>
-<li>在 Avatar Live 的快捷栏打开 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，在下方的“仅发送动作”里打开“VRChat OSC”的开关。</li>
+<li>在 Avatar Live 里打开和 VRChat 中相同的角色。需要使用支持面部追踪的角色。</li>
 <li>
-<p>点按“VRChat OSC”展开，打开“VRCFaceTracking (FT/v2)”。“面部表情”也保持打开。</p>
+<p>在快捷栏打开 <img class="appicon in-text" src="../assets/icons/Output.webp?v=d868646afd" width="20" height="20" alt="" decoding="async"> 输出，在下方的“仅发送动作”里打开“VRChat OSC”的开关。表情会马上开始发送。</p>
 
 </li>
 </ol>
-<div class="table two"><table>
-<thead>
-<tr>
-<th>项目</th>
-<th>打开后</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>“面部表情”</td>
-<td>发送表情。</td>
-</tr>
-<tr>
-<td>“VRCFaceTracking (FT/v2)”</td>
-<td>让为面部追踪制作的角色做出表情。在 Avatar Live 里也要打开同一个角色。</td>
-</tr>
-<tr>
-<td>“快速更新 (60 Hz)”</td>
-<td>发送得更流畅。</td>
-</tr>
-</tbody>
-</table></div>
-<p>地址 <code>127.0.0.1</code> 和端口 <code>9000</code> 保持不变即可。只有当 VRChat 在另一台电脑上时，才改成那台电脑的地址。</p>
+<p>点按“VRChat OSC”，会展开“地址”“端口”和“快速更新 (60 Hz)”。打开“快速更新 (60 Hz)”，表情会更流畅。地址 <code>127.0.0.1</code> 和端口 <code>9000</code> 保持不变即可。只有当 VRChat 在另一台电脑上时，才改成那台电脑的地址。</p>
 <h2 id="vmc">发送到其他应用</h2>
 <p>对于能接收 VMC 的应用，打开“VMC 输出”的开关，再点按名称展开，填入接收应用上标明的“端口”。默认值是 <code>39540</code>。如果也要发送表情，保持“形态键”打开。</p>
 <h2 id="trouble">出问题时</h2>
 <ul>
 <li>提示 VRChat 占用了端口：关闭 Avatar Live 的“OSC 输入”，或把它的端口改成 <code>9002</code>。</li>
-<li>表情不动：确认 VRChat 里开启了 OSC，Avatar Live 里打开了“VRCFaceTracking (FT/v2)”，并且那个角色带有面部追踪。</li>
+<li>表情不动：先确认角色的表情在 Avatar Live 里会动。再确认 VRChat 里开启了 OSC，并且 VRChat 和 Avatar Live 用的是同一个角色。</li>
+<li>“此角色没有面部追踪参数，因此不会发送。”：打开支持面部追踪的角色。</li>
 <li>“请更换端口，以免接收自己发出的数据。”：把接收端口和发送端口设成不同的值。</li>
 </ul>
     </article>
@@ -98,7 +77,7 @@
   </main>
   <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#osc">让 VRChat 角色做出表情</a></li><li><a href="#vmc">发送到其他应用</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "7b805d4421"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "1f735010f6"}</script>
 <footer class="foot">
   <div class="foot-in">
     
