@@ -114,4 +114,4 @@ Turn on “Art-Net 4 DMX” to move the app's lights from a lighting program, or
 
 - Your face is washed out white: Several lights overlap. Turn them off one at a time and lower the brightness.
 - Changing lights doesn't change your avatar: The avatar's creator has limited the light. If you see “Take the lights as they are”, turn it on.
-- There's a warning next to the title: Many lights or shadows can make the picture stutter. Rest your pointer on the warning to see what to turn off. The room's own lights count too.
+- There's a warning next to the title: Many lights, shadows, light beams, or fog can make the picture stutter. Rest your pointer on the warning to see what to turn off. The room's own lights count too.
