@@ -32,7 +32,7 @@ Room packs include rooms such as a Japanese alley, a Japanese apartment, a schoo
 
 Click a room marked for download to download it. It opens when it's done. Click `×` during the download to stop, and click again to continue.
 
-To delete or update a downloaded room, right-click it and go to Add-ons. You can download a deleted room again at any time.
+When a downloaded room has a new version, right-click it and click “Update”. To delete a room, right-click it and go to Add-ons. You can download a deleted room again at any time.
 
 ## Change the lights and mood {#look}
 

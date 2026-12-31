@@ -35,6 +35,8 @@ The selected area shows in red. Turn off “Show mask” to remove the color.
 
 The first time you use “Object” or “Describe”, it asks whether to download a model. Read the terms of use and click “Download”. When you describe what to find, type it in English, such as `hair`.
 
+While you paint with “Brush”, roll the wheel to change its size. Hold [[Shift]] and roll the wheel to change how soft its edge is. To zoom the photo, hold [[Ctrl]] and roll the wheel.
+
 ## Add and remove areas {#combine}
 
 Choose a mask in the list and click one of these three.

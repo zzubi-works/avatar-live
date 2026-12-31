@@ -42,11 +42,13 @@ Click “Crop”, choose a shape, and drag a corner. Drag outside the frame to r
 ## Remove blemishes {#heal}
 
 1. Click “Retouch”.
-2. Set the size and paint over what you want to remove.
+2. Roll the wheel to set the size, and paint over what you want to remove. Hold [[Shift]] and roll the wheel to change how soft the edge is.
 
     ![Removing](video/g-228.mp4)
 
-The spot is filled in using another part of the photo. If it looks odd, click “Other source”.
+The spot is filled in using another part of the photo. If it looks odd, click “Other source”. Roll the wheel over a spot you already removed to change its size.
+
+To zoom the photo, hold [[Ctrl]] and roll the wheel.
 
 ## Blur the background {#blur}
 

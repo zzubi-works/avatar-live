@@ -61,6 +61,8 @@ If your C drive is running low, keep your settings somewhere else. Click “Chan
 
 Large files such as the photo editor, rooms, and skies are downloaded separately. Get, update, and delete them under “Add-ons”. You can download anything you deleted again at any time.
 
+When there is a new version of a photo editor or video editor you have downloaded, its icon shows a mark. Right-click the icon and click “Update” to update it right away.
+
 ## Report a problem {#report}
 
 1. Under “Diagnostics” in Settings, click “Send an error report”.

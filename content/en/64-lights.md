@@ -48,7 +48,7 @@ Right-click a saved picture to rename it or add it to the hotbar.
 
 ## When your face is dark {#brightness}
 
-Raise “Avatar brightness” under “Avatar lights”. If only the room is dark, raise “Room brightness” under “Scene lights”. To brighten even the shaded areas evenly, raise “All around”.
+Raise “Avatar brightness” under “Avatar lights”. If only the room is dark, raise “Room brightness” under “Scene lights”. To brighten even the shaded areas evenly, raise “Ambient light”.
 
 > 💡 Avatar lights follow your avatar. Scene lights stay where they are.
 
@@ -58,6 +58,8 @@ Raise “Avatar brightness” under “Avatar lights”. If only the room is dar
 2. Click the light you want, such as a face light or rim light.
 
     ![Add light](img/g-174.png)
+
+In the list, a light you add is named after its kind, such as “Spot” or “Softbox”. When there are several of the same kind, they get a number, such as “Spot 2”.
 
 Lights such as photo lights, stage beams, neon, and lasers need {pro}.
 
@@ -73,7 +75,7 @@ For a light you set up with care, click “Save light as preset” under `⋯` o
 
     ![Moving a light by dragging its dot](video/g-175.mp4)
 
-To move lights while looking from above, open “Seen from above” and drag the dots. The avatar is in the middle.
+To move lights while looking from above, open “Seen from above” and drag the dots. The avatar is in the middle. Double-click a dot to open that light's settings.
 
 ![Seen from above](img/g-176.png)
 
@@ -112,4 +114,4 @@ Turn on “Art-Net 4 DMX” to move the app's lights from a lighting program, or
 
 - Your face is washed out white: Several lights overlap. Turn them off one at a time and lower the brightness.
 - Changing lights doesn't change your avatar: The avatar's creator has limited the light. If you see “Take the lights as they are”, turn it on.
-- There's a warning next to the title: Many lights with shadows can slow things down. Turn off some shadows.
+- There's a warning next to the title: Many lights or shadows can make the picture stutter. Rest your pointer on the warning to see what to turn off. The room's own lights count too.
