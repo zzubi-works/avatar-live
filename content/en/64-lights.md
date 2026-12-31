@@ -63,9 +63,9 @@ In the list, a light you add is named after its kind, such as “Spot” or “S
 
 Lights such as photo lights, stage beams, neon, and lasers need {pro}.
 
-To put an avatar light in the room, click the person picture at the right of its line. It moves to the scene lights. Click it again to make it an avatar light again.
+To put an avatar light in the room, right-click its line and click “Move to scene lights”. To undo this, right-click it again and click “Move to avatar lights”.
 
-For a light you set up with care, click “Save light as preset” under `⋯` on its line. After that it appears under “Saved by me” in “Add light”.
+For a light you set up with care, right-click its line and click “Save light as preset”. After that it appears under “Saved by me” in “Add light”.
 
 ## Move and aim a light {#aim}
 
