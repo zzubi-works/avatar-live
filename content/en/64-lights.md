@@ -48,7 +48,7 @@ Right-click a saved picture to rename it or add it to the hotbar.
 
 ## When your face is dark {#brightness}
 
-Raise “Avatar brightness” under “Avatar lights”. If only the room is dark, raise “Room brightness” under “Scene lights”. To brighten even the shaded areas evenly, raise “Ambient light”.
+Raise “Avatar brightness” under “Avatar lights”. If only the room is dark, raise “Room brightness” under “Scene lights”. To brighten even the shaded areas evenly, raise “Ambient”.
 
 > 💡 Avatar lights follow your avatar. Scene lights stay where they are.
 

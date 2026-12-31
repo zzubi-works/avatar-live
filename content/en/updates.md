@@ -8,15 +8,15 @@ Changes in each Avatar Live release, starting with the latest update.
 - **Lights › Presets:** Fixed the blotches on the face and the washed-out shoulders in "Product", and "RGB Streaming" being far too bright. The message about too many lights now counts the room's own lights too, so you may see it where you did not before.
 - **Lights › Names and settings:** A light is now named after its kind, with a number when there are several of the same kind. Double-click a dot in "Seen from above" or "All colors at once" to open that light's settings.
 - **Add light:** The sample pictures are brighter. The face can be seen in them even when the avatar's brightness is turned down.
-- **Lights › Catchlight:** Removed, because it did not give the eyes the sparkle it was meant to. If you added one before, please delete it from the list of lights.
+- **Lights › Catchlight:** Removed, because it did not give the eyes the sparkle it was meant to.
 - **Room › Lights:** When you dim the room's lights or switch them off, lampshades, string lights and candles now dim and go out with them. The fire in the fireplace stays as it is.
-- **Room › Walls:** When a room is seen from outside, its walls now open for each camera separately. Walking around in the app no longer changes the walls on the broadcast screen.
-- **Saving a scene:** Ctrl+S now always tells you the scene was saved, whichever window is open. It also works in a window taken out of the app.
+- **Room › Walls:** When a room is seen from outside, its walls now open for each camera separately. While a studio camera is on air, walking around in the app no longer changes the walls on the broadcast screen.
+- **Saving a scene:** When you save the scene with Ctrl+S, a message now says it was saved, whichever window is open. It also works in a window taken out of the app.
 - **Windows › Opening again:** A window you closed opens as it was at first. The expression and pose in use, the photo you are working on and the node editor stay as you left them.
 - **Add-ons › Updates:** An add-on you have installed shows on its icon when there is an update. Right-click the icon to update it right away.
 - **Photo editor › Brush:** With a brush in hand, the wheel changes its size, and Shift with the wheel changes how soft its edge is. Hold Ctrl and turn the wheel to zoom. The painted edge also changes less when you let go of the mouse.
 - **Photo editor › Crop:** The pointer that turns the photo now bends to match the side it is on.
-- **Avatar › Saved poses:** The buttons at the bottom are now in one row.
+- **Scene › Posing › Saved poses:** The buttons at the bottom are now in one row.
 - **Confirmation windows:** Fixed buttons such as "Copy settings" being pushed out of a low window or overlapping its close button, and the last line of text being cut off.
 - **Small display fixes:** Fixed a white square appearing behind the "…" button under the pointer, and the status of "VRChat OSC" and "VMC output" looking as if it belonged to the item below.
 
