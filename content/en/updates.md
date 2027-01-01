@@ -2,6 +2,12 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2027/01/01 — v5.1.3
+
+- **Edit avatar › Clothes (Pro):** Each garment can now have its own place on the hotbar, its own hotkey and its own Stream Deck button. Right-click its picture and choose "Add to the hotbar" or "Set hotkey…". Press once to put it on and again to take it off. Clothes you added take the place of what is worn on the same part, so with hair and clothes on separate buttons you can mix them freely without saving every combination as an outfit.
+- **Edit avatar › Came with the avatar (Pro):** Right-click a name to do the same. Each press shows or hides only that item.
+- **Edit avatar › Toggles (Pro):** Toggles can now hold shape keys of the clothes, the body and the face. Open a toggle, press "Choose" next to "Shape keys", find the keys by name and set each value with its slider. They take those values while the toggle is on and go back when it is off. The toggle keeps working when you change to another color of the same garment.
+
 ## 2026/12/31 — v5.1.2
 
 - **What changes in saved scenes › Lights:** Photo lights such as the softbox, round panel, strip, tube and ring now light the avatar and the room as they should. Before, switching one on changed nothing or even made things darker. Scenes with these lights, or with a neon or an RGB tube, may look brighter than before. If one is too bright, lower that light's "Brightness".
