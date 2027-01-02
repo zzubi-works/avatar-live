@@ -50,11 +50,11 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="Where to find it"><img class="appicon" src="../assets/icons/VideoEditor.webp?v=d4af57eab1" width="24" height="24" alt="" decoding="async"><span>Video editor</span></p><h1 id="cut-and-join-video">Cut and join video<span class="tags"><span class="badge badge-pro">Pro</span><span class="badge badge-addon">Add-on</span></span></h1></header>
-      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#cut">Cut</a></li><li><a href="#move">Change the order</a></li><li><a href="#speed">Faster and slower</a></li><li><a href="#audio">Separate the sound</a></li><li><a href="#shortcuts">Shortcuts</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Keep only the parts you need, change their order, and adjust their speed.</p>
+      <details class="toc-small"><summary>On this page<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#cut">Cut</a></li><li><a href="#move">Change the order</a></li><li><a href="#speed">Faster and slower</a></li><li><a href="#audio">Separate the sound</a></li><li><a href="#tools">Switch tools</a></li><li><a href="#shortcuts">Shortcuts</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></details><p>Keep only the parts you need, change their order, and adjust their speed.</p>
 <h2 id="cut">Cut</h2>
 <ol class="steps">
 <li>Click the ruler above the timeline to go to where you want to cut.</li>
-<li>Press <kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd>. The video splits in two.</li>
+<li>Press <kbd>Ctrl</kbd><span class="plus">+</span><kbd>K</kbd>. The video splits in two.</li>
 <li>Click the part to remove and press <kbd>Delete</kbd>.</li>
 </ol>
 <p>To trim only the start or end, drag the edge of the video inward. Drag it back out and the trimmed part returns.</p>
@@ -66,7 +66,81 @@
 <p>Click a video and open “Speed” on the right to change it. It goes from 0.1x to 8x. You can also play it backwards.</p>
 <h2 id="audio">Separate the sound</h2>
 <p>Right-click a video and click “Detach the sound”. The sound and picture then move separately, so you can cut and move just one.</p>
+<p>To change the length of only the picture or only the sound, you don't need to detach it. Hold <kbd>Alt</kbd> and drag the end of the clip.</p>
+<h2 id="tools">Switch tools</h2>
+<p>Click a tool above the timeline or press its key. Rest your pointer on a button to see what it does and its shortcut. Hold the button down to see the other tools under it.</p>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“Selection tool” <kbd>V</kbd></td>
+<td>Selects and moves clips, and changes their length when you drag an end.</td>
+</tr>
+<tr>
+<td>“Track Select Forward tool” <kbd>A</kbd></td>
+<td>Selects every clip from where you click to the end.</td>
+</tr>
+<tr>
+<td>“Ripple Edit tool” <kbd>B</kbd></td>
+<td>Drag an end to change the length. The clips after it move along.</td>
+</tr>
+<tr>
+<td>“Rolling Edit tool” <kbd>N</kbd></td>
+<td>Moves the cut between two clips. The whole length stays the same.</td>
+</tr>
+<tr>
+<td>“Rate Stretch tool” <kbd>R</kbd></td>
+<td>Drag an end, and the speed changes to fit the new length.</td>
+</tr>
+<tr>
+<td>“Remix tool”</td>
+<td>Drag the end of a piece of music, and it is joined again to fit the new length.</td>
+</tr>
+<tr>
+<td>“Razor tool” <kbd>C</kbd></td>
+<td>Cuts the clip where you click.</td>
+</tr>
+<tr>
+<td>“Slip tool” <kbd>Y</kbd></td>
+<td>Changes which part of the file the clip shows. Its place and length stay the same.</td>
+</tr>
+<tr>
+<td>“Slide tool” <kbd>U</kbd></td>
+<td>Moves a clip, and the clips on both sides get longer or shorter to fit.</td>
+</tr>
+<tr>
+<td>“Pen tool” <kbd>P</kbd></td>
+<td>Adds points to the line on a clip to change its opacity or volume. On the picture, it draws shapes.</td>
+</tr>
+<tr>
+<td>“Rectangle tool”, “Ellipse tool”</td>
+<td>Drag on the picture to draw a shape.</td>
+</tr>
+<tr>
+<td>“Hand tool” <kbd>H</kbd></td>
+<td>Drag to move the timeline.</td>
+</tr>
+<tr>
+<td>“Zoom tool” <kbd>Z</kbd></td>
+<td>Click to zoom in on the timeline, or hold <kbd>Alt</kbd> and click to zoom out.</td>
+</tr>
+<tr>
+<td>“Type tool” <kbd>T</kbd></td>
+<td>Click the picture to add text there. Drag to make a box that the text stays inside.</td>
+</tr>
+<tr>
+<td>“Vertical Type tool”</td>
+<td>Adds text that runs from top to bottom.</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="shortcuts">Shortcuts</h2>
+<p>The editor uses the same shortcuts as Premiere Pro.</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -80,24 +154,28 @@
 <td>Play, stop</td>
 </tr>
 <tr>
-<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd> or <kbd>S</kbd></td>
-<td>Split</td>
+<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>K</kbd></td>
+<td>Split at the playhead</td>
+</tr>
+<tr>
+<td><kbd>Q</kbd> <kbd>W</kbd></td>
+<td>Trim away the part before or after the playhead</td>
 </tr>
 <tr>
 <td><kbd>Delete</kbd></td>
-<td>Delete and close the gap</td>
+<td>Delete. When “Close gaps” is on, the gap on the first video track closes too.</td>
 </tr>
 <tr>
 <td><kbd>Shift</kbd><span class="plus">+</span><kbd>Delete</kbd></td>
-<td>Delete and leave the gap</td>
+<td>Delete and close the gap</td>
 </tr>
 <tr>
 <td><kbd>←</kbd> <kbd>→</kbd></td>
 <td>One frame at a time</td>
 </tr>
 <tr>
-<td><kbd>Shift</kbd><span class="plus">+</span><kbd>←</kbd> <kbd>Shift</kbd><span class="plus">+</span><kbd>→</kbd></td>
-<td>Ten frames at a time</td>
+<td><kbd>Shift</kbd><span class="plus">+</span><kbd>←</kbd> / <kbd>Shift</kbd><span class="plus">+</span><kbd>→</kbd></td>
+<td>Five frames at a time</td>
 </tr>
 <tr>
 <td><kbd>Home</kbd> <kbd>End</kbd></td>
@@ -112,15 +190,19 @@
 <td>Copy, paste</td>
 </tr>
 <tr>
-<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> / <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd></td>
+<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> / <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd></td>
 <td>Undo, redo</td>
 </tr>
 <tr>
-<td><kbd>N</kbd></td>
+<td><kbd>S</kbd></td>
 <td>Turn “Snapping” on or off (clips stick to nearby spots as you drag)</td>
 </tr>
 <tr>
-<td><kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd></td>
+<td><kbd>=</kbd> <kbd>-</kbd></td>
+<td>Zoom the timeline in, out</td>
+</tr>
+<tr>
+<td><kbd>\</kbd></td>
 <td>“Fit the whole video” (the whole video shows in the timeline)</td>
 </tr>
 <tr>
@@ -129,8 +211,11 @@
 </tr>
 </tbody>
 </table></div>
+<p>On the timeline, hold <kbd>Alt</kbd> and roll the wheel to zoom, or hold <kbd>Ctrl</kbd> and roll it to move up and down.</p>
+<p>The earlier keys <kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd> (split), <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd> (redo), and <kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd> (fit the whole video) still work. <kbd>S</kbd> and <kbd>N</kbd> now do something else.</p>
 <h2 id="trouble">If something goes wrong</h2>
 <ul>
+<li>Clicking the picture doesn't play it: A type, pen, or shape tool is selected. Press <kbd>V</kbd> to change to the “Selection tool”.</li>
 <li>A video sticks in the wrong place: Hold <kbd>Shift</kbd> while you drag, and it won't stick.</li>
 <li>Dragging doesn't move it: Check that the track isn't locked.</li>
 <li>The sound and mouth are out of sync: You detached the sound and moved only one of them. Press <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> to undo.</li>
@@ -140,9 +225,9 @@
     <nav class="pager" aria-label="Table of Contents"><a class="prev" href="84-edit-video.html"><small>Previous</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>Start editing video</span></a><a class="next" href="86-finish-video.html"><small>Next</small><span>Add captions and effects, then save<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">Last updated: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#cut">Cut</a></li><li><a href="#move">Change the order</a></li><li><a href="#speed">Faster and slower</a></li><li><a href="#audio">Separate the sound</a></li><li><a href="#shortcuts">Shortcuts</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
+  <nav class="toc" aria-label="On this page"><p>On this page</p><ul><li><a href="#cut">Cut</a></li><li><a href="#move">Change the order</a></li><li><a href="#speed">Faster and slower</a></li><li><a href="#audio">Separate the sound</a></li><li><a href="#tools">Switch tools</a></li><li><a href="#shortcuts">Shortcuts</a></li><li><a href="#trouble">If something goes wrong</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "5b0c251c32"}</script>
+<script type="application/json" id="find-words">{"search": "Search this guide", "hint": "Type what you want to do, or the name of a menu.", "none": "No page has those words.", "close": "Close", "v": "a61af3ed90"}</script>
 <footer class="foot">
   <div class="foot-in">
     

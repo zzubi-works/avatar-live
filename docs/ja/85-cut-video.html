@@ -50,11 +50,11 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="開く場所"><img class="appicon" src="../assets/icons/VideoEditor.webp?v=d4af57eab1" width="24" height="24" alt="" decoding="async"><span>動画編集</span></p><h1 id="動画を切ってつなぐ">動画を切ってつなぐ<span class="tags"><span class="badge badge-pro">Pro</span><span class="badge badge-addon">追加機能</span></span></h1></header>
-      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#cut">切る</a></li><li><a href="#move">順番を入れ替える</a></li><li><a href="#speed">速くする、遅くする</a></li><li><a href="#audio">音声だけを切り離す</a></li><li><a href="#shortcuts">ショートカット</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>必要な部分だけを残し、順番を入れ替え、速さを調整します。</p>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#cut">切る</a></li><li><a href="#move">順番を入れ替える</a></li><li><a href="#speed">速くする、遅くする</a></li><li><a href="#audio">音声だけを切り離す</a></li><li><a href="#tools">ツールを切り替える</a></li><li><a href="#shortcuts">ショートカット</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>必要な部分だけを残し、順番を入れ替え、速さを調整します。</p>
 <h2 id="cut">切る</h2>
 <ol class="steps">
 <li>タイムラインの上の目盛りをクリックして、切りたい所に移動します。</li>
-<li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd>を押します。動画が2つに分かれます。</li>
+<li><kbd>Ctrl</kbd><span class="plus">+</span><kbd>K</kbd>を押します。動画が2つに分かれます。</li>
 <li>消したい部分をクリックして、<kbd>Delete</kbd>を押します。</li>
 </ol>
 <p>前や後ろだけを短くするには、動画の端を内側にドラッグします。もう一度外側にドラッグすると、切った部分が戻ります。</p>
@@ -66,7 +66,81 @@
 <p>動画をクリックして、右の「速度」を開いて変えます。0.1倍から8倍まで設定できます。逆再生もできます。</p>
 <h2 id="audio">音声だけを切り離す</h2>
 <p>動画を右クリックして、「音声を切り離す」をクリックします。音声と映像が別々に動くので、片方だけを切ったり移動したりできます。</p>
+<p>映像だけ、または音声だけの長さを変えるときは、切り離さなくてもかまいません。<kbd>Alt</kbd>を押しながらクリップの端をドラッグしてください。</p>
+<h2 id="tools">ツールを切り替える</h2>
+<p>タイムラインの上のツールをクリックするか、キーを押します。ボタンにマウスを乗せると、できることとショートカットが表示されます。長押しすると、同じ場所のほかのツールが表示されます。</p>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>ツール</th>
+<th>できること</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>「選択ツール」 <kbd>V</kbd></td>
+<td>クリップを選び、動かし、端をドラッグして長さを変えます。</td>
+</tr>
+<tr>
+<td>「トラックの前方選択ツール」 <kbd>A</kbd></td>
+<td>クリックした所から最後までのクリップをすべて選びます。</td>
+</tr>
+<tr>
+<td>「リップルツール」 <kbd>B</kbd></td>
+<td>端をドラッグして長さを変えます。後ろのクリップも一緒に動きます。</td>
+</tr>
+<tr>
+<td>「ローリングツール」 <kbd>N</kbd></td>
+<td>2つのクリップの境目を動かします。全体の長さは変わりません。</td>
+</tr>
+<tr>
+<td>「レート調整ツール」 <kbd>R</kbd></td>
+<td>端をドラッグすると、その長さに合わせて速度が変わります。</td>
+</tr>
+<tr>
+<td>「リミックスツール」</td>
+<td>曲の終わりをドラッグすると、その長さに合わせて曲がつなぎ直されます。</td>
+</tr>
+<tr>
+<td>「レーザーツール」 <kbd>C</kbd></td>
+<td>クリックした所でクリップを切ります。</td>
+</tr>
+<tr>
+<td>「スリップツール」 <kbd>Y</kbd></td>
+<td>位置と長さはそのままで、クリップに表示される部分を変えます。</td>
+</tr>
+<tr>
+<td>「スライドツール」 <kbd>U</kbd></td>
+<td>クリップを動かすと、両隣のクリップの長さがその分変わります。</td>
+</tr>
+<tr>
+<td>「ペンツール」 <kbd>P</kbd></td>
+<td>クリップの上の線に点を作り、不透明度や音量を変えます。画面上では図形を描きます。</td>
+</tr>
+<tr>
+<td>「長方形ツール」、「楕円形ツール」</td>
+<td>画面上でドラッグして図形を描きます。</td>
+</tr>
+<tr>
+<td>「手のひらツール」 <kbd>H</kbd></td>
+<td>タイムラインをドラッグして動かします。</td>
+</tr>
+<tr>
+<td>「ズームツール」 <kbd>Z</kbd></td>
+<td>クリックでタイムラインを拡大し、<kbd>Alt</kbd>を押しながらクリックすると縮小します。</td>
+</tr>
+<tr>
+<td>「文字ツール」 <kbd>T</kbd></td>
+<td>画面をクリックすると、その位置に文字が入ります。ドラッグして枠を描くと、文字は枠の中で折り返されます。</td>
+</tr>
+<tr>
+<td>「縦書き文字ツール」</td>
+<td>縦書きの文字を入れます。</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="shortcuts">ショートカット</h2>
+<p>Premiere Proと同じショートカットを使います。</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -80,24 +154,28 @@
 <td>再生、停止</td>
 </tr>
 <tr>
-<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd> または <kbd>S</kbd></td>
-<td>切る</td>
+<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>K</kbd></td>
+<td>再生位置で切る</td>
+</tr>
+<tr>
+<td><kbd>Q</kbd> <kbd>W</kbd></td>
+<td>再生位置より前、後ろの部分を切り取る</td>
 </tr>
 <tr>
 <td><kbd>Delete</kbd></td>
-<td>削除して空きを詰める</td>
+<td>削除する。「空きを詰める」がオンのときは、最初の動画の段の空きも詰まります。</td>
 </tr>
 <tr>
 <td><kbd>Shift</kbd><span class="plus">+</span><kbd>Delete</kbd></td>
-<td>空きを残して削除する</td>
+<td>削除して空きを詰める</td>
 </tr>
 <tr>
 <td><kbd>←</kbd> <kbd>→</kbd></td>
 <td>1フレームずつ移動</td>
 </tr>
 <tr>
-<td><kbd>Shift</kbd><span class="plus">+</span><kbd>←</kbd> <kbd>Shift</kbd><span class="plus">+</span><kbd>→</kbd></td>
-<td>10フレームずつ移動</td>
+<td><kbd>Shift</kbd><span class="plus">+</span><kbd>←</kbd> / <kbd>Shift</kbd><span class="plus">+</span><kbd>→</kbd></td>
+<td>5フレームずつ移動</td>
 </tr>
 <tr>
 <td><kbd>Home</kbd> <kbd>End</kbd></td>
@@ -112,15 +190,19 @@
 <td>コピー、貼り付け</td>
 </tr>
 <tr>
-<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> / <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd></td>
+<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> / <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd></td>
 <td>元に戻す、やり直す</td>
 </tr>
 <tr>
-<td><kbd>N</kbd></td>
+<td><kbd>S</kbd></td>
 <td>「スナップ」のオンとオフ（ドラッグすると近くの位置に吸い付く）</td>
 </tr>
 <tr>
-<td><kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd></td>
+<td><kbd>=</kbd> <kbd>-</kbd></td>
+<td>タイムラインの拡大、縮小</td>
+</tr>
+<tr>
+<td><kbd>\</kbd></td>
 <td>「全体を表示」（動画全体がタイムラインに収まる）</td>
 </tr>
 <tr>
@@ -129,8 +211,11 @@
 </tr>
 </tbody>
 </table></div>
+<p>タイムラインで<kbd>Alt</kbd>を押しながらホイールを回すと拡大、縮小し、<kbd>Ctrl</kbd>を押しながら回すと上下に動きます。</p>
+<p>以前の<kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd>（切る）、<kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd>（やり直す）、<kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd>（全体を表示）も使えます。<kbd>S</kbd>と<kbd>N</kbd>は、できることが変わりました。</p>
 <h2 id="trouble">うまくいかないとき</h2>
 <ul>
+<li>画面をクリックしても再生されない: 文字、ペン、図形のツールを選んでいます。<kbd>V</kbd>を押して「選択ツール」に切り替えます。</li>
 <li>動画が思わぬ位置に吸い付く: <kbd>Shift</kbd>を押しながらドラッグすると吸い付きません。</li>
 <li>ドラッグしても動かない: その段がロックされていないか確認します。</li>
 <li>音と口がずれた: 音声を切り離したあと、片方だけを動かしたためです。<kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd>で元に戻します。</li>
@@ -140,9 +225,9 @@
     <nav class="pager" aria-label="目次"><a class="prev" href="84-edit-video.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>動画編集を始める</span></a><a class="next" href="86-finish-video.html"><small>次へ</small><span>字幕とエフェクトを入れて保存する<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最終更新: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#cut">切る</a></li><li><a href="#move">順番を入れ替える</a></li><li><a href="#speed">速くする、遅くする</a></li><li><a href="#audio">音声だけを切り離す</a></li><li><a href="#shortcuts">ショートカット</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#cut">切る</a></li><li><a href="#move">順番を入れ替える</a></li><li><a href="#speed">速くする、遅くする</a></li><li><a href="#audio">音声だけを切り離す</a></li><li><a href="#tools">ツールを切り替える</a></li><li><a href="#shortcuts">ショートカット</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "5b0c251c32"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "a61af3ed90"}</script>
 <footer class="foot">
   <div class="foot-in">
     

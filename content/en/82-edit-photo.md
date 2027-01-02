@@ -69,6 +69,25 @@ The original is never overwritten.
 
 Your edits are kept when you close, so you can continue next time. To give several photos the same feel, use “Copy edits” under More.
 
+## Shortcuts {#shortcuts}
+
+Rest your pointer on a button to see its shortcut. These are the ones you'll use most.
+
+| Key | What it does |
+|---|---|
+| [[R]] | “Crop” |
+| [[Q]] | “Retouch” |
+| [[Shift+W]] | “Masks” |
+| [[K]] | Paint a mask with a brush |
+| <kbd>[</kbd> <kbd>]</kbd> | Make the brush smaller, larger |
+| [[O]] | Turn “Show mask” on or off |
+| [[\]] | See “Before” |
+| [[Y]] | Turn “Compare” on or off |
+| [[Z]] | Zoom to actual size, and back to the whole photo |
+| [[Ctrl+Z]] / [[Ctrl+Shift+Z]] | Undo, redo |
+| [[Ctrl+C]] / [[Ctrl+V]] | “Copy edits”, “Paste edits” |
+| [[←]] [[→]] | Previous photo, next photo |
+
 ## If something goes wrong {#trouble}
 
 - You can't download it: Check your internet connection, and download it again under “Add-ons” in {icon:Settings} Settings.

@@ -50,11 +50,11 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/VideoEditor.webp?v=d4af57eab1" width="24" height="24" alt="" decoding="async"><span>视频编辑</span></p><h1 id="剪切和拼接视频">剪切和拼接视频<span class="tags"><span class="badge badge-pro">Pro</span><span class="badge badge-addon">附加功能</span></span></h1></header>
-      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#cut">剪切</a></li><li><a href="#move">调换顺序</a></li><li><a href="#speed">加快或放慢</a></li><li><a href="#audio">只分离声音</a></li><li><a href="#shortcuts">快捷键</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>只留下需要的部分，调换顺序，调整速度。</p>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#cut">剪切</a></li><li><a href="#move">调换顺序</a></li><li><a href="#speed">加快或放慢</a></li><li><a href="#audio">只分离声音</a></li><li><a href="#tools">切换工具</a></li><li><a href="#shortcuts">快捷键</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>只留下需要的部分，调换顺序，调整速度。</p>
 <h2 id="cut">剪切</h2>
 <ol class="steps">
 <li>点按时间线上方的刻度，移到要剪的位置。</li>
-<li>按 <kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd>。视频分成两段。</li>
+<li>按 <kbd>Ctrl</kbd><span class="plus">+</span><kbd>K</kbd>。视频分成两段。</li>
 <li>点按要删掉的部分，按 <kbd>Delete</kbd>。</li>
 </ol>
 <p>只想缩短开头或结尾时，把视频的端点往里拖。再往外拖，剪掉的部分就会回来。</p>
@@ -66,7 +66,81 @@
 <p>点按视频，展开右侧的“速度”进行修改。可以从 0.1 倍到 8 倍，也可以倒放。</p>
 <h2 id="audio">只分离声音</h2>
 <p>右键点按视频，点按“分离音频”。声音和画面可以分开移动，只剪切或移动其中一边。</p>
+<p>只想改变画面或声音的长度时，不用分离。按住 <kbd>Alt</kbd> 拖动剪辑的一端即可。</p>
+<h2 id="tools">切换工具</h2>
+<p>点按时间线上方的工具，或按对应的键。把鼠标移到按钮上，会显示作用和快捷键；长按会显示同一格里的其他工具。</p>
+<div class="table two"><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“选择工具” <kbd>V</kbd></td>
+<td>选择、移动剪辑，拖动两端改变长度。</td>
+</tr>
+<tr>
+<td>“向前选择轨道工具” <kbd>A</kbd></td>
+<td>选择从点按处到结尾的所有剪辑。</td>
+</tr>
+<tr>
+<td>“波纹编辑工具” <kbd>B</kbd></td>
+<td>拖动一端改变长度，后面的剪辑会一起移动。</td>
+</tr>
+<tr>
+<td>“滚动编辑工具” <kbd>N</kbd></td>
+<td>移动两个剪辑之间的剪切点，总时长不变。</td>
+</tr>
+<tr>
+<td>“比率拉伸工具” <kbd>R</kbd></td>
+<td>拖动一端，速度会随新的长度改变。</td>
+</tr>
+<tr>
+<td>“重新混合工具”</td>
+<td>拖动音乐的末尾，音乐会按新的长度重新拼接。</td>
+</tr>
+<tr>
+<td>“剃刀工具” <kbd>C</kbd></td>
+<td>在点按处切开剪辑。</td>
+</tr>
+<tr>
+<td>“外滑工具” <kbd>Y</kbd></td>
+<td>位置和长度不变，只改变剪辑里显示的部分。</td>
+</tr>
+<tr>
+<td>“内滑工具” <kbd>U</kbd></td>
+<td>移动剪辑时，两侧剪辑的长度会相应改变。</td>
+</tr>
+<tr>
+<td>“钢笔工具” <kbd>P</kbd></td>
+<td>在剪辑的线上加点，改变不透明度或音量。在画面上则用来画图形。</td>
+</tr>
+<tr>
+<td>“矩形工具”“椭圆工具”</td>
+<td>在画面上拖动来画图形。</td>
+</tr>
+<tr>
+<td>“手形工具” <kbd>H</kbd></td>
+<td>拖动来移动时间线。</td>
+</tr>
+<tr>
+<td>“缩放工具” <kbd>Z</kbd></td>
+<td>点按放大时间线，按住 <kbd>Alt</kbd> 点按则缩小。</td>
+</tr>
+<tr>
+<td>“文字工具” <kbd>T</kbd></td>
+<td>点按画面，在那里加入文字。拖动画出文本框后，文字会在框内换行。</td>
+</tr>
+<tr>
+<td>“垂直文字工具”</td>
+<td>加入竖排文字。</td>
+</tr>
+</tbody>
+</table></div>
 <h2 id="shortcuts">快捷键</h2>
+<p>使用和 Premiere Pro 相同的快捷键。</p>
 <div class="table two"><table>
 <thead>
 <tr>
@@ -80,24 +154,28 @@
 <td>播放、暂停</td>
 </tr>
 <tr>
-<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd> 或 <kbd>S</kbd></td>
-<td>剪切</td>
+<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>K</kbd></td>
+<td>在播放位置剪切</td>
+</tr>
+<tr>
+<td><kbd>Q</kbd> <kbd>W</kbd></td>
+<td>剪掉播放位置之前、之后的部分</td>
 </tr>
 <tr>
 <td><kbd>Delete</kbd></td>
-<td>删除并补上空位</td>
+<td>删除。打开“消除空隙”时，第一条视频轨上的空位也会补上。</td>
 </tr>
 <tr>
 <td><kbd>Shift</kbd><span class="plus">+</span><kbd>Delete</kbd></td>
-<td>删除但保留空位</td>
+<td>删除并补上空位</td>
 </tr>
 <tr>
 <td><kbd>←</kbd> <kbd>→</kbd></td>
 <td>每次一帧</td>
 </tr>
 <tr>
-<td><kbd>Shift</kbd><span class="plus">+</span><kbd>←</kbd> <kbd>Shift</kbd><span class="plus">+</span><kbd>→</kbd></td>
-<td>每次十帧</td>
+<td><kbd>Shift</kbd><span class="plus">+</span><kbd>←</kbd> / <kbd>Shift</kbd><span class="plus">+</span><kbd>→</kbd></td>
+<td>每次五帧</td>
 </tr>
 <tr>
 <td><kbd>Home</kbd> <kbd>End</kbd></td>
@@ -112,15 +190,19 @@
 <td>复制、粘贴</td>
 </tr>
 <tr>
-<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> / <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd></td>
+<td><kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> / <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd></td>
 <td>撤销、重做</td>
 </tr>
 <tr>
-<td><kbd>N</kbd></td>
+<td><kbd>S</kbd></td>
 <td>开关“吸附”（拖动时贴到附近的位置）</td>
 </tr>
 <tr>
-<td><kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd></td>
+<td><kbd>=</kbd> <kbd>-</kbd></td>
+<td>放大、缩小时间线</td>
+</tr>
+<tr>
+<td><kbd>\</kbd></td>
 <td>“显示全部”（整个视频都显示在时间线上）</td>
 </tr>
 <tr>
@@ -129,8 +211,11 @@
 </tr>
 </tbody>
 </table></div>
+<p>在时间线上，按住 <kbd>Alt</kbd> 滚动滚轮可以放大或缩小，按住 <kbd>Ctrl</kbd> 滚动可以上下移动。</p>
+<p>以前的 <kbd>Ctrl</kbd><span class="plus">+</span><kbd>B</kbd>（剪切）、<kbd>Ctrl</kbd><span class="plus">+</span><kbd>Y</kbd>（重做）、<kbd>Shift</kbd><span class="plus">+</span><kbd>Z</kbd>（显示全部）也能用。<kbd>S</kbd> 和 <kbd>N</kbd> 的作用变了。</p>
 <h2 id="trouble">出问题时</h2>
 <ul>
+<li>点按画面却不播放：正选着文字、钢笔或图形工具。按 <kbd>V</kbd> 换成“选择工具”。</li>
 <li>视频吸附到了不该贴的地方：按住 <kbd>Shift</kbd> 拖动就不会吸附。</li>
 <li>拖了不动：看看那一行是否被锁定了。</li>
 <li>声音和口型对不上：是分离声音后只移动了一边。按 <kbd>Ctrl</kbd><span class="plus">+</span><kbd>Z</kbd> 撤销。</li>
@@ -140,9 +225,9 @@
     <nav class="pager" aria-label="目录"><a class="prev" href="84-edit-video.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>开始剪辑视频</span></a><a class="next" href="86-finish-video.html"><small>下一页</small><span>加字幕和效果并保存<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最后更新: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#cut">剪切</a></li><li><a href="#move">调换顺序</a></li><li><a href="#speed">加快或放慢</a></li><li><a href="#audio">只分离声音</a></li><li><a href="#shortcuts">快捷键</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#cut">剪切</a></li><li><a href="#move">调换顺序</a></li><li><a href="#speed">加快或放慢</a></li><li><a href="#audio">只分离声音</a></li><li><a href="#tools">切换工具</a></li><li><a href="#shortcuts">快捷键</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "5b0c251c32"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "a61af3ed90"}</script>
 <footer class="foot">
   <div class="foot-in">
     

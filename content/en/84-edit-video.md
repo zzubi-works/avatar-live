@@ -15,6 +15,8 @@ Cut and join your recordings, add text and music, and make them into one video. 
 1. In {icon:All} All Features, click {icon:VideoEditor} Video editor with the `+` on it. The download starts.
 2. When it finishes, click it again. The first time, an empty project opens. After that, the project you worked on last opens.
 
+The tools and shortcuts in these pages need Video editor 1.0.3 or later. If you already have the editor, update it under “Add-ons” in {icon:Settings} Settings.
+
 To edit a recording right away, choose it under “Saved photos” in {icon:Photo} Capture and click “Edit”. A new project with that video opens.
 
 To put it large on another monitor, click “Move out of the app” to the left of “Export”.
@@ -33,7 +35,7 @@ To put it large on another monitor, click “Move out of the app” to the left 
 ## Make your first video {#first}
 
 1. Drag a video from “Media” on the left to the timeline.
-2. Click the spot to cut on the ruler above the timeline, then press [[Ctrl+B]].
+2. Click the spot to cut on the ruler above the timeline, then press [[Ctrl+K]].
 3. Click the part you don't need and press [[Delete]]. The video after it moves up.
 4. Click “Export” and save.
 
