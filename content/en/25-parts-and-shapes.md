@@ -28,7 +28,7 @@ To change a part's position and size, click its name under “Hierarchy”.
 
 Values you change here come before face tracking. If part of an expression doesn't move, try clicking `↺`.
 
-To save it as an expression you can turn on and off, make it with [your own expressions](23-my-expressions.md). To switch shape keys of the clothes or the body with one button, [put them in a toggle](24-outfits-and-colors.md#toggle-shapes). {pro}
+To save it as an expression you can turn on and off, make it with [your own expressions](23-my-expressions.md). To switch shape keys of the clothes or the body with one button, [put them in a toggle](24-outfits-and-colors.md#toggle-shapes). Values you change here come before the toggle's, so reset those shape keys with `↺`. {pro}
 
 ## Change body proportions {#proportion}
 

@@ -28,7 +28,7 @@ related: 24-outfits-and-colors, 23-my-expressions, 05-avatar-menu
 
 여기서 바꾼 값은 얼굴 추적보다 먼저입니다. 표정이 안 움직이는 곳이 있으면 `↺`를 눌러 보세요.
 
-표정으로 저장해 켜고 끄고 싶다면 [내 표정](23-my-expressions.md)으로 만드세요. 옷이나 몸의 쉐이프키를 단추 하나로 켜고 끄려면 [토글에 넣으세요](24-outfits-and-colors.md#toggle-shapes). {pro}
+표정으로 저장해 켜고 끄고 싶다면 [내 표정](23-my-expressions.md)으로 만드세요. 옷이나 몸의 쉐이프키를 단추 하나로 켜고 끄려면 [토글에 넣으세요](24-outfits-and-colors.md#toggle-shapes). 여기서 바꾼 값은 토글의 값보다 먼저이니, 그 쉐이프키는 `↺`로 되돌려 두세요. {pro}
 
 ## 몸의 비율 바꾸기 {#proportion}
 
