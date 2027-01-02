@@ -24,7 +24,7 @@ from sitebuild.common import ASSETS, BASE, BASE_PATH, LANGS, LEGAL, ROOT, T, UPD
 from sitebuild.frame import footer, head, header, missing_page, moved_page, root_page
 
 # The day the texts were last changed: under a guide page, and in the sitemap.
-UPDATED = "2026-12-31"
+UPDATED = "2027-01-02"
 UNUSED = shutil.ignore_patterns("H-24-[2-9]-*")  # in assets/ but on no page: they do not go out with the site
 ONLY = [x for x in os.environ.get("SITE_LANGS", "").split(",") if x]  # a preview of some languages
 

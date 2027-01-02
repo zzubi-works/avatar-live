@@ -2,6 +2,26 @@
 
 Changes in each Avatar Live release, starting with the latest update.
 
+## 2027/01/02 — v5.1.4
+
+- **Please update the video editor to 1.0.3 (Pro):** The new tools and shortcuts below need video editor 1.0.3 to work properly. If you already have the editor, update it in "Settings › Add-ons".
+- **Video editor › New tools (Pro):** New tools include Razor, Ripple Edit, Rolling Edit, Rate Stretch, Remix, Slip, Slide, Pen, Rectangle, Ellipse, Type and Vertical Type. Point at a button to see what it does and its shortcut. Hold it down to see the other tools under it.
+- **Video editor › Text (Pro):** Click the picture with the Type tool to add text there, and start typing right away. Drag to make a box that the text stays inside.
+- **Video editor › Shortcuts have changed (Pro):** The editor now uses the same shortcuts as Premiere Pro. To cut at the playhead, press Ctrl+K instead of S or Ctrl+B. Snapping is S instead of N, redo is Ctrl+Shift+Z instead of Ctrl+Y, and "Fit the whole video" is \ instead of Shift+Z. Shift+← and → now move 5 frames instead of 10.
+- **Video editor › Zooming and moving the timeline (Pro):** Now hold Alt and turn the wheel to zoom, or hold Ctrl and turn it to move up and down. On the keyboard, press = and - without Ctrl.
+- **Video editor › Trim only the picture or the sound (Pro):** Hold Alt and drag the end of a clip to change the length of just its picture or just its sound. This also works with "Close gaps" on.
+- **Video editor › Undo (Pro):** Fixed in 1.0.3: after more than 200 edits with "Close gaps" on, pressing undo once left the clips scattered far apart.
+- **Photo editor › Shortcuts (Pro):** You can now use the keyboard for the tools, masks, zoom, before and after, and copying and pasting adjustments. Point at a button to see its shortcut. Crop is R, Retouch is Q, and \ shows the photo before your edits.
+- **Photo editor › Brush (Pro):** Fixed the edge of a hard brush stroke changing when you let go of the mouse.
+- **Lights › Narrow window:** Fixed the names of lights being broken inside a word or shortened when the window was made narrow. Where there is not enough room, the sliders are hidden and the names and numbers stay. Setting names such as "Brightness" and "Distance" are no longer cut off in English.
+- **Add light, Lights › Presets:** Fixed the samples of "RGB tube", "LED strip", "RGB ambient" and the preset "RGB Streaming" looking white. They now show their colors.
+- **Edit avatar › Came with the avatar (Pro):** Fixed part of the avatar's own clothes coming back after you had switched them off. It happened when you took off a garment worn over them.
+- **Hotbar:** Fixed hotbar names over a dark background turning black and hard to read when a bright avatar was behind the hotbar.
+- **Pose library (Pro):** Fixed motion names being cut off on their cards to make room for the length. When there isn't enough room, the length is now hidden. Point at the card to see it.
+- **Add light and other popups:** Fixed tall popups overlapping the window buttons at the top right of the app.
+- **App window size:** Fixed a list going empty when it was scrolled down and the app window was made smaller.
+- **Show all:** Fixed the page sometimes not returning to where you were after you opened "Show all" for light presets or for dye and patterns.
+
 ## 2027/01/01 — v5.1.3
 
 - **Edit avatar › Clothes (Pro):** Each garment can now have its own place on the hotbar, its own hotkey and its own Stream Deck button. Right-click its picture and choose "Add to the hotbar" or "Set hotkey…". Press once to put it on and again to take it off. Clothes you added take the place of what is worn on the same part, so with hair and clothes on separate buttons you can mix them freely without saving every combination as an outfit.
