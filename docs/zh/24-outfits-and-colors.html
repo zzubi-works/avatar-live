@@ -21,8 +21,8 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="../assets/site.css?v=3207ff479f"><link rel="stylesheet" href="../assets/docs.css?v=c72fe81767">
-<script src="../assets/site.js?v=17dac7df90" defer></script><script src="../assets/docs.js?v=f3fc296c16" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=e4d263d0a9" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="doc p-guide">
@@ -50,7 +50,7 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="打开位置"><img class="appicon" src="../assets/icons/Avatar.webp?v=f18467e6d6" width="24" height="24" alt="" decoding="async"><span>编辑角色</span></p><h1 id="换衣服和改颜色">换衣服和改颜色<span class="tags"><span class="badge badge-pro">Pro</span><span class="badge badge-beta">测试版</span></span></h1></header>
-      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#wear">穿衣服</a></li><li><a href="#outfit">保存搭配</a></li><li><a href="#colour">改颜色</a></li><li><a href="#body">改体型</a></li><li><a href="#cloth">让衣服摆动且不穿模</a></li><li><a href="#toggle">做一个开关按钮</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>不用打开 Unity，就能给角色穿上新衣服，改头发和衣服的颜色，调整体型。</p>
+      <details class="toc-small"><summary>本页内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#wear">穿衣服</a></li><li class="sub"><a href="#garment-keys">把单件衣服放到快捷栏或快捷键</a></li><li><a href="#outfit">保存搭配</a></li><li><a href="#colour">改颜色</a></li><li><a href="#body">改体型</a></li><li><a href="#cloth">让衣服摆动且不穿模</a></li><li><a href="#toggle">做一个开关按钮</a></li><li class="sub"><a href="#toggle-shapes">在开关里加入形态键</a></li><li><a href="#trouble">出问题时</a></li></ul></details><p>不用打开 Unity，就能给角色穿上新衣服，改头发和衣服的颜色，调整体型。</p>
 <h2 id="wear">穿衣服</h2>
 <ol class="steps">
 <li>在 <img class="appicon in-text" src="../assets/icons/All.webp?v=ff98e97997" width="20" height="20" alt="" decoding="async"> 全部功能里打开 <img class="appicon in-text" src="../assets/icons/Avatar.webp?v=f18467e6d6" width="20" height="20" alt="" decoding="async"> 编辑角色。</li>
@@ -62,6 +62,13 @@
 </ol>
 <p>如果询问是哪个角色的衣服，请选对应的那个。为你的角色制作的衣服才合身。原来穿着的衣服在“角色自带”里关掉。</p>
 
+<h3 id="garment-keys">把单件衣服放到快捷栏或快捷键</h3>
+<ol class="steps">
+<li>右键点按“服装”里的图片。</li>
+<li>点按“添加到快捷栏”或“设置快捷键…”。想放到 Stream Deck 上，点按“设置快捷键…”后按下 <a href="91-hotkeys.html#stream-deck">Stream Deck 按钮</a>。</li>
+</ol>
+<p>按一次穿上，再按一次脱下。它会替换同一部位的衣服。把头发和衣服分别放好，不用保存搭配也能自由组合。</p>
+<p>“角色自带”里的衣服也一样，右键点按名称就能放进去。每按一次，只开关那一件。</p>
 <h2 id="outfit">保存搭配</h2>
 <p>用“已保存的搭配”里的“保存”留下现在穿的衣服和饰品。以后点按一次图片就能换上。在“换装效果”里可以选择光或融化。</p>
 <p>右键点按并放到快捷栏，直播中也能马上换装。</p>
@@ -85,6 +92,14 @@
 </ul>
 <h2 id="toggle">做一个开关按钮</h2>
 <p>在“开关”里点按 <code>+</code>，选择开启时要显示和要隐藏的内容。做好的开关也会出现在 <img class="appicon in-text" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="20" height="20" alt="" decoding="async"> 菜单窗口里。</p>
+<h3 id="toggle-shapes">在开关里加入形态键</h3>
+<p>衣服、身体、脸部的形态键也能用开关来改。</p>
+<ol class="steps">
+<li>展开开关，点按“形态键”旁边的“选择”。</li>
+<li>按名称查找并选中，再点按“完成”。可以选多个。</li>
+<li>用滑条设定开启时的值。</li>
+</ol>
+<p>打开开关就变成设定的值，关闭后恢复原来的值。换成同一件衣服的其他颜色，开关照样有效。</p>
 <h2 id="trouble">出问题时</h2>
 <ul>
 <li>衣服不合身：看看它是不是为你的角色做的。也可以右键点按，选择“重新确认是否适合”。</li>
@@ -96,9 +111,9 @@
     <nav class="pager" aria-label="目录"><a class="prev" href="23-my-expressions.html"><small>上一页</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>制作我的表情</span></a><a class="next" href="25-parts-and-shapes.html"><small>下一页</small><span>调整部件和形态键<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最后更新: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#wear">穿衣服</a></li><li><a href="#outfit">保存搭配</a></li><li><a href="#colour">改颜色</a></li><li><a href="#body">改体型</a></li><li><a href="#cloth">让衣服摆动且不穿模</a></li><li><a href="#toggle">做一个开关按钮</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
+  <nav class="toc" aria-label="本页内容"><p>本页内容</p><ul><li><a href="#wear">穿衣服</a></li><li class="sub"><a href="#garment-keys">把单件衣服放到快捷栏或快捷键</a></li><li><a href="#outfit">保存搭配</a></li><li><a href="#colour">改颜色</a></li><li><a href="#body">改体型</a></li><li><a href="#cloth">让衣服摆动且不穿模</a></li><li><a href="#toggle">做一个开关按钮</a></li><li class="sub"><a href="#toggle-shapes">在开关里加入形态键</a></li><li><a href="#trouble">出问题时</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "26c4c67547"}</script>
+<script type="application/json" id="find-words">{"search": "搜索指南", "hint": "输入想做的事，或菜单的名称。", "none": "没有包含这些字词的页面。", "close": "关闭", "v": "f8acf88986"}</script>
 <footer class="foot">
   <div class="foot-in">
     

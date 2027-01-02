@@ -21,8 +21,8 @@
 <link rel="icon" href="../assets/brand/favicon.png">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/packages/pretendard-jp/dist/web/variable/pretendardvariable-jp-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=3207ff479f"><link rel="stylesheet" href="../assets/docs.css?v=c72fe81767">
-<script src="../assets/site.js?v=17dac7df90" defer></script><script src="../assets/docs.js?v=f3fc296c16" defer></script>
+<link rel="stylesheet" href="../assets/site.css?v=804c7ee353"><link rel="stylesheet" href="../assets/docs.css?v=8de846a913">
+<script src="../assets/site.js?v=e4d263d0a9" defer></script><script src="../assets/docs.js?v=40ed65f654" defer></script>
 <script>try{var t=localStorage.getItem('al-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body class="doc p-guide">
@@ -50,7 +50,7 @@
   <main id="main" class="page">
     <article class="text">
       <header class="page-head"><p class="where" title="開く場所"><img class="appicon" src="../assets/icons/Avatar.webp?v=f18467e6d6" width="24" height="24" alt="" decoding="async"><span>アバター編集</span></p><h1 id="服を着せて色を変える">服を着せて色を変える<span class="tags"><span class="badge badge-pro">Pro</span><span class="badge badge-beta">ベータ</span></span></h1></header>
-      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#wear">服を着せる</a></li><li><a href="#outfit">コーデを保存する</a></li><li><a href="#colour">色を変える</a></li><li><a href="#body">体型を変える</a></li><li><a href="#cloth">服を揺らして、突き抜けを防ぐ</a></li><li><a href="#toggle">オンとオフを切り替えるボタンを作る</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>Unityを開かずに、新しい服を着せ、髪や服の色と体型を変えます。</p>
+      <details class="toc-small"><summary>このページの内容<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg></summary><ul><li><a href="#wear">服を着せる</a></li><li class="sub"><a href="#garment-keys">服を1着ずつホットバーやショートカットに入れる</a></li><li><a href="#outfit">コーデを保存する</a></li><li><a href="#colour">色を変える</a></li><li><a href="#body">体型を変える</a></li><li><a href="#cloth">服を揺らして、突き抜けを防ぐ</a></li><li><a href="#toggle">オンとオフを切り替えるボタンを作る</a></li><li class="sub"><a href="#toggle-shapes">トグルにシェイプキーを入れる</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></details><p>Unityを開かずに、新しい服を着せ、髪や服の色と体型を変えます。</p>
 <h2 id="wear">服を着せる</h2>
 <ol class="steps">
 <li><img class="appicon in-text" src="../assets/icons/All.webp?v=ff98e97997" width="20" height="20" alt="" decoding="async"> すべての機能で<img class="appicon in-text" src="../assets/icons/Avatar.webp?v=f18467e6d6" width="20" height="20" alt="" decoding="async"> アバター編集を開きます。</li>
@@ -62,6 +62,13 @@
 </ol>
 <p>どのアバターの服か聞かれたら、合うものを選んでください。自分のアバター用に作られた服でないと、うまく合いません。元から着ていた服は、「アバターに元からある服」でオフにします。</p>
 
+<h3 id="garment-keys">服を1着ずつホットバーやショートカットに入れる</h3>
+<ol class="steps">
+<li>「服」の画像を右クリックします。</li>
+<li>「ホットバーに追加」か「ショートカットを設定…」をクリックします。Stream Deckに入れるには、「ショートカットを設定…」をクリックして、<a href="91-hotkeys.html#stream-deck">Stream Deckのボタン</a>を押します。</li>
+</ol>
+<p>押すと着て、もう一度押すと脱ぎます。同じ部位の服とは入れ替わります。髪と服を別々に入れておくと、コーデを保存しなくても自由に組み合わせられます。</p>
+<p>「アバターに元からある服」も、名前を右クリックして同じ方法で入れられます。押すたびに、その服だけがオン、オフになります。</p>
 <h2 id="outfit">コーデを保存する</h2>
 <p>今着ている服と飾りは、「保存したコーデ」の「保存」で残します。次からは、画像を1回クリックするだけで着替えます。「着替えの演出」で、光や溶ける効果を選べます。</p>
 <p>右クリックしてホットバーに入れておくと、配信中でもすぐに着替えられます。</p>
@@ -85,6 +92,14 @@
 </ul>
 <h2 id="toggle">オンとオフを切り替えるボタンを作る</h2>
 <p>「トグル」の<code>+</code>をクリックし、オンのときに表示するものと隠すものを選びます。作ったトグルは、<img class="appicon in-text" src="../assets/icons/Menu.webp?v=3d775dcb6c" width="20" height="20" alt="" decoding="async"> メニューウィンドウにも表示されます。</p>
+<h3 id="toggle-shapes">トグルにシェイプキーを入れる</h3>
+<p>服、体、顔のシェイプキーもトグルで変えられます。</p>
+<ol class="steps">
+<li>トグルを開き、「シェイプキー」の横の「選ぶ」をクリックします。</li>
+<li>名前で探して選び、「完了」をクリックします。複数選べます。</li>
+<li>スライダーで、オンのときの値を決めます。</li>
+</ol>
+<p>トグルをオンにするとその値になり、オフにすると元の値に戻ります。同じ服の別の色に着替えても、そのまま使えます。</p>
 <h2 id="trouble">うまくいかないとき</h2>
 <ul>
 <li>服が合わない: その服が自分のアバター用か確認します。右クリックして「合う服か確認し直す」をクリックすることもできます。</li>
@@ -96,9 +111,9 @@
     <nav class="pager" aria-label="目次"><a class="prev" href="23-my-expressions.html"><small>前へ</small><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>自分の表情を作る</span></a><a class="next" href="25-parts-and-shapes.html"><small>次へ</small><span>パーツとシェイプキーを操作する<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg></span></a></nav>
     <p class="updated">最終更新: 2026-12-31</p>
   </main>
-  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#wear">服を着せる</a></li><li><a href="#outfit">コーデを保存する</a></li><li><a href="#colour">色を変える</a></li><li><a href="#body">体型を変える</a></li><li><a href="#cloth">服を揺らして、突き抜けを防ぐ</a></li><li><a href="#toggle">オンとオフを切り替えるボタンを作る</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
+  <nav class="toc" aria-label="このページの内容"><p>このページの内容</p><ul><li><a href="#wear">服を着せる</a></li><li class="sub"><a href="#garment-keys">服を1着ずつホットバーやショートカットに入れる</a></li><li><a href="#outfit">コーデを保存する</a></li><li><a href="#colour">色を変える</a></li><li><a href="#body">体型を変える</a></li><li><a href="#cloth">服を揺らして、突き抜けを防ぐ</a></li><li><a href="#toggle">オンとオフを切り替えるボタンを作る</a></li><li class="sub"><a href="#toggle-shapes">トグルにシェイプキーを入れる</a></li><li><a href="#trouble">うまくいかないとき</a></li></ul></nav>
 </div>
-<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "26c4c67547"}</script>
+<script type="application/json" id="find-words">{"search": "ガイドを検索", "hint": "やりたいことやメニューの名前を入力してください。", "none": "その言葉が入ったページはありません。", "close": "閉じる", "v": "f8acf88986"}</script>
 <footer class="foot">
   <div class="foot-in">
     

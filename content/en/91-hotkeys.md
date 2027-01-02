@@ -16,7 +16,7 @@ Change expressions and cameras with one key, even while you play a game.
 
     ![Adding a hotkey](img/g-243.png#3x4)
 
-There's a faster way too. Right-click what you want to use, such as an expression or a framing, and click “Set hotkey…”.
+There's a faster way too. Right-click what you want to use, such as an expression, a framing, or [a garment](24-outfits-and-colors.md#garment-keys), and click “Set hotkey…”.
 
 ## On only while you hold it {#hold}
 
@@ -43,6 +43,7 @@ Choose these under “Add a hotkey”. You can also put them on the hotbar and a
 | “Cover the shared screen on/off” | Covers the screen your viewers see. |
 | “Save replay” | Keeps [the moment that just passed](45-go-live.md#replay) as a video. |
 | “Mute the broadcast mic” | Turns off the microphone that goes out on your stream. |
+| “Wear or take off” {pro} | Puts [one garment](24-outfits-and-colors.md#garment-keys) on or takes it off. |
 
 ## Stream Deck {#stream-deck}
 

@@ -16,7 +16,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 
     ![ショートカットの追加](img/g-243.png#3x4)
 
-もっと早い方法もあります。表情や構図など、使いたいものを右クリックして、「ショートカットを設定…」をクリックしてください。
+もっと早い方法もあります。表情や構図、[服](24-outfits-and-colors.md#garment-keys)など、使いたいものを右クリックして、「ショートカットを設定…」をクリックしてください。
 
 ## 押している間だけオンにする {#hold}
 
@@ -43,6 +43,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 | 「共有画面を一時的に隠す」 | 視聴者が見る画面を隠します。 |
 | 「リプレイ保存」 | [直前の場面](45-go-live.md#replay)を動画に残します。 |
 | 「配信マイクをミュート」 | 配信に乗るマイクを切ります。 |
+| 「服を着る・脱ぐ」 {pro} | [服を1着](24-outfits-and-colors.md#garment-keys)着たり脱いだりします。 |
 
 ## Stream Deckを使う {#stream-deck}
 

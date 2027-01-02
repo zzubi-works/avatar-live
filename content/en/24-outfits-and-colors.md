@@ -22,6 +22,15 @@ If it asks which avatar the clothes are for, choose the right one. Clothes fit w
 
 ![Changing clothes](video/g-029.mp4)
 
+### Put one garment on the hotbar or a hotkey {#garment-keys}
+
+1. Right-click a picture under “Clothes”.
+2. Click “Add to the hotbar” or “Set hotkey…”. For Stream Deck, click “Set hotkey…” and press the [Stream Deck button](91-hotkeys.md#stream-deck).
+
+Press once to put it on and again to take it off. It takes the place of what is worn on the same part. With hair and clothes on separate buttons, you can mix them freely without saving every combination as an outfit.
+
+You can do the same under “Came with the avatar” by right-clicking a name. Each press shows or hides only that item.
+
 ## Save an outfit {#outfit}
 
 Keep the clothes and accessories you have on with “Save” under “Saved outfits”. After that, one click on the picture changes into it. Under “Transition”, you can choose light or dissolve.
@@ -55,6 +64,16 @@ Under “Body”, change head size, shoulders, waist, and the length and thickne
 ## Make an on and off button {#toggle}
 
 Under “Toggles”, click `+` and choose what to show and hide when it's on. The toggle you make also appears in the {icon:Menu} Menu window.
+
+### Put shape keys in a toggle {#toggle-shapes}
+
+A toggle can also change shape keys of the clothes, the body, and the face.
+
+1. Open a toggle and click “Choose” next to “Shape keys”.
+2. Find the shape keys by name, choose them, and click “Done”. You can choose several.
+3. Use the sliders to set the values for when the toggle is on.
+
+The shape keys take those values while the toggle is on and go back when it's off. The toggle keeps working when you change to another color of the same garment.
 
 ## If something goes wrong {#trouble}
 

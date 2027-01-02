@@ -16,7 +16,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 
     ![단축키 추가](img/g-243.png#3x4)
 
-더 빠른 방법도 있습니다. 표정이나 구도처럼 쓰고 싶은 것을 오른쪽 클릭하고 「단축키 지정…」을 누르세요.
+더 빠른 방법도 있습니다. 표정이나 구도, [옷](24-outfits-and-colors.md#garment-keys)처럼 쓰고 싶은 것을 오른쪽 클릭하고 「단축키 지정…」을 누르세요.
 
 ## 누르는 동안만 켜기 {#hold}
 
@@ -43,6 +43,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 | 「공유 화면 잠깐 가리기」 | 시청자가 보는 화면을 가립니다. |
 | 「방금 장면 저장」 | [지나간 장면](45-go-live.md#replay)을 영상으로 남깁니다. |
 | 「방송 마이크 끄기」 | 방송에 나가는 마이크를 끕니다. |
+| 「옷 입고 벗기」 {pro} | [옷 하나](24-outfits-and-colors.md#garment-keys)를 입고 벗습니다. |
 
 ## Stream Deck {#stream-deck}
 

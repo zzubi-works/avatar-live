@@ -16,7 +16,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 
     ![添加快捷键](img/g-243.png#3x4)
 
-还有更快的方法。右键点按想用的表情或构图，再点按“设置快捷键…”。
+还有更快的方法。右键点按想用的表情、构图或[衣服](24-outfits-and-colors.md#garment-keys)，再点按“设置快捷键…”。
 
 ## 只在按住时生效 {#hold}
 
@@ -43,6 +43,7 @@ related: 04-main-window, 95-web-companion, 05-avatar-menu
 | “暂时遮挡共享画面” | 挡住观众看到的画面。 |
 | “保存刚刚的片段” | 把[刚过去的片段](45-go-live.md#replay)留成视频。 |
 | “直播麦克风静音” | 关掉直播里传出去的麦克风。 |
+| “穿脱服装” {pro} | 穿上或脱下[一件衣服](24-outfits-and-colors.md#garment-keys)。 |
 
 ## Stream Deck {#stream-deck}
 

@@ -28,7 +28,7 @@ related: 24-outfits-and-colors, 23-my-expressions, 05-avatar-menu
 
 在这里改的值优先于面部追踪。有地方表情不动时，试试点按 `↺`。
 
-想存成表情来开关，请做成[我的表情](23-my-expressions.md)。
+想存成表情来开关，请做成[我的表情](23-my-expressions.md)。想用一个按钮开关衣服或身体的形态键，请[放进开关](24-outfits-and-colors.md#toggle-shapes)。{pro}
 
 ## 改身体比例 {#proportion}
 
