@@ -82,7 +82,7 @@ The editor uses the same shortcuts as Premiere Pro.
 
 On the timeline, hold [[Alt]] and roll the wheel to zoom, or hold [[Ctrl]] and roll it to move up and down.
 
-Starting with version 5.1.4, [[S]] and [[N]] do something else. [[Shift+Delete]] used to leave the gap, and now closes it. To leave the gap, turn off “Close gaps” and press [[Delete]].
+The earlier keys [[Ctrl+B]] (split), [[Ctrl+Y]] (redo), and [[Shift+Z]] (fit the whole video) no longer work. Use the keys above instead. [[S]] and [[N]] now do something else. [[Shift+Delete]] used to leave the gap, and now closes it. To leave the gap, right-click the clip and click “Delete and leave the gap”.
 
 ## If something goes wrong {#trouble}
 
