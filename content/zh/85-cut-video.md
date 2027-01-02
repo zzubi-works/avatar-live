@@ -82,7 +82,7 @@ related: 84-edit-video, 86-finish-video, 74-motion-play
 
 在时间线上，按住 [[Alt]] 滚动滚轮可以放大或缩小，按住 [[Ctrl]] 滚动可以上下移动。
 
-以前的 [[Ctrl+B]]（剪切）、[[Ctrl+Y]]（重做）、[[Shift+Z]]（显示全部）也能用。[[S]] 和 [[N]] 的作用变了。[[Shift+Delete]] 以前会保留空位，现在会补上空位。想保留空位，关掉“消除空隙”再按 [[Delete]]。
+从 5.1.4 起，[[S]] 和 [[N]] 的作用变了。[[Shift+Delete]] 以前会保留空位，现在会补上空位。想保留空位，关掉“消除空隙”再按 [[Delete]]。
 
 ## 出问题时 {#trouble}
 
